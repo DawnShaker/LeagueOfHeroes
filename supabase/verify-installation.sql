@@ -60,3 +60,11 @@ select
       and procedure.proname = 'extension_save_roll20_character'
       and coalesce(array_to_string(procedure.proconfig, ','), '') like '%extensions%'
   ) as roll20_save_can_find_pgcrypto;
+-- Public rule notes and authenticated discussion: 2026-11-24.
+select
+ to_regclass('public.pudge_napkins') is not null as napkins_table,
+ to_regclass('public.pudge_napkin_comments') is not null as napkins_comments,
+ to_regclass('public.pudge_napkin_commands') is not null as napkins_idempotency,
+ coalesce(has_function_privilege('anon',to_regprocedure('public.pudge_napkins_read(text,text,uuid,integer)'),'execute'),false) as napkins_guest_read,
+ coalesce(not has_function_privilege('anon',to_regprocedure('public.pudge_napkins_write(text,uuid,jsonb)'),'execute'),false) as napkins_guest_write_denied,
+ coalesce(has_function_privilege('authenticated',to_regprocedure('public.pudge_napkins_write(text,uuid,jsonb)'),'execute'),false) as napkins_authenticated_write;

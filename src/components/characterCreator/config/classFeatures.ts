@@ -67,7 +67,7 @@ export const BLOOD_CURSE_OPTIONS = [
   { id: 'blood-curse-of-exposure', name: 'Проклятие уязвимости', description: 'Вы знаете это Проклятие крови и можете применять его с помощью способности «Проклятая кровь». Усиление проклятия расходует кость магии крови согласно правилам класса.', href: '/classes/bloodhunter#feature-проклятая-кровь-1' }
 ] as const;
 
-export function buildClassFeatureOptions(fightingStyleOptions: any[], classes: { id: string }[] = []) {
+export function buildClassFeatureOptions(fightingStyleOptions: any[], classes: { id: string; features?: { name: string; level: number }[]; levels?: { level: number; maneuvers?: unknown }[] }[] = []) {
   const fighterStyleOptions = fightingStyleOptions.filter((option) => {
     const requirements = Array.isArray(option.requirements) ? option.requirements : [];
     return requirements.every((requirement) =>
@@ -114,7 +114,15 @@ export function buildClassFeatureOptions(fightingStyleOptions: any[], classes: {
   monk: [faithGroup(
     'Выберите божество, которому служит монах. По правилам Лиги этот выбор обязателен.'
   )],
-  warlock: [faithGroup('Выберите божество из общего справочника Лиги. Покровитель договора выбирается отдельно и не заменяет божество, которому служит персонаж.'), {
+  bloodhunter: [{
+    id: 'hemocraft-ability', name: 'Характеристика магии крови', count: 1,
+    description: 'Выберите Интеллект или Мудрость. Эта характеристика определяет Сл магии крови и требование при мультиклассировании.',
+    options: [
+      { id: 'intelligence', name: 'Интеллект', exportDescription: 'Для магии крови используется модификатор Интеллекта.' },
+      { id: 'wisdom', name: 'Мудрость', exportDescription: 'Для магии крови используется модификатор Мудрости.' }
+    ]
+  }],
+  warlock: [faithGroup('Божество или верование можно выбрать для истории персонажа, но это необязательно. Обязателен выбор покровителя договора в отдельном разделе.', true), {
     id: 'eldritch-invocation', name: 'Таинственное воззвание', count: 1, href: '/classes/warlock#feature-таинственные-воззвания-1', options: [
       { id: 'pact-of-the-tome', name: 'Договор гримуара', detail: 'Открывает отдельный выбор заговоров и ритуалов', exportDescription: 'Переплетая теневые нити между собой, в конце Короткого или Продолжительного отдыха вы создаёте в своей руке книгу. Эта книга теней (её внешний вид определяете вы) содержит тайную магию, доступную только вам, и позволяет вам получить перечисленные ниже эффекты. Книга исчезает, если вы создаёте новую книгу при помощи этого умения или если вы умираете.\n\nЗаговоры и ритуалы. Когда книга появится, выберите 3 заговора и 2 заклинания 1 уровня с меткой «ритуал». Заклинания могут быть из списка заклинаний любого класса и должны быть заклинаниями, которые у вас ещё не подготовлены. Пока книга находится рядом с вами, выбранные заклинания считаются подготовленными и действуют как заклинания колдуна.\n\nЗаклинательная фокусировка. Вы можете использовать книгу в качестве заклинательной фокусировки.', effects: [{ type: 'spellSource', source: 'pact-tome' }], href: '/classes/warlock#feature-таинственные-воззвания-1' },
       { id: 'pact-of-the-blade', name: 'Договор клинка', detail: 'Создаёт или связывает оружие договора', exportDescription: 'Вы можете Бонусным действием создать оружие договора в своей руке (простое или воинское рукопашное оружие по своему выбору) или создать связь с магическим оружием, которое держите; вы не можете создать связь с магическим оружием, если кто-то другой настроен на него или другой колдун связан с ним.\n\nПока связь не закончится, вы владеете этим оружием и можете использовать его в качестве магической фокусировки.\n\nПри атаке этим оружием вы можете использовать свой модификатор Харизмы для бросков атаки и урона, а не Силу или Ловкость; также вы можете изменить тип наносимого оружием урона на Некротику, Психику или Излучение вместо обычного.\n\nВаша связь с оружием прерывается, если вы снова используете Бонусное действие, применяя это умение, если оружие находится на расстоянии более 5 футов от вас в течение 1 минуты или более либо если вы умираете. Созданное оружие исчезает, когда связь прекращается.', effects: [{ type: 'pactWeapon' }], href: '/classes/warlock#feature-таинственные-воззвания-1' },
@@ -134,6 +142,14 @@ export function buildClassFeatureOptions(fightingStyleOptions: any[], classes: {
   } as Record<string, any[]>;
   for (const characterClass of classes) {
     const classGroups = groups[characterClass.id] ||= [];
+    if (characterClass.features?.some(feature => feature.level === 1 && feature.name === 'Оружейные приёмы')) {
+      const allowed = WEAPON_MASTERY_OPTIONS.filter(weapon => characterClass.id === 'barbarian'
+        ? weapon.rangeType === 'melee'
+        : characterClass.id === 'rogue'
+          ? weapon.category === 'simple' || ['hand-crossbow', 'rapier', 'scimitar', 'shortsword', 'whip'].includes(weapon.id)
+          : true);
+      classGroups.push({ id: 'weapon-mastery', name: 'Оружейные приёмы', count: Number(characterClass.levels?.find(level => level.level === 1)?.maneuvers ?? 2), description: characterClass.id === 'barbarian' ? 'Выберите рукопашное оружие.' : 'Выберите типы оружия, допустимые для класса.', options: allowed });
+    }
     if (!classGroups.some(group => group.id === 'faith')) {
       classGroups.push(faithGroup('Вы можете выбрать божество для истории персонажа. Для этого класса выбор необязателен и может оставаться пустым.', true));
     }

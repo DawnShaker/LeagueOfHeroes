@@ -1,0 +1,49 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import '../../styles/pudjNapkins.css';
+---
+<Layout title="Сафлетки Пуджа">
+  <section id="pudj-napkins" aria-labelledby="napkins-title">
+    <nav class="napkin-links" aria-label="Навигация раздела">
+      <a href="/general-rules">Общие правила</a>
+      <a id="napkins-cabinet" href="/test/cabinet/">В личный кабинет</a>
+    </nav>
+    <h1 id="napkins-title">Сафлетки Пуджа</h1>
+    <p>Идеи, хотфиксы и негласные правила Лиги, которые ещё не оформлены на сайте.
+      По мере поступления и возможности переносим их в соответствующие разделы и формализируем.</p>
+    <p class="napkin-hint">«Салфетка» — новая заметка; «В работе» — оформляем; «На сайте» — уже перенесено; «Архив» — отложено или утратило актуальность.</p>
+    <p id="napkins-access">Публикуют и меняют статусы администраторы. Комментировать можно после входа.</p>
+    <a id="napkins-login" href="/test/auth/?next=%2Frules%2Fpudj-napkins%2F">Войти для комментариев</a>
+    <details id="napkins-editor" hidden>
+      <summary>Написать пост</summary>
+      <form id="napkins-post-form" aria-labelledby="napkins-form-title">
+        <h2 id="napkins-form-title">Новая салфетка</h2>
+        <label for="napkins-body">Текст поста (обязательно)</label>
+        <textarea id="napkins-body" name="body" rows="5" maxlength="12000" required aria-describedby="napkins-body-help"></textarea>
+        <small id="napkins-body-help">До 12 000 символов. Текст и переносы строк сохраняются.</small>
+        <div class="napkin-actions">
+          <button type="submit">Опубликовать</button>
+          <button type="button" id="napkins-cancel" class="secondary">Очистить</button>
+        </div>
+        <p class="napkin-feedback" role="status" id="napkins-editor-result"></p>
+      </form>
+    </details>
+    <div class="napkin-toolbar">
+      <label for="napkins-filter">Статус
+        <select id="napkins-filter" name="status">
+          <option value="active">Все, кроме архива</option><option value="all">Все посты</option>
+          <option value="napkin">Салфетка</option><option value="in_progress">В работе</option>
+          <option value="on_site">На сайте</option><option value="archived">Архив</option>
+        </select>
+      </label>
+      <button type="button" class="secondary" id="napkins-refresh">Обновить</button>
+    </div>
+    <p class="napkin-feedback" id="napkins-status" role="status">Загружаем посты…</p>
+    <section id="napkins-feed" aria-label="Посты Пуджа"></section>
+    <button id="napkins-more" class="secondary" type="button" hidden>Показать ещё посты</button>
+    <noscript>Для загрузки постов и комментариев включите JavaScript.</noscript>
+  </section>
+</Layout>
+<script>
+  import '../../scripts/pudjNapkins';
+</script>

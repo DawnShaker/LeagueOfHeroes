@@ -1,0 +1,34 @@
+#pudj-napkins { max-width: 850px; margin: 0 auto; overflow-wrap: anywhere; }
+#pudj-napkins [hidden] { display: none !important; }
+#pudj-napkins h1, #pudj-napkins h2 { font-family: Georgia, serif; }
+#pudj-napkins p { line-height: 1.65; }
+#pudj-napkins .napkin-links, #pudj-napkins .napkin-actions, #pudj-napkins .napkin-toolbar,
+#pudj-napkins .napkin-meta { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1rem; }
+#pudj-napkins .napkin-links { margin-block-end: 1.5rem; }
+#pudj-napkins .napkin-hint, #pudj-napkins small { font-size: .9rem; }
+#pudj-napkins .napkin-toolbar { margin-block: 1.5rem .75rem; align-items: end; }
+#pudj-napkins label { display: block; margin-block-end: .3rem; }
+#pudj-napkins textarea, #pudj-napkins select, #pudj-napkins button { font: inherit; font-size: max(1rem, 1em); box-sizing: border-box; }
+#pudj-napkins textarea, #pudj-napkins select { color: var(--text); background: var(--background); border: 1px solid var(--text); border-radius: 8px; padding: .65rem; }
+#pudj-napkins select { display: block; max-width: 100%; min-height: 48px; }
+#pudj-napkins textarea { display: block; width: 100%; resize: vertical; min-height: 6rem; }
+#pudj-napkins button { border: 1px solid var(--primary); border-radius: 8px; background: var(--primary); color: var(--background); min-height: 48px; padding: .6rem 1rem; cursor: pointer; }
+#pudj-napkins button.secondary { background: var(--card-bg); color: var(--link); }
+#pudj-napkins button:disabled { opacity: .6; cursor: wait; }
+#pudj-napkins :is(button, a, textarea, select, summary):focus-visible { outline: 3px solid var(--primary); outline-offset: 3px; }
+#pudj-napkins .napkin-actions { margin-block-start: .75rem; }
+#pudj-napkins .napkin-card, #napkins-editor { background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 12px; padding: 1.25rem; margin-block: 1rem; box-shadow: var(--card-shadow); }
+#napkins-editor summary { cursor: pointer; font-weight: 700; min-height: 2rem; }
+#pudj-napkins .napkin-status { border: 1px solid var(--primary); color: var(--link); border-radius: 6px; padding: .15rem .5rem; }
+#pudj-napkins .napkin-text { white-space: pre-wrap; }
+#pudj-napkins .napkin-comments { border-block-start: 1px solid var(--card-border); margin-block-start: 1rem; padding-block-start: .75rem; }
+#pudj-napkins .napkin-comment { padding-block: .75rem; border-block-end: 1px solid var(--card-border); }
+#pudj-napkins .napkin-comment p { margin-block: .5rem; }
+#pudj-napkins .napkin-feedback:empty { display: none; }
+#pudj-napkins .napkin-feedback[data-error=true] { border-inline-start: 3px solid var(--highlight-negative); padding-inline-start: .65rem; }
+@media (max-width: 550px) {
+  #pudj-napkins .napkin-card, #napkins-editor { padding: .85rem; }
+  #pudj-napkins .napkin-toolbar > label { width: 100%; }
+  #pudj-napkins select { width: 100%; }
+  #pudj-napkins .napkin-actions > button { flex: 1 1 auto; }
+}
