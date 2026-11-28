@@ -68,3 +68,39 @@ select
  coalesce(has_function_privilege('anon',to_regprocedure('public.pudge_napkins_read(text,text,uuid,integer)'),'execute'),false) as napkins_guest_read,
  coalesce(not has_function_privilege('anon',to_regprocedure('public.pudge_napkins_write(text,uuid,jsonb)'),'execute'),false) as napkins_guest_write_denied,
  coalesce(has_function_privilege('authenticated',to_regprocedure('public.pudge_napkins_write(text,uuid,jsonb)'),'execute'),false) as napkins_authenticated_write;
+
+-- Admin documents: RLS, read-only snapshots and authenticated RPCs.
+select
+  (select count(*) = 2 from pg_class where relrowsecurity and oid in (
+    to_regclass('public.admin_documents'), to_regclass('public.admin_document_versions')
+  )) as admin_documents_rls,
+  coalesce(has_table_privilege('authenticated',to_regclass('public.admin_document_versions'),'select'),false)
+    and not coalesce(has_table_privilege('authenticated',to_regclass('public.admin_document_versions'),'insert,update,delete'),true)
+    and not coalesce(has_table_privilege('authenticated',to_regclass('public.admin_documents'),'insert,update,delete'),true) as admin_documents_rpc_writes_only,
+  coalesce(has_function_privilege('authenticated',to_regprocedure('public.admin_document_save(uuid,uuid,integer,uuid,jsonb,integer)'),'execute'),false)
+    and not coalesce(has_function_privilege('anon',to_regprocedure('public.admin_document_save(uuid,uuid,integer,uuid,jsonb,integer)'),'execute'),true) as admin_document_save_authenticated,
+  coalesce(has_function_privilege('authenticated',to_regprocedure('public.admin_document_search(uuid,text)'),'execute'),false)
+    and not coalesce(has_function_privilege('anon',to_regprocedure('public.admin_document_search(uuid,text)'),'execute'),true) as admin_document_search_authenticated;
+
+-- Admin document attachments: private Storage and version-safe object access.
+select
+  exists(select from storage.buckets where id = 'admin-document-attachments' and not public and file_size_limit = 6291456
+    and allowed_mime_types @> array['image/png','image/jpeg','image/webp','application/pdf']
+    and cardinality(allowed_mime_types) = 4) as admin_document_attachments_private_bucket,
+  (select relrowsecurity from pg_class where oid = 'storage.objects'::regclass) as admin_document_storage_rls,
+  (select count(*) = 8 from pg_policies where schemaname = 'storage' and tablename = 'objects' and policyname in (
+    'admin_document_attachment_read','admin_document_attachment_upload','admin_document_attachment_keep',
+    'admin_document_attachment_keep_delete','admin_document_attachment_read_guard','admin_document_attachment_upload_guard',
+    'admin_document_attachment_guest_read','admin_document_attachment_guest_upload'
+  )) as admin_document_attachment_policies;
+
+-- Admin document canvases: transactional revisions and admin-only RLS.
+select
+  (select count(*) = 2 from pg_class where relrowsecurity and oid in (
+    to_regclass('public.admin_document_canvases'), to_regclass('public.admin_document_canvas_versions')
+  )) as admin_document_canvases_rls,
+  coalesce(has_table_privilege('authenticated',to_regclass('public.admin_document_canvas_versions'),'select'),false)
+    and not coalesce(has_table_privilege('authenticated',to_regclass('public.admin_document_canvas_versions'),'insert,update,delete'),true)
+    and not coalesce(has_table_privilege('authenticated',to_regclass('public.admin_document_canvases'),'insert,update,delete'),true) as admin_document_canvas_rpc_writes_only,
+  coalesce(has_function_privilege('authenticated',to_regprocedure('public.admin_document_canvas_save(uuid,uuid,integer,uuid,text,jsonb,integer)'),'execute'),false)
+    and not coalesce(has_function_privilege('anon',to_regprocedure('public.admin_document_canvas_save(uuid,uuid,integer,uuid,text,jsonb,integer)'),'execute'),true) as admin_document_canvas_save_authenticated;

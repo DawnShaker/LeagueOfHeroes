@@ -1,0 +1,58 @@
+#admin-document-canvas [hidden] { display: none !important; }
+#admin-document-canvas .doccanvas-bar { display: flex; flex-wrap: wrap; align-items: end; gap: .55rem; }
+#admin-document-canvas > .doccanvas-bar { margin-block-end: 1rem; }
+#admin-document-canvas .doccanvas-bar a { text-decoration: none; }
+#admin-document-canvas .dashboard-card { margin-block: 1rem; min-inline-size: 0; }
+#admin-document-canvas .doccanvas-grid, #admin-document-canvas .doccanvas-inspectors {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .8rem;
+}
+#admin-document-canvas .doccanvas-inspectors > section { margin-block: 0; }
+#admin-document-canvas label { display: grid; gap: .25rem; min-inline-size: 0; margin-block: .45rem; }
+#admin-document-canvas input, #admin-document-canvas select, #admin-document-canvas textarea {
+  inline-size: 100%; min-inline-size: 0; max-inline-size: 100%; box-sizing: border-box; padding: .55rem;
+  color: var(--account-text); background: var(--account-field); border: 1px solid var(--account-border); border-radius: 8px; font: inherit;
+}
+#admin-document-canvas textarea { resize: vertical; }
+#test-cabinet #admin-document-canvas .primary-button { margin-block-start: 0; }
+#admin-document-canvas .doccanvas-tools { margin-block-start: .9rem; }
+#admin-document-canvas .doccanvas-tools label { margin: 0; }
+#doccanvas-move-help, #doccanvas-revision { margin-block: .5rem; }
+#doccanvas-scale { min-inline-size: 4ch; padding-block: .5rem; text-align: center; }
+#doccanvas-viewport {
+  block-size: min(64dvh, 38rem); min-block-size: 17rem; overflow: auto; overscroll-behavior-inline: contain;
+  border: 1px solid var(--account-border); border-radius: 12px; background: var(--account-field);
+  background-image: radial-gradient(var(--account-border) .7px, transparent .7px); background-size: 21px 21px;
+  touch-action: pan-x pan-y pinch-zoom;
+}
+#doccanvas-spacer { position: relative; margin-inline: auto; overflow: hidden; overflow: clip; }
+#doccanvas-stage { position: absolute; inset: 0 auto auto 0; transform-origin: 0 0; }
+#admin-document-canvas .doccanvas-arrows { position: absolute; inset: 0; display: block; pointer-events: none; z-index: 1; overflow: visible; }
+#admin-document-canvas .doccanvas-arrow { fill: none; stroke-width: 2; }
+#admin-document-canvas .doccanvas-edge-text { fill: var(--account-text); stroke: var(--account-field); stroke-width: 5px; paint-order: stroke; font: 700 .9rem system-ui; text-anchor: middle; }
+#admin-document-canvas .doccanvas-node {
+  position: absolute; display: flex; flex-direction: column; min-inline-size: 0; padding: 0; overflow: hidden; box-sizing: border-box;
+  border: 2px solid var(--node-border, var(--account-border)); border-radius: 10px; color: var(--account-text); background: var(--account-panel);
+}
+#admin-document-canvas .doccanvas-node.is-group { background: transparent; border-style: dashed; }
+#admin-document-canvas .doccanvas-node.is-selected { outline: 3px solid var(--account-gold); outline-offset: 2px; }
+#admin-document-canvas .doccanvas-handle {
+  display: block; inline-size: 100%; min-block-size: 2.35rem; padding: .4rem .6rem; border: 0; border-bottom: 1px solid var(--node-border, var(--account-border));
+  border-radius: 0; background: var(--account-field); color: var(--account-text); text-align: start; overflow: hidden; text-overflow: ellipsis;
+  white-space: nowrap; font: inherit; font-weight: 800; cursor: grab; touch-action: none; user-select: none; -webkit-user-select: none;
+}
+#admin-document-canvas .doccanvas-handle:focus-visible { outline: 2px solid var(--primary); outline-offset: -3px; }
+#admin-document-canvas .doccanvas-handle.is-dragging { cursor: grabbing; }
+#admin-document-canvas .doccanvas-node.is-group .doccanvas-handle { inline-size: max-content; max-inline-size: 100%; border: 1px solid var(--node-border, var(--account-border)); }
+#admin-document-canvas .doccanvas-node-body { padding: .5rem .65rem; overflow: auto; overscroll-behavior: contain; overflow-wrap: anywhere; }
+#admin-document-canvas .doccanvas-node-body p { margin: .25rem 0; }
+#admin-document-canvas .doccanvas-node-body img { display: block; max-inline-size: 100%; max-block-size: 25rem; object-fit: contain; }
+#test-cabinet #admin-document-canvas .doccanvas-node-body a { margin: 0; text-decoration: underline; }
+#admin-document-canvas .doccanvas-node-body table { border-collapse: collapse; }
+#admin-document-canvas .doccanvas-node-body td, #admin-document-canvas .doccanvas-node-body th { padding: .2rem; border: 1px solid var(--account-border); }
+#admin-document-canvas #doccanvas-file-reference { overflow-wrap: anywhere; }
+#admin-document-canvas #doccanvas-conflict { border: 1px solid var(--account-error); padding: .65rem; border-radius: 8px; margin-block: 1rem; }
+#admin-document-canvas #doccanvas-history-list li { margin-block: .5rem; }
+@media (max-width: 48rem) {
+  #admin-document-canvas .doccanvas-grid, #admin-document-canvas .doccanvas-inspectors { grid-template-columns: minmax(0, 1fr); }
+  #admin-document-canvas .doccanvas-coordinates { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

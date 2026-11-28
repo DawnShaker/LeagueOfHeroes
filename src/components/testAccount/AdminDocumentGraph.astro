@@ -1,0 +1,52 @@
+---
+import '../../styles/adminDocumentGraph.css';
+---
+
+<section id="admin-document-graph" aria-label="Связи между документами">
+  <div class="docgraph-bar">
+    <a id="docgraph-return" class="ghost-button" href="/test/cabinet/documents/">К документам</a>
+    <button id="docgraph-refresh" class="ghost-button" type="button">Обновить</button>
+  </div>
+  <p id="docgraph-status" class="inline-status" role="status">Загружаем рабочие пространства…</p>
+  <section id="docgraph-controls" class="dashboard-card" aria-label="Настройки графа" hidden>
+    <label>Рабочее пространство<select id="docgraph-workspace"></select></label>
+    <form id="docgraph-filters" aria-label="Фильтры графа">
+      <fieldset id="docgraph-fields">
+        <label>Область графа<select id="docgraph-focus"><option value="">Всё пространство</option></select></label>
+        <label id="docgraph-depth-field" hidden>Глубина связей<select id="docgraph-depth"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option></select></label>
+        <label>Папка<select id="docgraph-folder"><option value="">Все папки</option></select></label>
+        <label>Метка<select id="docgraph-tag"><option value="">Все метки</option></select></label>
+        <label>Название документа<input id="docgraph-query" type="search" maxlength="180" /></label>
+        <label class="docgraph-check"><input id="docgraph-archive" type="checkbox" /> Показать архив</label>
+      </fieldset>
+      <div class="docgraph-bar">
+        <button id="docgraph-apply" class="primary-button" type="submit">Применить фильтры</button>
+        <button id="docgraph-reset" class="ghost-button" type="button">Сбросить фильтры</button>
+      </div>
+    </form>
+  </section>
+
+  <section id="docgraph-result" class="dashboard-card" aria-labelledby="docgraph-title" hidden>
+    <h2 id="docgraph-title" tabindex="-1">Граф рабочего пространства</h2>
+    <p id="docgraph-count" aria-live="polite"></p>
+    <div id="docgraph-visual" hidden>
+      <div class="docgraph-bar" role="group" aria-label="Масштаб схемы">
+        <button class="ghost-button" id="docgraph-zoom-out" type="button" aria-label="Уменьшить масштаб" aria-controls="docgraph-viewport">−</button>
+        <output id="docgraph-scale" aria-label="Текущий масштаб">100%</output>
+        <button class="ghost-button" id="docgraph-zoom-in" type="button" aria-label="Увеличить масштаб" aria-controls="docgraph-viewport">+</button>
+        <button class="ghost-button" id="docgraph-fit" type="button" aria-controls="docgraph-viewport">Вместить схему</button>
+      </div>
+      <p id="docgraph-hint">Прокручивайте схему или перетаскивайте свободную область мышью. Название открывает документ.</p>
+      <div class="docgraph-viewport" id="docgraph-viewport" role="region" tabindex="0" aria-label="Схема документов" aria-describedby="docgraph-hint">
+        <div class="docgraph-spacer" id="docgraph-spacer">
+          <div class="docgraph-diagram" id="docgraph-diagram"></div>
+        </div>
+      </div>
+    </div>
+    <details class="docgraph-alternative" id="docgraph-alternative" hidden>
+      <summary>Список связей</summary>
+      <ul id="docgraph-relation-list" class="docgraph-relations"></ul>
+      <button id="docgraph-more" class="ghost-button" type="button" hidden>Показать ещё документы</button>
+    </details>
+  </section>
+</section>

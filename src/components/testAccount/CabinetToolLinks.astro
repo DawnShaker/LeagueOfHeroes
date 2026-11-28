@@ -1,0 +1,42 @@
+---
+import type { AccountMode } from '../../utils/testAccount';
+interface Props { mode?: AccountMode | 'auto' }
+const { mode = 'player' } = Astro.props;
+---
+<nav class="cabinet-tool-links" aria-label="Персонажи и игры">
+  <a class="ghost-button" href="/test/cabinet/profile/" data-cabinet-tool="profile" data-tool-mode={mode}><strong>Мой профиль</strong><small>Имя, описание и карточка для участников Лиги</small></a>
+  <a class="ghost-button" href="/test/cabinet/profile/#profile-polls" data-cabinet-tool="profile" data-tool-mode={mode}><strong>Голосования за ОСА</strong><small>Взносы и итоги голосований Лиги</small></a>
+  <a class="ghost-button" href="/rules/pudj-napkins/" data-napkins-link data-mode={mode}><strong>Сафлетки pudj</strong><small>Идеи, хотфиксы и обсуждение будущих правил</small></a>
+  <a class="ghost-button" href="/test/cabinet/reviews/" data-cabinet-tool="reviews" data-tool-mode={mode}><strong>Заверение персонажей</strong><small>Листы, анкеты и решения нотариуса</small></a>
+  <a class="ghost-button" href="/test/cabinet/games/" data-cabinet-tool="games" data-tool-mode={mode}><strong>Игры и запись</strong><small>Расписание, заявки и состав группы</small></a>
+  <a class="ghost-button" href="/test/cabinet/loot/" data-cabinet-tool="loot" data-tool-mode={mode}><strong>Общая добыча</strong><small>Ведомости находок группы и история изменений</small></a>
+  <a class="ghost-button" href="/test/cabinet/rewards/" data-cabinet-tool="rewards" data-tool-mode={mode}><strong>Награды по отчётам</strong><small>Подтверждённые награды и исправления</small></a>
+  <a class="ghost-button" href="/test/cabinet/development/" data-cabinet-tool="development" data-tool-mode={mode}><strong>Развитие и импорт</strong><small>Существующий лист и таблицы уровней 1–20</small></a>
+  <a class="ghost-button" href="/test/cabinet/downtime/" data-cabinet-tool="downtime" data-tool-mode={mode}><strong>Простои</strong><small>Планы занятий, приглашения в ремесло и решения нотариуса</small></a>
+  <a class="ghost-button" href="/test/cabinet/results/" data-cabinet-tool="results" data-tool-mode={mode}><strong>Результаты и отзывы</strong><small>Завершённые игры, опыт участников и статистика</small></a>
+  <a class="ghost-button" href="/test/cabinet/notifications/" data-cabinet-tool="notifications" data-tool-mode={mode}><strong>Уведомления</strong><small>События аккаунта и подписки на новые игры</small></a>
+  <a class="ghost-button" href="/test/cabinet/overview/" data-cabinet-tool="overview" data-tool-mode={mode}><strong>Личный обзор</strong><small>Ближайшие игры и следующие действия</small></a>
+  <a class="ghost-button" href="/test/cabinet/guide/" data-cabinet-tool="guide" data-tool-mode={mode}><strong>Путеводитель новичка</strong><small>От создания героя до первой игры</small></a>
+  <a class="ghost-button" href="/test/cabinet/announcements/" data-cabinet-tool="announcements" data-tool-mode={mode}><strong>Объявления Лиги</strong><small>Новости сообщества и объявления для мастеров</small></a>
+  <a class="ghost-button" href="/test/cabinet/support/" data-cabinet-tool="support" data-tool-mode={mode}><strong>Баг-репорты</strong><small>Сообщить об ошибке и узнать решение</small></a>
+  <a class="ghost-button" href="/test/cabinet/moderation/" data-cabinet-tool="moderation" data-tool-mode={mode}><strong>Модерация</strong><small>Полномочия, отзывы и баг-репорты</small></a>
+  <a class="ghost-button" href="/test/cabinet/lifecycle/" data-cabinet-tool="lifecycle" data-tool-mode={mode}><strong>Состояния персонажей</strong><small>{mode==='admin'?'Заморозка, покой и откат повышения':'Активные слоты, заморозка и покой'}</small></a>
+  <a class="ghost-button" href="/test/cabinet/dice/" data-cabinet-tool="dice" data-tool-mode={mode}><strong>Броски и история</strong><small>Свободные формулы и личные квитанции бросков</small></a>
+  <a class="ghost-button" href="/test/cabinet/friends/" data-cabinet-tool="friends" data-tool-mode={mode}><strong>Друзья и блокировки</strong><small>Заявки, подтверждение дружбы и личные ограничения</small></a>
+  <a class="ghost-button" href="/test/cabinet/messages/" data-cabinet-tool="messages" data-tool-mode={mode}><strong>Личные сообщения</strong><small>Переписки с друзьями Лиги</small></a>
+  <a class="ghost-button" href="/test/cabinet/chat/" data-cabinet-tool="chat" data-tool-mode={mode}><strong>Общий чат</strong><small>Разговоры участников, ответы и реакции</small></a>
+  <a class="ghost-button" href="/test/cabinet/chat/?channel=rp" data-cabinet-tool="chat" data-chat-channel="rp" data-tool-mode={mode}><strong>Ролевой чат</strong><small>Общение от лица активного заверенного героя</small></a>
+</nav>
+<script>
+  import { cabinetToolPath,type CabinetTool } from '../../utils/cabinetNavigation';
+  import { isLocalAuthBypassEnabled, defaultAccountMode } from '../../utils/testAccount';
+  if (isLocalAuthBypassEnabled) document.querySelectorAll<HTMLAnchorElement>('[data-napkins-link]').forEach(link => {
+    const mode = link.dataset.mode === 'auto' ? defaultAccountMode('admin') : link.dataset.mode;
+    link.href = '/rules/pudj-napkins/?as=' + (['admin','master','test_master'].includes(mode ?? '') ? mode : 'player');
+  });
+  document.querySelectorAll<HTMLAnchorElement>('[data-cabinet-tool]').forEach(link => {
+    const mode = link.dataset.toolMode === 'auto' ? defaultAccountMode('admin') : link.dataset.toolMode;
+    link.href = cabinetToolPath(link.dataset.cabinetTool as CabinetTool, isLocalAuthBypassEnabled, mode) + link.hash;
+    if(link.dataset.chatChannel==='rp'){const url=new URL(link.href,location.origin);url.searchParams.set('channel','rp');link.href=url.pathname+url.search;}
+  });
+</script>

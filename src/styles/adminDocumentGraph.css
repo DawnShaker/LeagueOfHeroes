@@ -1,0 +1,50 @@
+#admin-document-graph [hidden] { display: none !important; }
+#admin-document-graph .docgraph-bar { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
+#admin-document-graph > .docgraph-bar { margin-block-end: 1rem; }
+#admin-document-graph .docgraph-bar a { text-decoration: none; }
+#admin-document-graph > .dashboard-card { margin-block: 1rem; }
+#admin-document-graph form { margin-block-start: .75rem; }
+#admin-document-graph fieldset {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(min(13rem, 100%), 1fr));
+  gap: .75rem; min-inline-size: 0; padding: 0; margin: 0 0 .75rem; border: 0;
+}
+#admin-document-graph label { display: grid; gap: .25rem; min-inline-size: 0; }
+#admin-document-graph .docgraph-check { display: flex; align-items: center; align-self: end; padding-block: .55rem; }
+#admin-document-graph input[type='search'], #admin-document-graph select {
+  inline-size: 100%; min-inline-size: 0; padding: .5rem; color: var(--account-text);
+  background: var(--account-field); border: 1px solid var(--account-border); border-radius: 8px; font: inherit;
+}
+#admin-document-graph #docgraph-workspace { max-inline-size: 28rem; }
+#test-cabinet #admin-document-graph .primary-button { margin: 0; }
+#admin-document-graph #docgraph-title, #admin-document-graph #docgraph-count { overflow-wrap: anywhere; }
+#admin-document-graph #docgraph-scale { min-inline-size: 4ch; text-align: center; font-variant-numeric: tabular-nums; }
+#admin-document-graph button[aria-disabled='true'] { opacity: .55; cursor: default; }
+#admin-document-graph #docgraph-hint { margin-block: .5rem; }
+#admin-document-graph .docgraph-viewport {
+  block-size: min(64dvh, 37rem); min-block-size: 15rem; overflow: auto; overscroll-behavior-inline: contain;
+  border: 1px solid var(--account-border); border-radius: 12px;
+  background: var(--account-field); touch-action: pan-x pan-y pinch-zoom;
+}
+#admin-document-graph .docgraph-viewport.is-dragging { cursor: grabbing; user-select: none; }
+#admin-document-graph .docgraph-spacer { position: relative; margin-inline: auto; overflow: hidden; overflow: clip; }
+#admin-document-graph .docgraph-diagram { position: absolute; inset: 0 auto auto 0; transform-origin: 0 0; }
+#admin-document-graph .docgraph-edges { display: block; position: absolute; inset: 0; pointer-events: none; color: var(--account-muted); }
+#admin-document-graph .docgraph-edge { stroke: currentColor; stroke-width: 1.45; fill: none; }
+#admin-document-graph .docgraph-edge.is-connected { stroke: var(--primary); stroke-width: 2.4; }
+#test-cabinet #admin-document-graph a.docgraph-node {
+  position: absolute; display: grid; place-items: center; margin: 0; padding: .3rem .5rem; box-sizing: border-box;
+  border: 1px solid var(--account-muted); border-radius: 9px; background: var(--account-panel); color: var(--account-text);
+  text-align: center; font-weight: 700; line-height: 1.22; text-decoration: none;
+}
+#test-cabinet #admin-document-graph a.docgraph-node:hover { text-decoration: underline; border-color: var(--primary); }
+#test-cabinet #admin-document-graph .docgraph-node.is-focus { border: 3px solid var(--account-gold); }
+#admin-document-graph .docgraph-node span {
+  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; overflow-wrap: anywhere;
+}
+#admin-document-graph .docgraph-alternative { margin-block-start: 1rem; }
+#admin-document-graph summary { cursor: pointer; font-weight: 750; overflow-wrap: anywhere; }
+#admin-document-graph .docgraph-relations { display: grid; gap: .45rem; list-style: none; padding: 0; }
+#admin-document-graph .docgraph-relation { border: 1px solid var(--account-border); border-radius: 8px; padding: .45rem .65rem; }
+#admin-document-graph .docgraph-relation .docgraph-bar { margin-block-start: .35rem; }
+#admin-document-graph .docgraph-relation ul { margin-block: .35rem .65rem; padding-inline-start: 1.15rem; }
+#test-cabinet #admin-document-graph .docgraph-relation a { margin: 0; overflow-wrap: anywhere; }

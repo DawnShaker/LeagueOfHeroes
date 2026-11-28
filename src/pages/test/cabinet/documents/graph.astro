@@ -1,0 +1,29 @@
+---
+import AccountToolPage from '../../../../components/testAccount/AccountToolPage.astro';
+import AdminDocumentGraph from '../../../../components/testAccount/AdminDocumentGraph.astro';
+---
+
+<AccountToolPage title="Граф документов" tool="documents" backHref="/test/cabinet/admin/">
+  <AdminDocumentGraph />
+</AccountToolPage>
+
+<script>
+  import { accountToolContext } from '../../../../scripts/accountToolPage';
+  import { isLocalAuthBypassEnabled, localAccountPreviewProfile } from '../../../../utils/testAccount';
+
+  async function start() {
+    const profile = isLocalAuthBypassEnabled ? localAccountPreviewProfile : await accountToolContext('documents', 'admin');
+    if (!profile) return;
+    document.querySelector<HTMLElement>('#tool-content')!.hidden = false;
+    document.querySelector<HTMLElement>('#tool-auth-status')!.hidden = true;
+    if (isLocalAuthBypassEnabled) document.querySelector<HTMLElement>('#tool-profile')!.textContent = localAccountPreviewProfile.display_name;
+    const { initializeAdminDocumentGraph } = await import('../../../../components/testAccount/adminDocumentGraph');
+    await initializeAdminDocumentGraph(profile.id, isLocalAuthBypassEnabled);
+  }
+  void start().catch(() => {
+    const status = document.querySelector<HTMLElement>('#tool-auth-status')!;
+    status.hidden = false;
+    status.dataset.kind = 'error';
+    status.textContent = 'Не удалось открыть граф. Обновите страницу.';
+  });
+</script>

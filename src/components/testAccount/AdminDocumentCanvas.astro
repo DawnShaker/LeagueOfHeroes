@@ -1,0 +1,109 @@
+---
+import '../../styles/adminDocumentCanvas.css';
+import { canvasLimits } from '../../utils/adminDocumentCanvas';
+---
+
+<section id="admin-document-canvas" aria-label="Холсты рабочего пространства">
+  <div class="doccanvas-bar">
+    <a id="doccanvas-return" class="ghost-button" href="/test/cabinet/documents/">К документам</a>
+    <button id="doccanvas-refresh" class="ghost-button" type="button">Обновить</button>
+  </div>
+  <p id="doccanvas-status" class="inline-status" role="status">Загружаем холсты…</p>
+  <section id="doccanvas-library" class="dashboard-card" aria-label="Выбор холста" hidden>
+    <div class="doccanvas-grid">
+      <label>Рабочее пространство<select id="doccanvas-workspace"></select></label>
+      <label>Сохранённый холст<select id="doccanvas-boards"></select></label>
+    </div>
+    <div class="doccanvas-bar">
+      <button id="doccanvas-new" class="primary-button" type="button">Новый холст</button>
+      <label>Импорт .canvas<input id="doccanvas-import" type="file" accept=".canvas,application/json" /></label>
+    </div>
+  </section>
+
+  <div id="doccanvas-editor" hidden>
+    <section class="dashboard-card" aria-label="Холст">
+      <form id="doccanvas-save-form" aria-label="Сохранение холста">
+        <label>Название холста<input id="doccanvas-title" maxlength="180" required /></label>
+        <p id="doccanvas-revision"></p>
+        <div class="doccanvas-bar">
+          <button class="primary-button" type="submit">Сохранить холст</button>
+          <button id="doccanvas-export" class="ghost-button" type="button">Экспорт .canvas</button>
+        </div>
+      </form>
+      <div id="doccanvas-conflict" hidden>
+        <p>Холст уже изменили. Можно открыть последнюю версию или сохранить черновик отдельным холстом.</p>
+        <div class="doccanvas-bar">
+          <button id="doccanvas-open-latest" class="ghost-button" type="button">Открыть последнюю версию</button>
+          <button id="doccanvas-save-copy" class="ghost-button" type="button">Сохранить копию</button>
+        </div>
+      </div>
+      <div class="doccanvas-bar doccanvas-tools">
+        <label>Тип карточки<select id="doccanvas-type"><option value="text">Текст</option><option value="document">Документ</option><option value="attachment">Вложение</option><option value="link">Веб-ссылка</option><option value="group">Группа</option></select></label>
+        <button id="doccanvas-add" class="ghost-button" type="button">Добавить карточку</button>
+        <div class="doccanvas-bar" role="group" aria-label="Масштаб холста">
+          <button id="doccanvas-zoom-out" class="ghost-button" type="button" aria-label="Уменьшить масштаб">−</button>
+          <output id="doccanvas-scale" aria-label="Текущий масштаб">100%</output>
+          <button id="doccanvas-zoom-in" class="ghost-button" type="button" aria-label="Увеличить масштаб">+</button>
+          <button id="doccanvas-fit" class="ghost-button" type="button">Вместить холст</button>
+        </div>
+      </div>
+      <p id="doccanvas-move-help">Перетаскивайте карточку за заголовок или перемещайте её стрелками. Размер и положение можно задать в полях карточки.</p>
+      <div id="doccanvas-viewport" tabindex="0" role="region" aria-label="Схема холста" aria-describedby="doccanvas-move-help">
+        <div id="doccanvas-spacer"><div id="doccanvas-stage"></div></div>
+      </div>
+    </section>
+
+    <div class="doccanvas-inspectors">
+      <section class="dashboard-card" aria-labelledby="doccanvas-card-heading">
+        <h2 id="doccanvas-card-heading">Карточка</h2>
+        <label>Выберите карточку<select id="doccanvas-node-select"></select></label>
+        <div id="doccanvas-node-fields" hidden>
+          <label id="doccanvas-text-field" hidden>Текст Markdown<textarea id="doccanvas-text" rows="5" maxlength="20000"></textarea></label>
+          <label id="doccanvas-url-field" hidden>Адрес ссылки<input id="doccanvas-url" type="url" maxlength="2048" /></label>
+          <label id="doccanvas-label-field" hidden>Название группы<input id="doccanvas-label" maxlength="180" /></label>
+          <div id="doccanvas-file-fields" hidden>
+            <p id="doccanvas-file-reference"></p>
+            <label>Документ<select id="doccanvas-file-doc"></select></label>
+            <label id="doccanvas-attachment-field">Вложение<select id="doccanvas-file-attachment"></select></label>
+            <div class="doccanvas-bar">
+              <button id="doccanvas-use-document" class="ghost-button" type="button">Связать с документом</button>
+              <button id="doccanvas-use-attachment" class="ghost-button" type="button">Связать с файлом</button>
+            </div>
+          </div>
+          <div class="doccanvas-grid doccanvas-coordinates">
+            <label>Положение X<input id="doccanvas-x" type="number" step="1" min={-canvasLimits.coordinate} max={canvasLimits.coordinate} /></label>
+            <label>Положение Y<input id="doccanvas-y" type="number" step="1" min={-canvasLimits.coordinate} max={canvasLimits.coordinate} /></label>
+            <label>Ширина<input id="doccanvas-width" type="number" step="1" min="1" max={canvasLimits.width} /></label>
+            <label>Высота<input id="doccanvas-height" type="number" step="1" min="1" max={canvasLimits.height} /></label>
+          </div>
+          <label>Цвет<select id="doccanvas-color"></select></label>
+          <div class="doccanvas-bar"><button id="doccanvas-remove-node" class="ghost-button" type="button">Убрать карточку</button></div>
+        </div>
+      </section>
+      <section class="dashboard-card" aria-labelledby="doccanvas-edge-heading">
+        <h2 id="doccanvas-edge-heading">Связи</h2>
+        <form id="doccanvas-edge-form" aria-labelledby="doccanvas-edge-heading">
+          <label>Выберите связь<select id="doccanvas-edge-select"></select></label>
+          <div class="doccanvas-grid">
+            <label>Откуда<select id="doccanvas-edge-from" required></select></label>
+            <label>Куда<select id="doccanvas-edge-to" required></select></label>
+          </div>
+          <label>Подпись<input id="doccanvas-edge-label" maxlength="160" /></label>
+          <label>Стрелки<select id="doccanvas-edge-end"><option value="forward">К конечной карточке</option><option value="both">В обе стороны</option><option value="back">К начальной карточке</option><option value="line">Линия</option></select></label>
+          <div class="doccanvas-bar">
+            <button id="doccanvas-edge-save" class="ghost-button" type="submit">Добавить связь</button>
+            <button id="doccanvas-edge-remove" class="ghost-button" type="button" hidden>Убрать связь</button>
+          </div>
+        </form>
+      </section>
+    </div>
+    <section id="doccanvas-history-panel" class="dashboard-card" aria-labelledby="doccanvas-history-heading" hidden>
+      <h2 id="doccanvas-history-heading">История холста</h2>
+      <button id="doccanvas-history" class="ghost-button" type="button" aria-controls="doccanvas-versions" aria-expanded="false">Показать версии</button>
+      <div id="doccanvas-versions" hidden>
+        <ul id="doccanvas-history-list"></ul>
+        <button id="doccanvas-history-more" class="ghost-button" type="button" hidden>Показать ещё</button>
+      </div>
+    </section>
+  </div>
+</section>

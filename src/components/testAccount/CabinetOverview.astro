@@ -1,0 +1,13 @@
+---
+import '../../styles/leagueGames.css';
+import '../../styles/cabinetOverview.css';
+interface Props {compact?:boolean}
+const {compact=false}=Astro.props;
+---
+<section id="cabinet-overview" class="dashboard-card" data-compact={String(compact)} aria-labelledby="overview-title">
+ <div class="admin-heading"><div><span>Ваши дела в Лиге</span><h2 id="overview-title">Личный обзор</h2></div><button id="overview-refresh" class="ghost-button" type="button">Обновить обзор</button></div>
+ <p>Ближайшие игры и текущие задачи по вашим заявкам, персонажам и отчётам. Данные проверяются на момент обновления; время игр указано по Киеву.</p>
+ <p id="overview-status" class="inline-status" role="status" aria-live="polite">Загружаем личный обзор…</p>
+ <div id="overview-content" hidden></div>
+ <p class="game-muted">Обзор не изменяет заявки, листы и награды. Заверение относится к сохранённой версии героя; наличие заявки на проверке не даёт допуска к игре.</p>
+</section>

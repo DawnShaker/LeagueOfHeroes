@@ -1,0 +1,140 @@
+---
+import '../../styles/adminDocuments.css';
+---
+
+<section id="admin-documents" aria-label="Документы команды">
+  <header class="docs-bar">
+    <button id="docs-new" class="primary-button" type="button" disabled>Новый документ</button>
+    <a id="docs-team" class="ghost-button" href="/test/cabinet/team/">Команда</a>
+    <a id="docs-graph" class="ghost-button" href="/test/cabinet/documents/graph/">Граф</a>
+    <a id="docs-canvas" class="ghost-button" href="/test/cabinet/documents/canvas/">Холст</a>
+    <button id="docs-refresh" class="ghost-button" type="button">Обновить</button>
+    <span id="docs-local" hidden>Локальные данные этого браузера</span>
+  </header>
+  <p id="docs-status" class="inline-status" role="status" aria-live="polite">Загружаем документы…</p>
+  <div class="docs-layout" id="docs-layout" hidden>
+    <aside class="dashboard-card docs-sidebar" id="docs-sidebar" aria-label="Список документов">
+      <label>Пространство<select id="docs-workspace"></select></label>
+      <form id="docs-search" class="docs-search">
+        <label>Поиск<input id="docs-query" type="search" placeholder="Название, метка или текст" maxlength="200" /></label>
+        <div class="docs-bar"><button class="ghost-button" type="submit">Найти</button><button id="docs-clear" class="ghost-button" type="button" hidden>Сбросить</button></div>
+      </form>
+      <label>Папка<select id="docs-folder-filter"><option value="">Все папки</option></select></label>
+      <label class="docs-check"><input id="docs-archive-filter" type="checkbox" /> Показать архив</label>
+      <p class="docs-bar" id="docs-card-filter" hidden><span id="docs-card-filter-label"></span><button id="docs-clear-card" class="ghost-button" type="button">Все документы</button></p>
+      <div id="docs-results" aria-busy="false"></div>
+    </aside>
+    <div class="dashboard-card docs-main">
+      <div class="docs-bar">
+        <button id="docs-to-list" class="ghost-button docs-mobile" type="button" hidden>К списку</button>
+      </div>
+      <p id="docs-empty">Выберите документ или создайте новый.</p>
+      <section id="docs-reading" aria-labelledby="docs-title" hidden>
+        <h2 id="docs-title" tabindex="-1"></h2>
+        <p id="docs-meta"></p>
+        <div class="docs-bar">
+          <button id="docs-edit" class="primary-button" type="button">Редактировать</button>
+          <button id="docs-history" class="ghost-button" type="button" aria-expanded="false" aria-controls="docs-versions">История</button>
+          <a id="docs-local-graph" class="ghost-button" href="/test/cabinet/documents/graph/">Связи документа</a>
+          <button id="docs-export" class="ghost-button" type="button">Скачать .md</button>
+          <button id="docs-copy" class="ghost-button" type="button">Скопировать ссылку</button>
+          <a id="docs-card-link" class="ghost-button" hidden>Карточка планёрки</a>
+        </div>
+        <nav id="docs-outline" aria-label="Оглавление" hidden></nav>
+        <div id="docs-content" class="docs-markdown"></div>
+        <details class="docs-attachments" id="docs-attachment-reading">
+          <summary>Вложения</summary>
+          <p id="docs-attachment-reading-status" class="inline-status" role="status" aria-live="polite"></p>
+          <ul id="docs-attachment-reading-list" class="docs-attachment-list"></ul>
+          <button id="docs-attachment-retry" class="ghost-button" type="button" hidden>Обновить вложения</button>
+        </details>
+        <section id="docs-backlinks" aria-labelledby="docs-backlinks-title" hidden>
+          <h3 id="docs-backlinks-title">На этот документ ссылаются</h3><ul id="docs-backlinks-list"></ul>
+        </section>
+        <section id="docs-versions" aria-labelledby="docs-versions-title" hidden>
+          <h3 id="docs-versions-title">История версий</h3>
+          <div id="docs-version-list"></div>
+          <button id="docs-more-versions" class="ghost-button" type="button" hidden>Ранние версии</button>
+          <div id="docs-version-view" hidden>
+            <h4 id="docs-version-label" tabindex="-1"></h4>
+            <div id="docs-version-body" class="docs-markdown"></div>
+            <button id="docs-restore" class="primary-button" type="button">Восстановить этой версией</button>
+          </div>
+        </section>
+      </section>
+      <form id="docs-editor" hidden>
+        <h2 id="docs-editor-title">Новый документ</h2>
+        <fieldset id="docs-fields">
+          <div class="docs-properties">
+            <label>Название<input id="docs-edit-title" maxlength="180" required /></label>
+            <label>Папка<input id="docs-edit-folder" maxlength="240" list="docs-folders" placeholder="Например, Планёрки / 2026" /></label>
+            <datalist id="docs-folders"></datalist>
+            <label>Метки через запятую<input id="docs-edit-tags" maxlength="840" /></label>
+            <label>Связанная карточка<select id="docs-edit-card"></select></label>
+          </div>
+          <label class="docs-check"><input id="docs-edit-archived" type="checkbox" /> В архиве</label>
+          <div class="docs-bar" id="docs-templates">
+            <label>Шаблон<select id="docs-template"><option value="">Выберите шаблон</option><option value="agenda">Повестка</option><option value="minutes">Протокол</option><option value="decision">Решение</option></select></label>
+            <button id="docs-use-template" class="ghost-button" type="button">Вставить шаблон</button>
+            <label>Импорт .md<input id="docs-import" type="file" accept=".md,.markdown,text/markdown,text/plain" /></label>
+          </div>
+          <div class="docs-bar" id="docs-format-toolbar" role="toolbar" aria-label="Форматирование Markdown" aria-controls="docs-editor-input" {...({ focusgroup: 'toolbar wrap' } as Record<string, string>)}>
+            <button class="ghost-button" type="button" data-doc-format="heading">Заголовок</button>
+            <button class="ghost-button" type="button" data-doc-format="bold">Жирный</button>
+            <button class="ghost-button" type="button" data-doc-format="italic">Курсив</button>
+            <button class="ghost-button" type="button" data-doc-format="list">Список</button>
+            <button class="ghost-button" type="button" data-doc-format="check">Чек-лист</button>
+            <button class="ghost-button" type="button" data-doc-format="table">Таблица</button>
+            <button class="ghost-button" type="button" data-doc-format="quote">Цитата</button>
+            <button class="ghost-button" type="button" data-doc-format="link">Ссылка</button>
+          </div>
+          <div class="docs-bar">
+            <label>Документ для ссылки<select id="docs-link-select"></select></label>
+            <button id="docs-insert-link" class="ghost-button" type="button">Вставить ссылку</button>
+          </div>
+          <details class="docs-attachments" id="docs-attachment-editor">
+            <summary>Вложения</summary>
+            <p id="docs-attachment-save-first">Сохраните документ, чтобы добавить файл.</p>
+            <div id="docs-attachment-controls" hidden>
+              <label for="docs-attachment-file">Файл для документа</label>
+              <p id="docs-attachment-help">PNG, JPEG, WebP или PDF до 6 МБ. После загрузки файл можно вставить в текст.</p>
+              <div class="docs-bar">
+                <input id="docs-attachment-file" name="attachment" type="file" accept=".png,.jpg,.jpeg,.webp,.pdf" aria-describedby="docs-attachment-help" />
+                <button id="docs-attachment-upload" class="ghost-button" type="button">Загрузить файл</button>
+              </div>
+              <p id="docs-attachment-editor-status" class="inline-status" role="status" aria-live="polite"></p>
+              <ul id="docs-attachment-editor-list" class="docs-attachment-list"></ul>
+              <button id="docs-attachment-edit-retry" class="ghost-button" type="button" hidden>Обновить вложения</button>
+            </div>
+          </details>
+          <div class="docs-bar docs-editor-actions">
+            <div class="docs-bar" id="docs-edit-modes" role="group" aria-label="Режим редактора" hidden>
+              <button id="docs-mode-live" class="ghost-button" type="button" aria-controls="docs-editor-input" aria-pressed="false">Визуальный</button>
+              <button id="docs-mode-source" class="ghost-button" type="button" aria-controls="docs-editor-input" aria-pressed="true">Markdown</button>
+            </div>
+            <button id="docs-toggle-preview" class="ghost-button" type="button" aria-controls="docs-preview" aria-pressed="false">Предпросмотр</button>
+          </div>
+          <p id="docs-live-hint" hidden>Оформление видно прямо в редакторе. Под курсором показывается разметка.</p>
+          <p id="docs-mode-status" class="inline-status" role="status" hidden></p>
+          <div id="docs-edit-panes" class="docs-edit-panes">
+            <div class="docs-text-editor" id="docs-editor-input">
+              <span id="docs-body-label">Текст документа</span>
+              <textarea id="docs-body" aria-labelledby="docs-body-label" maxlength="100000" rows="18"></textarea>
+              <div id="docs-live-editor" hidden></div>
+            </div>
+            <section id="docs-preview" aria-label="Предпросмотр Markdown" hidden><div id="docs-preview-body" class="docs-markdown"></div></section>
+          </div>
+        </fieldset>
+        <div id="docs-conflict" hidden>
+          <p id="docs-conflict-message"></p>
+          <div id="docs-conflict-body" class="docs-markdown"></div>
+          <button id="docs-accept-latest" class="ghost-button" type="button">Сохранить мой черновик поверх этой версии</button>
+        </div>
+        <div class="docs-bar">
+          <button id="docs-save" class="primary-button" type="submit">Сохранить документ</button>
+          <button id="docs-cancel" class="ghost-button" type="button">Отмена</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>

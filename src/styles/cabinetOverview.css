@@ -1,0 +1,16 @@
+#test-cabinet #cabinet-overview{margin:1rem 0;overflow-wrap:anywhere}
+#test-cabinet #cabinet-overview [hidden]{display:none!important}
+#test-cabinet #cabinet-overview .overview-summary{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.7rem;margin:1rem 0}
+#test-cabinet #cabinet-overview .overview-summary>div{padding:.8rem;border:1px solid var(--account-border);border-radius:10px;background:var(--account-field)}
+#test-cabinet #cabinet-overview .overview-summary strong{display:block;font-size:1.5rem;color:var(--account-gold)}
+#test-cabinet #cabinet-overview .overview-summary span{display:block;font-size:.85rem;color:var(--account-muted)}
+#test-cabinet #cabinet-overview .overview-next{border-left:3px solid var(--account-gold);margin:1rem 0}
+#test-cabinet #cabinet-overview .overview-sections{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+#test-cabinet #cabinet-overview .overview-section{min-width:0}
+#test-cabinet #cabinet-overview .overview-section h3{font:800 1.2rem Georgia,serif;color:var(--account-gold);margin:1rem 0 .6rem}
+#test-cabinet #cabinet-overview .game-card h4{font:700 1.05rem Georgia,serif;color:var(--primary);margin:.2rem 0 .5rem}
+#test-cabinet #cabinet-overview .game-card p{white-space:pre-wrap;line-height:1.6}
+#test-cabinet #cabinet-overview .game-card a{display:inline-flex;text-decoration:none;align-items:center;margin:.5rem 0 0}
+#test-cabinet #cabinet-overview button:disabled{opacity:.6;cursor:not-allowed}
+@media(max-width:850px){#test-cabinet #cabinet-overview .overview-sections{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:550px){#test-cabinet #cabinet-overview .overview-summary{grid-template-columns:repeat(2,minmax(0,1fr))}#test-cabinet #cabinet-overview .game-card a{display:flex;justify-content:center}}

@@ -1,0 +1,8 @@
+#test-cabinet .cabinet-tool-links { display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem;margin:1rem 0; }
+#test-cabinet .cabinet-tool-links a { display:grid;gap:.4rem;min-width:0;padding:1rem;text-decoration:none;background:var(--account-panel);border-radius:12px; }
+#test-cabinet .cabinet-tool-links strong { color:var(--primary); }
+#test-cabinet .cabinet-tool-links small { color:var(--account-muted);font-weight:400;line-height:1.5; }
+#test-cabinet .cabinet-breadcrumbs { display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1rem;color:var(--account-muted); }
+#test-cabinet .cabinet-breadcrumbs a { color:var(--primary);text-decoration:underline; }
+#test-cabinet .profile-actions > a { text-decoration:none; }
+@media(max-width:600px){#test-cabinet .cabinet-tool-links{grid-template-columns:minmax(0,1fr);}}

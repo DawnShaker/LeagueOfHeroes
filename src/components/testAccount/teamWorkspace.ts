@@ -100,6 +100,11 @@ export async function initializeTeamWorkspace(
     deletingListId = "";
   const dialog = el<HTMLDialogElement>("tw-card-dialog");
   const form = el<HTMLFormElement>("tw-card-form");
+  const documentsLink = document.createElement("a");
+  documentsLink.className = "ghost-button";
+  documentsLink.textContent = "Документы карточки";
+  documentsLink.hidden = true;
+  el("tw-copy-card").after(documentsLink);
   const createDialog = el<HTMLDialogElement>("tw-create-dialog");
   const deleteListDialog = el<HTMLDialogElement>("tw-delete-list-dialog");
   const exportDialog = el<HTMLDialogElement>("tw-export-dialog");
@@ -464,6 +469,11 @@ export async function initializeTeamWorkspace(
     el<HTMLFieldSetElement>("tw-card-fields").disabled = !canWrite();
     el("tw-save-card").hidden = !canWrite();
     el("tw-copy-card").hidden = !card;
+    documentsLink.hidden = !card || accountRole !== "admin";
+    if (card && accountRole === "admin") {
+      const query = new URLSearchParams({ workspace: card.workspace_id, card: card.id });
+      documentsLink.href = `/test/cabinet/documents/?${query}`;
+    }
     el("tw-card-discussion").hidden = !card;
     el("tw-comment-form").hidden = !canWrite();
     el("tw-message-form").hidden =

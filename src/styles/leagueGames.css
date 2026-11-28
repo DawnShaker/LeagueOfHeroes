@@ -1,0 +1,41 @@
+#test-cabinet #league-games{margin:1rem 0}
+#test-cabinet #league-games [hidden]{display:none!important}
+#test-cabinet .game-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.9rem;margin:1rem 0;max-width:900px}
+#test-cabinet .game-form label,#test-cabinet .games-filters label,#test-cabinet .game-detail label{display:grid;gap:.4rem;color:var(--account-text);font-weight:700}
+#test-cabinet #league-games :is(input,select,textarea){width:100%;min-width:0;padding:.7rem;border:1px solid var(--account-border);border-radius:9px;background:var(--account-field);color:var(--account-text);font:inherit;line-height:1.5}
+#test-cabinet #league-games textarea{resize:vertical}
+#test-cabinet .game-full{grid-column:1/-1}
+#test-cabinet .game-form .primary-button{justify-self:start;margin:0}
+#test-cabinet .game-form small,#test-cabinet .game-muted{color:var(--account-muted);font-size:.85rem;font-weight:400;line-height:1.6}
+#test-cabinet .games-filters{display:flex;flex-wrap:wrap;gap:.7rem;align-items:end;margin-top:1.3rem}
+#test-cabinet .games-filters label:first-child{flex:1;min-width:min(100%,220px)}
+#test-cabinet .games-layout{display:grid;grid-template-columns:minmax(240px,1fr) minmax(0,1.7fr);gap:1rem;align-items:start}
+#test-cabinet .games-layout:has(.game-detail[hidden]){grid-template-columns:minmax(0,1fr)}
+#test-cabinet .games-list{display:grid;gap:.8rem}
+#test-cabinet .game-card{padding:1rem;border:1px solid var(--account-border);border-radius:12px;background:var(--account-field);overflow-wrap:anywhere}
+#test-cabinet .game-card h3,#test-cabinet .game-detail h3{margin:.3rem 0;color:var(--primary);font:800 1.3rem Georgia,serif}
+#test-cabinet .game-card a{margin:0;text-decoration:underline;display:inline}
+#test-cabinet .game-card[aria-current="true"]{border-color:var(--account-gold)}
+#test-cabinet .game-detail{min-width:0;padding:1rem;border:1px solid var(--account-border);border-radius:12px;background:var(--account-field);overflow-wrap:anywhere;scroll-margin-top:90px}
+#test-cabinet .game-detail p{white-space:pre-wrap}
+#test-cabinet .game-detail h4{color:var(--account-gold);margin:1.3rem 0 .6rem}
+#test-cabinet .game-private{padding:.9rem;border-left:3px solid var(--account-gold);white-space:pre-wrap}
+#test-cabinet .game-private a{margin:0;text-decoration:underline}
+#test-cabinet .game-application{padding:.8rem 0;border-top:1px solid var(--account-border);display:grid;gap:.6rem}
+#test-cabinet .game-actions{display:flex;flex-wrap:wrap;gap:.6rem;margin:.8rem 0;align-items:center}
+#test-cabinet .game-actions .primary-button{margin:0}
+#test-cabinet #game-report{margin-top:1.2rem}
+#test-cabinet #game-edit-panel{margin-top:1.2rem}
+#test-cabinet #game-edit-panel .game-form{max-width:none}
+#test-cabinet #game-edit-panel .admin-heading{gap:.8rem;flex-wrap:wrap}
+@media(max-width:550px){#test-cabinet #game-edit-panel .game-actions{flex-direction:column;align-items:stretch}}
+#test-cabinet #game-report fieldset{min-width:0;border:1px solid var(--account-border);border-radius:12px;padding:1rem;margin:1rem 0}
+#test-cabinet #game-report legend{color:var(--account-gold);font-weight:700;overflow-wrap:anywhere;max-width:100%}
+#test-cabinet .report-item{display:grid;gap:.6rem;padding:1rem 0;border-top:1px solid var(--account-border)}
+#test-cabinet #character-rewards .game-card{margin-top:.8rem}
+#test-cabinet #character-rewards label{display:grid;gap:.4rem;min-width:0}
+#test-cabinet #character-rewards select{width:100%;min-width:0;max-width:100%;padding:.7rem;color:var(--account-text);background:var(--account-field);border:1px solid var(--account-border);border-radius:9px;margin:.5rem 0}
+#test-cabinet #league-games :is(textarea,select):focus-visible{outline:2px solid var(--primary);outline-offset:3px}
+@media(max-width:850px){#test-cabinet .games-layout,#test-cabinet .game-form{grid-template-columns:minmax(0,1fr)}#test-cabinet .games-filters label{flex:1 1 40%}#test-cabinet .game-actions>button{flex:1}}
+
+@media(max-width:550px){#test-cabinet #games-pagination{flex-direction:column;align-items:stretch}#test-cabinet #games-pagination>button{flex:none}#test-cabinet #games-page-summary{text-align:center}}

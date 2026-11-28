@@ -1,0 +1,12 @@
+#test-cabinet .reward-avatar,#test-cabinet #profile-frame-placeholder{width:70px;height:70px;min-width:70px;border-radius:18px;display:inline-flex;align-items:center;justify-content:center;background:var(--account-field);color:var(--account-gold);font:800 1.5rem Georgia,serif;flex:none}
+#test-cabinet #profile-frame-placeholder[hidden],#test-cabinet #profile-earned-rewards[hidden]{display:none!important}
+#test-cabinet .first-journey-frame,#test-cabinet .profile-person img.first-journey-frame{box-sizing:border-box;border:4px double var(--account-gold);box-shadow:0 0 0 2px var(--primary)}
+#test-cabinet #profile-earned-rewards{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin:.5rem 0}
+#test-cabinet #profile-earned-rewards a{font-size:.85rem}
+#test-cabinet #account-rewards{margin:1.5rem 0;overflow-wrap:anywhere}
+#test-cabinet #account-rewards [hidden]{display:none!important}
+#test-cabinet #account-rewards .account-reward-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+#test-cabinet #account-rewards .account-reward-card{padding:1rem;border:1px solid var(--account-border);border-radius:10px;background:var(--account-field)}
+#test-cabinet #account-rewards h4{font:700 1.1rem Georgia,serif;color:var(--account-gold);margin:.7rem 0}
+@media(max-width:650px){#test-cabinet #account-rewards .account-reward-list{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:550px){#test-cabinet #account-rewards .game-actions button{width:100%;flex:none}}

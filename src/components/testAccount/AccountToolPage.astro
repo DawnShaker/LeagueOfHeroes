@@ -1,0 +1,18 @@
+---
+import TestAccountLayout from '../../layouts/TestAccountLayout.astro';
+import CabinetToolLinks from './CabinetToolLinks.astro';
+import '../../styles/cabinet.css';
+import '../../styles/cabinetTools.css';
+import type {CabinetTool} from '../../utils/cabinetNavigation';
+interface Props { title: string; tool: CabinetTool; backHref?: string }
+const { title, tool, backHref } = Astro.props;
+---
+<TestAccountLayout title={`${title} — League of Heroes`}>
+  <section id="test-cabinet" data-account-tool={tool}>
+    <nav class="cabinet-breadcrumbs" aria-label="Путь страницы"><a id="tool-back" href={backHref ?? '/test/cabinet/'} data-fixed-back={backHref ? 'true' : undefined}>{backHref ? 'В кабинет администратора' : 'Личный кабинет'}</a><span aria-hidden="true">/</span><span aria-current="page">{title}</span></nav>
+    <header class="profile-header"><div class="profile-person"><div><span id="tool-profile" class="role-badge">Лига Героев</span><h1>{title}</h1></div></div></header>
+    {!backHref && <CabinetToolLinks />}
+    <p id="tool-auth-status" class="inline-status" role="status">Проверяем доступ…</p>
+    <div id="tool-content" hidden><slot /></div>
+  </section>
+</TestAccountLayout>

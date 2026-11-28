@@ -203,6 +203,12 @@ const extensionAvailable = existsSync(resolve('public/downloads/league-roll20-sy
         ${roleLabel(mode)}
       </a>
     `).join('');
+    if (role === 'admin' && (activeMode === 'admin' || activeMode === 'team')) {
+      const documents = document.createElement('a');
+      documents.href = '/test/cabinet/documents/';
+      documents.textContent = 'Документы';
+      switcher.append(documents);
+    }
   }
 
   function showMode(mode: AccountMode) {
