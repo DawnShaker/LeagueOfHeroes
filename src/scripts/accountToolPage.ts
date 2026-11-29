@@ -49,10 +49,13 @@ export async function accountToolContext(tool: CabinetTool, requiredRole?: Accou
     const {data:profile,error:profileError}=await testAccountSupabase.from('user_profiles').select('id,display_name,role').eq('id',data.session.user.id).single();
     if(profileError||!profile)throw new Error('Не удалось загрузить профиль. Повторите вход.');
     const role=normalizeAccountRole(profile.role);
-    if (tool === 'documents' && role !== 'admin' && role !== 'master') {
-      throw new Error('Документы доступны администраторам сайта и мастерам с доступом к рабочему пространству.');
+    if (tool === 'documents') {
+      if (role !== 'admin' && role !== 'master') {
+        throw new Error('Документы доступны администраторам сайта и мастерам с доступом к рабочему пространству.');
+      }
+    } else if (requiredRole && role !== requiredRole) {
+      throw new Error('Этот раздел доступен администраторам сайта.');
     }
-    if(requiredRole && role !== requiredRole) throw new Error('Этот раздел доступен администраторам сайта.');
     const back = document.querySelector<HTMLAnchorElement>('#tool-back')!;
     if (tool === 'documents' && role === 'master') setDocumentsMasterBack(back);
     if (!back.dataset.fixedBack) back.href=accountModePath(defaultAccountMode(role));
