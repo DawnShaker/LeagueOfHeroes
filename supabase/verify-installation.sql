@@ -94,7 +94,7 @@ select
     'admin_document_attachment_guest_read','admin_document_attachment_guest_upload'
   )) as admin_document_attachment_policies;
 
--- Admin document canvases: transactional revisions and admin-only RLS.
+-- Admin document canvases: transactional revisions and private RLS.
 select
   (select count(*) = 2 from pg_class where relrowsecurity and oid in (
     to_regclass('public.admin_document_canvases'), to_regclass('public.admin_document_canvas_versions')
@@ -104,3 +104,17 @@ select
     and not coalesce(has_table_privilege('authenticated',to_regclass('public.admin_document_canvases'),'insert,update,delete'),true) as admin_document_canvas_rpc_writes_only,
   coalesce(has_function_privilege('authenticated',to_regprocedure('public.admin_document_canvas_save(uuid,uuid,integer,uuid,text,jsonb,integer)'),'execute'),false)
     and not coalesce(has_function_privilege('anon',to_regprocedure('public.admin_document_canvas_save(uuid,uuid,integer,uuid,text,jsonb,integer)'),'execute'),true) as admin_document_canvas_save_authenticated;
+
+-- Team documents: workspace membership controls reads and writes.
+select
+  (select count(*) = 2 from pg_policies where schemaname = 'public' and policyname in ('admin_documents_read', 'admin_document_canvas_read')
+    and qual like '%team_access(workspace_id,%') as team_documents_read_by_workspace,
+  (select count(*) = 2 from pg_policies where schemaname = 'public' and policyname in ('admin_document_versions_read', 'admin_document_canvas_history_read')
+    and qual like '%EXISTS%') as team_documents_history_by_workspace,
+  (select count(*) = 2 from pg_policies where schemaname = 'storage' and tablename = 'objects'
+    and policyname in ('admin_document_attachment_upload', 'admin_document_attachment_upload_guard')
+    and with_check like '%admin_document_attachment_allowed(name, ''write''%') as team_documents_upload_by_workspace,
+  (select count(*) = 2 from pg_proc where oid in (
+    to_regprocedure('public.admin_document_save(uuid,uuid,integer,uuid,jsonb,integer)'),
+    to_regprocedure('public.admin_document_canvas_save(uuid,uuid,integer,uuid,text,jsonb,integer)')
+  ) and prosrc like '%team_access(p_workspace, ''write'')%') as team_documents_save_by_workspace;

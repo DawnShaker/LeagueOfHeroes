@@ -46,6 +46,7 @@ interface StageOptions {
   select: (node: CanvasNode) => void;
   commit: () => void;
   locked: () => boolean;
+  writable: () => boolean;
 }
 
 export function createCanvasStage(root: HTMLElement, options: StageOptions) {
@@ -56,7 +57,7 @@ export function createCanvasStage(root: HTMLElement, options: StageOptions) {
   let box = canvasBounds(board);
   let scale = 1;
   let selected = '';
-  const nodes = new Map<string, { card: HTMLElement; handle: HTMLButtonElement }>();
+  const nodes = new Map<string, { card: HTMLElement; handle: HTMLElement }>();
   const arrows = document.createElementNS(namespace, 'svg');
   arrows.classList.add('doccanvas-arrows');
   arrows.setAttribute('aria-hidden', 'true');
@@ -142,7 +143,7 @@ export function createCanvasStage(root: HTMLElement, options: StageOptions) {
     selected = id;
     for (const [key, node] of nodes) {
       node.card.classList.toggle('is-selected', key === id);
-      node.handle.setAttribute('aria-pressed', String(key === id));
+      if (node.handle instanceof HTMLButtonElement) node.handle.setAttribute('aria-pressed', String(key === id));
     }
   }
 
@@ -152,7 +153,7 @@ export function createCanvasStage(root: HTMLElement, options: StageOptions) {
     const name = options.name(node);
     parts.handle.textContent = name;
     parts.handle.title = name;
-    parts.handle.setAttribute('aria-label', `${name}. Выбрать, стрелки перемещают карточку.`);
+    if (parts.handle instanceof HTMLButtonElement) parts.handle.setAttribute('aria-label', `${name}. Выбрать, стрелки перемещают карточку.`);
     const body = parts.card.querySelector<HTMLElement>('.doccanvas-node-body');
     if (body) { body.replaceChildren(); options.content(node, body); }
   }
@@ -219,11 +220,13 @@ export function createCanvasStage(root: HTMLElement, options: StageOptions) {
       card.style.blockSize = `${node.height}px`;
       if (canvasColor(node.color)) card.style.setProperty('--node-border', canvasColor(node.color)!);
       card.style.zIndex = String(index + 2);
-      const handle = document.createElement('button');
-      handle.type = 'button';
+      const handle = document.createElement(options.writable() ? 'button' : 'div');
       handle.className = 'doccanvas-handle';
-      handle.addEventListener('click', () => { if (!options.locked()) options.select(node); });
-      attachPointer(handle, node);
+      if (handle instanceof HTMLButtonElement) {
+        handle.type = 'button';
+        handle.addEventListener('click', () => { if (!options.locked()) options.select(node); });
+        attachPointer(handle, node);
+      }
       card.append(handle);
       if (node.type !== 'group') {
         const body = document.createElement('div');

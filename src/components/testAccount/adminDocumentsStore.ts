@@ -1,5 +1,5 @@
 import { withPrivateSession } from '../../utils/privateSession';
-import { testAccountSupabase as client } from '../../utils/testAccount';
+import { normalizeAccountRole, testAccountSupabase as client } from '../../utils/testAccount';
 
 export interface DocumentFields {
   title: string;
@@ -90,11 +90,16 @@ export function createDocumentStore(userId: string, local: boolean) {
     async checkAccess() {
       if (local) return;
       const profile = await read<{ role: string } | null>(() => client!.from('user_profiles').select('role').eq('id', userId).maybeSingle());
-      if (profile?.role !== 'admin') throw new Error('admin_document_forbidden');
+      const role = normalizeAccountRole(profile?.role);
+      if (role !== 'admin' && role !== 'master') throw new Error('admin_document_forbidden');
     },
     async workspaces() {
       if (local) return readTeam().workspaces ?? [];
       return pages<NamedItem>((start, end) => read(() => client!.from('team_workspaces').select('id,title').order('id').range(start, end)));
+    },
+    async canWrite(workspace: string) {
+      if (local) return true;
+      return await read<boolean>(() => client!.rpc('team_access', { p_workspace: workspace, p_level: 'write' })) === true;
     },
     async cards(workspace: string) {
       if (local) return (readTeam().cards ?? []).filter(card => card.workspace_id === workspace);

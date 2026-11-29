@@ -1,0 +1,43 @@
+---
+import type { Spell } from '../../types/spell';
+interface Props { spells: Spell[]; }
+const { spells } = Astro.props;
+---
+{spells.map(spell => (
+  <template data-species-spell={spell.id}>
+    <div class="tooltip-card">
+      <div class="tooltip-header">
+        <div class="tooltip-title">{spell.name} <span class="name-en" lang="en">[{spell.nameEn}]</span></div>
+        <div class="tooltip-source">{spell.source.book}{spell.source.page ? `, стр. ${spell.source.page}` : ''}</div>
+      </div>
+      <div class="tooltip-meta">
+        <span class="tooltip-level">{spell.level === 'cantrip' ? 'Заговор' : `${spell.level} уровень`}</span>
+        <span class="tooltip-school">{spell.school}</span>
+      </div>
+      <div class="tooltip-attrs">
+        <div><strong>Время:</strong> {spell.castingTime}</div>
+        <div><strong>Дистанция:</strong> {spell.range}</div>
+        <div><strong>Компоненты:</strong> {[
+          spell.components.verbal && 'В',
+          spell.components.somatic && 'С',
+          spell.components.material && `М (${spell.components.material})`,
+        ].filter(Boolean).join(', ')}</div>
+        <div><strong>Длительность:</strong> {spell.duration}</div>
+      </div>
+      <div class="tooltip-desc" set:html={spell.description} />
+    </div>
+  </template>
+))}
+
+<script>
+  import '../../scripts/speciesSpellTooltip';
+</script>
+<style>
+  :global(#spell-tooltip.species-spell-preview) {
+    box-sizing: border-box;
+    max-width: min(520px, calc(100vw - 1rem));
+    max-height: min(28rem, 65vh);
+    overflow: auto;
+    overscroll-behavior: contain;
+  }
+</style>

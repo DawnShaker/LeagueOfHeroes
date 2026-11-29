@@ -43,8 +43,8 @@ const slug = (s) => {
 };
 ---
 
-<section class="rules-section">
-  <h2>События</h2>
+<section class="rules-section" aria-labelledby="bastion-events">
+  <h2 id="bastion-events">События</h2>
   <div class="content">
     <div class="events-intro">
       <p>Периодически в бастионе происходят различные события, которые могут повлиять на его функционирование и принести как возможности, так и вызовы.</p>
@@ -52,18 +52,18 @@ const slug = (s) => {
 
     <div class="events-table-section">
       <h3 id={slug(events.title)}>{events.title}</h3>
-      <div class="table-container">
+      <div class="table-container" tabindex="0" role="region" aria-labelledby={slug(events.title)}>
         <table>
           <thead>
             <tr>
-              <th>к100</th>
-              <th>Событие</th>
+              <th scope="col">к100</th>
+              <th scope="col">Событие</th>
             </tr>
           </thead>
           <tbody>
             {events.table.map(entry => (
               <tr>
-                <td class="roll-column">{entry.roll}</td>
+                <th scope="row" class="roll-column">{entry.roll}</th>
                 <td><a class="event-link" href={'#' + slug(entry.event)}>{entry.event}</a></td>
               </tr>
             ))}
@@ -73,19 +73,19 @@ const slug = (s) => {
     </div>
 
     <div class="events-table-section">
-      <h3>{allgood.title}</h3>
-      <div class="table-container">
+      <h3 id={slug(allgood.title)}>{allgood.title}</h3>
+      <div class="table-container" tabindex="0" role="region" aria-labelledby={slug(allgood.title)}>
         <table>
           <thead>
             <tr>
-              <th>к8</th>
-              <th>Детали</th>
+              <th scope="col">к8</th>
+              <th scope="col">Детали</th>
             </tr>
           </thead>
           <tbody>
             {allgood.table.map(entry => (
               <tr>
-                <td class="roll-column">{entry.roll}</td>
+                <th scope="row" class="roll-column">{entry.roll}</th>
                 <td>{entry.event}</td>
               </tr>
             ))}
@@ -119,20 +119,19 @@ const slug = (s) => {
     </div>
 
     <div class="events-table-section">
-      <a id={slug('Гость')}></a>
       <h3 id={slug(guest.title)}>{guest.title}</h3>
-      <div class="table-container">
+      <div class="table-container" tabindex="0" role="region" aria-labelledby={slug(guest.title)}>
         <table>
           <thead>
             <tr>
-              <th>к4</th>
-              <th>Гость</th>
+              <th scope="col">к4</th>
+              <th scope="col">Гость</th>
             </tr>
           </thead>
           <tbody>
             {guest.table.map(entry => (
               <tr>
-                <td class="roll-column">{entry.roll}</td>
+                <th scope="row" class="roll-column">{entry.roll}</th>
                 <td>{entry.event}</td>
               </tr>
             ))}
@@ -152,7 +151,7 @@ const slug = (s) => {
     </div>
 
     <div class="events-table-section">
-      <h3>Беженцы</h3>
+      <h3 id={slug('Беженцы')}>Беженцы</h3>
       <p>Группа из 2к4 беженцев, спасающихся от нападения монстров, стихийного бедствия или какой-либо другой катастрофы, ищет убежища в вашем бастионе. Если в вашем бастионе нет базового сооружения, достаточно большого, чтобы разместить их, то беженцы разбивают лагерь прямо за пределами бастиона. Беженцы предлагают вам 1к6 × 100 зм в качестве платы за ваше гостеприимство и защиту. Они остаются до тех пор, пока вы не найдёте им новый дом или пока враждебные силы не атакуют ваш бастион.</p>
     </div>
 
@@ -163,18 +162,18 @@ const slug = (s) => {
 
     <div class="events-table-section">
       <h3 id={slug(treasure.title)}>{treasure.title}</h3>
-      <div class="table-container">
+      <div class="table-container" tabindex="0" role="region" aria-labelledby={slug(treasure.title)}>
         <table>
           <thead>
             <tr>
-              <th>к100</th>
-              <th>Сокровище</th>
+              <th scope="col">к100</th>
+              <th scope="col">Сокровище</th>
             </tr>
           </thead>
           <tbody>
             {treasure.table.map(entry => (
               <tr>
-                <td class="roll-column">{entry.roll}</td>
+                <th scope="row" class="roll-column">{entry.roll}</th>
                 <td>{entry.event}</td>
               </tr>
             ))}
@@ -190,9 +189,13 @@ const slug = (s) => {
     margin-bottom: 2rem;
   }
 
+  :is(h2, h3)[id] {
+    scroll-margin-block-start: 5rem;
+  }
+
   .content {
     background: var(--card-bg);
-    padding: 1.5rem;
+    padding: clamp(0.75rem, 3vw, 1.5rem);
     border-radius: 0.5rem;
     box-shadow: var(--card-shadow);
     border: 1px solid var(--card-border);
@@ -238,20 +241,25 @@ const slug = (s) => {
     box-shadow: var(--card-shadow);
   }
 
+  .table-container:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
+  }
+
   table {
     width: 100%;
     border-collapse: collapse;
   }
 
   th, td {
-    padding: 0.75rem;
+    padding: clamp(0.35rem, 1.5vw, 0.75rem);
     border: 1px solid var(--card-border);
     text-align: left;
   }
 
-  th {
+  thead th {
     background: var(--primary);
-    color: white;
+    color: var(--background);
     font-weight: 600;
   }
 

@@ -194,6 +194,9 @@ export async function initializeTeamWorkspace(
     el("tw-export").hidden = workspaces.length === 0;
     el("tw-empty").hidden = exists;
     el("tw-content").hidden = !exists;
+    const workspaceDocuments = el<HTMLAnchorElement>("tw-documents");
+    workspaceDocuments.hidden = !exists;
+    if (exists) workspaceDocuments.href = `/test/cabinet/documents/?${new URLSearchParams({ workspace: workspaceId })}`;
     if (!exists) return;
     el("tw-description").textContent =
       workspaces.find((w) => w.id === workspaceId)?.description || "";
@@ -469,8 +472,8 @@ export async function initializeTeamWorkspace(
     el<HTMLFieldSetElement>("tw-card-fields").disabled = !canWrite();
     el("tw-save-card").hidden = !canWrite();
     el("tw-copy-card").hidden = !card;
-    documentsLink.hidden = !card || accountRole !== "admin";
-    if (card && accountRole === "admin") {
+    documentsLink.hidden = !card;
+    if (card) {
       const query = new URLSearchParams({ workspace: card.workspace_id, card: card.id });
       documentsLink.href = `/test/cabinet/documents/?${query}`;
     }

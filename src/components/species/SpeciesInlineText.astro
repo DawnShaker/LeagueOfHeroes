@@ -1,0 +1,8 @@
+---
+import { speciesSpellText } from '../../utils/speciesSpellText';
+interface Props { text: string; spellIds?: readonly string[]; }
+const { text, spellIds } = Astro.props;
+---
+{spellIds ? speciesSpellText(text, spellIds).map(part => part.id
+  ? <a class="spell-link" data-spell-id={part.id} href={`/spells/${encodeURIComponent(part.id)}`}>{part.text}</a>
+  : part.text) : text}

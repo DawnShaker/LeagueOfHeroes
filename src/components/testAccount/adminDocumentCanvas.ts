@@ -34,6 +34,7 @@ export async function initializeAdminDocumentCanvas(userId: string, local: boole
   let id = '', change = '', nodeId = '', edgeId = '';
   let revision = 0, restore: number | null = null, historyOffset = 0;
   let dirty = false, busy = false, conflict = false;
+  let writable = false;
   let fileEpoch = 0;
   let fileChoices: DocumentAttachment[] = [];
   const fileLists = new Map<string, DocumentAttachment[]>();
@@ -59,7 +60,8 @@ export async function initializeAdminDocumentCanvas(userId: string, local: boole
   const canLeave = () => !dirty || window.confirm('Оставить холст без сохранения правок?');
   const activeNode = () => draft.nodes.find(node => node.id === nodeId);
   const activeEdge = () => draft.edges.find(edge => edge.id === edgeId);
-  const editable = () => Boolean(id) && !editor.hidden && !busy && !stage.dragging();
+  const opened = () => Boolean(id) && !editor.hidden && !busy && !stage.dragging();
+  const editable = () => writable && opened();
 
   async function action(run: () => Promise<void>) {
     if (busy || stage.dragging()) return;
@@ -75,6 +77,8 @@ export async function initializeAdminDocumentCanvas(userId: string, local: boole
       if (message === 'admin_document_forbidden') {
         documents = []; byId.clear(); saved = []; cleanEditor(); library.hidden = true;
         status('Доступ к холстам отозван.', true);
+      } else if (message === 'admin_document_write_forbidden') {
+        status('Права изменились. Для сохранения нужна роль редактора или руководителя пространства.', true);
       } else status(message.startsWith('admin_canvas_') || !message
         ? 'Не удалось выполнить действие с холстом. Проверьте подключение и попробуйте ещё раз.'
         : message, true);
@@ -149,7 +153,7 @@ export async function initializeAdminDocumentCanvas(userId: string, local: boole
   }
 
   const stage = createCanvasStage(root, {
-    name, locked: () => busy,
+    name, locked: () => busy || !writable, writable: () => writable,
     select: node => { if (nodeId !== node.id) { nodeId = node.id; select('node-select').value = node.id; showNode(); } },
     commit: () => { draftChange(); showCoordinates(); },
     content(node, body) {
@@ -277,6 +281,7 @@ export async function initializeAdminDocumentCanvas(userId: string, local: boole
 
   function cleanEditor() {
     id = ''; revision = 0; change = ''; nodeId = ''; edgeId = ''; restore = null; draft = emptyCanvas();
+    input('title').value = '';
     conflict = false; fileEpoch++; setDirty(false);
     clearImages(); hideHistory(); editor.hidden = true;
     // Remove the previous workspace's rendered document and file labels as well.
@@ -297,13 +302,21 @@ export async function initializeAdminDocumentCanvas(userId: string, local: boole
     await docStore.checkAccess();
     const workspaces = await docStore.workspaces();
     if (!workspaces.length) {
+      documents = []; byId.clear(); saved = []; fileLists.clear();
+      writable = false;
       cleanEditor(); library.hidden = true;
-      status('Создайте рабочее пространство в разделе «Команда», чтобы добавить холст.');
+      status('Нет доступных рабочих пространств. Доступ назначается в разделе «Команда».');
       return;
     }
     const next = workspaces.find(item => item.id === space) ?? workspaces[0];
-    const [nextDocs, nextSaved] = await Promise.all([docStore.summaries(next.id), store.list(next.id)]);
+    const [nextDocs, nextSaved, canWrite] = await Promise.all([docStore.summaries(next.id), store.list(next.id), docStore.canWrite(next.id)]);
     const nextBoard = requested && nextSaved.some(summary => summary.id === requested) ? await store.get(next.id, requested) : null;
+    writable = canWrite;
+    for (const control of root.querySelectorAll<HTMLElement>('[data-canvas-write]')) control.hidden = !writable;
+    el('read-only').hidden = writable;
+    input('title').readOnly = !writable;
+    if (writable) el('viewport').setAttribute('aria-describedby', 'doccanvas-move-help');
+    else el('viewport').removeAttribute('aria-describedby');
     workspace = next.id;
     documents = nextDocs.sort((a, b) => a.title.localeCompare(b.title, 'ru'));
     byId = new Map(documents.map(doc => [doc.id, doc]));
@@ -391,12 +404,18 @@ export async function initializeAdminDocumentCanvas(userId: string, local: boole
       item.append(`Версия ${version.revision} · ${version.author_name} · ${dateFormat.format(new Date(version.created_at))}${version.restored_from ? ` · из версии ${version.restored_from}` : ''} `);
       if (version.revision !== revision) {
         const control = document.createElement('button');
-        control.type = 'button'; control.className = 'ghost-button'; control.textContent = 'Открыть как черновик';
-        control.setAttribute('aria-label', `Открыть версию ${version.revision} как черновик`);
-        control.addEventListener('click', () => { if (editable() && canLeave()) void action(async () => {
+        control.type = 'button'; control.className = 'ghost-button'; control.textContent = writable ? 'Открыть как черновик' : 'Просмотреть';
+        control.setAttribute('aria-label', `Открыть версию ${version.revision}${writable ? ' как черновик' : ''}`);
+        control.addEventListener('click', () => { if (opened() && canLeave()) void action(async () => {
           const snapshot = await store.version(id, version.revision);
           if (!snapshot) { status('Версия холста недоступна.', true); return; }
           const data = parseDocumentCanvas(snapshot.data);
+          if (!writable) {
+            edit({ id, revision: snapshot.revision, title: snapshot.title, data }, false);
+            status(`Открыта версия ${snapshot.revision}. Нажмите «Обновить», чтобы вернуться к последней версии.`);
+            requestAnimationFrame(() => el('viewport').focus());
+            return;
+          }
           edit({ id, revision, title: snapshot.title, data }, true);
           restore = snapshot.revision;
           updateRevision();
@@ -428,13 +447,13 @@ export async function initializeAdminDocumentCanvas(userId: string, local: boole
     });
   });
   button('new').addEventListener('click', () => {
-    if (!workspace || busy || !canLeave()) return;
+    if (!writable || !workspace || busy || !canLeave()) return;
     edit({ title: '', data: emptyCanvas() }, false); status(''); input('title').focus();
   });
   input('import').addEventListener('change', () => {
     const file = input('import').files?.[0];
     input('import').value = '';
-    if (!file || !workspace || busy || !canLeave()) return;
+    if (!file || !writable || !workspace || busy || !canLeave()) return;
     void action(async () => {
       if (!/\.canvas$/i.test(file.name) || file.size > 1048576) { status('Выберите файл .canvas размером до 1 МБ.', true); return; }
       let raw: unknown;
@@ -447,7 +466,7 @@ export async function initializeAdminDocumentCanvas(userId: string, local: boole
   el('save-form').addEventListener('submit', event => { event.preventDefault(); if (editable()) void action(save); });
   input('title').addEventListener('input', () => { if (editable()) draftChange(); });
   button('export').addEventListener('click', () => {
-    if (!editable()) return;
+    if (!opened()) return;
     void action(async () => {
       const data = translateCanvasDocuments(parseDocumentCanvas(draft), documents, 'vault');
       const title = input('title').value.trim().replace(/[<>:"/\\|?*\x00-\x1f]/g, '_') || 'Холст';
@@ -538,11 +557,11 @@ export async function initializeAdminDocumentCanvas(userId: string, local: boole
     draftChange(); draw(); showEdge(); select('edge-select').focus(); status('Связь убрана из черновика.');
   });
   button('history').addEventListener('click', () => {
-    if (!editable() || !revision) return;
+    if (!opened() || !revision) return;
     if (!el('versions').hidden) { hideHistory(); return; }
     void action(async () => { await loadHistory(); el('versions').hidden = false; button('history').setAttribute('aria-expanded', 'true'); });
   });
-  button('history-more').addEventListener('click', () => { if (editable()) void action(loadHistory); });
+  button('history-more').addEventListener('click', () => { if (opened()) void action(loadHistory); });
   window.addEventListener('pagehide', clearImages);
   window.addEventListener('pageshow', event => { if (event.persisted && id) draw(); });
   await action(() => load(params.get('workspace') ?? '', params.get('board') ?? ''));

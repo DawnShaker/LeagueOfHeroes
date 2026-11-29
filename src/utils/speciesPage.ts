@@ -1,4 +1,5 @@
 import type { Species, SpeciesVariant } from '../types/species.ts';
+import type { MovementSummary } from '../data/species/movementSummary.ts';
 
 export type SpeciesAbility = NonNullable<Species['abilities']>[number];
 export type SpeciesPageVariant = SpeciesVariant & { pageId: string; materialIndex?: number };
@@ -13,7 +14,17 @@ export function speciesContent(text: string): SpeciesContentBlock[] {
   const blocks: SpeciesContentBlock[] = [];
   for (let index = 0; index < lines.length;) {
     const line = lines[index];
-    if (line.includes('\t')) {
+    const spellLevel = /^Уровень\s+(\d+):\s*(.+)$/i;
+    if (spellLevel.test(line) && spellLevel.test(lines[index + 1] ?? '')) {
+      const rows: string[][] = [];
+      while (index < lines.length) {
+        const match = lines[index].match(spellLevel);
+        if (!match) break;
+        rows.push([match[1], match[2]]);
+        index++;
+      }
+      blocks.push({ kind: 'table', headers: ['Уровень персонажа', 'Особенности и заклинания'], rows });
+    } else if (line.includes('\t')) {
       const headers = line.split('\t').map(cell => cell.trim());
       const rows: string[][] = [];
       while (lines[index + 1]?.includes('\t')) rows.push(lines[++index].split('\t').map(cell => cell.trim()));
@@ -51,11 +62,19 @@ export function speciesPageAbilities(species: Species, variant?: SpeciesVariant)
   ];
 }
 
-export function speciesSpeed(base: number, variant?: SpeciesVariant['speed']): { label: string; value: number }[] {
-  const speeds: { walk?: number; swimming?: number; flying?: number } = typeof variant === 'number' ? { walk: variant } : { walk: base, ...variant };
-  return ([['walk', 'Ходьба'], ['swimming', 'Плавание'], ['flying', 'Полёт']] as const)
-    .filter(([key]) => speeds[key] !== undefined)
-    .map(([key, label]) => ({ label, value: speeds[key]! }));
+export function speciesSpeed(base: number, variant?: SpeciesVariant['speed'], movement?: MovementSummary): { label: string; value: number }[] {
+  const walk = typeof variant === 'number' ? variant : variant?.walk ?? base;
+  const variantSpeeds = typeof variant === 'object' ? variant : undefined;
+  const speeds = {
+    ...movement,
+    ...variantSpeeds,
+    walk,
+  };
+  return ([['walk', 'Ходьба'], ['swimming', 'Плавание'], ['climbing', 'Лазание'], ['flying', 'Полёт']] as const)
+    .flatMap(([key, label]) => {
+      const speed = speeds[key];
+      return speed === undefined ? [] : [{ label, value: speed === 'walk' ? walk : speed }];
+    });
 }
 
 export function resolveSpeciesVariant(search: string, variants: Pick<SpeciesPageVariant, 'pageId' | 'name'>[]): string {

@@ -4378,7 +4378,7 @@ export const spells: Spell[] = [
     { type: 'subclass', name: '<a href="/classes/sorcerer?subclass=draconic">Драконья Кровь</a>' },
     { type: 'subclass', name: '<a href="/classes/ranger?subclass=swarmkeeper">Хранитель Роя</a>' },
     { type: 'background', name: '<a href="/backgrounds/orzhov%20representative//">Представитель Орзовов</a>' },
-    { type: 'other', name: 'Видения далёких королевств' }
+    { type: 'other', name: '<a href="/classes/warlock?featurePart=Видения%20далёких%20королевств#feature-таинственные-воззвания-1">Видения далёких королевств</a>' }
   ]
 },
 {
@@ -4876,7 +4876,8 @@ export const spells: Spell[] = [
     { type: 'background', name: '<a href="/backgrounds/dimir%20operative/">Оперативник Димиров</a>' },
     { type: 'background', name: '<a href="/backgrounds/simic%20scientist/">Учёный Симиков</a>' },
     { type: 'background', name: '<a href="/backgrounds/prismari%20student/">Студент Призмари</a>' },
-    { type: 'background', name: '<a href="/backgrounds/quandrix%20student/">Студент Квандрикса</a>' }
+    { type: 'background', name: '<a href="/backgrounds/quandrix%20student/">Студент Квандрикса</a>' },
+    { type: 'other', name: '<a href="/classes/warlock?featurePart=Побег%20обманщика#feature-таинственные-воззвания-1">Побег обманщика</a>' }
   ]
 },
 {
@@ -6802,7 +6803,7 @@ export const spells: Spell[] = [
       { type: 'feat', name: '<a href="/feats/magic-initiate/">Посвящённый в магию</a>' },
       { type: 'feat', name: '<a href="/feats/magic-connoisseur/">Знаток магии</a>' },
       { type: 'feat', name: '<a href="/feats/strixhaven-initiate/">Поступивший в Стриксхейвен</a>' },
-      { type: 'other', name: 'Маска многих лиц' }
+      { type: 'other', name: '<a href="/classes/warlock?featurePart=Маска%20многих%20лиц#feature-таинственные-воззвания-1">Маска многих лиц</a>' }
     ]
   },
   {
@@ -7054,7 +7055,7 @@ export const spells: Spell[] = [
       { type: 'feat', name: '<a href="/feats/magic-initiate/">Посвящённый в магию</a>' },
       { type: 'feat', name: '<a href="/feats/magic-connoisseur/">Знаток магии</a>' },
       { type: 'feat', name: '<a href="/feats/strixhaven-initiate/">Поступивший в Стриксхейвен</a>' },
-      { type: 'other', name: 'Мощь исчадия' },
+      { type: 'other', name: '<a href="/classes/warlock?featurePart=Мощь%20исчадия#feature-таинственные-воззвания-1">Мощь исчадия</a>' }
     ]
   },
   {
@@ -7127,8 +7128,9 @@ export const spells: Spell[] = [
       { type: 'feat', name: '<a href="/feats/magic-initiate/">Посвящённый в магию</a>' },
       { type: 'feat', name: '<a href="/feats/magic-connoisseur/">Знаток магии</a>' },
       { type: 'feat', name: '<a href="/feats/strixhaven-initiate/">Поступивший в Стриксхейвен</a>' },
+      { type: 'feat', name: '<a href="/feats/familiar-friend/">Друг-фамильяр</a>' },
       { type: 'other', name: '<a href="/classes/warlock?featurePart=Договор%20гримуара#feature-таинственные-воззвания-1">Договор гримуара</a>' },
-      { type: 'other', name: 'Договор цепи' }
+      { type: 'other', name: '<a href="/classes/warlock?featurePart=Договор%20цепи#feature-таинственные-воззвания-1">Договор цепи</a>' }
     ]
   },
   {
@@ -7634,7 +7636,7 @@ export const spells: Spell[] = [
       { type: 'feat', name: '<a href="/feats/strixhaven-initiate/">Поступивший в Стриксхейвен</a>' },
       { type: 'feat', name: '<a href="/feats/magic-initiate/">Посвящённый в магию</a>' },
       { type: 'feat', name: '<a href="/feats/magic-connoisseur/">Знаток магии</a>' },
-      { type: 'other', name: 'Потусторонний прыжок' }
+      { type: 'other', name: '<a href="/classes/warlock?featurePart=Потусторонний%20прыжок#feature-таинственные-воззвания-1">Потусторонний прыжок</a>' }
     ]
   },
   {
@@ -7709,7 +7711,7 @@ export const spells: Spell[] = [
       { type: 'feat', name: '<a href="/feats/strixhaven-initiate/">Поступивший в Стриксхейвен</a>' },
       { type: 'feat', name: '<a href="/feats/magic-initiate/">Посвящённый в магию</a>' },
       { type: 'feat', name: '<a href="/feats/magic-connoisseur/">Знаток магии</a>' },
-      { type: 'other', name: 'Доспех теней' },
+      { type: 'other', name: '<a href="/classes/warlock?featurePart=Доспехи%20теней#feature-таинственные-воззвания-1">Доспехи теней</a>' }
     ]
   },
   {
@@ -7859,8 +7861,7 @@ export const spells: Spell[] = [
       { type: 'feat', name: '<a href="/feats/strixhaven-initiate/">Поступивший в Стриксхейвен</a>' },
       { type: 'feat', name: '<a href="/feats/initiate-of-high-sorcery/">Посвящённый в Высшее волшебство</a>' },
       { type: 'feat', name: '<a href="/feats/magic-initiate/">Посвящённый в магию</a>' },
-      { type: 'feat', name: '<a href="/feats/magic-connoisseur/">Знаток магии</a>' },
-      { type: 'other', name: '<a href="/classes/warlock?featurePart=Договор%20гримуара#feature-таинственные-воззвания-1">Договор гримуара</a>' }
+      { type: 'feat', name: '<a href="/feats/magic-connoisseur/">Знаток магии</a>' }
     ]
   },
   {
@@ -7992,7 +7993,7 @@ export const spells: Spell[] = [
       { type: 'feat', name: '<a href="/feats/strixhaven-initiate/">Поступивший в Стриксхейвен</a>' },
       { type: 'feat', name: '<a href="/feats/magic-initiate/">Посвящённый в магию</a>' },
       { type: 'feat', name: '<a href="/feats/magic-connoisseur/">Знаток магии</a>' },
-      { type: 'other', name: 'Туманные видения' }
+      { type: 'other', name: '<a href="/classes/warlock?featurePart=Туманные%20видения#feature-таинственные-воззвания-1">Туманные видения</a>' }
     ]
   },
   {
@@ -8177,8 +8178,7 @@ export const spells: Spell[] = [
       { type: 'feat', name: '<a href="/feats/divinely-favored/">Любимец богов</a>' },
       { type: 'feat', name: '<a href="/feats/strixhaven-initiate/">Поступивший в Стриксхейвен</a>' },
       { type: 'feat', name: '<a href="/feats/magic-initiate/">Посвящённый в магию</a>' },
-      { type: 'feat', name: '<a href="/feats/magic-connoisseur/">Знаток магии</a>' },
-      { type: 'other', name: '<a href="/classes/warlock?featurePart=Договор%20гримуара#feature-таинственные-воззвания-1">Договор гримуара</a>' }
+      { type: 'feat', name: '<a href="/feats/magic-connoisseur/">Знаток магии</a>' }
     ]
   },
   {
@@ -9129,7 +9129,8 @@ export const spells: Spell[] = [
       { type: 'subclass', name: '<a href="/classes/warlock?subclass=undead">Покровитель Нежить</a>' },
       { type: 'subclass', name: '<a href="/classes/warlock?subclass=undying">Покровитель Бессмертный</a>' },
       { type: 'background', name: '<a href="/backgrounds/lorehold%20student/">Студент Лорхолда</a>' },
-      { type: 'background', name: '<a href="/backgrounds/orzhov%20representative/">Представитель Орзовов</a>' }
+      { type: 'background', name: '<a href="/backgrounds/orzhov%20representative/">Представитель Орзовов</a>' },
+      { type: 'other', name: '<a href="/classes/warlock?featurePart=Могильный%20шёпот#feature-таинственные-воззвания-1">Могильный шёпот</a>' }
     ]
   },
   {
@@ -9505,6 +9506,7 @@ export const spells: Spell[] = [
     },
     duration: 'Концентрация, вплоть до 1 минуты',
     description: `<p>Касание вашей окутанной тенями руки может вытягивать жизненные силы у других, залечивая ваши раны. Совершите рукопашную атаку заклинанием по существу в пределах вашей досягаемости. При попадании цель получает 3д6 Некротического урона, а вы восстанавливаете Хиты в количестве, равном половине нанесённого Некротического урона.</p>
+    <p>Пока заклинания не закончится, вы можете совершать атаку заклинанием снова в каждый свой ход в качестве действия Магия, выбирая в качестве цели то же существо или другое.</p>
     <p><strong>Накладывание более высокой ячейкой.</strong> Урон увеличивается на 1д6 за каждый уровень ячейки выше 3-го.</p>`,
     source: {
       book: 'PHB\'24',
@@ -9647,7 +9649,7 @@ export const spells: Spell[] = [
       { type: 'subclass', name: '<a href="/classes/druid?subclass=sea">Круг Моря</a>' },
       { type: 'background', name: '<a href="/backgrounds/simic%20scientist/">Учёный Симиков</a>' },
       { type: 'feat', name: '<a href="/feats/genie-magic/">Магия гениев</a>' },
-      { type: 'other', name: 'Дар глубин' }
+      { type: 'other', name: '<a href="/classes/warlock?featurePart=Дар%20глубин#feature-таинственные-воззвания-1">Дар глубин</a>' }
     ]
   },
   {
@@ -11975,7 +11977,8 @@ export const spells: Spell[] = [
       { type: 'subclass', name: '<a href="/classes/ranger?subclass=hollow-warden">Страж Пустоты</a>' },
       { type: 'background', name: '<a href="/backgrounds/simic%20scientist/">Учёный Симиков</a>' },
       { type: 'feat', name: '<a href="/feats/adept-of-the-red-robes/">Адепт Красных одежд</a>' },
-      { type: 'feat', name: '<a href="/feats/magic-connoisseur/">Знаток магии</a>' }
+      { type: 'feat', name: '<a href="/feats/magic-connoisseur/">Знаток магии</a>' },
+      { type: 'other', name: '<a href="/classes/warlock?featurePart=Мастер%20бесчисленных%20обликов#feature-таинственные-воззвания-1">Мастер бесчисленных обликов</a>' }
     ]
   },
   {
@@ -13147,7 +13150,9 @@ export const spells: Spell[] = [
       { type: 'species', name: '<a href="/races/tiefling/">Тифлинг</a> Гласии' },
       { type: 'feat', name: '<a href="/feats/adept-of-the-red-robes/">Адепт Красных одежд</a>' },
       { type: 'feat', name: '<a href="/feats/shadow-touched/">Затронутый тенью</a>' },
-      { type: 'feat', name: '<a href="/feats/magic-connoisseur/">Знаток магии</a>' }
+      { type: 'feat', name: '<a href="/feats/magic-connoisseur/">Знаток магии</a>' },
+      { type: 'other', name: '<a href="/classes/warlock?featurePart=Один%20среди%20теней#feature-таинственные-воззвания-1">Один среди теней</a>' },
+      { type: 'other', name: '<a href="/classes/warlock?featurePart=Саван%20теней#feature-таинственные-воззвания-1">Саван теней</a>' }
     ]
   },
   {
@@ -13293,7 +13298,8 @@ export const spells: Spell[] = [
       { type: 'species', name: '<a href="/races/genasi/">Дженази Воздуха</a>' },
       { type: 'feat', name: '<a href="/feats/adept-of-the-red-robes/">Адепт Красных одежд</a>' },
       { type: 'feat', name: '<a href="/feats/drow-high-magic/">Высшая магия дроу</a>' },
-      { type: 'feat', name: '<a href="/feats/magic-connoisseur/">Знаток магии</a>' }
+      { type: 'feat', name: '<a href="/feats/magic-connoisseur/">Знаток магии</a>' },
+      { type: 'other', name: '<a href="/classes/warlock?featurePart=Восходящий%20шаг#feature-таинственные-воззвания-1">Восходящий шаг</a>' }
     ]
   },
   {
@@ -13953,7 +13959,7 @@ export const spells: Spell[] = [
   },
   {
     id: 'rimes-binding-ice',
-    name: 'Сковывающий лёд Райма',
+    name: 'Сковывающий лёд Раймы',
     nameEn: 'Rime’s Binding Ice',
     level: '2',
     school: 'воплощение',

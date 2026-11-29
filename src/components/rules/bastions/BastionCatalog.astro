@@ -1,0 +1,415 @@
+---
+import { bastionFacilities } from '../../../data/bastionFacilities';
+
+const levels = [...new Set(bastionFacilities.map(facility => facility.level))].sort((a, b) => a - b);
+const requirements = [...new Set(bastionFacilities.map(facility => facility.requirements))]
+  .sort((a, b) => a.localeCompare(b, 'ru'));
+const spaces = [
+  '',
+  'Тесное (4 квадрата)',
+  'Вместительное (16 квадратов)',
+  'Просторное (36 квадратов)',
+  'Вместительное (16 квадратов) или просторное (36 квадратов)',
+];
+const orders = ['', 'Изготовить', 'Усилить', 'Собрать', 'Обслуживать', 'Завербовать', 'Изучать', 'Торговать'];
+---
+
+<section id="bastion-facilities" class="catalog" aria-labelledby="bastion-catalog-heading" data-bastion-catalog>
+  <h2 id="bastion-catalog-heading">Сооружения бастиона</h2>
+
+  <form class="catalog-controls" aria-label="Поиск и фильтры сооружений" data-catalog-form hidden>
+    <div class="catalog-toolbar">
+      <label class="search-field" for="bastion-search">
+        Поиск сооружений
+        <input id="bastion-search" name="q" type="search" maxlength="120" autocomplete="off" placeholder="Русское или английское название" />
+      </label>
+      <details class="filters" data-filters>
+        <summary>Фильтры<span class="filter-count" data-filter-count hidden></span></summary>
+        <div class="filter-fields">
+          <fieldset>
+            <legend>Требуемый уровень</legend>
+            <div class="filter-levels">
+              {levels.map(level => <label><input type="checkbox" name="level" value={level} /> {level}</label>)}
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Требования</legend>
+            {requirements.map(requirement => (
+              <label><input type="checkbox" name="requirement" value={requirement} /> {requirement === 'Нет' ? 'Без требований' : requirement}</label>
+            ))}
+          </fieldset>
+          <button type="button" data-reset-filters>Сбросить фильтры</button>
+        </div>
+      </details>
+    </div>
+    <p class="results-count" role="status" aria-atomic="true" data-results-count>
+      Показано {bastionFacilities.length} из {bastionFacilities.length}
+    </p>
+  </form>
+
+  <div class="empty-results" data-empty-results hidden>
+    <p>Сооружения не найдены. Измените запрос или сбросьте условия поиска.</p>
+    <button type="button" data-reset-all>Сбросить поиск и фильтры</button>
+  </div>
+
+  <div class="catalog-results" data-catalog-results>
+    <div class="facility-list" role="group" aria-label="Список сооружений">
+      {bastionFacilities.map(facility => {
+        const id = `bastion-${facility.nameEn.toLowerCase().replaceAll(' ', '-')}`;
+        return (
+          <details class="facility" data-facility data-level={facility.level} data-requirement={facility.requirements}>
+            <summary aria-controls={id}>
+              <span class="facility-names" data-facility-names>
+                <strong>{facility.name}</strong>
+                <span lang="en">{facility.nameEn}</span>
+              </span>
+              <span class="facility-level">{facility.level} ур.</span>
+            </summary>
+            <article id={id} class="facility-details" tabindex="-1" aria-labelledby={`${id}-title`}>
+              <div class="detail-heading">
+                <h3 id={`${id}-title`}>{facility.name} <span lang="en">{facility.nameEn}</span></h3>
+                <button type="button" data-close-facility hidden>Свернуть</button>
+              </div>
+              <a class="permalink" href={`#${id}`}>Ссылка на сооружение</a>
+              <dl class="facility-meta">
+                <div><dt>Уровень</dt><dd>{facility.level}</dd></div>
+                <div><dt>Требования</dt><dd>{facility.requirements}</dd></div>
+                <div><dt>Пространство</dt><dd>{spaces[facility.space]}</dd></div>
+                <div><dt>Наёмники</dt><dd>{facility.hirelings}</dd></div>
+                <div><dt>Приказ</dt><dd>{orders[facility.order]}</dd></div>
+              </dl>
+              {facility.description && <p set:html={facility.description} />}
+              {facility.abilities.map((ability, index) => (
+                <div class="ability">
+                  <p>{ability.name && <strong>{ability.name}. </strong>}<span set:html={ability.description} /></p>
+                  {ability.table && (
+                    <div class="facility-table" tabindex="0" role="region" aria-labelledby={`${id}-table-${index}`}>
+                      <table class:list={{ 'wide-table': ability.table.headers.length > 2 }}>
+                        <caption id={`${id}-table-${index}`}>{ability.table.caption}</caption>
+                        <thead>
+                          <tr>{ability.table.headers.map(header => <th scope="col">{header}</th>)}</tr>
+                        </thead>
+                        <tbody>
+                          {ability.table.rows.map(([rowHeader, ...cells]) => (
+                            <tr>
+                              <th scope="row">{rowHeader}</th>
+                              {cells.map(cell => <td>{cell}</td>)}
+                            </tr>
+                          ))}
+                        </tbody>
+                      </table>
+                    </div>
+                  )}
+                </div>
+              ))}
+            </article>
+          </details>
+        );
+      })}
+    </div>
+    <div class="facility-reader" data-facility-reader hidden>
+      <p class="reader-placeholder" data-reader-placeholder>Выберите сооружение в списке.</p>
+    </div>
+  </div>
+</section>
+
+<script>
+  import { initializeBastionCatalog } from '../../../scripts/bastionCatalog';
+  initializeBastionCatalog();
+</script>
+
+<style>
+  .catalog {
+    margin-block-end: 2rem;
+    min-inline-size: 0;
+    scroll-margin-block-start: 5rem;
+  }
+
+  .catalog [hidden] {
+    display: none;
+  }
+
+  .catalog-controls,
+  .empty-results,
+  .facility,
+  .facility-reader {
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 0.5rem;
+    box-shadow: var(--card-shadow);
+  }
+
+  .catalog-controls,
+  .empty-results {
+    padding: 1rem;
+    margin-block-end: 1rem;
+  }
+
+  .catalog-toolbar {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.75rem;
+  }
+
+  .search-field {
+    display: grid;
+    gap: 0.35rem;
+    font-weight: 600;
+  }
+
+  input[type="search"],
+  button {
+    padding: 0.55rem 0.75rem;
+    color: var(--text);
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 0.5rem;
+    font: inherit;
+  }
+
+  input[type="search"] {
+    inline-size: 100%;
+    min-inline-size: 0;
+    font-weight: 400;
+  }
+
+  input[type="search"]::placeholder {
+    color: var(--text);
+    opacity: 0.72;
+  }
+
+  button,
+  summary {
+    cursor: pointer;
+  }
+
+  button:hover,
+  summary:hover {
+    background: var(--nav-hover-bg);
+  }
+
+  input,
+  button,
+  summary,
+  a,
+  .facility-table {
+    outline-offset: 2px;
+  }
+
+  :is(input, button, summary, a, .facility-details, .facility-table):focus-visible {
+    outline: 2px solid var(--primary);
+  }
+
+  .filters > summary {
+    padding: 0.55rem 0.75rem;
+    border: 1px solid var(--card-border);
+    border-radius: 0.5rem;
+    font-weight: 600;
+  }
+
+  .filter-fields {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 0.75rem;
+    margin-block-start: 0.75rem;
+  }
+
+  fieldset {
+    flex: 1 1 15rem;
+    min-inline-size: 0;
+    border: 1px solid var(--card-border);
+    border-radius: 0.5rem;
+    padding: 0.5rem 0.75rem;
+  }
+
+  legend {
+    padding-inline: 0.25rem;
+    font-weight: 600;
+  }
+
+  .filter-levels {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 0.75rem;
+  }
+
+  fieldset label {
+    display: flex;
+    align-items: baseline;
+    gap: 0.45rem;
+    padding-block: 0.25rem;
+    cursor: pointer;
+  }
+
+  input[type="checkbox"] {
+    accent-color: var(--primary);
+    flex: none;
+  }
+
+  .filter-count {
+    margin-inline-start: 0.5rem;
+    font-weight: 400;
+  }
+
+  .results-count {
+    margin-block: 0.75rem 0;
+  }
+
+  .catalog-results,
+  .facility-list {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-items: start;
+    gap: 0.5rem;
+    min-inline-size: 0;
+  }
+
+  .facility {
+    min-inline-size: 0;
+  }
+
+  .facility > summary {
+    display: list-item;
+    padding: 0.75rem;
+    border-radius: 0.5rem;
+  }
+
+  .facility > summary::marker,
+  .facility-names strong {
+    color: var(--primary);
+  }
+
+  .facility-names {
+    display: inline-grid;
+    gap: 0.15rem;
+    max-inline-size: 100%;
+    vertical-align: middle;
+    overflow-wrap: anywhere;
+  }
+
+  .facility-names [lang="en"],
+  .detail-heading [lang="en"] {
+    color: var(--text);
+    font-size: 0.875rem;
+    font-weight: 400;
+  }
+
+  .facility-level {
+    display: inline-block;
+    padding: 0.15rem 0.4rem;
+    margin-inline-start: 0.4rem;
+    background: var(--primary);
+    color: var(--background);
+    border-radius: 0.35rem;
+    font-size: 0.875rem;
+    white-space: nowrap;
+    vertical-align: middle;
+  }
+
+  .facility[open] > summary {
+    background: var(--nav-hover-bg);
+  }
+
+  .facility-details,
+  .reader-placeholder {
+    min-inline-size: 0;
+    padding: clamp(0.75rem, 2vw, 1.25rem);
+    overflow-wrap: anywhere;
+  }
+
+  .facility-details {
+    scroll-margin-block-start: 5rem;
+  }
+
+  .reader-placeholder {
+    margin: 0;
+  }
+
+  .detail-heading {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 0.5rem;
+    margin-block-end: 0.5rem;
+  }
+
+  .detail-heading h3 {
+    margin: 0;
+  }
+
+  .detail-heading [lang="en"] {
+    display: block;
+    margin-block-start: 0.2rem;
+  }
+
+  .permalink {
+    font-size: 0.875rem;
+  }
+
+  .facility-meta {
+    display: grid;
+    gap: 0.45rem;
+    margin-block: 1rem;
+  }
+
+  .facility-meta > div {
+    display: grid;
+    grid-template-columns: minmax(0, 7.5rem) minmax(0, 1fr);
+    gap: 0.5rem;
+  }
+
+  dt,
+  .ability strong,
+  caption {
+    font-weight: 600;
+  }
+
+  .facility-table {
+    margin-block: 0.5rem 1rem;
+    overflow-x: auto;
+  }
+
+  table {
+    inline-size: 100%;
+    border-collapse: collapse;
+  }
+
+  .wide-table {
+    min-inline-size: 22rem;
+  }
+
+  caption {
+    padding-block-end: 0.5rem;
+    text-align: start;
+  }
+
+  th,
+  td {
+    padding: 0.5rem;
+    border: 1px solid var(--card-border);
+    text-align: start;
+  }
+
+  thead th {
+    background: var(--primary);
+    color: var(--background);
+  }
+
+  @media (min-width: 960px) {
+    .catalog[data-enhanced] .catalog-results {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+      gap: 1rem;
+    }
+
+    .catalog[data-enhanced] .facility-list {
+      position: sticky;
+      inset-block-start: 5rem;
+      max-block-size: calc(100dvh - 6rem);
+      padding: 0.2rem;
+      overflow-y: auto;
+      scrollbar-gutter: stable;
+    }
+  }
+</style>

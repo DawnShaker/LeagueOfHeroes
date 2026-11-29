@@ -1,21 +1,25 @@
 ---
 import { speciesContent } from '../../utils/speciesPage';
-interface Props { text: string; }
-const { text } = Astro.props;
+import SpeciesInlineText from './SpeciesInlineText.astro';
+interface Props { text: string; spellIds?: readonly string[]; tableLabel?: string; }
+const { text, spellIds, tableLabel } = Astro.props;
 const blocks = speciesContent(text);
 ---
-{blocks.map(block => block.kind === 'paragraph' ? <p>{block.text}</p>
-  : block.kind === 'list' ? <ul>{block.items.map(item => <li>{item}</li>)}</ul>
-  : <div class="table-container"><table>
+{blocks.map(block => block.kind === 'paragraph' ? <p><SpeciesInlineText text={block.text} spellIds={spellIds} /></p>
+  : block.kind === 'list' ? <ul>{block.items.map(item => <li><SpeciesInlineText text={item} spellIds={spellIds} /></li>)}</ul>
+  : <div class="table-container" tabindex="0" role="region" aria-label={tableLabel ?? 'Таблица особенностей'}><table>
       <thead><tr>{block.headers.map(header => <th scope="col">{header}</th>)}</tr></thead>
-      <tbody>{block.rows.map(row => <tr>{row.map(cell => <td>{cell}</td>)}</tr>)}</tbody>
+      <tbody>{block.rows.map(row => <tr>{row.map((cell, index) => index === 0
+        ? <th scope="row"><SpeciesInlineText text={cell} spellIds={spellIds} /></th>
+        : <td><SpeciesInlineText text={cell} spellIds={spellIds} /></td>)}</tr>)}</tbody>
     </table></div>)}
 <style>
   p, ul { margin: 0 0 0.75rem; line-height: 1.6; }
   ul { padding-left: 1.5rem; }
   li + li { margin-top: 0.75rem; }
   .table-container { max-width: 100%; overflow-x: auto; margin: 1rem 0; }
+  .table-container:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
   table { width: 100%; border-collapse: collapse; }
-  th, td { padding: 0.75rem; border: 1px solid var(--card-border); text-align: left; vertical-align: top; }
+  th, td { padding: clamp(.45rem, 2vw, .75rem); border: 1px solid var(--card-border); text-align: left; vertical-align: top; overflow-wrap: anywhere; }
   th, tr:nth-child(even) { background: var(--background); }
 </style>

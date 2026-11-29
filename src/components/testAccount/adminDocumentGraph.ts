@@ -190,7 +190,7 @@ export async function initializeAdminDocumentGraph(userId: string, local: boolea
       if (!workspaces.length) {
         el('controls').hidden = true;
         clearResult();
-        status('Создайте рабочее пространство в разделе «Команда».');
+        status('Нет доступных рабочих пространств. Доступ назначается в разделе «Команда».');
         return;
       }
       const next = workspaces.find(item => item.id === requested) ?? workspaces[0];

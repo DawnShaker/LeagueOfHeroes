@@ -1,5 +1,7 @@
 ---
+import CreatureDisclosure from '../creatures/CreatureDisclosure.astro';
 import MaterialMetadata from '../materials/MaterialMetadata.astro';
+import { creaturesByFeatId } from '../../data/creatures/featCreatures';
 import { formatDescription } from '../../utils/featFormatting';
 import type { Feat } from '../../types/feat';
 
@@ -9,6 +11,7 @@ interface Props {
 }
 
 const { feat, standalone = false } = Astro.props;
+const creatures = creaturesByFeatId[feat.id] ?? [];
 const featTypes: Record<Feat['type'], string> = {
   origin: 'Черта происхождения',
   general: 'Общая черта',
@@ -41,6 +44,12 @@ const featTypes: Record<Feat['type'], string> = {
     <section class="effects">
       {feat.effects.map(effect => <Fragment set:html={formatDescription(effect)} />)}
     </section>
+    {creatures.length > 0 && (
+      <section aria-labelledby={`feat-${feat.id}-creatures`}>
+        <h3 id={`feat-${feat.id}-creatures`}>Формы фамильяра</h3>
+        {creatures.map(creature => <CreatureDisclosure creature={creature} prefix={`feat-${feat.id}`} />)}
+      </section>
+    )}
   </div>
 </article>
 

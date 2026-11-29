@@ -4,7 +4,7 @@ import '../../styles/adminDocuments.css';
 
 <section id="admin-documents" aria-label="Документы команды">
   <header class="docs-bar">
-    <button id="docs-new" class="primary-button" type="button" disabled>Новый документ</button>
+    <button id="docs-new" class="primary-button" type="button" hidden>Новый документ</button>
     <a id="docs-team" class="ghost-button" href="/test/cabinet/team/">Команда</a>
     <a id="docs-graph" class="ghost-button" href="/test/cabinet/documents/graph/">Граф</a>
     <a id="docs-canvas" class="ghost-button" href="/test/cabinet/documents/canvas/">Холст</a>
@@ -15,6 +15,7 @@ import '../../styles/adminDocuments.css';
   <div class="docs-layout" id="docs-layout" hidden>
     <aside class="dashboard-card docs-sidebar" id="docs-sidebar" aria-label="Список документов">
       <label>Пространство<select id="docs-workspace"></select></label>
+      <p id="docs-read-only" hidden>Только чтение</p>
       <form id="docs-search" class="docs-search">
         <label>Поиск<input id="docs-query" type="search" placeholder="Название, метка или текст" maxlength="200" /></label>
         <div class="docs-bar"><button class="ghost-button" type="submit">Найти</button><button id="docs-clear" class="ghost-button" type="button" hidden>Сбросить</button></div>
@@ -33,7 +34,7 @@ import '../../styles/adminDocuments.css';
         <h2 id="docs-title" tabindex="-1"></h2>
         <p id="docs-meta"></p>
         <div class="docs-bar">
-          <button id="docs-edit" class="primary-button" type="button">Редактировать</button>
+          <button id="docs-edit" class="primary-button" type="button" hidden>Редактировать</button>
           <button id="docs-history" class="ghost-button" type="button" aria-expanded="false" aria-controls="docs-versions">История</button>
           <a id="docs-local-graph" class="ghost-button" href="/test/cabinet/documents/graph/">Связи документа</a>
           <button id="docs-export" class="ghost-button" type="button">Скачать .md</button>
@@ -58,7 +59,7 @@ import '../../styles/adminDocuments.css';
           <div id="docs-version-view" hidden>
             <h4 id="docs-version-label" tabindex="-1"></h4>
             <div id="docs-version-body" class="docs-markdown"></div>
-            <button id="docs-restore" class="primary-button" type="button">Восстановить этой версией</button>
+            <button id="docs-restore" class="primary-button" type="button" hidden>Восстановить этой версией</button>
           </div>
         </section>
       </section>

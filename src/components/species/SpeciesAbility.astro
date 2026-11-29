@@ -1,12 +1,13 @@
 ---
 import SpeciesText from './SpeciesText.astro';
+import { speciesSpellIds } from '../../data/species/spellReferences';
 interface Props { title: string; description: string; id?: string; origin?: string; }
 const { title, description, id, origin } = Astro.props;
 ---
 <div class="species-ability" id={id}>
   {origin && <p class="ability-origin">{origin}</p>}
   <h3 class="ability-title">{title}</h3>
-  <div class="ability-description"><SpeciesText text={description} /></div>
+  <div class="ability-description"><SpeciesText text={description} spellIds={speciesSpellIds(title)} tableLabel={title} /></div>
 </div>
 <style>
   .species-ability { padding: 1rem; border-top: 1px solid var(--card-border); scroll-margin-top: 5rem; }

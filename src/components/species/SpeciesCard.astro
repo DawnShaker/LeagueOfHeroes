@@ -5,21 +5,44 @@ interface Props {
   portrait: string;
   sourceBook: string;
   id: string;
+  catalog?: {
+    href: string;
+    sourceLabel: string;
+    parent?: string;
+    size: string;
+    speeds: { label: string; value: number }[];
+  };
 }
 
-const { name, nameEn, portrait, sourceBook, id } = Astro.props;
+const { name, nameEn, portrait, sourceBook, id, catalog } = Astro.props;
+const href = catalog?.href ?? `/races/${encodeURIComponent(id)}`;
 ---
 
-<a href={`/races/${id}`} class="species-card">
-  <img src={portrait} alt={name} class="portrait" />
+<a href={href} data-species-href={catalog ? href : undefined} class:list={['species-entry', { 'species-card': !catalog?.parent, 'catalog-entry': catalog }]}>
+  {catalog ? (
+    <template>
+      <img src={portrait} alt="" class="catalog-portrait" width="400" height="300" loading="lazy" decoding="async" />
+    </template>
+  ) : (
+    <img src={portrait} alt="" class="portrait" loading="lazy" decoding="async" />
+  )}
   <div class="info">
-    <h2>{name} <span class="name-en">[{nameEn}]</span></h2>
-    <div class="source">{sourceBook}</div>
+    <h2>{name} <span class="name-en" lang="en">[{nameEn}]</span></h2>
+    {catalog?.parent && <div class="source">{catalog.parent}</div>}
+    <div class="source">{catalog?.sourceLabel ?? sourceBook}</div>
+    {catalog && (
+      <div class="summary">
+        <span>{catalog.size}</span>
+        {catalog.speeds.map(({ label, value }) => <span>{label}: {value} фт.</span>)}
+      </div>
+    )}
   </div>
 </a>
 
 <style>
-  .species-card {
+  .species-entry {
+    display: block;
+    height: 100%;
     background: var(--card-bg);
     border-radius: 0.5rem;
     overflow: hidden;
@@ -31,9 +54,11 @@ const { name, nameEn, portrait, sourceBook, id } = Astro.props;
     position: relative;
   }
 
-  .species-card:hover {
+  .species-entry:hover {
     transform: translateY(-2px);
+    border-color: var(--primary);
   }
+  .species-entry:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
 
   .portrait {
     width: 100%;
@@ -42,7 +67,7 @@ const { name, nameEn, portrait, sourceBook, id } = Astro.props;
     object-fit: cover;
   }
 
-  .info {
+  .species-entry:not(.catalog-entry) .info {
     position: absolute;
     left: 0;
     right: 0;
@@ -56,8 +81,7 @@ const { name, nameEn, portrait, sourceBook, id } = Astro.props;
   }
 
   /* Dark theme: use darker gradient so overlay matches dark cards */
-  :root.dark .species-card .info,
-  .dark .species-card .info {
+  :global(.dark) .species-entry:not(.catalog-entry) .info {
     background: linear-gradient(to bottom, rgba(30,41,59,0.12), rgba(30,41,59,0.65));
     color: var(--text);
   }
@@ -77,5 +101,22 @@ const { name, nameEn, portrait, sourceBook, id } = Astro.props;
     font-size: 0.875rem;
     color: var(--text);
     opacity: 0.8;
+  }
+  .catalog-entry { box-sizing: border-box; text-decoration: none; }
+  .catalog-entry .info { padding: .75rem 1rem; }
+  .catalog-entry h2 { margin: 0 0 .2rem; overflow-wrap: anywhere; }
+  .summary { display: flex; flex-wrap: wrap; gap: .2rem .75rem; font-size: .875rem; margin-top: .35rem; }
+  .catalog-portrait {
+    display: none;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    object-position: center 20%;
+  }
+  :global([data-view='gallery']) .catalog-portrait { display: block; }
+  @media (prefers-reduced-motion: reduce) {
+    .species-entry { transition: none; }
+    .species-entry:hover { transform: none; }
   }
 </style>

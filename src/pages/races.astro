@@ -1,176 +1,169 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import { speciesData } from '../data/species/index';
+import { speciesMovementSummaries } from '../data/species/movementSummary';
 import SpeciesCard from '../components/species/SpeciesCard.astro';
 import RaceAttributes from '../components/rules/species/RaceAttributes.astro';
+import { normalizeMaterialSearch } from '../utils/materialCatalog';
+import { speciesPageVariants, speciesSpeed } from '../utils/speciesPage';
 
-const sourceBooks = [...new Set(speciesData.map(species => species.sourceBook))].sort();
+const bookTitles: Record<string, string> = {
+  AI14: 'Acquisitions Incorporated',
+  DSOTDQ14: 'Dragonlance: Shadow of the Dragon Queen',
+  EFA24: 'Eberron: Forge of the Artificer',
+  EGTW14: 'Explorer’s Guide to Wildemount',
+  FTD14: 'Fizban’s Treasury of Dragons',
+  GGR14: 'Guildmasters’ Guide to Ravnica',
+  LR14: 'Locathah Rising',
+  MOT14: 'Mythic Odysseys of Theros',
+  MPMM14: 'Mordenkainen Presents: Monsters of the Multiverse',
+  MTF14: 'Mordenkainen’s Tome of Foes',
+  OGA14: 'One Grung Above',
+  PHB14: 'Книга игрока (2014)',
+  PHB24: 'Книга игрока (2024)',
+  RHW24: 'Ravenloft: The Horrors Within',
+  SAS14: 'Spelljammer: Astral Adventurer’s Guide',
+  SCAG14: 'Sword Coast Adventurer’s Guide',
+  SCC14: 'Strixhaven: A Curriculum of Chaos',
+  TCE14: 'Tasha’s Cauldron of Everything',
+};
 
+const entries = speciesData.flatMap(species => {
+  const sizes = species.size.normalize('NFC').split(' или ');
+  const href = `/races/${encodeURIComponent(species.id)}`;
+  const id = `species-result-${encodeURIComponent(species.id).replaceAll('%20', '-')}`;
+  return [undefined, ...speciesPageVariants(species)].map(variant => {
+    const source = variant?.sourceBook ?? species.sourceBook;
+    const sourceLabel = bookTitles[source] ?? source;
+    return {
+      id: variant ? `${id}--${variant.pageId}` : id,
+      href: variant ? `${href}?variant=${encodeURIComponent(variant.pageId)}` : href,
+      species,
+      variant,
+      sizes,
+      source,
+      sourceLabel,
+      search: normalizeMaterialSearch([species.name, species.nameEn, variant?.name, variant?.nameEn, source, sourceLabel].join(' ')),
+      speeds: speciesSpeed(species.speed, variant?.speed, speciesMovementSummaries[species.id]),
+    };
+  });
+});
+const sources = [...new Map(entries.map(entry => [entry.source, entry.sourceLabel]))]
+  .sort(([, a], [, b]) => a.localeCompare(b, 'ru'));
+const sizes = [...new Set(entries.flatMap(entry => entry.sizes))].sort((a, b) => a.localeCompare(b, 'ru'));
 ---
 
 <Layout title="Виды">
   <div class="content">
     <h1>Виды</h1>
     <p><a href="#race-attributes">Возраст, рост и вес: общие правила Лиги →</a></p>
-    <div class="search-container">
-      <div class="search-controls">
-        <input 
-          type="text" 
-          id="species-search" 
-          placeholder="Поиск видов..."
-          class="search-input"
-        />
-        <select id="source-filter" class="source-filter">
-          <option value="">Все источники</option>
-          {sourceBooks.map(book => (
-            <option value={book}>{book}</option>
-          ))}
-        </select>
-      </div>
+    <search id="species-search-controls" hidden>
+      <form action="/races" id="species-filters" class="search-controls">
+        <label>
+          Поиск по виду и подвиду
+          <input type="search" name="q" id="species-search" placeholder="Например, Хоравар или Winged" autocomplete="off" spellcheck="false" aria-controls="species-catalog" />
+        </label>
+        <label>
+          Источник
+          <select name="source" id="source-filter" aria-controls="species-catalog">
+            <option value="">Все источники</option>
+            {sources.map(([code, label]) => <option value={code}>{label}</option>)}
+          </select>
+        </label>
+        <label>
+          Размер
+          <select name="size" id="size-filter" aria-controls="species-catalog">
+            <option value="">Любой размер</option>
+            {sizes.map(size => <option value={size}>{size}</option>)}
+          </select>
+        </label>
+        <fieldset class="view-picker">
+          <legend>Отображение</legend>
+          <label><input type="radio" name="view" value="list" checked /> Список</label>
+          <label><input type="radio" name="view" value="gallery" /> Галерея</label>
+        </fieldset>
+      </form>
+    </search>
+    <div class="catalog-status" id="species-catalog-status" hidden>
+      <p id="species-count" role="status" aria-atomic="true"></p>
+      <button type="button" id="species-reset">Сбросить фильтры</button>
     </div>
-    <div class="species-grid" id="species-catalog">
-      {speciesData.map(species => (
-        <SpeciesCard 
-          name={species.name}
-          nameEn={species.nameEn}
-          portrait={species.portrait}
-          sourceBook={species.sourceBook}
-          id={species.id}
-        />
+    <p id="species-empty" hidden>Нет совпадений. Попробуйте другое название или сбросьте фильтры.</p>
+    <ul class="species-grid" id="species-catalog" data-view="list" role="list">
+      {entries.map(({ id, href, species, variant, sizes, source, sourceLabel, search, speeds }) => (
+        <li id={id} data-search={search} data-source={source} data-sizes={sizes.join('|')} data-variant={variant ? '' : undefined} hidden={!!variant}>
+          <SpeciesCard
+            id={species.id}
+            name={variant?.name ?? species.name}
+            nameEn={variant?.nameEn ?? species.nameEn}
+            portrait={species.portrait}
+            sourceBook={source}
+            catalog={{ href, sourceLabel, parent: variant ? species.name : undefined, size: species.size, speeds }}
+          />
+        </li>
       ))}
-    </div>
+    </ul>
     <RaceAttributes />
   </div>
 </Layout>
 
 <script>
-
-  function initSearch() {
-    /** @type {HTMLInputElement|null} */
-    const searchInput = document.getElementById('species-search') as HTMLInputElement | null;
-    /** @type {HTMLSelectElement|null} */
-    const sourceFilter = document.getElementById('source-filter') as HTMLSelectElement | null;
-    const cards = document.querySelectorAll('.species-card');
-    
-    function filterCards() {
-      const searchTerm = searchInput?.value.toLowerCase() || '';
-      const selectedSource = sourceFilter?.value || '';
-      
-      cards.forEach(card => {
-        const name = card.querySelector('h2')?.textContent?.toLowerCase() || '';
-        const source = card.querySelector('.source')?.textContent || '';
-        
-        const matchesSearch = name.includes(searchTerm);
-        const matchesSource = !selectedSource || source.includes(selectedSource);
-        
-        const isVisible = matchesSearch && matchesSource;
-        if (card instanceof HTMLElement) card.style.display = isVisible ? 'block' : 'none';
-      });
-    }
-
-    searchInput?.addEventListener('input', filterCards);
-    sourceFilter?.addEventListener('change', filterCards);
-  }
-
-  document.addEventListener('DOMContentLoaded', initSearch);
-
-  // Init item tooltip across races page
-  (function ensureItemTooltipAndInit() {
-    function ensureItemTooltip() {
-      return new Promise<NonNullable<Window['ItemTooltip']>>((resolve, reject) => {
-        if (window.ItemTooltip) return resolve(window.ItemTooltip);
-        if (document.querySelector('script[data-item-tooltip]')) {
-          const check = setInterval(() => {
-            if (window.ItemTooltip) { clearInterval(check); resolve(window.ItemTooltip); }
-          }, 50);
-          setTimeout(() => { clearInterval(check); reject(new Error('timeout loading itemTooltip')); }, 5000);
-          return;
-        }
-        const s = document.createElement('script');
-        s.src = '/js/itemTooltip.js';
-        s.async = true;
-        s.setAttribute('data-item-tooltip', '1');
-        s.onload = () => {
-          if (window.ItemTooltip) resolve(window.ItemTooltip);
-          else reject(new Error('ItemTooltip не зарегистрирован после загрузки скрипта'));
-        };
-        s.onerror = (e) => { reject(e); };
-        document.head.appendChild(s);
-      });
-    }
-
-    ensureItemTooltip().then(ItemTooltip => {
-      try {
-        const ItemCtor = ItemTooltip;
-        const itemTooltipEl = document.createElement('div');
-        itemTooltipEl.id = 'item-tooltip';
-        itemTooltipEl.style.display = 'none';
-        itemTooltipEl.style.position = 'fixed';
-        itemTooltipEl.style.zIndex = '10000';
-        document.body.appendChild(itemTooltipEl);
-
-        const itemTooltip = new ItemCtor();
-        itemTooltip.init(itemTooltipEl);
-      } catch (e) {
-        console.error('item tooltip init failed on races page', e);
-      }
-    }).catch(e => {
-      console.error('item tooltip init failed on races page', e);
-    });
-  })();
+  import '../scripts/speciesCatalog';
 </script>
 
 <style>
-  .content {
-    max-width: 1200px;
-    margin: 0 auto;
-  }
-
+  .content { max-width: 1200px; margin: 0 auto; }
+  search { display: block; margin: 1.5rem 0 0; }
+  [hidden] { display: none; }
   .search-controls {
-    display: flex;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+    align-items: end;
     gap: 1rem;
-    align-items: center;
   }
-
-  .search-container {
-    margin: 2rem 0;
-  }
-
-  .search-input {
-    width: 100%;
-    max-width: 400px;
-    padding: 0.75rem 1rem;
+  .search-controls > label { display: grid; min-width: 0; gap: .35rem; font-weight: 600; }
+  .search-controls :is(input[type='search'], select), #species-reset {
+    box-sizing: border-box;
+    min-height: 2.75rem;
+    padding: .5rem .75rem;
     border: 1px solid var(--card-border);
-    border-radius: 0.5rem;
+    border-radius: .5rem;
     background: var(--card-bg);
     color: var(--text);
-    font-size: 1rem;
+    font: inherit;
   }
-
-  .search-input:focus {
-    outline: none;
-    border-color: var(--primary);
-    box-shadow: 0 0 0 2px var(--primary-dark);
+  .search-controls :is(input[type='search'], select) { width: 100%; min-width: 0; }
+  .search-controls :focus-visible, #species-reset:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+  .view-picker {
+    display: flex;
+    gap: .5rem 1rem;
+    flex-wrap: wrap;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
   }
-
-  .source-filter {
-    padding: 0.75rem 1rem;
-    border: 1px solid var(--card-border);
-    border-radius: 0.5rem;
-    background: var(--card-bg);
-    color: var(--text);
-    font-size: 1rem;
-    cursor: pointer;
-  }
-
-  .source-filter:focus {
-    outline: none;
-    border-color: var(--primary);
-  }
-
+  .view-picker legend { padding: 0; font-weight: 600; }
+  .view-picker label { display: inline-flex; align-items: center; min-height: 2.75rem; gap: .35rem; }
+  .view-picker input { margin: 0; accent-color: var(--primary); }
+  .catalog-status { display: flex; align-items: center; flex-wrap: wrap; gap: .5rem 1rem; margin: .75rem 0; }
+  .catalog-status p { margin: 0; }
+  #species-reset { cursor: pointer; }
   .species-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-    gap: 1.5rem;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 26rem), 1fr));
+    gap: .75rem;
+    list-style: none;
+    padding: 0;
+    margin: 1rem 0 2rem;
+  }
+  .species-grid > li, .species-grid :global(.species-entry) { scroll-margin-top: 5rem; }
+  .species-grid[data-view='gallery'] {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
+    gap: 1.25rem;
+  }
+  @media (max-width: 540px) {
+    .search-controls { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: .65rem; }
+    .search-controls > label:first-child, .view-picker { grid-column: 1 / -1; }
   }
 </style>

@@ -4,8 +4,39 @@ import BastionEvents from '../components/rules/bastions/BastionEvents.astro';
 import BastionRules from '../components/rules/bastions/BastionRules.astro';
 import BastionUsage from '../components/rules/bastions/BastionUsage.astro';
 import BastionAbandon from '../components/rules/bastions/BastionAbandon.astro';
+import facilityChapterPartA from '../data/books/dmg-2024-ru/sections/bastion-facilities-a.json';
+import facilityChapterPartB from '../data/books/dmg-2024-ru/sections/bastion-facilities-b.json';
+import type { BookBlock, BookSection } from '../types/book';
 
-const buildings = [
+type FacilityTable = Pick<Extract<BookBlock, { kind: 'table' }>, 'headers' | 'rows'> & {
+  caption: string;
+};
+
+interface BastionFacility {
+  name: string;
+  nameEn: string;
+  level: number;
+  requirements: string;
+  space: number;
+  hirelings: number;
+  order: number;
+  description?: string;
+  abilities: { name: string; description: string; table?: FacilityTable }[];
+}
+
+function getFacilityTable(section: BookSection, blockId: string, caption: string): FacilityTable {
+  const block = section.pages.flatMap(page => page.blocks).find(entry => entry.id === blockId);
+  const table = block?.kind === 'callout' ? block.blocks.find(entry => entry.kind === 'table') : block;
+  if (table?.kind !== 'table') {
+    throw new Error(`Missing bastion table ${section.id}#${blockId}`);
+  }
+  return { caption, headers: table.headers, rows: table.rows };
+}
+
+const partA = facilityChapterPartA as BookSection;
+const partB = facilityChapterPartB as BookSection;
+
+const buildings: BastionFacility[] = [
   {
     name: 'Арсенал',
     nameEn: 'Armory',
@@ -14,6 +45,7 @@ const buildings = [
     space: 2,
     hirelings: 1,
     order: 7,
+    description: 'В арсенале есть манекены для доспехов, крючки для щитов, стойки для оружия и сундуки для боеприпасов.',
     abilities: [
       {
         name: 'Торговать: вооружением',
@@ -169,7 +201,8 @@ const buildings = [
       },
       {
         name: 'Собирать: урожай из сада',
-        description: 'Когда вы отдаёте приказ собирать этому сооружению, вы поручаете наёмнику сооружения собрать урожай из сада, как указано в таблице "Типы садов". Работа занимает 15 дней и не стоит денег.'
+        description: 'Когда вы отдаёте приказ собирать этому сооружению, вы поручаете наёмнику сооружения собрать урожай из сада, как указано в таблице "Типы садов". Работа занимает 15 дней и не стоит денег.',
+        table: getFacilityTable(partA, 'p295-37', 'Типы садов')
       },
       {
         name: 'Расширение объекта',
@@ -228,7 +261,8 @@ const buildings = [
     abilities: [
       {
         name: 'Торговать: фишками',
-        description: 'Когда вы отдаёте приказ торговать этому сооружению, наёмники заведения превращают игорное заведение в игорный дом на 15 дней. В конце седьмого дня бросьте 1к100 и сверьтесь со следующей таблицей, чтобы определить (свою) долю выигрыша дома.'
+        description: 'Когда вы отдаёте приказ торговать этому сооружению, наёмники заведения превращают игорное заведение в игорный дом на 15 дней. В конце седьмого дня бросьте 1к100 и сверьтесь со следующей таблицей, чтобы определить (свою) долю выигрыша дома.',
+        table: getFacilityTable(partA, 'p295-35', 'Выигрыш игорного заведения')
       }
     ]
   },
@@ -399,6 +433,10 @@ const buildings = [
         description: 'Когда вы отдаёте приказ усилить этому сооружению, его наёмники начинают работу над театральной постановкой или концертом. Репетиции и другие приготовления занимают 14 дней, за которыми следует не менее 15 дней представлений. Представления могут продолжаться бесконечно, пока не будет отдан новый приказ. Вы или другой персонаж можете внести свой вклад в постановку следующими способами:'
       },
       {
+        name: 'Композитор/автор',
+        description: 'Персонаж может сочинить музыку или написать сценарий для концерта или постановки, если репетиции ещё не начались. Эта работа занимает 14 дней.'
+      },
+      {
         name: 'Дирижёр/режиссёр',
         description: 'Персонаж, который остаётся в бастионе на протяжении всего спектакля, может выступать в качестве дирижёра концерта или режиссёра спектакля.'
       },
@@ -456,7 +494,8 @@ const buildings = [
       },
       {
         name: 'Усилить: обучение',
-        description: 'Когда вы отдаёте приказ усилить этому сооружению, наёмники сооружения проводят тренировки в течение следующих 15 дней. Любой персонаж, который тренируется здесь не менее 8 часов в каждый из этих дней, получает эффект в конце периода обучения. Эффект зависит от того, какой мастер присутствует в сооружении, как указано в таблице "Мастера". Эффект длится 15 дней.'
+        description: 'Когда вы отдаёте приказ усилить этому сооружению, наёмники сооружения проводят тренировки в течение следующих 15 дней. Любой персонаж, который тренируется здесь не менее 8 часов в каждый из этих дней, получает эффект в конце периода обучения. Эффект зависит от того, какой мастер присутствует в сооружении, как указано в таблице "Мастера". Эффект длится 15 дней.',
+        table: getFacilityTable(partA, 'p298-21', 'Мастера')
       }
     ]
   },
@@ -505,6 +544,32 @@ const buildings = [
     ]
   },
   {
+    name: 'Зверинец',
+    nameEn: 'Menagerie',
+    level: 13,
+    requirements: 'Нет',
+    space: 3,
+    hirelings: 2,
+    order: 5,
+    description: 'Вольеры зверинца вмещают до 4 больших существ. Четыре маленьких или средних существа занимают столько же места, сколько одно большое.',
+    abilities: [
+      {
+        name: 'Завербовать: существо',
+        description: 'Поручите наёмникам добавить в зверинец одно существо из таблицы «Существа зверинца». Найм занимает 7 дней и стоит указанную в таблице сумму. Наёмники присматривают за существом.'
+      },
+      {
+        name: 'Защитники бастиона',
+        description: 'Существа в зверинце считаются защитниками бастиона. Если вы потеряли такое существо, вычеркните его из списка защитников. Вы можете исключить любое из этих существ из числа защитников. Тогда вы не сможете призвать его на защиту бастиона, а существо будет действовать в соответствии со своей природой и использовать свой блок характеристик из Бестиария.',
+        table: getFacilityTable(partB, 'p299-25', 'Существа зверинца')
+      },
+      {
+        name: 'Другие существа',
+        description: 'С согласия Мастера можно добавить существо, которого нет в списке. Цена зависит от его показателя опасности (ПО). Обычно в зверинце содержат зверей и некоторых монстров. Мастер может разрешить и другие виды существ.',
+        table: getFacilityTable(partB, 'p299-28', 'Стоимость существ для зверинца')
+      }
+    ]
+  },
+  {
     name: 'Комната для медитации',
     nameEn: 'Meditation Chamber',
     level: 13,
@@ -520,7 +585,8 @@ const buildings = [
       },
       {
         name: 'Укрепить себя',
-        description: 'Вы можете медитировать в этом сооружении в течение 15 дней. Если вы покинете бастион в это время, вы не получите никакого эффекта. Если вы соблюдаете медитацию в течении 15 дней, то в конце седьмого дня, вы получите преимущество на два типа спасброска в течение следующих 15 дней. Типы спасброска определяются броском по таблице ниже. Перебросьте, если вы получите дублирующий результат.'
+        description: 'Вы можете медитировать в этом сооружении в течение 15 дней. Если вы покинете бастион в это время, вы не получите никакого эффекта. Если вы соблюдаете медитацию в течении 15 дней, то в конце седьмого дня, вы получите преимущество на два типа спасброска в течение следующих 15 дней. Типы спасброска определяются броском по таблице ниже. Перебросьте, если вы получите дублирующий результат.',
+        table: getFacilityTable(partB, 'p300-11', 'Спасброски при медитации')
       }
     ]
   },
@@ -624,7 +690,8 @@ const buildings = [
     abilities: [
       {
         name: 'Завербовать: на задание от гильдии',
-        description: 'Каждый раз, когда вы отдаёте приказ завербовать этому сооружению, вы поручаете наёмнику сооружения набрать членов гильдии для выполнения особого задания. Каждая гильдия в таблице "Типы гильдии" определяет характер этого задания. С разрешения и с помощью вашего Мастера вы можете создавать новые задания для членов гильдии.'
+        description: 'Каждый раз, когда вы отдаёте приказ завербовать этому сооружению, вы поручаете наёмнику сооружения набрать членов гильдии для выполнения особого задания. Каждая гильдия в таблице "Типы гильдии" определяет характер этого задания. С разрешения и с помощью вашего Мастера вы можете создавать новые задания для членов гильдии.',
+        table: getFacilityTable(partB, 'p302-20', 'Типы гильдии')
       }
     ]
   },
@@ -697,6 +764,9 @@ const buildings = [
     ]
   }
 ];
+
+const buildingRequirements = [...new Set(buildings.map(building => building.requirements))]
+  .filter(requirement => requirement && requirement !== 'Нет');
 
 const events = {
   title: 'События бастиона',
@@ -986,7 +1056,7 @@ const treasure = {
               </div>
               <button class="expand-button" data-building={building.name}>+</button>
               
-              <div class="building-details" style="display: none;">
+              <div class:list={['building-details', { 'building-details-with-tables': building.abilities.some(ability => ability.table) }]} style="display: none;">
                 <div class="details-header">
                   <h3>{building.name} <span class="name-en">[{building.nameEn}]</span></h3>
                   <button class="collapse-button">-</button>
@@ -1032,7 +1102,25 @@ const treasure = {
                 <div class="building-abilities">
                   {building.abilities.map(ability => (
                     <div class="ability">
-                      <p><strong>{ability.name}.</strong> <span set:html={ability.description}></span></p>
+                      <p>{ability.name && <strong>{ability.name}. </strong>}<span set:html={ability.description}></span></p>
+                      {ability.table && (
+                        <div class="facility-table" tabindex="0" role="region" aria-label={ability.table.caption}>
+                          <table class:list={{ 'facility-table-wide': ability.table.headers.length > 2 }}>
+                            <caption>{ability.table.caption}</caption>
+                            <thead>
+                              <tr>{ability.table.headers.map(header => <th scope="col">{header}</th>)}</tr>
+                            </thead>
+                            <tbody>
+                              {ability.table.rows.map(([rowHeader, ...cells]) => (
+                                <tr>
+                                  <th scope="row">{rowHeader}</th>
+                                  {cells.map(cell => <td>{cell}</td>)}
+                                </tr>
+                              ))}
+                            </tbody>
+                          </table>
+                        </div>
+                      )}
                     </div>
                   ))}
                 </div>
@@ -1047,7 +1135,7 @@ const treasure = {
   </div>
 </Layout>
 
-<script define:vars={{ buildings }}>
+<script define:vars={{ buildingRequirements }}>
   document.addEventListener('DOMContentLoaded', () => {
     const filterToggle = document.getElementById('filter-toggle');
     const filterPanel = document.getElementById('filter-panel');
@@ -1058,15 +1146,8 @@ const treasure = {
 
     // Initialize dynamic requirements filter
     function initializeRequirementsFilter() {
-      const requirementsSet = new Set();
-      buildings.forEach(building => {
-        if (building.requirements && building.requirements !== 'Нет') {
-          requirementsSet.add(building.requirements);
-        }
-      });
-
       const requirementsFilter = document.getElementById('requirements-filters');
-      Array.from(requirementsSet).forEach(requirement => {
+      buildingRequirements.forEach(requirement => {
         const label = document.createElement('label');
         label.className = 'checkbox-label';
         label.innerHTML = `
@@ -1434,6 +1515,13 @@ const treasure = {
     padding: 1.5rem;
   }
 
+  .building-details-with-tables {
+    inset-inline-start: 0;
+    inline-size: 100%;
+    min-inline-size: 0;
+    box-sizing: border-box;
+  }
+
   .details-header {
     display: flex;
     justify-content: space-between;
@@ -1511,6 +1599,31 @@ const treasure = {
 
   .ability strong {
     color: var(--primary);
+  }
+
+  .facility-table {
+    margin-block-start: 0.75rem;
+    overflow-x: auto;
+  }
+
+  .facility-table:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: -2px;
+  }
+
+  .facility-table-wide {
+    min-inline-size: 22rem;
+  }
+
+  .facility-table caption {
+    padding-block-end: 0.5rem;
+    text-align: start;
+    font-weight: 600;
+  }
+
+  .facility-table tbody th {
+    background: var(--card-bg);
+    color: var(--text);
   }
 
   /* Responsive design */

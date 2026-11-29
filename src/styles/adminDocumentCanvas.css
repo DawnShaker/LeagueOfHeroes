@@ -38,8 +38,9 @@
 #admin-document-canvas .doccanvas-handle {
   display: block; inline-size: 100%; min-block-size: 2.35rem; padding: .4rem .6rem; border: 0; border-bottom: 1px solid var(--node-border, var(--account-border));
   border-radius: 0; background: var(--account-field); color: var(--account-text); text-align: start; overflow: hidden; text-overflow: ellipsis;
-  white-space: nowrap; font: inherit; font-weight: 800; cursor: grab; touch-action: none; user-select: none; -webkit-user-select: none;
+  white-space: nowrap; font: inherit; font-weight: 800;
 }
+#admin-document-canvas button.doccanvas-handle { cursor: grab; touch-action: none; user-select: none; -webkit-user-select: none; }
 #admin-document-canvas .doccanvas-handle:focus-visible { outline: 2px solid var(--primary); outline-offset: -3px; }
 #admin-document-canvas .doccanvas-handle.is-dragging { cursor: grabbing; }
 #admin-document-canvas .doccanvas-node.is-group .doccanvas-handle { inline-size: max-content; max-inline-size: 100%; border: 1px solid var(--node-border, var(--account-border)); }

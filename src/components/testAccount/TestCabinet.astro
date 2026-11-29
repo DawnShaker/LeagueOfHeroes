@@ -203,7 +203,7 @@ const extensionAvailable = existsSync(resolve('public/downloads/league-roll20-sy
         ${roleLabel(mode)}
       </a>
     `).join('');
-    if (role === 'admin' && (activeMode === 'admin' || activeMode === 'team')) {
+    if ((role === 'admin' || role === 'master') && ['admin', 'master', 'team'].includes(activeMode)) {
       const documents = document.createElement('a');
       documents.href = '/test/cabinet/documents/';
       documents.textContent = 'Документы';

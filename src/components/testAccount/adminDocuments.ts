@@ -54,6 +54,7 @@ export async function initializeAdminDocuments(userId: string, local: boolean) {
   let change = '';
   let dirty = false;
   let busy = false;
+  let writable = false;
   let versionsLoaded = 0;
   let previewTimer: ReturnType<typeof setTimeout>;
   let liveEditor: LiveDocumentEditor | null = null;
@@ -91,23 +92,16 @@ export async function initializeAdminDocuments(userId: string, local: boolean) {
       const reason = error instanceof Error ? error.message : '';
       const known = {
         admin_document_forbidden: 'Доступ к документам отозван.',
+        admin_document_write_forbidden: 'Права изменились. Для сохранения нужна роль редактора или руководителя пространства. Обновите список, чтобы получить новые права.',
         admin_document_card: 'Карточка недоступна в этом пространстве. Выберите другую карточку.',
         admin_document_links: 'Один из связанных документов недоступен. Обновите список и проверьте ссылки.',
         admin_document_conflict: 'Документ уже изменился. Обновите его и попробуйте ещё раз.',
       } as Record<string, string>;
       message(known[reason] ?? 'Не удалось выполнить действие. Повторите попытку. Если ошибка повторяется, проверьте подключение и установку миграции.', 'error');
       if (reason === 'admin_document_forbidden') {
-        attachments.setDocument(null);
-        closeTextEditor();
-        current = latest = version = null;
-        editor.reset();
-        setDirty(false);
-        el('content').replaceChildren();
-        el('preview-body').replaceChildren();
-        el('conflict-body').replaceChildren();
-        el('version-body').replaceChildren();
+        clearDocument();
+        setWorkspaceWrite(false);
         el('layout').hidden = true;
-        button('new').disabled = true;
       }
     } finally {
       busy = false;
@@ -208,6 +202,7 @@ export async function initializeAdminDocuments(userId: string, local: boolean) {
     editor.hidden = true;
     el('reading').hidden = !current;
     el('empty').hidden = Boolean(current);
+    el('empty').textContent = writable ? 'Выберите документ или создайте новый.' : 'Выберите документ для чтения.';
     hideHistory();
     showDetail(Boolean(current));
     if (!current) return;
@@ -240,12 +235,28 @@ export async function initializeAdminDocuments(userId: string, local: boolean) {
     }));
   }
 
+  function clearDocument() {
+    current = latest = version = null;
+    editor.reset();
+    setDirty(false);
+    renderReading();
+    for (const target of ['results', 'title', 'meta', 'content', 'preview-body', 'conflict-body', 'version-body', 'version-label', 'outline', 'backlinks-list']) el(target).replaceChildren();
+  }
+
+  function setWorkspaceWrite(value: boolean) {
+    writable = value;
+    button('new').hidden = button('edit').hidden = !value;
+    el('read-only').hidden = value;
+  }
+
   async function loadWorkspace(next: string) {
-    [summaries, cards] = await Promise.all([store.summaries(next), store.cards(next)]);
+    const [nextSummaries, nextCards, canWrite] = await Promise.all([store.summaries(next), store.cards(next), store.canWrite(next)]);
+    summaries = nextSummaries;
+    cards = nextCards;
     workspace = next;
     select('workspace').value = next;
     if (!cards.some(card => card.id === cardFilter)) cardFilter = '';
-    button('new').disabled = false;
+    setWorkspaceWrite(canWrite);
   }
 
   async function reload() {
@@ -254,13 +265,20 @@ export async function initializeAdminDocuments(userId: string, local: boolean) {
     const workspacesSelect = select('workspace');
     workspacesSelect.replaceChildren(...workspaces.map(item => option(item.id, item.title)));
     if (!workspaces.length) {
-      button('new').disabled = true;
+      setWorkspaceWrite(false);
+      clearDocument();
       el('layout').hidden = true;
-      message('Создайте рабочее пространство в разделе «Команда», чтобы начать вести документы.');
+      message('Нет доступных рабочих пространств. Доступ назначается в разделе «Команда».');
       return;
     }
     const next = workspaces.find(item => item.id === (current?.workspace_id ?? workspace)) ?? workspaces[0];
+    if (current && current.workspace_id !== next.id) clearDocument();
     await loadWorkspace(next.id);
+    if (!writable && !editor.hidden) {
+      setDirty(false);
+      renderReading();
+      editor.reset();
+    }
     matches = query ? new Set(await store.search(workspace, query)) : null;
     if (current && !dirty) current = await store.document(current.id);
     renderList();
@@ -402,6 +420,7 @@ export async function initializeAdminDocuments(userId: string, local: boolean) {
   }
 
   async function save(fields: DocumentFields | null, restore?: number) {
+    if (!writable) return;
     const id = restore === undefined ? openId : current!.id;
     const base = restore === undefined ? expected : current!.revision;
     if (restore === undefined) change ||= crypto.randomUUID();
@@ -446,6 +465,7 @@ export async function initializeAdminDocuments(userId: string, local: boolean) {
   });
   editor.addEventListener('submit', event => {
     event.preventDefault();
+    if (!writable || editor.hidden) return;
     void action(async () => {
       const title = input('edit-title').value.trim();
       if (!title) { message('Введите название документа.', 'error'); input('edit-title').focus(); return; }
@@ -537,6 +557,7 @@ export async function initializeAdminDocuments(userId: string, local: boolean) {
     focusText();
   });
   input('import').addEventListener('change', () => void action(async () => {
+    if (!writable || editor.hidden) return;
     const control = input('import');
     const file = control.files?.[0];
     control.value = '';
@@ -559,7 +580,7 @@ export async function initializeAdminDocuments(userId: string, local: boolean) {
     if (!canLeave()) return;
     void action(async () => {
       const found = await store.document(link.dataset.docOpen!);
-      if (!found) { message('Документ недоступен.', 'error'); return; }
+      if (!found || found.workspace_id !== workspace) { message('Документ недоступен.', 'error'); return; }
       current = found;
       setDirty(false);
       renderReading();
@@ -569,8 +590,8 @@ export async function initializeAdminDocuments(userId: string, local: boolean) {
       el('title').focus();
     });
   });
-  button('new').addEventListener('click', () => { if (!busy && canLeave()) edit(null); });
-  button('edit').addEventListener('click', () => { if (!busy && current) edit(current); });
+  button('new').addEventListener('click', () => { if (writable && !busy && canLeave()) edit(null); });
+  button('edit').addEventListener('click', () => { if (writable && !busy && current) edit(current); });
   button('cancel').addEventListener('click', () => {
     if (busy || !canLeave()) return;
     setDirty(false);
@@ -651,7 +672,7 @@ export async function initializeAdminDocuments(userId: string, local: boolean) {
         if (!version) { message('Версия недоступна.', 'error'); return; }
         el('version-label').textContent = `Версия ${row.revision} · ${version.snapshot.title}`;
         renderMarkdown('version-body', version.snapshot.body);
-        button('restore').hidden = version.revision === current!.revision;
+        button('restore').hidden = !writable || version.revision === current!.revision;
         el('version-view').hidden = false;
         el('version-label').focus();
       }));
@@ -671,7 +692,7 @@ export async function initializeAdminDocuments(userId: string, local: boolean) {
   }));
   button('more-versions').addEventListener('click', () => void action(moreVersions));
   button('restore').addEventListener('click', () => {
-    if (busy || !version || !window.confirm(`Создать новую версию из версии ${version.revision}?`)) return;
+    if (!writable || busy || !version || !window.confirm(`Создать новую версию из версии ${version.revision}?`)) return;
     const revision = version.revision;
     void action(() => save(null, revision));
   });

@@ -14,7 +14,8 @@ import { canvasLimits } from '../../utils/adminDocumentCanvas';
       <label>Рабочее пространство<select id="doccanvas-workspace"></select></label>
       <label>Сохранённый холст<select id="doccanvas-boards"></select></label>
     </div>
-    <div class="doccanvas-bar">
+    <p id="doccanvas-read-only" hidden>Только чтение</p>
+    <div class="doccanvas-bar" data-canvas-write hidden>
       <button id="doccanvas-new" class="primary-button" type="button">Новый холст</button>
       <label>Импорт .canvas<input id="doccanvas-import" type="file" accept=".canvas,application/json" /></label>
     </div>
@@ -26,7 +27,7 @@ import { canvasLimits } from '../../utils/adminDocumentCanvas';
         <label>Название холста<input id="doccanvas-title" maxlength="180" required /></label>
         <p id="doccanvas-revision"></p>
         <div class="doccanvas-bar">
-          <button class="primary-button" type="submit">Сохранить холст</button>
+          <button class="primary-button" type="submit" data-canvas-write hidden>Сохранить холст</button>
           <button id="doccanvas-export" class="ghost-button" type="button">Экспорт .canvas</button>
         </div>
       </form>
@@ -38,8 +39,8 @@ import { canvasLimits } from '../../utils/adminDocumentCanvas';
         </div>
       </div>
       <div class="doccanvas-bar doccanvas-tools">
-        <label>Тип карточки<select id="doccanvas-type"><option value="text">Текст</option><option value="document">Документ</option><option value="attachment">Вложение</option><option value="link">Веб-ссылка</option><option value="group">Группа</option></select></label>
-        <button id="doccanvas-add" class="ghost-button" type="button">Добавить карточку</button>
+        <label data-canvas-write hidden>Тип карточки<select id="doccanvas-type"><option value="text">Текст</option><option value="document">Документ</option><option value="attachment">Вложение</option><option value="link">Веб-ссылка</option><option value="group">Группа</option></select></label>
+        <button id="doccanvas-add" class="ghost-button" type="button" data-canvas-write hidden>Добавить карточку</button>
         <div class="doccanvas-bar" role="group" aria-label="Масштаб холста">
           <button id="doccanvas-zoom-out" class="ghost-button" type="button" aria-label="Уменьшить масштаб">−</button>
           <output id="doccanvas-scale" aria-label="Текущий масштаб">100%</output>
@@ -47,13 +48,13 @@ import { canvasLimits } from '../../utils/adminDocumentCanvas';
           <button id="doccanvas-fit" class="ghost-button" type="button">Вместить холст</button>
         </div>
       </div>
-      <p id="doccanvas-move-help">Перетаскивайте карточку за заголовок или перемещайте её стрелками. Размер и положение можно задать в полях карточки.</p>
+      <p id="doccanvas-move-help" data-canvas-write hidden>Перетаскивайте карточку за заголовок или перемещайте её стрелками. Размер и положение можно задать в полях карточки.</p>
       <div id="doccanvas-viewport" tabindex="0" role="region" aria-label="Схема холста" aria-describedby="doccanvas-move-help">
         <div id="doccanvas-spacer"><div id="doccanvas-stage"></div></div>
       </div>
     </section>
 
-    <div class="doccanvas-inspectors">
+    <div class="doccanvas-inspectors" data-canvas-write hidden>
       <section class="dashboard-card" aria-labelledby="doccanvas-card-heading">
         <h2 id="doccanvas-card-heading">Карточка</h2>
         <label>Выберите карточку<select id="doccanvas-node-select"></select></label>
