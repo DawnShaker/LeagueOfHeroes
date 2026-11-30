@@ -278,6 +278,7 @@ const spellSchools = [
 </Layout>
 
 <script>
+  import { familiarBestiaryLink } from '../data/creatures/references';
   import { matchesSpellFilter } from '../utils/spellFilters';
   import type { SpellFilterOption, SpellFilterState } from '../utils/spellFilters';
   import type { Spell } from '../types/spell';
@@ -497,6 +498,7 @@ const spellSchools = [
           </div>
 
           <div class="spell-description-container">
+            ${spell.id === 'find-familiar' ? `<p><a href="${familiarBestiaryLink.href}">${familiarBestiaryLink.label}</a></p>` : ''}
             <div class="spell-description">${spell.description}</div>
           </div>
 

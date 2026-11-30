@@ -7,7 +7,7 @@
 .creature-card { width: 100%; min-width: 0; box-sizing: border-box; margin: .8rem 0 .4rem; border: 1px solid var(--card-border); border-top: 3px solid var(--primary); border-radius: .5rem; background: var(--card-bg); color: var(--text); overflow: hidden; scroll-margin-top: 5rem; }
 .creature-card [hidden] { display: none !important; }
 .creature-card-header { display: flex; justify-content: space-between; align-items: flex-start; gap: .7rem; padding: .7rem .9rem .55rem; }
-.creature-card .creature-card-header h4 { margin: .15rem 0; font-family: Georgia, serif; font-size: clamp(1.1rem, 3vw, 1.35rem); line-height: 1.25; }
+.creature-card .creature-card-title { margin: .15rem 0; font-family: Georgia, serif; font-size: clamp(1.1rem, 3vw, 1.35rem); line-height: 1.25; }
 .creature-card .creature-eyebrow { font-size: .72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; margin: 0; color: var(--primary); }
 .creature-card .creature-original-name { margin: .15rem 0 0; font-size: .78rem; opacity: .8; }
 .creature-card a { color: var(--primary); text-underline-offset: .18em; overflow-wrap: anywhere; }
@@ -16,7 +16,7 @@
 .creature-tabs button { min-height: 44px; padding: .45rem .5rem; border: 0; border-bottom: 2px solid transparent; background: transparent; color: var(--text); cursor: pointer; font: inherit; font-size: .8rem; }
 .creature-tabs button[aria-selected="true"] { border-bottom-color: var(--primary); color: var(--primary); font-weight: 700; }
 .creature-panel { padding: .7rem .9rem; line-height: 1.45; }
-.creature-card .creature-panel > h5 { margin: 0 0 .7rem; font-size: 1.05rem; color: var(--primary); }
+.creature-card .creature-panel > .creature-section-title { margin: 0 0 .7rem; font-size: 1.05rem; color: var(--primary); }
 .creature-stat-overview { display: grid; grid-template-columns: minmax(0, 1fr) 96px; gap: .5rem .75rem; align-items: start; }
 .creature-card .creature-type { margin: 0 0 .35rem; font-size: .88rem; font-style: italic; }
 .creature-card dl { display: block; margin: 0; font-size: .88rem; }
@@ -35,12 +35,12 @@
 .creature-ability > small { font-size: .7rem; }
 .creature-context-note { font-size: .88rem; line-height: 1.5; }
 .creature-entry-section { margin-top: .65rem; }
-.creature-card .creature-entry-section > h5 { margin: 0 0 .35rem; padding-bottom: .2rem; border-bottom: 1px solid var(--card-border); font-size: .98rem; font-family: Georgia, serif; color: var(--primary); }
+.creature-card .creature-entry-section > .creature-section-title { margin: 0 0 .35rem; padding-bottom: .2rem; border-bottom: 1px solid var(--card-border); font-size: .98rem; font-family: Georgia, serif; color: var(--primary); }
 .creature-entry { margin: .4rem 0; font-size: .88rem; }
-.creature-card .creature-entry h6 { display: inline; font: inherit; font-weight: 700; margin: 0; }
-.creature-card .creature-entry h6::after { content: '. '; }
+.creature-card .creature-entry-title { display: inline; font: inherit; font-weight: 700; margin: 0; }
+.creature-card .creature-entry-title::after { content: '. '; }
 .creature-card .creature-entry p { font-size: .88rem; margin: .2rem 0 0; }
-.creature-card .creature-entry h6 + p { display: inline; margin: 0; }
+.creature-card .creature-entry-title + p { display: inline; margin: 0; }
 .creature-info-note, .creature-stat-footer { font-size: .8rem; opacity: .85; }
 .creature-stat-footer { margin-top: .65rem; padding-top: .4rem; border-top: 1px solid var(--card-border); }
 .creature-full-image { margin: .75rem 0 0; }

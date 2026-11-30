@@ -44,6 +44,7 @@ export const handbookLinks = [
   { href: '/items', label: 'Предметы' },
   { href: '/magic-items', label: 'Магические предметы' },
   { href: '/spells', label: 'Заклинания' },
+  { href: '/bestiary', label: 'Бестиарий' },
   { href: '/faq', label: 'FAQ' },
   //{ href: '/third-party', label: 'Сторонний материал' },
   //{ href: '/magic', label: 'Magic & Spells' },

@@ -3,6 +3,7 @@ import MaterialMetadata from '../materials/MaterialMetadata.astro';
 import type { Spell } from '../../types/spell';
 import CreatureDisclosure from '../creatures/CreatureDisclosure.astro';
 import { companions } from '../../data/creatures/companions';
+import { familiarBestiaryLink } from '../../data/creatures/references';
 import { resolveFeatureCreatures } from '../../utils/creature';
 
 interface Props {
@@ -70,6 +71,7 @@ function formatSources(sources: Spell['sources']): string {
     </div>
   </div>
 
+  {spell.id === 'find-familiar' && <p><a href={familiarBestiaryLink.href}>{familiarBestiaryLink.label}</a></p>}
   <div class="spell-description" set:html={spell.description} />
 
   {creatures.length > 0 && <section aria-label="Статблоки заклинания">

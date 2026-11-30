@@ -2,11 +2,64 @@
 import type { Creature } from '../../types/creature';
 import CreatureCard from './CreatureCard.astro';
 
-interface Props { creature: Creature; prefix: string; staticContent?: boolean; }
-const { creature, prefix, staticContent = false } = Astro.props;
+interface Props { creature: Creature; prefix: string; staticContent?: boolean; catalog?: boolean; }
+const { creature, prefix, staticContent = false, catalog = false } = Astro.props;
+const challenge = creature.challenge?.match(/^\d+(?:\/\d+)?(?=\s|\(|$)/)?.[0];
 ---
 
-<details class="creature-disclosure" data-creature-disclosure={creature.id}>
-  <summary><span class="creature-disclosure-name">{creature.name}</span><span class="creature-disclosure-label">Блок статистики · {creature.source.code}</span></summary>
-  <CreatureCard creature={creature} prefix={prefix} staticContent={staticContent} />
+<details class:list={['creature-disclosure', { 'bestiary-disclosure': catalog }]} data-creature-disclosure={creature.id}>
+  <summary>
+    {catalog ? (
+      <span class="bestiary-summary-content">
+        <span class="creature-disclosure-name">{creature.name}</span>
+        <span class="bestiary-summary-english" lang="en">{creature.nameEn}</span>
+        <span class="bestiary-summary-meta">
+          <span>{creature.type}</span>
+          <span>{creature.source.code}</span>
+          {creature.kind !== 'object' && challenge && <span>ПО {challenge}</span>}
+        </span>
+      </span>
+    ) : (
+      <>
+        <span class="creature-disclosure-name">{creature.name}</span>
+        <span class="creature-disclosure-label">Блок статистики · {creature.source.code}</span>
+      </>
+    )}
+  </summary>
+  <CreatureCard creature={creature} prefix={prefix} staticContent={staticContent} headingLevel={catalog ? 3 : 4} />
 </details>
+
+<style>
+  .bestiary-disclosure { box-sizing: border-box; margin: 0; }
+  .bestiary-disclosure > summary {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: .7rem;
+    align-items: start;
+    padding: .8rem .9rem;
+    border-radius: .45rem;
+    list-style: none;
+    overflow-wrap: anywhere;
+  }
+  .bestiary-disclosure > summary::-webkit-details-marker { display: none; }
+  .bestiary-disclosure > summary::before {
+    content: '';
+    inline-size: .45rem;
+    block-size: .45rem;
+    margin: .4rem .15rem 0 0;
+    border: solid var(--primary);
+    border-width: 0 2px 2px 0;
+    transform: rotate(-45deg);
+  }
+  .bestiary-disclosure[open] > summary::before { transform: rotate(45deg); }
+  .bestiary-disclosure > summary:hover, .bestiary-disclosure[open] > summary { background: var(--nav-hover-bg); }
+  .bestiary-summary-content { display: grid; gap: .2rem; }
+  .bestiary-summary-content .creature-disclosure-name { font-size: 1rem; }
+  .bestiary-summary-english, .bestiary-summary-meta { font-size: .85rem; }
+  .bestiary-summary-english { opacity: .86; }
+  .bestiary-summary-meta { display: flex; flex-wrap: wrap; gap: .15rem .45rem; margin-block-start: .25rem; }
+  .bestiary-disclosure[open] :is(.bestiary-summary-english, .bestiary-summary-meta) { display: none; }
+  .bestiary-summary-meta > span { padding-inline: .35rem; border: 1px solid var(--card-border); border-radius: .25rem; }
+  .bestiary-disclosure :global(.creature-panel) { max-inline-size: 60rem; margin-inline: auto; }
+  .bestiary-disclosure :global(.creature-stat-overview:not(:has(> .creature-token))) { grid-template-columns: minmax(0, 1fr); }
+</style>

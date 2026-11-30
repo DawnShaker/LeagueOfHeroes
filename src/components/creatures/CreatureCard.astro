@@ -3,8 +3,11 @@ import type { Creature } from '../../types/creature';
 import { abilityModifier, creatureAbilityLabels, signedModifier } from '../../utils/creature';
 import '../../styles/creatures.css';
 
-interface Props { creature: Creature; prefix: string; staticContent?: boolean; }
-const { creature, prefix, staticContent = false } = Astro.props;
+interface Props { creature: Creature; prefix: string; staticContent?: boolean; headingLevel?: 3 | 4; }
+const { creature, prefix, staticContent = false, headingLevel = 4 } = Astro.props;
+const Title = headingLevel === 3 ? 'h3' : 'h4';
+const SectionTitle = headingLevel === 3 ? 'h4' : 'h5';
+const EntryTitle = headingLevel === 3 ? 'h5' : 'h6';
 const cardId = `${prefix}-${creature.id}`;
 const fullImage = creature.image || creature.token;
 const sections = [
@@ -17,7 +20,7 @@ const tabs = [{ id: 'stats', name: 'Блок статистики' }, { id: 'inf
 
 <article class="creature-card" id={cardId} data-creature-card={creature.id} data-creature-kind={creature.kind || 'creature'} aria-labelledby={`${cardId}-name`}>
   <header class="creature-card-header">
-    <div><p class="creature-eyebrow">{creature.source.code} · {creature.source.edition}{creature.contextLabel && ` · ${creature.contextLabel}`}</p><h4 id={`${cardId}-name`}>{creature.name}</h4><p class="creature-original-name" lang="en">{creature.nameEn}</p></div>
+    <div><p class="creature-eyebrow">{creature.source.code} · {creature.source.edition}{creature.contextLabel && ` · ${creature.contextLabel}`}</p><Title class="creature-card-title" id={`${cardId}-name`}>{creature.name}</Title><p class="creature-original-name" lang="en">{creature.nameEn}</p></div>
     <a class="creature-source" href={creature.source.href} title={creature.source.name}>{creature.source.code}{creature.source.page !== undefined && `, с. ${creature.source.page}`} ↗</a>
   </header>
   <div class="creature-tabs" data-creature-tabs hidden aria-label={`Сведения: ${creature.name}`}>
@@ -46,18 +49,18 @@ const tabs = [{ id: 'stats', name: 'Блок статистики' }, { id: 'inf
       {creature.proficiencyBonus && <div><dt>Бонус мастерства</dt><dd>{creature.proficiencyBonus}</dd></div>}
       {creature.kind !== 'object' && <div><dt>Показатель опасности</dt><dd>{creature.challenge || 'Не указан в источнике'}</dd></div>}
     </dl>
-    {sections.filter(section => section.entries.length > 0).map(section => <section class="creature-entry-section"><h5>{section.title}</h5>{section.title === 'Легендарные действия' && creature.legendaryNote && <p class="creature-info-note">{creature.legendaryNote}</p>}{section.entries.map(entry => <div class="creature-entry"><h6>{entry.name}</h6>{entry.paragraphs.map(paragraph => <p>{paragraph}</p>)}</div>)}</section>)}
+    {sections.filter(section => section.entries.length > 0).map(section => <section class="creature-entry-section"><SectionTitle class="creature-section-title">{section.title}</SectionTitle>{section.title === 'Легендарные действия' && creature.legendaryNote && <p class="creature-info-note">{creature.legendaryNote}</p>}{section.entries.map(entry => <div class="creature-entry"><EntryTitle class="creature-entry-title">{entry.name}</EntryTitle>{entry.paragraphs.map(paragraph => <p>{paragraph}</p>)}</div>)}</section>)}
     <footer class="creature-stat-footer"><a href={creature.source.href}>{creature.source.name}{creature.source.page !== undefined && ` · с. ${creature.source.page}`} →</a></footer>
   </section>
 
   <section class="creature-panel" id={`${cardId}-panel-info`} data-creature-panel="info" aria-label="Информация">
-    <h5>Описание</h5>
+    <SectionTitle class="creature-section-title">Описание</SectionTitle>
     {creature.information.length > 0 ? creature.information.map(paragraph => <p>{paragraph}</p>) : <p>Дополнительное описание в источнике отсутствует.</p>}
     {creature.calculationNote && <p class="creature-info-note">{creature.calculationNote}</p>}
   </section>
 
   <section class="creature-panel" id={`${cardId}-panel-image`} data-creature-panel="image" aria-label="Полное изображение">
-    <h5>Полное изображение</h5>
+    <SectionTitle class="creature-section-title">Полное изображение</SectionTitle>
     {!creature.image && creature.token && <p class="creature-info-note">Отдельная полная иллюстрация в источнике отсутствует. Ниже показан токен в исходном размере.</p>}
     {fullImage ? <figure class="creature-full-image" data-creature-image-wrapper><a href={fullImage.url} target="_blank" rel="noopener noreferrer"><img src={staticContent ? fullImage.url : undefined} data-src={staticContent ? undefined : fullImage.url} alt={fullImage.alt} loading="lazy" decoding="async" referrerpolicy="no-referrer" data-creature-image />{!staticContent && <noscript><img src={fullImage.url} alt={fullImage.alt} loading="lazy" referrerpolicy="no-referrer" /></noscript>}</a><p class="creature-image-error" data-creature-image-error hidden>Изображение недоступно на внешнем сайте. <a href={fullImage.url} target="_blank" rel="noopener noreferrer">Открыть ссылку на изображение ↗</a></p><figcaption>{fullImage.caption} <a href={fullImage.sourceHref}>Источник ↗</a></figcaption></figure> : <p>Изображение в источнике отсутствует.</p>}
   </section>

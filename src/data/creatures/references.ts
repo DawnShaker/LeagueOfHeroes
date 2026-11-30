@@ -1,4 +1,5 @@
 export const familiarIds = ['bat-xmm', 'cat-xmm', 'frog-xmm', 'hawk-xmm', 'lizard-xmm', 'octopus-xmm', 'owl-xmm', 'rat-xmm', 'raven-xmm', 'spider-xmm', 'weasel-xmm'];
+export const familiarBestiaryLink = { href: '/bestiary/familiars/', label: 'Обычные формы фамильяра в Бестиарии' } as const;
 export const pactFamiliarIds = ['imp-xmm', 'pseudodragon-xmm', 'quasit-xmm', 'skeleton-xmm', 'slaad-tadpole-xmm', 'sphinx-of-wonder-xmm', 'sprite-xmm', 'venomous-snake-xmm'];
 export const familiarNote = 'Показаны базовые формы животных, перечисленные в заклинании. Фамильяр становится Небожителем, Феей или Исчадием вместо Зверя и не может атаковать без специальной способности. Другие звери с ПО 0 тоже допустимы по правилам заклинания.';
 export const spellStatBlocks: Record<string, { ids: string[]; note?: string }> = {
