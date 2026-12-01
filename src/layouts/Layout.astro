@@ -1,4 +1,5 @@
 ---
+import BugReportWidget from '../components/bugReports/BugReportWidget.astro';
 import '../styles/theme.css';
 import '../styles/materialMetadata.css';
 import '../styles/leagueRules.css';
@@ -41,6 +42,7 @@ const publicSupabaseAnonKey = import.meta.env.PUBLIC_SUPABASE_ANON_KEY || proces
     <main>
       <slot />
     </main>
+    <BugReportWidget />
     <ThemeToggle />
     <DiceRoller />
     <div id="spell-tooltip" role="tooltip" aria-hidden="true"></div>

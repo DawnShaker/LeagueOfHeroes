@@ -1,4 +1,5 @@
 ---
+import BugReportWidget from '../../components/bugReports/BugReportWidget.astro';
 import { glossary } from '../../data/glossary';
 import '../../styles/theme.css';
 import ThemeInit from '../../components/ThemeInit.astro';
@@ -26,6 +27,7 @@ const encodedId = encodeURIComponent(id);
     </script>
   </head>
   <body>
+    <BugReportWidget />
     <p>Перенаправление… Если вас не перенаправило автоматически, <a href="/glossary">нажмите сюда</a>.</p>
   </body>
 </html>

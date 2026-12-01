@@ -1,0 +1,20 @@
+#test-cabinet .game-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.9rem;margin:1rem 0;max-width:900px}
+#test-cabinet .game-form label,#test-cabinet .games-filters label,#test-cabinet .game-detail label{display:grid;gap:.4rem;color:var(--account-text);font-weight:700}
+#test-cabinet .game-form .primary-button{justify-self:start;margin:0}
+#test-cabinet .game-form small,#test-cabinet .game-muted{color:var(--account-muted);font-size:.85rem;font-weight:400;line-height:1.6}
+#test-cabinet .games-filters{display:flex;flex-wrap:wrap;gap:.7rem;align-items:end;margin-top:1.3rem}
+#test-cabinet .games-filters label:first-child{flex:1;min-width:min(100%,220px)}
+#test-cabinet .games-layout{display:grid;grid-template-columns:minmax(240px,1fr) minmax(0,1.7fr);gap:1rem;align-items:start}
+#test-cabinet .games-layout:has(.game-detail[hidden]){grid-template-columns:minmax(0,1fr)}
+#test-cabinet .games-list{display:grid;gap:.8rem}
+#test-cabinet .game-card{padding:1rem;border:1px solid var(--account-border);border-radius:12px;background:var(--account-field);overflow-wrap:anywhere}
+#test-cabinet .game-card h3,#test-cabinet .game-detail h3{margin:.3rem 0;color:var(--primary);font:800 1.3rem Georgia,serif}
+#test-cabinet .game-card a{margin:0;text-decoration:underline;display:inline}
+#test-cabinet .game-card[aria-current="true"]{border-color:var(--account-gold)}
+#test-cabinet .game-detail{min-width:0;padding:1rem;border:1px solid var(--account-border);border-radius:12px;background:var(--account-field);overflow-wrap:anywhere;scroll-margin-top:90px}
+#test-cabinet .game-detail p{white-space:pre-wrap}
+#test-cabinet .game-detail h4{color:var(--account-gold);margin:1.3rem 0 .6rem}
+#test-cabinet .game-actions{display:flex;flex-wrap:wrap;gap:.6rem;margin:.8rem 0;align-items:center}
+#test-cabinet .game-actions .primary-button{margin:0}
+@media(max-width:800px){#test-cabinet .games-layout{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:550px){#test-cabinet .game-form{grid-template-columns:minmax(0,1fr)}}

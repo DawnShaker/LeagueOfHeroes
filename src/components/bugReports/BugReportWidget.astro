@@ -1,0 +1,42 @@
+---
+import BugReportFields from './BugReportFields.astro';
+import '../../styles/bugReportWidget.css';
+import '../../styles/portalForms.css';
+const publicSupabaseUrl=import.meta.env.PUBLIC_SUPABASE_URL||process.env.PUBLIC_SUPABASE_URL||'';
+const publicSupabaseAnonKey=import.meta.env.PUBLIC_SUPABASE_ANON_KEY||process.env.PUBLIC_SUPABASE_ANON_KEY||'';
+---
+<aside id="bug-report-widget" aria-label="Баг-репорты">
+ <button id="bug-report-launcher" type="button" aria-haspopup="dialog" aria-controls="bug-report-dialog" aria-expanded="false">
+  <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7h8v10a4 4 0 0 1-8 0V7Zm1-4 2 4m4-4-2 4M4 9h4m8 0h4M3 14h5m8 0h5M4 20l4-3m8 0 4 3M12 11v9" /></svg>
+  <span>Баг-репорты</span>
+ </button>
+ <dialog id="bug-report-dialog" {...{closedby:'any'}} aria-labelledby="bug-report-heading" aria-describedby="bug-report-privacy">
+  <header class="bug-report-heading"><div><span class="bug-report-eyebrow">Помощь сайту</span><h2 id="bug-report-heading">Баг-репорты</h2></div><button id="bug-report-close" type="button" aria-label="Закрыть баг-репорты" autofocus>×</button></header>
+  <p id="bug-report-privacy">Сообщите об ошибке на этой странице. Текст, скриншоты и ответы видны только вам и администраторам.</p>
+  <p id="bug-report-status" role="status" aria-live="polite"></p>
+  <div id="bug-report-login" hidden><p>Войдите в аккаунт, чтобы отправить баг-репорт и прочитать ответы. После входа вы вернётесь на эту страницу.</p><a id="bug-report-sign-in" class="bug-report-primary" href="/test/auth/" target="_top">Войти в аккаунт</a><button id="bug-report-auth-retry" type="button" class="bug-report-secondary">Проверить вход</button></div>
+  <div id="bug-report-content" hidden>
+   <nav class="bug-report-tabs" aria-label="Разделы баг-репортов"><button id="bug-report-new-tab" type="button" class="bug-report-secondary" aria-pressed="true">Сообщить об ошибке</button><button id="bug-report-mine-tab" type="button" class="bug-report-secondary" aria-pressed="false">Мои баг-репорты</button><a id="bug-report-all" href="/test/cabinet/support/" target="_top">Открыть полный раздел</a></nav>
+   <section id="bug-report-new-panel" aria-label="Новый баг-репорт"><form id="bug-report-form" class="bug-report-form"><BugReportFields /><button type="submit" class="bug-report-primary bug-report-wide">Отправить баг-репорт</button></form><div id="bug-report-sent" hidden><p>Баг-репорт отправлен. Ответ администратора появится в его истории.</p><a id="bug-report-sent-link" class="bug-report-secondary" href="/test/cabinet/support/" target="_top">Открыть баг-репорт</a><button id="bug-report-another" class="bug-report-secondary" type="button">Сообщить о другой ошибке</button></div></section>
+   <section id="bug-report-mine-panel" aria-label="Мои баг-репорты" hidden><div class="bug-report-list-heading"><p id="bug-report-count"></p><button id="bug-report-refresh" type="button" class="bug-report-secondary">Обновить</button></div><div id="bug-report-recent"></div><section id="bug-report-detail" aria-label="Ответы на баг-репорт" hidden></section></section>
+  </div>
+ </dialog>
+</aside>
+<script is:inline define:vars={{publicSupabaseUrl,publicSupabaseAnonKey}}>
+ window.__LOH_TEST_ACCOUNT_CONFIG__ ??= {supabaseUrl:publicSupabaseUrl,supabaseAnonKey:publicSupabaseAnonKey};
+</script>
+<script>
+ import {bugReportLocation} from '../../utils/bugReportWidget';
+ import {isolateBugReportFrame,installBugReportLightDismiss} from '../../utils/bugReportModal';
+ const launcher=document.querySelector<HTMLButtonElement>('#bug-report-launcher')!,dialog=document.querySelector<HTMLDialogElement>('#bug-report-dialog')!,status=document.querySelector<HTMLElement>('#bug-report-status')!;
+ let host:HTMLIFrameElement|null=null,oldStyle:string|null=null,releaseFrame:(()=>void)|undefined;try{const frame=window.frameElement;if(frame?.tagName==='IFRAME'&&frame.hasAttribute('data-bug-report-host')){host=frame as HTMLIFrameElement;if(parent!==parent.top){host.hidden=true;launcher.hidden=true;}}}catch{/* Regular top-level widget. */}
+ function expand(value:boolean){if(!host)return;if(value){oldStyle=host.getAttribute('style');releaseFrame=isolateBugReportFrame(host);host.style.cssText='position:fixed;inset:0;width:100%;height:100%;border:0;background:transparent;z-index:2400';}else{releaseFrame?.();releaseFrame=undefined;if(oldStyle===null)host.removeAttribute('style');else host.setAttribute('style',oldStyle);}}
+ async function open(){if(dialog.open||launcher.hidden)return;try{if(window.frameElement?.hasAttribute('data-chat-room')){parent.postMessage({type:'loh-chat-bug',room:new URLSearchParams(location.search).get('room')},location.origin);return;}}catch{}window.dispatchEvent(new CustomEvent('loh-global-widget-open',{detail:'bug'}));expand(true);dialog.showModal();launcher.setAttribute('aria-expanded','true');status.textContent='Проверяем вход…';status.removeAttribute('data-kind');try{const{openBugReportWidget}=await import('../../scripts/bugReportWidget');await openBugReportWidget();}catch{status.textContent='Не удалось открыть баг-репорты. Закройте окно и попробуйте ещё раз.';status.dataset.kind='error';}}
+ window.addEventListener('loh-global-widget-open',event=>{if((event as CustomEvent).detail!=='bug'&&dialog.open)dialog.close();});
+ launcher.addEventListener('click',()=>void open());
+ document.querySelector<HTMLButtonElement>('#bug-report-close')!.addEventListener('click',()=>dialog.close());
+ dialog.addEventListener('close',()=>{launcher.setAttribute('aria-expanded','false');expand(false);if(host||document.activeElement===document.body)launcher.focus({preventScroll:true});});
+ window.addEventListener('pagehide',()=>{if(dialog.open)dialog.close();else releaseFrame?.();});
+ installBugReportLightDismiss(dialog);
+ const source=bugReportLocation();if(source.hash==='#bug-reports'||new URLSearchParams(source.search).get('bug-report')==='open')void open();
+</script>

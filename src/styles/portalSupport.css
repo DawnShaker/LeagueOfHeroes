@@ -1,0 +1,31 @@
+#portal-support [hidden]{display:none!important}
+#test-cabinet #portal-support{margin:1rem 0;overflow-wrap:anywhere}
+#test-cabinet #portal-support :is(input,select,textarea){width:100%;min-width:0;padding:.7rem;border:1px solid var(--account-border);border-radius:9px;background:var(--account-field);color:var(--account-text);font:inherit;line-height:1.5}
+#test-cabinet #portal-support textarea{resize:vertical}
+#test-cabinet #portal-support #support-editor{padding:1rem;border:1px solid var(--account-border);border-radius:10px;margin:1rem 0;background:var(--account-field)}
+#test-cabinet #portal-support #support-editor>summary{font-weight:700;color:var(--account-gold)}
+#test-cabinet #portal-support button:disabled{opacity:.6;cursor:not-allowed}
+#portal-support>article+article{margin-top:1.5rem}
+#portal-support details>summary{cursor:pointer;padding:.8rem 0;font-weight:600}
+#portal-support .support-wide{grid-column:1/-1}
+#portal-support .support-text{white-space:pre-wrap;overflow-wrap:anywhere}
+#portal-support .support-attachments{display:flex;flex-wrap:wrap;gap:1rem}
+#portal-support .support-attachments figure{margin:0;max-width:100%;flex:1 1 180px}
+#portal-support .support-attachments img{max-width:100%;max-height:300px;object-fit:contain;border:1px solid var(--account-border);border-radius:12px}
+#portal-support .support-attachments figcaption{overflow-wrap:anywhere}
+#portal-support .game-card[aria-current=true]{border-color:var(--account-gold)}
+#portal-support .game-detail,#portal-support .game-card{overflow-wrap:anywhere;min-width:0}
+#portal-support .support-audit-changes{white-space:pre-wrap;font-size:.9rem;overflow-wrap:anywhere}
+@media(max-width:550px){#portal-support .game-actions{flex-direction:column;align-items:stretch}#portal-support .game-actions>button{flex:none;width:100%}#portal-support .support-attachments figure{flex-basis:100%}}
+#portal-support #support-activity {
+  min-width: 0;
+  border: 1px solid var(--account-border);
+  border-radius: 9px;
+  padding: .75rem;
+  overflow-wrap: anywhere;
+}
+#portal-support #support-activity input {
+  box-sizing: border-box;
+  width: 100%;
+  font: inherit;
+}

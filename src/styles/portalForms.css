@@ -1,0 +1,9 @@
+.portal-form-error{display:block;white-space:pre-wrap;overflow-wrap:anywhere;font-weight:400;line-height:1.5;color:var(--account-error,var(--highlight-negative))}
+.portal-form-error[hidden]{display:none!important}
+.portal-required{color:var(--account-error,var(--highlight-negative))}
+.portal-required-hint{display:block;grid-column:1/-1;color:var(--account-muted,var(--text));font-weight:400;margin:.25rem 0}
+.portal-form-announcer{position:absolute!important;clip-path:inset(50%)!important;width:1px!important;height:1px!important;overflow:hidden!important;white-space:nowrap!important}
+.portal-date-field{min-width:0;display:grid;gap:.4rem;align-content:start}
+.portal-date-field>label{margin:0!important}
+.portal-date-hint{display:block;color:var(--account-muted,var(--text));font-size:.85rem;font-weight:400;overflow-wrap:anywhere}
+:is(input,select,textarea)[aria-invalid=true]{outline:2px solid var(--account-error,var(--highlight-negative));outline-offset:2px}

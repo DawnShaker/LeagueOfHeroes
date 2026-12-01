@@ -1,0 +1,43 @@
+---
+import TestAccountLayout from '../../../layouts/TestAccountLayout.astro';
+import PortalSupport from '../../../components/testAccount/PortalSupport.astro';
+---
+<TestAccountLayout title="Баг-репорты — Лига Героев">
+  <div id="test-cabinet">
+    <nav aria-label="Кабинет"><a class="ghost-button" href="/test/cabinet/">← В личный кабинет</a></nav>
+    <h1 class="support-page-title">Помощь сайту</h1>
+    <p id="support-entry-status" role="status">Проверяем вход…</p>
+    <a id="support-sign-in" href="/test/auth/?next=%2Ftest%2Fcabinet%2Fsupport%2F" hidden>Войти в аккаунт</a>
+    <div id="support-private" hidden><PortalSupport /></div>
+  </div>
+</TestAccountLayout>
+<style>
+  .support-page-title{color:var(--account-gold)}
+  a{color:var(--account-text);text-decoration:underline}
+  :global(#test-cabinet #portal-support .dashboard-card){padding:clamp(.8rem,4vw,1.25rem);border:1px solid var(--account-border);border-radius:18px;background:var(--account-panel)}
+  :global(#test-cabinet #portal-support .admin-heading){display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.75rem}
+  :global(#test-cabinet #portal-support .admin-heading h2){margin:.4rem 0;color:var(--account-gold);font:800 1.4rem Georgia,serif}
+  :global(#test-cabinet #portal-support .game-muted){color:var(--account-muted)}
+  :global(#test-cabinet #portal-support :is(.ghost-button,.primary-button)){min-height:2.75rem;padding:.55rem .75rem;border:1px solid var(--account-border);border-radius:.6rem;background:var(--account-panel);color:var(--account-text);cursor:pointer;font:inherit}
+  :global(#test-cabinet #portal-support .primary-button){background:var(--account-gold-bg);color:#11192a}
+</style>
+<script>
+  import {initializePortalSupport} from '../../../components/testAccount/portalSupport';
+  import {initializePortalForms} from '../../../utils/portalForms';
+  import {testAccountSupabase} from '../../../utils/testAccount';
+
+  const status=document.querySelector<HTMLElement>('#support-entry-status')!;
+  const content=document.querySelector<HTMLElement>('#support-private')!;
+  const signIn=document.querySelector<HTMLAnchorElement>('#support-sign-in')!;
+  async function start(){
+    if(!testAccountSupabase){status.textContent='Вход на сайте сейчас недоступен.';return;}
+    const {data,error}=await testAccountSupabase.auth.getSession();
+    if(error)throw error;
+    if(!data.session){status.textContent='Войдите в аккаунт, чтобы открыть баг-репорты.';signIn.hidden=false;return;}
+    status.hidden=true;
+    content.hidden=false;
+    initializePortalForms(content);
+    await initializePortalSupport();
+  }
+  void start().catch(()=>{status.hidden=false;status.textContent='Не удалось проверить вход. Обновите страницу.';});
+</script>

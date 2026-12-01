@@ -1,0 +1,22 @@
+---
+import BugReportFields from '../bugReports/BugReportFields.astro';
+import '../../styles/portalSupportLayout.css';import '../../styles/portalSupport.css';
+---
+<section id="portal-support" aria-labelledby="support-title">
+ <article class="dashboard-card">
+  <div class="admin-heading"><div><span>Помощь сайту</span><h2 id="support-title">Баг-репорты</h2></div><button id="support-refresh" type="button" class="ghost-button">Обновить баг-репорты</button></div>
+  <p>Опишите, как повторить ошибку. Баг-репорт и скриншоты видны вам и администраторам сайта. Ответ появится в карточке баг-репорта.</p>
+  <p id="support-status" class="inline-status" role="status" aria-live="polite">Загружаем баг-репорты…</p>
+  <details id="support-editor"><summary>Новый баг-репорт</summary><form id="support-form" class="game-form">
+   <BugReportFields />
+   <div class="game-actions support-wide"><button class="primary-button" type="submit">Отправить баг-репорт</button></div>
+  </form></details>
+  <form id="support-filters" class="games-filters" role="search"><label>Поиск по названию<input id="support-query" type="search" maxlength="200" /></label><label>Статус<select id="support-state"><option value="all">Все статусы</option><option value="OPEN">Открыто</option><option value="IN_PROGRESS">В работе</option><option value="FIXED">Исправлено</option><option value="NOT_BUG">Ошибка не подтверждена</option><option value="DUPLICATE">Повторное обращение</option></select></label><label id="support-scope-label" hidden>Очередь<select id="support-scope"><option value="mine">Мои баг-репорты</option><option value="all">Все баг-репорты</option></select></label><button class="ghost-button" type="submit">Найти баг-репорты</button></form>
+  <p id="support-count" class="game-muted" role="status"></p><nav class="game-actions" aria-label="Страницы баг-репортов"><button id="support-prev" class="ghost-button" type="button" disabled>← Предыдущая страница</button><span id="support-page"></span><button id="support-next" class="ghost-button" type="button" disabled>Следующая страница →</button></nav>
+  <div class="games-layout"><div id="support-list" class="games-list"></div><section id="support-detail" class="game-detail" tabindex="-1" aria-label="Выбранный баг-репорт" hidden></section></div>
+ </article>
+ <article id="support-audit" class="dashboard-card" hidden><div class="admin-heading"><div><span>Администрирование</span><h2>Журнал изменений баг-репортов</h2></div></div><p>Время и автор создания, изменения статуса и версии баг-репорта.</p>
+  <form id="support-audit-filters" class="games-filters"><label>Раздел<select id="support-audit-kind"><option value="support">Баг-репорты</option></select></label><button class="ghost-button" type="submit">Обновить журнал</button></form>
+  <p id="support-audit-count" class="game-muted"></p><nav class="game-actions" aria-label="Страницы журнала"><button id="support-audit-prev" type="button" class="ghost-button" disabled>← Предыдущая страница</button><span id="support-audit-page"></span><button id="support-audit-next" type="button" class="ghost-button" disabled>Следующая страница →</button></nav><div id="support-audit-list" class="games-list"></div>
+ </article>
+</section>

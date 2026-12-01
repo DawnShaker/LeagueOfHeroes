@@ -1,0 +1,8 @@
+---
+import '../styles/theme.css';
+import ThemeInit from '../components/ThemeInit.astro';
+import BugReportWidget from '../components/bugReports/BugReportWidget.astro';
+---
+<!doctype html>
+<html lang="ru" class="dark"><head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><meta name="robots" content="noindex,nofollow" /><title>Баг-репорты — Лига Героев</title><ThemeInit /></head><body class="bug-report-bridge"><BugReportWidget /></body></html>
+<style is:global>html:root,body{margin:0;background:transparent}body.bug-report-bridge astro-dev-toolbar{display:none!important}body.bug-report-bridge #bug-report-widget #bug-report-launcher{bottom:calc(1.25rem + env(safe-area-inset-bottom))}</style>
