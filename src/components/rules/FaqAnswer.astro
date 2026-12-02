@@ -1,0 +1,38 @@
+---
+interface Props {
+  /** Уникальный постоянный якорь в /faq. Сохраняется при правке или переносе вопроса. */
+  id: string;
+  question: string;
+}
+
+const { id, question } = Astro.props;
+---
+
+<details id={id}>
+  <summary>{question}</summary>
+  <div class="answer">
+    <slot />
+    <a class="answer-link" href={`#${id}`} aria-label={`Ссылка на ответ. ${question}`}>Ссылка на ответ</a>
+  </div>
+</details>
+
+<style>
+  details {
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: .5rem;
+    margin: .75rem 0;
+    scroll-margin-top: 6rem;
+  }
+  details:target { outline: 2px solid var(--primary); outline-offset: 3px; }
+  summary { padding: 1rem; font-weight: 600; cursor: pointer; line-height: 1.5; }
+  summary:focus-visible { outline: 2px solid var(--primary); outline-offset: 3px; border-radius: .5rem; }
+  .answer { padding: 0 1rem .75rem; line-height: 1.65; }
+  .answer :global(p) { max-width: none; margin: .5rem 0; }
+  .answer-link { display: inline-block; margin-top: .25rem; text-decoration: underline; }
+
+  @media (max-width: 600px) {
+    summary { padding: .75rem; }
+    .answer { padding: 0 .75rem .75rem; }
+  }
+</style>

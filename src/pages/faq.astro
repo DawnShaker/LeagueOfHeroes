@@ -1,5 +1,6 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import FaqAnswer from '../components/rules/FaqAnswer.astro';
 ---
 
 <Layout title="Частые вопросы — Лига Героев">
@@ -15,90 +16,63 @@ import Layout from '../layouts/Layout.astro';
 
     <section id="first-game" aria-labelledby="first-game-title">
       <h2 id="first-game-title">До первой игры</h2>
-      <details id="join-league">
-        <summary>С чего начать и где найти игру?</summary>
-        <div class="answer">
-          <p>Присоединитесь к <a href="/discord">Discord Лиги</a>: там можно найти группу, пообщаться с мастерами и получить помощь. Для работы с ботом используйте <a href="/guides/entro">руководство Энтро</a>.</p>
-          <p>Перед подготовкой персонажа прочитайте <a href="/general-rules">общие правила Лиги</a> и <a href="/character-guide">руководство создания персонажа</a>.</p>
-        </div>
-      </details>
-      <details id="create-character">
-        <summary>Как создать персонажа для Лиги?</summary>
-        <div class="answer">
-          <p>В <a href="/character-guide">пошаговом руководстве</a> описаны выбор класса, происхождения, характеристик и снаряжения. Для подготовки доступны <a href="/tools/character-creator">конструктор персонажа</a> и <a href="/tools/point-buy">калькулятор Point Buy</a>.</p>
-          <p>Требования Лиги собраны в <a href="/general-rules#character-creation">правилах создания персонажа</a>. Перед игрой сверьте лист с <a href="/ordinator">руководством проверки персонажа</a>.</p>
-        </div>
-      </details>
-      <details id="allowed-options">
-        <summary>Какие классы, виды и книги можно использовать? Что выбирать между 2014 и 2024?</summary>
-        <div class="answer">
-          <p>Проверьте <a href="/allowed-materials">каталог разрешённых материалов</a>: там указаны допуск и совместимость редакций. При наличии версии 2024 она имеет приоритет; подробности и исключения приведены в каталоге.</p>
-          <p>Актуальные варианты находятся в разделах <a href="/classes">классов</a>, <a href="/races">видов</a>, <a href="/backgrounds">предысторий</a> и <a href="/feats">черт</a>. Источники и ограничения показаны рядом с описаниями.</p>
-        </div>
-      </details>
-      <details id="check-character">
-        <summary>Что проверить на листе персонажа перед игрой?</summary>
-        <div class="answer">
-          <p>Откройте <a href="/ordinator">руководство проверки персонажа</a>: оно охватывает характеристики, владения, хиты, способности, заклинания, инвентарь и биографию. Для подготовки изображения персонажа доступен <a href="/tools/tokenator">токенатор</a>.</p>
-          <p>Вопросы о проверке листа можно обсудить в <a href="/discord">сообществе Лиги</a>.</p>
-        </div>
-      </details>
-      <details id="choose-equipment">
-        <summary>Где выбрать стартовое снаряжение, языки и безделушку?</summary>
-        <div class="answer">
-          <p>Начальное снаряжение описано в выбранных классе и предыстории. Проверьте <a href="/character-guide#starting-weapons">правила стартового оружия</a> и <a href="/rules/equipment#weapon-restrictions">ограничения огнестрела</a>.</p>
-          <p><a href="/rules/equipment#weapons">Оружие</a>, <a href="/rules/equipment#armor">броня</a> и <a href="/rules/equipment#tools">инструменты</a> собраны в разделе снаряжения. Таблицы <a href="/character-guide#languages">языков</a> и <a href="/character-guide#trinkets">безделушек</a> находятся в руководстве создания персонажа.</p>
-        </div>
-      </details>
+      <FaqAnswer id="join-league" question="С чего начать и где найти игру?">
+        <p>Присоединитесь к <a href="/discord">Discord Лиги</a>: там можно найти группу, пообщаться с мастерами и получить помощь. Для работы с ботом используйте <a href="/guides/entro">руководство Энтро</a>.</p>
+        <p>Перед подготовкой персонажа прочитайте <a href="/general-rules">общие правила Лиги</a> и <a href="/character-guide">руководство создания персонажа</a>.</p>
+      </FaqAnswer>
+      <FaqAnswer id="create-character" question="Как создать персонажа для Лиги?">
+        <p>В <a href="/character-guide">пошаговом руководстве</a> описаны выбор класса, происхождения, характеристик и снаряжения. Для подготовки доступны <a href="/tools/character-creator">конструктор персонажа</a> и <a href="/tools/point-buy">калькулятор Point Buy</a>.</p>
+        <p>Требования Лиги собраны в <a href="/general-rules#character-creation">правилах создания персонажа</a>. Перед игрой сверьте лист с <a href="/ordinator">руководством проверки персонажа</a>.</p>
+      </FaqAnswer>
+      <FaqAnswer id="allowed-options" question="Какие классы, виды и книги можно использовать? Что выбирать между 2014 и 2024?">
+        <p>Проверьте <a href="/allowed-materials">каталог разрешённых материалов</a>: там указаны допуск и совместимость редакций. При наличии версии 2024 она имеет приоритет; подробности и исключения приведены в каталоге.</p>
+        <p>Актуальные варианты находятся в разделах <a href="/classes">классов</a>, <a href="/races">видов</a>, <a href="/backgrounds">предысторий</a> и <a href="/feats">черт</a>. Источники и ограничения показаны рядом с описаниями.</p>
+      </FaqAnswer>
+      <FaqAnswer id="check-character" question="Что проверить на листе персонажа перед игрой?">
+        <p>Откройте <a href="/ordinator">руководство проверки персонажа</a>: оно охватывает характеристики, владения, хиты, способности, заклинания, инвентарь и биографию. Для подготовки изображения персонажа доступен <a href="/tools/tokenator">токенатор</a>.</p>
+        <p>Вопросы о проверке листа можно обсудить в <a href="/discord">сообществе Лиги</a>.</p>
+      </FaqAnswer>
+      <FaqAnswer id="choose-equipment" question="Где выбрать стартовое снаряжение, языки и безделушку?">
+        <p>Начальное снаряжение описано в выбранных классе и предыстории. Проверьте <a href="/character-guide#starting-weapons">правила стартового оружия</a> и <a href="/rules/equipment#weapon-restrictions">ограничения огнестрела</a>.</p>
+        <p><a href="/rules/equipment#weapons">Оружие</a>, <a href="/rules/equipment#armor">броня</a> и <a href="/rules/equipment#tools">инструменты</a> собраны в разделе снаряжения. Таблицы <a href="/character-guide#languages">языков</a> и <a href="/character-guide#trinkets">безделушек</a> находятся в руководстве создания персонажа.</p>
+      </FaqAnswer>
     </section>
 
     <section id="after-game" aria-labelledby="after-game-title">
       <h2 id="after-game-title">После игры</h2>
-      <details id="record-rewards">
-        <summary>Где посмотреть правила наград и развития персонажа?</summary>
-        <div class="answer">
-          <p>Правила Очков Прогресса (ОП), Очков Сокровищ (ОС) и повышения уровня собраны в <a href="/general-rules#progress">разделе развития персонажа</a>. Диапазоны уровней для приключений приведены в <a href="/general-rules#game-stages">этапах игры</a>, а использование Дней Простоя (ДП) — в <a href="/rules/downtime-activities">активностях простоя</a>.</p>
-          <p>Для работы с ботом и учёта персонажа используйте <a href="/guides/entro">руководство Энтро</a>; общую историю игр можно посмотреть в <a href="/tools/game-stats">игровой статистике</a>.</p>
-        </div>
-      </details>
-      <details id="spend-downtime">
-        <summary>На что потратить дни простоя и как изготовить предмет?</summary>
-        <div class="answer">
-          <p>В <a href="/rules/downtime-activities">активностях простоя</a> собраны доступные занятия, их стоимость, время и требования. Для изготовления также пригодятся <a href="/rules/equipment#tools">таблицы инструментов</a> и <a href="/magic-items">каталог магических предметов</a>.</p>
-          <p>Управление укреплённым владением описано отдельно в <a href="/bastions">правилах бастионов</a>.</p>
-        </div>
-      </details>
-      <details id="trade-items">
-        <summary>Где правила обмена и продажи добычи?</summary>
-        <div class="answer">
-          <p>Проверьте <a href="/general-rules#trade">правила торговли</a> и <a href="/general-rules#progress">правила Очков Сокровищ</a>. Для продажи магических предметов есть отдельная активность в <a href="/rules/downtime-activities">правилах простоя</a>.</p>
-          <p>Полные описания снаряжения и его стоимость доступны в каталогах <a href="/items">обычных</a> и <a href="/magic-items">магических предметов</a>.</p>
-        </div>
-      </details>
-      <details id="death-and-rebuild">
-        <summary>Что делать при смерти персонажа или если хочется изменить сборку?</summary>
-        <div class="answer">
-          <p>Обратитесь к разделам <a href="/general-rules#character-death">смерти персонажа</a> и <a href="/general-rules#character-rebuild">пересборки персонажа</a>. Восстановление в Гейтхаусе и его затраты описаны в <a href="/rules/downtime-activities">активностях простоя</a>, травмы — в <a href="/rules/injuries">отдельном разделе</a>.</p>
-        </div>
-      </details>
+      <FaqAnswer id="record-rewards" question="Где посмотреть правила наград и развития персонажа?">
+        <p>Правила Очков Прогресса (ОП), Очков Сокровищ (ОС) и повышения уровня собраны в <a href="/general-rules#progress">разделе развития персонажа</a>. Диапазоны уровней для приключений приведены в <a href="/general-rules#game-stages">этапах игры</a>, а использование Дней Простоя (ДП) — в <a href="/rules/downtime-activities">активностях простоя</a>.</p>
+        <p>Для работы с ботом и учёта персонажа используйте <a href="/guides/entro">руководство Энтро</a>; общую историю игр можно посмотреть в <a href="/tools/game-stats">игровой статистике</a>.</p>
+      </FaqAnswer>
+      <FaqAnswer id="spend-downtime" question="На что потратить дни простоя и как изготовить предмет?">
+        <p>В <a href="/rules/downtime-activities">активностях простоя</a> собраны доступные занятия, их стоимость, время и требования. Для изготовления также пригодятся <a href="/rules/equipment#tools">таблицы инструментов</a> и <a href="/magic-items">каталог магических предметов</a>.</p>
+        <p>Управление укреплённым владением описано отдельно в <a href="/bastions">правилах бастионов</a>.</p>
+      </FaqAnswer>
+      <FaqAnswer id="trade-items" question="Где правила обмена и продажи добычи?">
+        <p>Проверьте <a href="/general-rules#trade">правила торговли</a> и <a href="/general-rules#progress">правила Очков Сокровищ</a>. Для продажи магических предметов есть отдельная активность в <a href="/rules/downtime-activities">правилах простоя</a>.</p>
+        <p>Полные описания снаряжения и его стоимость доступны в каталогах <a href="/items">обычных</a> и <a href="/magic-items">магических предметов</a>.</p>
+      </FaqAnswer>
+      <FaqAnswer id="death-and-rebuild" question="Что делать при смерти персонажа или если хочется изменить сборку?">
+        <p>Обратитесь к разделам <a href="/general-rules#character-death">смерти персонажа</a> и <a href="/general-rules#character-rebuild">пересборки персонажа</a>. Восстановление в Гейтхаусе и его затраты описаны в <a href="/rules/downtime-activities">активностях простоя</a>, травмы — в <a href="/rules/injuries">отдельном разделе</a>.</p>
+      </FaqAnswer>
     </section>
 
     <section id="rules-questions" aria-labelledby="rules-questions-title">
       <h2 id="rules-questions-title">Вопросы по правилам</h2>
-      <details id="find-rule">
-        <summary>Как быстро найти нужное правило?</summary>
-        <div class="answer">
-          <p>Откройте <a href="/search">общий поиск</a> или нажмите <kbd>Ctrl</kbd>+<kbd>K</kbd> / <kbd>⌘</kbd>+<kbd>K</kbd>. Для терминов и состояний используйте <a href="/glossary">глоссарий</a>, для полного текста источника — <a href="/books">библиотеку книг</a>.</p>
-          <p>Поправки Лиги доступны из тематических страниц: <a href="/rules/equipment">снаряжение</a>, <a href="/races#race-attributes">виды</a>, <a href="/rules/injuries">травмы</a> и <a href="/general-rules#consumable-components">расходуемые компоненты</a>.</p>
-        </div>
-      </details>
-      <details id="rules-disagreement">
-        <summary>Что делать, если правило непонятно или возник спор?</summary>
-        <div class="answer">
-          <p>Найдите текст правила и его источник через <a href="/search">поиск</a>, проверьте <a href="/allowed-materials">редакцию и ограничения Лиги</a>. Ссылку на конкретное описание можно передать мастеру для обсуждения.</p>
-          <p>Вопросы, на которые опубликованные материалы не дают ответа, можно вынести на обсуждение в <a href="/discord">Discord Лиги</a>.</p>
-        </div>
-      </details>
+      <FaqAnswer id="potion-use" question="Можно ли выпить зелье или дать его другому существу за обычное действие?">
+        <p><strong>По D&amp;D 2024 выпить зелье самому или влить его другому существу можно за Бонусное действие.</strong> В свой ход у вас одно Бонусное действие. Если оно уже потрачено, использовать Действие вместо него нельзя. Поэтому выпить или влить два зелья за ход, потратив обычное и Бонусное действия, по базовым правилам нельзя.</p>
+        <p>Порядок использования зелий указан в правилах магических предметов редакции 2024. Старое общее правило «Использование предмета» из Книги игрока 2014 не даёт зельям дополнительного способа применения. Для масел время нанесения смотрите в описании предмета.</p>
+        <p>Мастер Лиги может разрешить на своей игре выпить или влить зелье за Действие. Максимальное лечение без броска тоже требует отдельной договорённости с мастером. Оба варианта обсуждались как домашние правила.</p>
+        <p><a href="/books/dmg-2024-ru/magic-item-rules/#p186-11">Руководство Мастера 2024, с. 186 — зелья</a> · <a href="/books/phb-2024-ru/actions/#p14-9">Книга игрока 2024, с. 14 — бонусные действия</a></p>
+      </FaqAnswer>
+      <FaqAnswer id="find-rule" question="Как быстро найти нужное правило?">
+        <p>Откройте <a href="/search">общий поиск</a> или нажмите <kbd>Ctrl</kbd>+<kbd>K</kbd> / <kbd>⌘</kbd>+<kbd>K</kbd>. Для терминов и состояний используйте <a href="/glossary">глоссарий</a>, для полного текста источника — <a href="/books">библиотеку книг</a>.</p>
+        <p>Поправки Лиги доступны из тематических страниц: <a href="/rules/equipment">снаряжение</a>, <a href="/races#race-attributes">виды</a>, <a href="/rules/injuries">травмы</a> и <a href="/general-rules#consumable-components">расходуемые компоненты</a>.</p>
+      </FaqAnswer>
+      <FaqAnswer id="rules-disagreement" question="Что делать, если правило непонятно или возник спор?">
+        <p>Найдите текст правила и его источник через <a href="/search">поиск</a>, проверьте <a href="/allowed-materials">редакцию и ограничения Лиги</a>. Ссылку на конкретное описание можно передать мастеру для обсуждения.</p>
+        <p>Вопросы, на которые опубликованные материалы не дают ответа, можно вынести на обсуждение в <a href="/discord">Discord Лиги</a>.</p>
+      </FaqAnswer>
     </section>
 
     <section id="reference-tables" aria-labelledby="reference-tables-title">
@@ -135,14 +109,8 @@ import Layout from '../layouts/Layout.astro';
   .intro { line-height: 1.65; }
   .faq-nav { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; margin: 1.5rem 0 2rem; }
   section { margin: 2rem 0; }
-  details { background: var(--card-bg); border: 1px solid var(--card-border); border-radius: .5rem; margin: .75rem 0; }
-  summary { padding: 1rem; font-weight: 600; cursor: pointer; line-height: 1.5; }
-  .answer { padding: 0 1rem .75rem; line-height: 1.65; }
-  .answer p { max-width: none; margin: .5rem 0; }
   .reference-links { padding-left: 1.5rem; }
   .reference-links li { margin: .75rem 0; }
   :target { scroll-margin-top: 6rem; }
-  details:target, .reference-links li:target { outline: 2px solid var(--primary); outline-offset: 3px; }
-  summary:focus-visible { outline: 2px solid var(--primary); outline-offset: 3px; border-radius: .5rem; }
-  @media (max-width: 600px) { summary { padding: .75rem; } .answer { padding: 0 .75rem .75rem; } }
+  .reference-links li:target { outline: 2px solid var(--primary); outline-offset: 3px; }
 </style>

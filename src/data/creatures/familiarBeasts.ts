@@ -216,22 +216,6 @@ export const additionalFamiliarBeasts: Creature[] = [
     information: [],
   }),
   beast({
-    id: "crow-wdmm", name: "Ворона", nameEn: "Crow",
-    source: source("WDMM", "Crow", 302), size: "Крошечный",
-    armorClass: "12", hitPoints: "1", hitDice: "1к4 - 1", speed: "10 футов, полёт 50 футов",
-    abilities: { str: 2, dex: 14, con: 8, int: 2, wis: 12, cha: 6 },
-    skills: "Восприятие +3",
-    senses: "Пассивное Восприятие 13",
-    challenge: "0 (10 опыта)", proficiencyBonus: "+2",
-    traits: [
-      { name: "Подражание", paragraphs: ["Ворона может подражать простым звукам, которые слышала, например шёпоту, младенческому плачу или стрекотанию животного. Слышащее их существо может распознать имитацию успешной проверкой Мудрости (Проницательность) Сл 10."] },
-    ],
-    actions: [
-      { name: "Клюв", paragraphs: ["Рукопашная атака: +4 к попаданию, досягаемость 5 футов. Попадание: 1 колющего урона."] },
-    ],
-    information: [],
-  }),
-  beast({
     id: "deer-xmm", name: "Олень", nameEn: "Deer",
     source: source("XMM", "Deer", 352), size: "Средний",
     armorClass: "13", hitPoints: "4", hitDice: "1к8", speed: "50 футов",
