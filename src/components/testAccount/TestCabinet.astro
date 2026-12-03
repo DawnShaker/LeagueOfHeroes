@@ -144,6 +144,7 @@ const { requestedMode = 'auto' } = Astro.props;
     type AccountRole
   } from '../../utils/testAccount';
   import { initializeMasterWorkspace } from './masterWorkspace';
+  import { hasTeamWorkspaceAccess } from '../../utils/teamWorkspace';
 
   const root = document.querySelector<HTMLElement>('#test-cabinet');
   const loading = document.querySelector<HTMLElement>('#cabinet-loading');
@@ -166,9 +167,9 @@ const { requestedMode = 'auto' } = Astro.props;
     return mode === 'team' ? 'Команда' : accountRoleLabels[mode];
   }
 
-  function redirectTeamLink(mode: AccountMode) {
+  function redirectTeamLink(mode: AccountMode, teamAccess: boolean) {
     const url = new URL(window.location.href);
-    if (mode !== 'team' && availableAccountModes(currentRole).includes('team') &&
+    if (mode !== 'team' && teamAccess &&
       (url.searchParams.has('workspace') || url.searchParams.has('card'))) {
       window.location.replace(accountModePath('team') + url.search + url.hash);
       return true;
@@ -186,15 +187,15 @@ const { requestedMode = 'auto' } = Astro.props;
     })[mode];
   }
 
-  function renderModeSwitcher(role: AccountRole, activeMode: AccountMode) {
+  function renderModeSwitcher(role: AccountRole, activeMode: AccountMode, teamAccess: boolean) {
     const switcher = document.querySelector<HTMLElement>('#mode-switcher');
     if (!switcher) return;
-    switcher.innerHTML = availableAccountModes(role).map((mode) => `
+    switcher.innerHTML = availableAccountModes(role, teamAccess).map((mode) => `
       <a href="${accountModePath(mode)}" class="${mode === activeMode ? 'is-active' : ''}" data-account-mode="${mode}" ${mode === activeMode ? 'aria-current="page"' : ''}>
         ${roleLabel(mode)}
       </a>
     `).join('');
-    if (availableAccountModes(role).includes('team') && ['master', 'admin', 'team'].includes(activeMode)) {
+    if (teamAccess) {
       const documents = document.createElement('a');
       documents.href = '/test/cabinet/documents/';
       documents.textContent = 'Документы';
@@ -524,7 +525,7 @@ const { requestedMode = 'auto' } = Astro.props;
       currentRole = localAccountPreviewProfile.role;
       currentCharacterSlots = localAccountPreviewProfile.character_slots;
       const mode = requestedMode === 'auto' ? defaultAccountMode(currentRole) : requestedMode;
-      if (redirectTeamLink(mode)) return;
+      if (redirectTeamLink(mode, true)) return;
       if (requestedMode === 'auto') {
         window.location.replace(accountModePath(mode) + window.location.search + window.location.hash);
         return;
@@ -540,7 +541,7 @@ const { requestedMode = 'auto' } = Astro.props;
       if (email) email.textContent = 'Локальная разработка без подключения аккаунта';
       if (signOut) signOut.hidden = true;
       if (notice) notice.hidden = false;
-      renderModeSwitcher(currentRole, mode);
+      renderModeSwitcher(currentRole, mode, true);
       showMode(mode);
       if (loading) loading.hidden = true;
       if (content) content.hidden = false;
@@ -578,13 +579,22 @@ const { requestedMode = 'auto' } = Astro.props;
 
     currentRole = normalizeAccountRole(profile.role);
     currentCharacterSlots = Math.max(1, Number(profile.character_slots) || 1);
-    const allowedModes = availableAccountModes(currentRole);
-    const mode = requestedMode === 'auto' ? defaultAccountMode(currentRole) : requestedMode;
+    let teamAccess = false;
+    try {
+      teamAccess = await hasTeamWorkspaceAccess(testAccountSupabase, currentRole);
+    } catch {
+      if (requestedMode === 'team') {
+        showError('Не удалось проверить доступ к рабочим пространствам. Обновите страницу.');
+        return;
+      }
+    }
+    const allowedModes = availableAccountModes(currentRole, teamAccess);
+    const mode = requestedMode === 'auto' ? defaultAccountMode(currentRole, teamAccess) : requestedMode;
     if (!allowedModes.includes(mode)) {
-      window.location.replace(accountModePath(defaultAccountMode(currentRole)) + window.location.search + window.location.hash);
+      window.location.replace(accountModePath(defaultAccountMode(currentRole, teamAccess)) + window.location.search + window.location.hash);
       return;
     }
-    if (redirectTeamLink(mode)) return;
+    if (redirectTeamLink(mode, teamAccess)) return;
     if ((mode === 'master' || mode === 'test_master') && !user.identities?.some(identity => identity.provider === 'discord')
       && user.app_metadata?.provider !== 'discord' && !user.app_metadata?.providers?.includes('discord')) {
       showError('Для кабинета мастера нужен вход через Discord.');
@@ -614,7 +624,7 @@ const { requestedMode = 'auto' } = Astro.props;
       avatarElement.hidden = false;
     }
 
-    renderModeSwitcher(currentRole, mode);
+    renderModeSwitcher(currentRole, mode, teamAccess);
     showMode(mode);
     if (loading) loading.hidden = true;
     if (content) content.hidden = false;
@@ -656,15 +666,17 @@ const { requestedMode = 'auto' } = Astro.props;
   .cabinet-error h1 { color: var(--primary); font: 800 clamp(2rem, 6vw, 3.5rem) Georgia, serif; }
   .cabinet-error p { max-width: 650px; color: var(--account-muted); line-height: 1.6; }
   .cabinet-error a { color: var(--account-gold); font-weight: 900; }
-  .profile-header { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; margin-bottom: 1rem; padding: 1.2rem; border: 1px solid var(--account-border); border-radius: 20px; background: var(--account-panel); }
+  .profile-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.5rem; margin-bottom: 1rem; padding: 1.2rem; border: 1px solid var(--account-border); border-radius: 20px; background: var(--account-panel); }
   .profile-person, .profile-actions { display: flex; align-items: center; gap: 1rem; }
-  .profile-person img { width: 70px; height: 70px; border: 2px solid rgba(226,180,72,.55); border-radius: 18px; object-fit: cover; }
+  .profile-person, .profile-person > div, .profile-actions, .mode-switcher { min-inline-size: 0; }
+  .profile-person > div { overflow-wrap: anywhere; }
+  .profile-person img { flex: none; width: 70px; height: 70px; border: 2px solid rgba(226,180,72,.55); border-radius: 18px; object-fit: cover; }
   .profile-person h1 { margin: .28rem 0 .1rem; color: var(--primary); font: 800 clamp(1.6rem, 4vw, 2.3rem) Georgia, serif; }
   .profile-person p { color: var(--account-muted); font-size: .85rem; }
   .role-badge { color: var(--account-gold); font-size: .68rem; font-weight: 900; letter-spacing: .13em; text-transform: uppercase; }
-  .profile-actions { align-items: stretch; }
-  .mode-switcher { display: flex; gap: .35rem; padding: .3rem; border: 1px solid var(--account-border); border-radius: 12px; background: var(--account-field); }
-  .mode-switcher :global(a) { display: grid; place-items: center; min-height: 38px; padding: .5rem .8rem; border-radius: 8px; color: var(--account-muted); text-decoration: none; font-weight: 800; }
+  .profile-actions { align-items: stretch; max-inline-size: 100%; }
+  .mode-switcher { display: flex; flex-wrap: wrap; gap: .35rem; padding: .3rem; border: 1px solid var(--account-border); border-radius: 12px; background: var(--account-field); }
+  .mode-switcher :global(a) { display: grid; place-items: center; min-height: 38px; padding: .5rem .8rem; border-radius: 8px; color: var(--account-muted); text-align: center; text-decoration: none; font-weight: 800; }
   .mode-switcher :global(a:hover), .mode-switcher :global(a.is-active) { color: #10182a; background: var(--account-gold-bg); }
   .ghost-button { padding: .65rem .9rem; border: 1px solid var(--account-border); border-radius: 10px; color: var(--account-text); background: transparent; cursor: pointer; font-weight: 800; }
   .ghost-button:hover { border-color: var(--primary); color: var(--link-hover); }
@@ -738,7 +750,5 @@ const { requestedMode = 'auto' } = Astro.props;
   }
   @media (max-width: 520px) {
     .profile-person { align-items: flex-start; }
-    .mode-switcher { overflow-x: auto; }
-    .mode-switcher :global(a) { white-space: nowrap; }
   }
 </style>

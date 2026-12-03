@@ -1,5 +1,6 @@
 import { withPrivateSession } from '../../utils/privateSession';
 import { normalizeAccountRole, testAccountSupabase as client } from '../../utils/testAccount';
+import { hasTeamWorkspaceAccess } from '../../utils/teamWorkspace';
 
 export interface DocumentFields {
   title: string;
@@ -91,7 +92,9 @@ export function createDocumentStore(userId: string, local: boolean) {
       if (local) return;
       const profile = await read<{ role: string } | null>(() => client!.from('user_profiles').select('role').eq('id', userId).maybeSingle());
       const role = normalizeAccountRole(profile?.role);
-      if (role !== 'admin' && role !== 'master') throw new Error('admin_document_forbidden');
+      if (!await withPrivateSession(() => hasTeamWorkspaceAccess(client!, role))) {
+        throw new Error('admin_document_forbidden');
+      }
     },
     async workspaces() {
       if (local) return readTeam().workspaces ?? [];

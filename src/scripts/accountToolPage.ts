@@ -1,6 +1,7 @@
 import { accountModePath, defaultAccountMode, isLocalAuthBypassEnabled, localAccountPreviewProfile, normalizeAccountRole, testAccountSupabase, type AccountRole } from '../utils/testAccount';
 import { cabinetToolPath,type CabinetTool } from '../utils/cabinetNavigation';
 import { isReferralId } from '../../supabase/functions/_shared/accountReferrals';
+import { hasTeamWorkspaceAccess } from '../utils/teamWorkspace';
 
 function setDocumentsMasterBack(back: HTMLAnchorElement) {
   back.href = accountModePath('master');
@@ -19,7 +20,7 @@ export async function accountToolContext(tool: CabinetTool, requiredRole?: Accou
   if (isLocalAuthBypassEnabled) {
     const target=new URL(cabinetToolPath(tool,true,defaultAccountMode('admin')),location.origin);
     const character=new URLSearchParams(location.search).get('character');
-    if(['development','reviews','lifecycle','dice','downtime','sheet'].includes(tool)&&character&&/^[0-9a-f-]{36}$/i.test(character))target.searchParams.set('character',character);
+    if(['development','reviews','lifecycle','dice','downtime','sheet','economy'].includes(tool)&&character&&/^[0-9a-f-]{36}$/i.test(character))target.searchParams.set('character',character);
     const review=new URLSearchParams(location.search).get('review');if(tool==='reviews'&&review&&/^[0-9a-f-]{36}$/i.test(review))target.searchParams.set('review',review);
     if(tool==='moderation'){const params=new URLSearchParams(location.search);for(const key of ['q','staff_q','page','staff_page']){const value=params.get(key);if(value)target.searchParams.set(key,value);}}
     if(tool==='support'){const params=new URLSearchParams(location.search);for(const key of ['bug','scope','status','q','page']){const value=params.get(key);if(value)target.searchParams.set(key,value);}}
@@ -36,6 +37,8 @@ export async function accountToolContext(tool: CabinetTool, requiredRole?: Accou
     if(tool==='chat'){const params=new URLSearchParams(location.search);for(const key of ['game','channel','dialog','message']){const value=params.get(key);if(value!==null)target.searchParams.set(key,value);}}
     if(tool==='profile'&&['#profile-collection','#profile-activity','#profile-referrals','#profile-shop','#profile-polls'].includes(location.hash))target.hash=location.hash;
     if(tool==='guide'&&location.hash==='#account-rewards')target.hash=location.hash;
+    if(tool==='rewards'&&location.hash==='#master-points')target.hash=location.hash;
+    if(tool==='notifications'&&location.hash==='#game-notification-queue')target.hash=location.hash;
     if(tool==='moderation'&&location.hash==='#moderation-chats')target.hash=location.hash;
     if(tool==='games'&&/^#game-application-[0-9a-f-]{36}$/i.test(location.hash))target.hash=location.hash;
     location.replace(target.pathname+target.search+target.hash);
@@ -50,15 +53,18 @@ export async function accountToolContext(tool: CabinetTool, requiredRole?: Accou
     if(profileError||!profile)throw new Error('Не удалось загрузить профиль. Повторите вход.');
     const role=normalizeAccountRole(profile.role);
     if (tool === 'documents') {
-      if (role !== 'admin' && role !== 'master') {
-        throw new Error('Документы доступны администраторам сайта и мастерам с доступом к рабочему пространству.');
+      if (!await hasTeamWorkspaceAccess(testAccountSupabase, role)) {
+        throw new Error('Документы доступны участникам рабочих пространств и администраторам.');
       }
     } else if (requiredRole && role !== requiredRole) {
       throw new Error('Этот раздел доступен администраторам сайта.');
     }
     const back = document.querySelector<HTMLAnchorElement>('#tool-back')!;
     if (tool === 'documents' && role === 'master') setDocumentsMasterBack(back);
-    if (!back.dataset.fixedBack) back.href=accountModePath(defaultAccountMode(role));
+    else if (tool === 'documents' && role !== 'admin') {
+      back.href = accountModePath(role);
+      back.textContent = 'В личный кабинет';
+    } else if (!back.dataset.fixedBack) back.href=accountModePath(defaultAccountMode(role));
     document.querySelector<HTMLElement>('#tool-profile')!.textContent=profile.display_name||'Лига Героев';
     document.querySelector<HTMLElement>('#tool-content')!.hidden=false;status.hidden=true;
     return {id:profile.id as string,role};

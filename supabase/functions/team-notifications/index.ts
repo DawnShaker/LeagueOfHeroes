@@ -58,13 +58,6 @@ Deno.serve(async (request: Request) => {
           notification.lease_id !== job.lease_id
         )
           continue;
-        const { data: eligible, error: roleError } = await client.rpc(
-          "team_is_master",
-          {
-            p_user: notification.recipient_id,
-          },
-        );
-        if (roleError) throw new Error("recipient_check_failed");
         const { data: liveCard, error: cardError } = await client
           .from("team_cards")
           .select("archived,completed,assignees")
@@ -78,7 +71,6 @@ Deno.serve(async (request: Request) => {
           .maybeSingle();
         if (cardError || memberError) throw new Error("recipient_check_failed");
         if (
-          !eligible ||
           !liveCard ||
           liveCard.archived ||
           !member ||

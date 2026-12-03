@@ -1,5 +1,12 @@
-export function canAccessTeamWorkspaces(role: unknown): boolean {
-  return role === "master" || role === "admin";
+import type { SupabaseClient } from "@supabase/supabase-js";
+import type { AccountRole } from "./testAccount";
+
+export async function hasTeamWorkspaceAccess(client: SupabaseClient, role: AccountRole): Promise<boolean> {
+  if (role === "admin") return true;
+  // RLS lists only workspaces accessible to the signed-in account.
+  const { data, error } = await client.from("team_workspaces").select("id").limit(1);
+  if (error) throw new Error("Не удалось проверить доступ к рабочим пространствам.", { cause: error });
+  return Boolean(data?.length);
 }
 
 export interface TeamWorkspace {

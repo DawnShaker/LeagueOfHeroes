@@ -12,7 +12,6 @@ import {
   toLocalDateInput,
   validateTeamCard,
   notificationErrorLabel,
-  canAccessTeamWorkspaces,
   type TeamWorkspace,
   type TeamMember,
   type TeamList,
@@ -60,10 +59,6 @@ export async function initializeTeamWorkspace(
 ) {
   const root = document.querySelector<HTMLElement>("#team-workspace");
   if (!root) return;
-  if (!canAccessTeamWorkspaces(accountRole)) {
-    root.hidden = true;
-    return;
-  }
   const local =
     isLocalAuthBypassEnabled && userId === localAccountPreviewProfile.id;
   if (root.dataset.initialized || (!client && !local)) return;
@@ -100,6 +95,7 @@ export async function initializeTeamWorkspace(
     deletingListId = "";
   const dialog = el<HTMLDialogElement>("tw-card-dialog");
   const form = el<HTMLFormElement>("tw-card-form");
+  const workspaceDocuments = root.querySelector<HTMLAnchorElement>("#tw-documents");
   const documentsLink = document.createElement("a");
   documentsLink.className = "ghost-button";
   documentsLink.textContent = "Документы карточки";
@@ -194,10 +190,10 @@ export async function initializeTeamWorkspace(
     el("tw-export").hidden = workspaces.length === 0;
     el("tw-empty").hidden = exists;
     el("tw-content").hidden = !exists;
-    const workspaceDocuments = el<HTMLAnchorElement>("tw-documents");
-    workspaceDocuments.hidden = !exists;
-    if (exists) workspaceDocuments.href = `/test/cabinet/documents/?${new URLSearchParams({ workspace: workspaceId })}`;
     if (!exists) return;
+    if (workspaceDocuments) {
+      workspaceDocuments.href = `/test/cabinet/documents/?${new URLSearchParams({ workspace: workspaceId })}`;
+    }
     el("tw-description").textContent =
       workspaces.find((w) => w.id === workspaceId)?.description || "";
     for (const id of ["board", "calendar", "members", "activity"])

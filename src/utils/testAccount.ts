@@ -66,16 +66,15 @@ export function normalizeAccountRole(value: unknown): AccountRole {
   return 'player';
 }
 
-export function availableAccountModes(role: AccountRole): AccountMode[] {
-  if (role === 'admin') return [...accountRoles, 'team'];
-  if (role === 'master') return ['player', 'test_master', 'master', 'team'];
-  if (role === 'test_master') return ['player', 'test_master'];
-  return ['player'];
+export function availableAccountModes(role: AccountRole, teamAccess = role === 'admin' || role === 'master'): AccountMode[] {
+  const modes: AccountMode[] = accountRoles.slice(0, Math.max(1, accountRoles.indexOf(role) + 1));
+  if (teamAccess) modes.push('team');
+  return modes;
 }
 
-export function defaultAccountMode(role: AccountRole): AccountMode {
+export function defaultAccountMode(role: AccountRole, teamAccess?: boolean): AccountMode {
   const saved = window.localStorage.getItem(accountModeStorageKey) as AccountMode | null;
-  return saved && availableAccountModes(role).includes(saved) ? saved : role;
+  return saved && availableAccountModes(role, teamAccess).includes(saved) ? saved : role;
 }
 
 export function accountModePath(mode: AccountMode): string {

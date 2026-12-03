@@ -118,3 +118,11 @@ select
     to_regprocedure('public.admin_document_save(uuid,uuid,integer,uuid,jsonb,integer)'),
     to_regprocedure('public.admin_document_canvas_save(uuid,uuid,integer,uuid,text,jsonb,integer)')
   ) and prosrc like '%team_access(p_workspace, ''write'')%') as team_documents_save_by_workspace;
+
+-- Team membership: access, assignment and notifications use workspace membership.
+select (select count(*) = 4 from pg_proc where oid in (
+  to_regprocedure('public.team_access(uuid,text)'),
+  to_regprocedure('public.team_set_member(uuid,text,text)'),
+  to_regprocedure('public.team_queue_message(uuid,text)'),
+  to_regprocedure('public.team_claim_notifications()')
+) and prosrc not like '%team_is_master%') as team_access_by_membership;
