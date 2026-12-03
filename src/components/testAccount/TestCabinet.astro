@@ -1,5 +1,6 @@
 ---
 import MasterWorkspace from './MasterWorkspace.astro';
+import TeamWorkspace from './TeamWorkspace.astro';
 import type { AccountMode } from '../../utils/testAccount';
 
 interface Props {
@@ -23,7 +24,7 @@ const { requestedMode = 'auto' } = Astro.props;
 
   <div id="cabinet-content" hidden>
     <p id="local-account-preview-notice" class="local-preview-notice" role="status" hidden>
-      Локальная разработка: профиль администратора без входа через Discord. Доступны режимы игрока, тестового мастера, мастера и администратора. Правки правил сохраняются в этом браузере; облачные данные и управление настоящими пользователями доступны после авторизации на сайте.
+      Локальная разработка: профиль администратора без входа через Discord. Доступны режимы игрока, тестового мастера, мастера, администратора и вкладка «Команда». Правки правил сохраняются в этом браузере; облачные данные и управление настоящими пользователями доступны после авторизации на сайте.
     </p>
     <header class="profile-header">
       <div class="profile-person">
@@ -42,6 +43,8 @@ const { requestedMode = 'auto' } = Astro.props;
     </header>
 
     <div id="mode-description" class="mode-description"></div>
+
+    {requestedMode === 'team' && <section id="team-dashboard" hidden><TeamWorkspace /></section>}
 
     <section id="player-dashboard" class="dashboard-grid" hidden>
       <article class="dashboard-card dashboard-card-featured">
@@ -159,8 +162,18 @@ const { requestedMode = 'auto' } = Astro.props;
     if (errorPanel) errorPanel.hidden = false;
   }
 
-  function roleLabel(role: AccountRole) {
-    return accountRoleLabels[role];
+  function roleLabel(mode: AccountMode) {
+    return mode === 'team' ? 'Команда' : accountRoleLabels[mode];
+  }
+
+  function redirectTeamLink(mode: AccountMode) {
+    const url = new URL(window.location.href);
+    if (mode !== 'team' && availableAccountModes(currentRole).includes('team') &&
+      (url.searchParams.has('workspace') || url.searchParams.has('card'))) {
+      window.location.replace(accountModePath('team') + url.search + url.hash);
+      return true;
+    }
+    return false;
   }
 
   function modeDescription(mode: AccountMode) {
@@ -168,7 +181,8 @@ const { requestedMode = 'auto' } = Astro.props;
       player: 'Личный режим игрока: персонажи, приглашения и участие в кампаниях.',
       test_master: 'Режим тестового мастера: руководство по тестовой игре и доступные вашей роли правила открытого стола.',
       master: 'Режим мастера: правила открытого стола, подготовка игр и мастерские инструменты.',
-      admin: 'Режим администратора: пользователи, роли и контроль тестового контура.'
+      admin: 'Режим администратора: пользователи, роли и контроль тестового контура.',
+      team: 'Рабочие пространства совета мастеров и администрации: задачи, встречи и решения.'
     })[mode];
   }
 
@@ -180,16 +194,27 @@ const { requestedMode = 'auto' } = Astro.props;
         ${roleLabel(mode)}
       </a>
     `).join('');
+    if (availableAccountModes(role).includes('team') && ['master', 'admin', 'team'].includes(activeMode)) {
+      const documents = document.createElement('a');
+      documents.href = '/test/cabinet/documents/';
+      documents.textContent = 'Документы';
+      switcher.append(documents);
+    }
   }
 
   function showMode(mode: AccountMode) {
-    for (const candidate of accountRoles) {
+    for (const candidate of [...accountRoles, 'team']) {
       const panel = document.querySelector<HTMLElement>(`#${candidate}-dashboard`);
       if (panel) panel.hidden = candidate !== mode;
     }
     const description = document.querySelector<HTMLElement>('#mode-description');
     if (description) description.textContent = modeDescription(mode);
     window.localStorage.setItem(accountModeStorageKey, mode);
+  }
+
+  async function loadTeamWorkspace() {
+    const { initializeTeamWorkspace } = await import('./teamWorkspace');
+    await initializeTeamWorkspace(currentUserId, currentRole);
   }
 
   function formatDate(value: string | null) {
@@ -499,6 +524,7 @@ const { requestedMode = 'auto' } = Astro.props;
       currentRole = localAccountPreviewProfile.role;
       currentCharacterSlots = localAccountPreviewProfile.character_slots;
       const mode = requestedMode === 'auto' ? defaultAccountMode(currentRole) : requestedMode;
+      if (redirectTeamLink(mode)) return;
       if (requestedMode === 'auto') {
         window.location.replace(accountModePath(mode) + window.location.search + window.location.hash);
         return;
@@ -518,6 +544,7 @@ const { requestedMode = 'auto' } = Astro.props;
       showMode(mode);
       if (loading) loading.hidden = true;
       if (content) content.hidden = false;
+      if (mode === 'team') await loadTeamWorkspace();
       if (mode === 'admin') await loadAdminUsers();
       if (mode === 'player') initializeLocalPlayer();
       if (mode === 'master' || mode === 'test_master') await initializeMasterWorkspace(currentUserId, mode === 'test_master' ? 'test_master' : currentRole);
@@ -530,7 +557,8 @@ const { requestedMode = 'auto' } = Astro.props;
 
     const { data: sessionData } = await testAccountSupabase.auth.getSession();
     if (!sessionData.session) {
-      const next = encodeURIComponent(window.location.pathname);
+      const { pathname, search, hash } = window.location;
+      const next = encodeURIComponent(requestedMode === 'team' ? pathname + search + hash : pathname);
       window.location.replace(`/test/auth/?next=${next}`);
       return;
     }
@@ -556,6 +584,7 @@ const { requestedMode = 'auto' } = Astro.props;
       window.location.replace(accountModePath(defaultAccountMode(currentRole)) + window.location.search + window.location.hash);
       return;
     }
+    if (redirectTeamLink(mode)) return;
     if ((mode === 'master' || mode === 'test_master') && !user.identities?.some(identity => identity.provider === 'discord')
       && user.app_metadata?.provider !== 'discord' && !user.app_metadata?.providers?.includes('discord')) {
       showError('Для кабинета мастера нужен вход через Discord.');
@@ -589,6 +618,7 @@ const { requestedMode = 'auto' } = Astro.props;
     showMode(mode);
     if (loading) loading.hidden = true;
     if (content) content.hidden = false;
+    if (mode === 'team') await loadTeamWorkspace();
     if (mode === 'player') {
       await Promise.all([loadCharacters(), loadSyncTokens()]);
     }

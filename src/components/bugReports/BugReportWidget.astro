@@ -11,7 +11,7 @@ const publicSupabaseAnonKey=import.meta.env.PUBLIC_SUPABASE_ANON_KEY||process.en
   <span>Баг-репорты</span>
  </button>
  <dialog id="bug-report-dialog" {...{closedby:'any'}} aria-labelledby="bug-report-heading" aria-describedby="bug-report-privacy">
-  <header class="bug-report-heading"><div><span class="bug-report-eyebrow">Помощь сайту</span><h2 id="bug-report-heading">Баг-репорты</h2></div><button id="bug-report-close" type="button" aria-label="Закрыть баг-репорты" autofocus>×</button></header>
+  <header class="bug-report-heading"><div><span class="bug-report-eyebrow">Помощь сайту</span><h2 id="bug-report-heading">Баг-репорты</h2></div><button id="bug-report-close" type="button" aria-label="Закрыть баг-репорты">×</button></header>
   <p id="bug-report-privacy">Сообщите об ошибке на этой странице. Текст, скриншоты и ответы видны только вам и администраторам.</p>
   <p id="bug-report-status" role="status" aria-live="polite"></p>
   <div id="bug-report-login" hidden><p>Войдите в аккаунт, чтобы отправить баг-репорт и прочитать ответы. После входа вы вернётесь на эту страницу.</p><a id="bug-report-sign-in" class="bug-report-primary" href="/test/auth/" target="_top">Войти в аккаунт</a><button id="bug-report-auth-retry" type="button" class="bug-report-secondary">Проверить вход</button></div>
