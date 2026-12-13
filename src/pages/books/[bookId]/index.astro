@@ -9,7 +9,7 @@ interface Props { book: Book }
 const { book } = Astro.props;
 const groups = bookSectionGroups(book);
 ---
-<Layout title={`${book.title} — Библиотека Лиги Героев`}>
+<Layout title={`${book.title} (${book.edition}) — Библиотека Лиги Героев`} description={book.description} socialImage={book.cover}>
   <BookShell book={book}>
     <header class="book-reading-header">
       <p class="books-eyebrow">Dungeons & Dragons · {book.edition}</p>

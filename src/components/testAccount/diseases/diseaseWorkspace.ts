@@ -1,11 +1,22 @@
-import { diseaseEntries } from '../../data/diseases';
-import type { DiseaseMechanics, DiseaseWorkspaceStore, DueDiseaseEvent, LocalDiseaseCase } from '../../types/disease';
-import { canTrackDisease, diseaseInline, diseaseSearchText, escapeDiseaseHtml as esc, formatDuration, formatGameTime, materialLabels, normalizeDiseaseText, progressionLabels } from '../../utils/diseaseCatalog';
-import { diseaseSourceBook, diseaseSourceSummary, matchesDiseaseSource, sourceKindLabels, sourceScopeLabels, sourceStatusLabels } from '../../utils/diseaseSources';
-import { advanceDiseaseTime, applyDiseaseCheck, caseState, correctLastDiseaseEvent, createDiseaseCase, incubationMinutes, logDiseaseEvent, MAX_GAME_MINUTE, newDiseaseId, newDiseaseStore, parseDiseaseStore, pendingDiseaseEvents, requestDiseaseRest, resolveDiseaseEvent, rollDiseaseDice, validateMechanics } from '../../utils/diseaseProgression';
-import { accountModePath, defaultAccountMode, isLocalAuthBypassEnabled, isTestAccountConfigured, localAccountPreviewProfile, normalizeAccountRole, testAccountSupabase } from '../../utils/testAccount';
+import { diseaseEntries } from '../../../data/diseases/diseases';
+import { diseaseConversionRuleById } from '../../../data/diseases/diseaseConversionRules';
+import { diseaseEntryVariants } from '../../../utils/diseases/diseaseVariants';
+import { compareDiseaseEditions, diseaseEditionLabel, preferredDiseaseEntries } from '../../../utils/diseases/diseaseEditions';
+import { diseaseAtFourELevel, fourELevels, isFourELevel } from '../../../utils/diseases/diseaseFourELevel';
+import type { DiseaseMechanics, DiseaseWorkspaceStore, DueDiseaseEvent, LocalDiseaseCase } from '../../../types/diseases/disease';
+import { canTrackDisease, diseaseInline, diseaseSearchText, escapeDiseaseHtml as esc, formatDuration, formatGameTime, materialLabels, normalizeDiseaseText, progressionLabels } from '../../../utils/diseases/diseaseCatalog';
+import { diseaseCitationKey, diseaseSourceBook, diseaseSourceSummary, matchesDiseaseSource, sourceKindLabels, sourceScopeLabels, sourceStatusLabels } from '../../../utils/diseases/diseaseSources';
+import { tracksEyebright, advanceDiseaseTime, applyDiseaseCheck, caseState, correctLastDiseaseEvent, createDiseaseCase, incubationMinutes, logDiseaseEvent, MAX_GAME_MINUTE, newDiseaseId, newDiseaseStore, parseDiseaseStore, pendingDiseaseEvents, requestDiseaseRest, resolveDiseaseEvent, rollDiseaseDice, validateMechanics } from '../../../utils/diseases/diseaseProgression';
+import { accountModePath, defaultAccountMode, isLocalAuthBypassEnabled, isTestAccountConfigured, localAccountPreviewProfile, normalizeAccountRole, testAccountSupabase } from '../../../utils/testAccount';
 const byId = new Map(diseaseEntries.map(e => [e.id, e]));
-const searchIndex = new Map(diseaseEntries.map(e => [e.id, diseaseSearchText(e)]));
+const byFamily = new Map<string, typeof diseaseEntries>();
+for (const entry of diseaseEntries) {
+    const members = byFamily.get(entry.family);
+    if (members) members.push(entry);
+    else byFamily.set(entry.family, [entry]);
+}
+for (const members of byFamily.values()) members.sort(compareDiseaseEditions);
+const searchIndex = new Map(diseaseEntries.map(e => [e.id, normalizeDiseaseText(`${diseaseSearchText(e)} ${diseaseEditionLabel(e)}`)]));
 const phaseLabels = { incubation: 'Инкубация', active: 'Активна', recovered: 'Излечена', closed: 'Завершён', exposure: 'Без заражения' };
 const activeCase = (c: LocalDiseaseCase) => c.phase === 'incubation' || c.phase === 'active';
 const section = (title: string, content: string) => `<section class="dw-reader-section"><h3>${esc(title)}</h3>${content}</section>`;
@@ -70,12 +81,14 @@ function mountWorkspace(root: HTMLElement, userId: string): void {
     const select = (id: string) => el<HTMLSelectElement>(id);
     const storageKey = `loh-disease-workspace-v1:${userId}`;
     let store = newDiseaseStore(), savedRaw: string | null = null, storageEnabled = true, conflict = false, authorized = true;
-    let selectedEntry = '', selectedCharacter = '', selectedCase = '', tab = 'catalog', pageSize = 32, listScroll = 0;
+    let selectedEntry = '', selectedVariant = '', selectedCharacter = '', selectedCase = '', tab = 'catalog', pageSize = 32, listScroll = 0;
+    let selectedDiseaseLevel: number | null = null;
     let onSubmit: (data: FormData) => void = () => { };
     let noticeTimer = 0;
     const dialog = el<HTMLDialogElement>('dw-dialog');
     const form = el<HTMLFormElement>('dw-dialog-form');
-    const filterIds: Record<string, string> = { transmission: 'disease-transmission-filter', impact: 'disease-impact-filter', pace: 'dw-pace', treatment: 'dw-treatment', kind: 'dw-kind', group: 'disease-group-filter', progression: 'disease-progression-filter', readiness: 'dw-readiness', book: 'dw-book-filter', sourceEdition: 'dw-source-edition', sourceStatus: 'dw-source-status' };
+    const emptyReader = el('dw-reader').innerHTML;
+    const filterIds: Record<string, string> = { transmission: 'disease-transmission-filter', impact: 'disease-impact-filter', pace: 'dw-pace', treatment: 'dw-treatment', kind: 'dw-kind', group: 'disease-group-filter', progression: 'disease-progression-filter', readiness: 'dw-readiness', conversion: 'dw-conversion', book: 'dw-book-filter', sourceEdition: 'dw-source-edition', sourceStatus: 'dw-source-status' };
     function notice(message: string, isError = false): void {
         const node = el('dw-notice');
         node.hidden = false;
@@ -181,6 +194,8 @@ function mountWorkspace(root: HTMLElement, userId: string): void {
         set('sort', select('disease-sort').value === 'family' ? '' : select('disease-sort').value);
         set('favorites', input('dw-favorites').checked ? '1' : '');
         set('disease', selectedEntry);
+        set('variant', selectedVariant);
+        set('diseaseLevel', selectedDiseaseLevel === null ? '' : String(selectedDiseaseLevel));
         set('tab', tab === 'catalog' ? '' : tab);
         // Personal character IDs and diagnoses are never put into shareable links.
         if (push)
@@ -196,6 +211,11 @@ function mountWorkspace(root: HTMLElement, userId: string): void {
         select('disease-sort').value = sort === 'name' || sort === 'source' ? sort : 'family';
         input('dw-favorites').checked = p.get('favorites') === '1';
         selectedEntry = byId.has(p.get('disease') || '') ? p.get('disease')! : '';
+        const base = byId.get(selectedEntry);
+        selectedVariant = base && diseaseEntryVariants(base).some(v => v.conversion?.variantId === p.get('variant')) ? p.get('variant')! : '';
+        const linkedLevel = Number(p.get('diseaseLevel'));
+        const fourELevel = base?.conversion?.fourELevel;
+        selectedDiseaseLevel = fourELevel && isFourELevel(linkedLevel, fourELevel.minLevel) ? linkedLevel : null;
         tab = ['catalog', 'tracker', 'rules'].includes(p.get('tab') || '') ? p.get('tab')! : 'catalog';
         pageSize = 32;
         switchTab(tab, false);
@@ -203,6 +223,11 @@ function mountWorkspace(root: HTMLElement, userId: string): void {
         root.querySelector('.dw-catalog-layout')!.classList.toggle('dw-reading', Boolean(selectedEntry));
         if (selectedEntry)
             renderEntry();
+        else {
+            const reader = el('dw-reader');
+            reader.innerHTML = emptyReader;
+            delete reader.dataset.entryId;
+        }
     }
     function switchTab(next: string, update = true): void {
         tab = next;
@@ -219,19 +244,20 @@ function mountWorkspace(root: HTMLElement, userId: string): void {
             root.querySelector('.dw-catalog-layout')!.classList.remove('dw-reading');
         const q = normalizeDiseaseText(input('disease-search').value);
         const matches = (key: string, field: string | string[]) => select(filterIds[key]).value === 'all' || (Array.isArray(field) ? field.includes(select(filterIds[key]).value) : field === select(filterIds[key]).value);
-        const entries = diseaseEntries.filter(e => (!q || q.split(/\s+/).every(word => searchIndex.get(e.id)!.includes(word))) &&
+        const words = q ? q.split(/\s+/) : [];
+        const sourceFilters = { book: select('dw-book-filter').value, edition: select('dw-source-edition').value, status: select('dw-source-status').value };
+        const matchingEntries = diseaseEntries.filter(e => words.every(word => searchIndex.get(e.id)!.includes(word)) &&
             (!input('dw-favorites').checked || store.favorites.includes(e.id)) && matches('transmission', e.transmissionTags) && matches('impact', e.impactTags) &&
-            matches('pace', e.pace) && matches('treatment', e.treatmentTags) && matches('kind', e.kind) && matches('group', e.sourceGroup) && matches('progression', e.progressionTags) && matches('readiness', e.readiness) &&
-            matchesDiseaseSource(e, { book: select('dw-book-filter').value, edition: select('dw-source-edition').value, status: select('dw-source-status').value }));
+            matches('pace', e.pace) && matches('treatment', e.treatmentTags) && matches('kind', e.kind) && matches('group', e.sourceGroup) && matches('progression', e.progressionTags) && matches('readiness', e.readiness) && matches('conversion', e.conversion ? 'converted' : 'pending') &&
+            (matchesDiseaseSource(e, sourceFilters) || diseaseEntryVariants(e).some(v => matchesDiseaseSource(v, sourceFilters))));
+        const entries = preferredDiseaseEntries(matchingEntries);
         const sort = select('disease-sort').value;
         entries.sort((a, b) => sort === 'source' ? a.index - b.index : sort === 'family' ? a.family.localeCompare(b.family, 'en') || a.index - b.index : (a.nameRu || a.name).localeCompare(b.nameRu || b.name, 'ru') || a.index - b.index);
-        let family = '';
+        const selectedFamily = byId.get(selectedEntry)?.family;
         el('disease-list').innerHTML = entries.slice(0, pageSize).map(e => {
-            const group = sort === 'family' && e.family !== family ? `<p class="dw-family">${esc(e.nameRu || e.aliases[0] || e.name)}</p>` : '';
-            family = e.family;
-            return `${group}<button type="button" class="dw-entry" data-entry="${e.id}" aria-pressed="${e.id === selectedEntry}"><span class="dw-entry-title">${esc(e.nameRu || e.name)}${store.favorites.includes(e.id) ? '<span aria-label="В избранном">★</span>' : ''}</span><span class="dw-entry-en">${esc(e.name)} · №${e.index}</span><span class="dw-tags">${tag(e.transmissionTags[0])}${e.infectionDc ? tag(`Сл ${e.infectionDc}`, true) : ''}${tag(e.impactTags[0])}${e.kind !== 'disease' ? tag(materialLabels[e.kind]) : ''}</span><span class="dw-entry-timing">${esc(e.incubation)} · ${esc(e.progressionTags[0])}</span><span class="dw-source-line">${esc(diseaseSourceSummary(e))}</span></button>`;
+            return `<button type="button" class="dw-entry" data-entry="${e.id}" aria-pressed="${e.family === selectedFamily}"><span class="dw-entry-title">${esc(e.nameRu || e.name)}${store.favorites.includes(e.id) ? '<span aria-label="В избранном">★</span>' : ''}</span><span class="dw-entry-en">${esc(e.name)} · ${esc(diseaseEditionLabel(e))}</span><span class="dw-tags">${tag(e.transmissionTags[0])}${e.infectionDc ? tag(`${e.conversion ? 'Сл' : 'Авторская Сл'} ${e.infectionDc}`, true) : ''}${tag(e.impactTags[0])}${e.kind !== 'disease' ? tag(materialLabels[e.kind]) : ''}${e.conversion ? tag(['lore', 'name'].includes(e.sourceIndex.references[0]?.scope) ? 'Авторский сценарий' : 'Конверсия 2024') : ''}</span><span class="dw-entry-timing">${esc(e.incubation)} · ${esc(e.progressionTags[0])}</span><span class="dw-source-line">${esc(diseaseSourceSummary(e))}</span></button>`;
         }).join('');
-        el('disease-result-count').textContent = `${entries.length} из ${diseaseEntries.length} · показано ${Math.min(pageSize, entries.length)}`;
+        el('disease-result-count').textContent = `${entries.length} из ${byFamily.size} · показано ${Math.min(pageSize, entries.length)}`;
         el('disease-no-results').hidden = entries.length > 0;
         el('dw-load-more').hidden = entries.length <= pageSize;
         if (updateUrl)
@@ -242,6 +268,8 @@ function mountWorkspace(root: HTMLElement, userId: string): void {
             return;
         listScroll = window.scrollY;
         selectedEntry = id;
+        selectedVariant = '';
+        selectedDiseaseLevel = null;
         root.querySelector('.dw-catalog-layout')!.classList.add('dw-reading');
         switchTab('catalog', false);
         renderCatalog(false);
@@ -251,25 +279,66 @@ function mountWorkspace(root: HTMLElement, userId: string): void {
             el('dw-reader').scrollIntoView({ block: 'start' });
         el('dw-reader').querySelector<HTMLElement>('h2')?.focus({ preventScroll: true });
     }
+    function currentEntry() {
+        const base = byId.get(selectedEntry);
+        if (!base) return undefined;
+        if (selectedDiseaseLevel !== null) return diseaseAtFourELevel(base, selectedDiseaseLevel);
+        return diseaseEntryVariants(base).find(v => v.conversion?.variantId === selectedVariant) ?? base;
+    }
     function renderEntry(): void {
-        const e = byId.get(selectedEntry);
+        const e = currentEntry();
         if (!e)
             return;
-        const variants = diseaseEntries.filter(v => v.id !== e.id && (v.family === e.family || e.relatedIds.includes(v.id)));
+        const editions = byFamily.get(e.family)!;
+        const related = e.relatedIds.flatMap(id => {
+            const version = byId.get(id);
+            return version && version.family !== e.family ? [version] : [];
+        });
+        const editionOptions = editions.map(version => {
+            const edition = diseaseEditionLabel(version);
+            const ambiguous = editions.some(other => other.id !== version.id && diseaseEditionLabel(other) === edition);
+            const label = ambiguous ? `${edition} · ${version.name}` : edition;
+            return `<option value="${esc(version.id)}"${version.id === e.id ? ' selected' : ''}>${esc(label)}</option>`;
+        }).join('');
         const m = e.mechanics;
-        el('dw-reader').innerHTML = `<header class="dw-reader-header"><button type="button" class="dw-button dw-reader-mobile-back" data-action="back-list">← К результатам</button><div class="dw-tags">${tag(materialLabels[e.kind])}${tag('Авторская адаптация', true)}${tag(sourceStatusLabels[e.sourceIndex.status])}${tag(e.readiness === 'prepared' ? 'Есть профиль учёта' : 'Требует решения мастера')}</div><h2 tabindex="-1">${esc(e.nameRu || e.name)}</h2><span class="dw-entry-en">${esc(e.name)} · №${e.index}</span><div class="dw-actions">${canTrackDisease(e) ? button('add-case', '＋ Добавить случай', true) : ''}${button('favorite', store.favorites.includes(e.id) ? '★ В избранном' : '☆ В избранное')}${button('copy-link', 'Ссылка')}</div></header>` +
+        const conversion = e.conversion;
+        const fourELevel = conversion?.fourELevel;
+        const levelPicker = fourELevel
+            ? `<label>Уровень ${fourELevel.levelOf === 'source' ? 'источника' : 'жертвы'} (4e)<select id="dw-disease-level">${fourELevels.filter(level => isFourELevel(level, fourELevel.minLevel)).map(level => `<option value="${level}"${fourELevel.level === level ? ' selected' : ''}>${level}</option>`).join('')}</select></label>`
+            : '';
+        const alternatives = diseaseEntryVariants(byId.get(selectedEntry)!);
+        const pfVariants = alternatives.some(v => v.conversion?.track);
+        const primaryLabel = pfVariants ? 'PF1 Core' : diseaseEditionLabel(byId.get(selectedEntry)!);
+        const ref = e.sourceIndex.references[0];
+        const narrative = ref?.scope === 'lore' || ref?.scope === 'name';
+        const indirect = ref && ref.status !== 'confirmed';
+        const evidenceLabel = indirect ? 'Источник указан по справочнику' : ref?.scope === 'name' ? 'Подтверждено только название' : narrative ? 'Подтверждено только описание' : sourceStatusLabels[e.sourceIndex.status];
+        const sourceTitle = indirect ? 'Что сообщает справочник' : narrative ? 'Что сказано в источнике' : 'Оригинальная механика: краткое изложение';
+        const detailKey = `${e.id}:${selectedVariant}`;
+        const reader = el('dw-reader');
+        const openDetails = new Set(reader.dataset.entryId === detailKey ? [...reader.querySelectorAll<HTMLDetailsElement>('details[data-conversion-detail][open]')].map(detail => detail.dataset.conversionDetail) : []);
+        reader.dataset.entryId = detailKey;
+        reader.innerHTML = `<header class="dw-reader-header"><button type="button" class="dw-button dw-reader-mobile-back" data-action="back-list">← К результатам</button><div class="dw-tags">${tag(materialLabels[e.kind])}${tag(narrative ? 'Авторский сценарий' : conversion ? 'Конверсия 2024 · homebrew' : 'Авторская адаптация', true)}${tag(evidenceLabel)}${tag(!canTrackDisease(e) ? 'Без учёта в журнале' : m.trigger !== 'manual' || m.effectIntervalMinutes || m.mode === 'timer' ? 'Есть профиль учёта' : conversion ? 'Ручной учёт' : e.readiness === 'prepared' ? 'Есть профиль учёта' : 'Требует решения мастера')}</div><h2 tabindex="-1">${esc(e.nameRu || e.name)}</h2><span class="dw-entry-en">${esc(e.name)} · №${e.index}</span><div class="dw-actions">${canTrackDisease(e) ? button('add-case', '＋ Добавить случай', true) : ''}${button('favorite', store.favorites.includes(e.id) ? '★ В избранном' : '☆ В избранное')}${button('copy-link', 'Ссылка')}</div></header>` +
+            (editions.length > 1 ? `<div class="dw-reader-section"><label>Редакция записи<select id="dw-entry-edition">${editionOptions}</select></label></div>` : '') +
+            (alternatives.length ? section(pfVariants ? 'Правила Pathfinder 1e' : 'Редакция правил', `<div class="dw-actions" role="group" aria-label="Вариант правил болезни"><button type="button" class="dw-button" data-mechanics-variant="core" aria-pressed="${!selectedVariant}">${esc(primaryLabel)}</button>${alternatives.map(v => `<button type="button" class="dw-button" data-mechanics-variant="${esc(v.conversion!.variantId)}" aria-pressed="${selectedVariant === v.conversion!.variantId}">${pfVariants ? 'PF1 Unchained' : v.conversion!.source.edition === 'D&D 5e (2014)' ? 'D&D 2014' : esc(v.conversion!.source.edition)}</button>`).join('')}</div>`) : '') +
+            section('Версия механики', narrative ? '<p>Сценарий предложен для игры. Источник не задаёт индивидуальных спасбросков, сроков или штрафов этого сценария.</p>' : indirect ? '<p>Правила адаптированы по пересказу. Текст выбранного издания ещё не сверен.</p>' : conversion ? `<p>Переработано для ${esc(conversion.target)} · ${esc(conversion.reviewedOn)}. Авторская конверсия по конкретному оригиналу; её числовые решения и замены приведены ниже.</p>` : '<p>Прежняя авторская адаптация. Конверсия этой записи для правил 2024 ещё не проверена; библиографическая привязка сама по себе её не подтверждает.</p>') +
             section('Заражение', `<p>${diseaseInline(e.infection)}</p>`) +
             section('Проявление', `<p>Инкубация: <strong>${esc(e.incubation)}</strong></p><p class="dw-muted">Заразность до симптомов определяется описанием; если она не указана, уточните её у мастера.</p>`) +
             section('Симптомы, эффекты и триггеры', `<p>${diseaseInline(e.effects)}</p>`) +
-            section('Развитие', `<p>${diseaseInline(e.progression)}</p><p class="dw-muted">Профиль: ${esc(progressionLabels[m.mode])}${m.trigger === 'rest' ? ' · после продолжительного отдыха' : m.trigger === 'interval' ? ` · каждые ${m.intervalMinutes} мин.` : ''}. ${m.mode === 'successes' ? `Для излечения: ${m.target} успеха подряд; провал сбрасывает серию.` : ''}</p>`) +
+            section('Развитие', `${levelPicker}<p>${diseaseInline(e.progression)}</p><p class="dw-muted">Профиль: ${esc(progressionLabels[m.mode])}${m.trigger === 'rest' ? ' · после продолжительного отдыха' : m.trigger === 'interval' ? ` · каждые ${m.intervalMinutes} мин.` : ''}. ${m.mode === 'cumulative' ? `Успехов до излечения: ${m.target}. Провал не сбрасывает счёт.` : m.mode === 'successes' ? `Для излечения: ${m.target} успеха подряд; провал сбрасывает серию.` : ''}</p>`) +
             section('Лечение и исход', `<p>${diseaseInline(e.treatment)}</p>`) +
+            (conversion ? section('Основание конверсии', `<p><strong>${esc(conversion.source.edition)}</strong> · ${esc(conversion.source.locator)}</p><details class="dw-rule" data-conversion-detail="original"><summary>${esc(sourceTitle)}</summary><p>${diseaseInline(conversion.source.summary)}</p></details><p><a class="dw-link" href="${esc(conversion.source.url)}" target="_blank" rel="noopener noreferrer">${indirect ? 'Открыть справочник' : narrative ? 'Открыть описание' : 'Открыть источник механики'} ↗</a></p><ul>${conversion.changes.map(change => `<li>${esc(change)}</li>`).join('')}</ul><details class="dw-rule" data-conversion-detail="dc"><summary>Обоснование Сл и порогов</summary>${conversion.ruleIds.includes('contagion-2014') ? '<p>Используйте Сл заклинателя. Попадание определяется броском атаки против КД. Сл нужна только для последующих спасбросков Телосложения.</p>' : !conversion.dc.length ? '<p>Общей Сл нет. Условия и броски указаны в описании и связанных правилах.</p>' : conversion.dc.map(dc => `<p><strong>${esc(dc.purpose)}:</strong> ${dc.sourceDc === null ? `Сл конверсии ${dc.targetDc}` : `исходный порог ${dc.sourceDc} → ${dc.targetDc}`}. ${esc(dc.note)}</p>`).join('')}</details>`) +
+                section('Особые правила этой конверсии', conversion.ruleIds.map(id => { const rule = diseaseConversionRuleById.get(id)!; return `<details class="dw-rule" data-conversion-detail="rule-${esc(id)}"><summary>${esc(rule.title)}</summary><p>${diseaseInline(rule.body)}</p></details>`; }).join('')) +
+                section('Прежняя авторская адаптация', `<details class="dw-rule" data-conversion-detail="previous"><summary>Показать сохранённую версию до переработки</summary>${(['infection', 'incubation', 'effects', 'progression', 'treatment', 'status'] as const).map((key, i) => `<p><strong>${['Заражение', 'Инкубация', 'Эффекты', 'Развитие', 'Лечение', 'Статус'][i]}:</strong> ${diseaseInline(conversion.previousAdaptation[key])}</p>`).join('')}</details>`) : '') +
             (e.questions.length ? section('Что уточнить перед игрой', `<ul>${e.questions.map(q => `<li>${esc(q)}</li>`).join('')}</ul>`) : '') +
-            (variants.length ? section('Варианты и связанные записи', `<div class="dw-actions">${variants.map(v => `<button class="dw-button" type="button" data-entry="${v.id}">${esc(v.name)}</button>`).join('')}</div>`) : '') +
+            (related.length ? section('Связанные записи', `<div class="dw-actions">${related.map(v => `<button class="dw-button" type="button" data-entry="${v.id}">${esc(v.name)}</button>`).join('')}</div>`) : '') +
             section('Индекс источников', `<p class="dw-muted">${esc(e.sourceIndex.note)} Проверено: ${esc(e.sourceIndex.checkedOn)}.</p>${e.sourceIndex.references.map(ref => {
                 const book = diseaseSourceBook(ref.bookId)!;
-                return `<div class="dw-source-reference"><div class="dw-tags">${tag(book.code + (book.issue ? ` №${book.issue}` : ''), true)}${tag(book.edition)}${tag(sourceKindLabels[book.kind])}</div><h4>${esc(book.title)}</h4><p>${esc(sourceStatusLabels[ref.status])} · ${esc(sourceScopeLabels[ref.scope])}</p>${ref.locator ? `<p>Место в источнике: ${esc(ref.locator)}</p>` : '<p class="dw-muted">Страница не установлена.</p>'}${ref.note ? `<p class="dw-muted">${esc(ref.note)}</p>` : ''}<a class="dw-link" href="${esc(ref.evidenceUrl)}" target="_blank" rel="noopener noreferrer">Основание привязки ↗</a></div>`;
+                return `<div class="dw-source-reference"><div class="dw-tags">${tag(diseaseCitationKey(ref), true)}${tag(book.edition)}${tag(sourceKindLabels[book.kind])}</div><h4>${esc(book.title)}</h4><p>${esc(sourceStatusLabels[ref.status])} · ${esc(sourceScopeLabels[ref.scope])}</p>${ref.locator ? `<p>Место в источнике: ${esc(ref.locator)}</p>` : '<p class="dw-muted">Страница не установлена.</p>'}${ref.note ? `<p class="dw-muted">${esc(ref.note)}</p>` : ''}<a class="dw-link" href="${esc(ref.evidenceUrl)}" target="_blank" rel="noopener noreferrer">Основание привязки ↗</a></div>`;
             }).join('')}`) +
-            section('Исходный каталог и адаптация', `<p>Заявленный раздел: ${esc(e.sourceGroup)}</p><p class="dw-muted">Статус исходного документа: ${esc(e.status)}. Русское название — рабочий перевод для поиска. Библиографические находки указаны отдельно; параметры и лечение этой авторской адаптации не проверялись по книгам.</p>`);
+            section('Исходный каталог и адаптация', `<p>Заявленный раздел: ${esc(e.sourceGroup)}</p><p class="dw-muted">${esc(e.status)}. Русское название — рабочий перевод для поиска. Библиографический индекс и основание конверсии имеют отдельные статусы.</p>`);
+        for (const detail of reader.querySelectorAll<HTMLDetailsElement>('details[data-conversion-detail]'))
+            detail.open = openDetails.has(detail.dataset.conversionDetail);
     }
     function caseProgress(c: LocalDiseaseCase): string {
         if (c.phase === 'incubation')
@@ -277,7 +346,7 @@ function mountWorkspace(root: HTMLElement, userId: string): void {
         if (c.phase !== 'active')
             return phaseLabels[c.phase];
         const mode = c.mechanics.mode;
-        return mode === 'successes' ? `Серия ${c.successes}/${c.mechanics.target}` : mode === 'stages' ? `Стадия ${c.stage}/3` : mode === 'failures' ? `Провалы ${c.failures}/${c.mechanics.target}` : mode === 'scale' ? `Шкала ${c.scale}/${c.mechanics.target}` : progressionLabels[mode];
+        return mode === 'cumulative' ? `Успехи ${c.successes}/${c.mechanics.target}` : mode === 'successes' ? `Серия ${c.successes}/${c.mechanics.target}` : mode === 'stages' ? `Стадия ${c.stage}/3` : mode === 'failures' ? `Провалы ${c.failures}/${c.mechanics.target}` : mode === 'scale' ? `Шкала ${c.scale}/${c.mechanics.target}` : progressionLabels[mode];
     }
     function nextTiming(c: LocalDiseaseCase): string {
         if (c.phase === 'incubation')
@@ -317,7 +386,7 @@ function mountWorkspace(root: HTMLElement, userId: string): void {
         const node = el('dw-case-reader');
         node.hidden = false;
         node.innerHTML = `<header class="dw-reader-header"><div class="dw-tags">${tag(phaseLabels[c.phase], true)}${tag(progressionLabels[c.mechanics.mode])}</div><h2>${esc(c.snapshot.name)}</h2><p class="dw-muted dw-small">${esc(characterName(c.characterId))} · ${esc(caseProgress(c))}</p><div class="dw-actions">${c.phase === 'active' ? button('case-check', 'Записать проверку') : ''}${button('case-event', 'Событие / последствия')}${activeCase(c) ? button('case-treatment', 'Лечение / завершение') : ''}${button('case-correct', 'Коррекция')}${button('case-mechanics', 'Настройки механики')}${button('case-undo', 'Отменить изменение')}${button('case-notes', 'Заметки и диагноз')}</div><div class="dw-case-metrics"><div><strong>${c.damage}</strong>Учтено урона</div><div><strong>−${c.hpLoss}</strong>Максимум хитов</div><div><strong>${c.exhaustion}</strong>Истощение от этого случая</div></div></header>` +
-            section('Тайминг', `<dl><dt>Воздействие</dt><dd>${formatGameTime(c.exposedAt)}</dd><dt>Проявление / срок</dt><dd>${formatGameTime(c.onsetAt)}</dd><dt>Далее</dt><dd>${esc(nextTiming(c) || 'Развитие завершено')}</dd><dt>Успехи / провалы</dt><dd>${c.successes} / ${c.failures}</dd><dt>Известность</dt><dd>${{ hidden: 'Диагноз скрыт', symptoms: 'Известны симптомы', diagnosis: 'Известен диагноз' }[c.visibility]}</dd><dt>Заразен</dt><dd>${{ unknown: 'Не определено', yes: 'Да', no: 'Нет' }[c.contagious]}</dd></dl>`) +
+            section('Тайминг', `<dl><dt>Воздействие</dt><dd>${formatGameTime(c.exposedAt)}</dd><dt>Проявление / срок</dt><dd>${formatGameTime(c.onsetAt)}</dd><dt>Далее</dt><dd>${esc(nextTiming(c) || 'Развитие завершено')}</dd><dt>${tracksEyebright(c) ? 'Дозы мази' : 'Успехи / провалы'}</dt><dd>${c.successes} / ${tracksEyebright(c) ? 3 : c.failures}</dd><dt>Известность</dt><dd>${{ hidden: 'Диагноз скрыт', symptoms: 'Известны симптомы', diagnosis: 'Известен диагноз' }[c.visibility]}</dd><dt>Заразен</dt><dd>${{ unknown: 'Не определено', yes: 'Да', no: 'Нет' }[c.contagious]}</dd></dl>`) +
             (c.notes ? section('Заметки мастера', `<p>${diseaseInline(c.notes)}</p>`) : '') +
             section('Сохранённая механика случая', `<p>${diseaseInline(c.snapshot.effects)}</p><p><strong>Развитие:</strong> ${diseaseInline(c.snapshot.progression)}</p><p><strong>Лечение:</strong> ${diseaseInline(c.snapshot.treatment)}</p><p class="dw-muted">Сл проверки: ${c.mechanics.dc ?? 'решение мастера'} · ${esc(c.snapshot.version)}. Урон и потеря максимума хитов — раздельный учёт, не текущие хиты персонажа. Все последствия применяются по описанию.</p>`) +
             section('Журнал', `<ol class="dw-history">${[...c.events].reverse().map(e => `<li><time>${formatGameTime(e.at)}</time>${esc(e.text)}</li>`).join('')}</ol>`);
@@ -336,21 +405,26 @@ function mountWorkspace(root: HTMLElement, userId: string): void {
         });
     }
     function mechanicsForm(m: DiseaseMechanics): string {
-        return `<fieldset><legend>Механика этого случая</legend><div class="dw-form-grid"><label>Модель развития<select name="mode">${options(progressionLabels, m.mode)}</select></label><label>Проверки<select name="trigger">${options({ manual: 'Вручную', interval: 'Через интервал', rest: 'После продолжительного отдыха' }, m.trigger)}</select></label>${numberInput('interval', 'Интервал проверок, минут', m.intervalMinutes, 1, MAX_GAME_MINUTE, false)}${numberInput('dc', 'Сл проверки (необязательно)', m.dc, 1, 100, false)}${numberInput('target', 'Успехов / провалов / порог шкалы', m.target, 1, 100)}${textInput('hpDice', 'Потеря максимума хитов при провале: кубы', m.failureHpDice || '', 30)}${numberInput('effectInterval', 'Интервал отдельного урона, минут', m.effectIntervalMinutes, 1, MAX_GAME_MINUTE, false)}${textInput('effectDice', 'Кубы периодического урона', m.effectDice || '', 30)}<div class="dw-form-full">${textInput('effectLabel', 'Название периодического эффекта', m.effectLabel, 200)}</div></div><p class="dw-form-hint">Интервал нужен только для проверок по времени. Для таймера выберите «Вручную» и задайте срок вместо инкубации. Отдельный периодический урон и проверка — разные события. Серия успехов сбрасывается при провале. Стадии используют общие авторские правила.</p></fieldset>`;
+        return `<fieldset><legend>Механика этого случая</legend><div class="dw-form-grid"><label>Модель развития<select name="mode">${options(progressionLabels, m.mode)}</select></label><label>Проверки<select name="trigger">${options({ manual: 'Вручную', interval: 'Через интервал', rest: 'После продолжительного отдыха' }, m.trigger)}</select></label>${numberInput('interval', 'Интервал проверок, минут', m.intervalMinutes, 1, MAX_GAME_MINUTE, false)}${numberInput('dc', 'Сл проверки (необязательно)', m.dc, 1, 100, false)}${numberInput('target', 'Успехов / провалов / порог шкалы', m.target, 1, 100)}${textInput('hpDice', 'Потеря максимума хитов при провале: кубы', m.failureHpDice || '', 30)}${numberInput('effectInterval', 'Интервал отдельного эффекта, минут', m.effectIntervalMinutes, 1, MAX_GAME_MINUTE, false)}${textInput('effectDice', 'Кубы периодического эффекта', m.effectDice || '', 30)}<label>Последствие по интервалу<select name="effectKind">${options({ damage: 'Урон', 'max-hp': 'Снижение максимума хитов' }, m.effectKind ?? 'damage')}</select></label><div class="dw-form-full">${textInput('effectLabel', 'Название периодического эффекта', m.effectLabel, 200)}</div></div><p class="dw-form-hint">Интервал нужен только для проверок по времени. Для таймера выберите «Вручную» и задайте срок вместо инкубации. Отдельный периодический эффект и проверка — разные события. Провал сбрасывает только серию успехов подряд. Суммарные успехи сохраняются. Стадии используют общие авторские правила.</p></fieldset>`;
     }
     function readMechanics(data: FormData): DiseaseMechanics {
         const optional = (key: string) => value(data, key) ? num(data, key) : null;
         const mode = value(data, 'mode'), trigger = mode === 'timer' ? 'manual' : value(data, 'trigger');
         return validateMechanics({ mode, trigger, intervalMinutes: trigger === 'interval' ? optional('interval') : null, dc: optional('dc'), target: num(data, 'target'), failureHpDice: value(data, 'hpDice') || null,
+            ...(mode !== 'timer' && value(data, 'effectKind') === 'max-hp' ? { effectKind: 'max-hp' } : {}),
             effectIntervalMinutes: mode === 'timer' ? null : optional('effectInterval'), effectDice: mode === 'timer' ? null : value(data, 'effectDice') || null, effectLabel: value(data, 'effectLabel') });
     }
     function addCase(): void {
-        const e = byId.get(selectedEntry);
+        const e = currentEntry();
         if (!e || !canTrackDisease(e))
             return;
         const fixed = /^\d+\s/.test(e.incubation) || e.incubation.toLowerCase() === 'мгновенно' ? incubationMinutes(e.incubation) : null;
-        openDialog(`Добавить: ${e.nameRu || e.name}`, `<p class="dw-muted">${esc(e.infection)}. Инкубация в каталоге: <strong>${esc(e.incubation)}</strong>.</p>${e.questions.length ? `<p class="dw-form-hint">${e.questions.map(esc).join(' ')}</p>` : ''}<div class="dw-form-grid"><label>Персонаж<select name="character"><option value="new">＋ Новый персонаж / NPC</option>${store.characters.map(c => `<option value="${esc(c.id)}"${c.id === (selectedCharacter || store.characters[0]?.id) ? ' selected' : ''}>${esc(c.name)}</option>`).join('')}</select></label>${textInput('newName', 'Имя нового персонажа')}<label>Результат воздействия<select name="outcome"><option value="infected">Заражение подтверждено / провал</option><option value="protected">Нет заражения / успех / иммунитет</option></select></label>${numberInput('exposedAt', 'Время воздействия, минут от начала игры', store.minute, 0, store.minute)}${numberInput('duration', 'Инкубация или сюжетный срок', fixed, 0, MAX_GAME_MINUTE)}<label>Единицы срока<select name="durationUnit"><option value="1">Минуты</option><option value="60">Часы</option><option value="1440">Дни</option></select></label></div><p class="dw-form-hint">Момент воздействия: ${formatGameTime(store.minute)}. Месяцы, диапазоны и сюжетные сроки задаются мастером. Для отсутствия заражения срок можно оставить пустым.</p><button type="button" class="dw-button" data-action="roll-incubation">Бросить / подставить срок из каталога</button><p id="dw-incubation-result" class="dw-form-hint"></p>${mechanicsForm(e.mechanics)}<div class="dw-form-grid"><label>Известность диагноза<select name="visibility">${options({ hidden: 'Скрыт', symptoms: 'Известны симптомы', diagnosis: 'Известен диагноз' }, 'hidden')}</select></label><label>Заразен<select name="contagious">${options({ unknown: 'Не определено', yes: 'Да', no: 'Нет' }, 'unknown')}</select></label><label class="dw-form-full">Заметка / результат спасброска<textarea name="notes" maxlength="10000" rows="2"></textarea></label></div><label class="dw-check"><input type="checkbox" name="duplicate" /> Отдельный повторный случай той же болезни (решение мастера)</label>`, data => {
-            const m = readMechanics(data), infected = value(data, 'outcome') === 'infected';
+        const stageTwo = e.conversion?.ruleIds.includes('pf2-stages') ? 'Критический провал — стадия 2'
+            : e.id === 'disease-094' ? 'Провал испытания события 4 — стадия 2' : '';
+        openDialog(`Добавить: ${e.nameRu || e.name}`, `<p class="dw-muted"><strong>${esc(diseaseEditionLabel(e))}</strong> · ${esc(e.infection)}.${e.conversion?.fourELevel ? `</p><p class="dw-muted">${esc(e.progression)}` : ""} Инкубация в каталоге: <strong>${esc(e.incubation)}</strong>.</p>${e.questions.length ? `<p class="dw-form-hint">${e.questions.map(esc).join(' ')}</p>` : ''}<div class="dw-form-grid"><label>Персонаж<select name="character"><option value="new">＋ Новый персонаж / NPC</option>${store.characters.map(c => `<option value="${esc(c.id)}"${c.id === (selectedCharacter || store.characters[0]?.id) ? ' selected' : ''}>${esc(c.name)}</option>`).join('')}</select></label>${textInput('newName', 'Имя нового персонажа')}<label>Результат воздействия<select name="outcome"><option value="infected">Заражение подтверждено / провал</option>${stageTwo ? `<option value="stage-two">${esc(stageTwo)}</option>` : ''}<option value="protected">Нет заражения / успех / иммунитет</option></select></label>${numberInput('exposedAt', 'Время воздействия, минут от начала игры', store.minute, 0, store.minute)}${numberInput('duration', 'Инкубация или сюжетный срок', fixed, 0, MAX_GAME_MINUTE)}<label>Единицы срока<select name="durationUnit"><option value="1">Минуты</option><option value="60">Часы</option><option value="1440">Дни</option></select></label></div><p class="dw-form-hint">Момент воздействия: ${formatGameTime(store.minute)}. Месяцы, диапазоны и сюжетные сроки задаются мастером. Для отсутствия заражения срок можно оставить пустым.</p><button type="button" class="dw-button" data-action="roll-incubation">Бросить / подставить срок из каталога</button><p id="dw-incubation-result" class="dw-form-hint"></p>${mechanicsForm(e.mechanics)}<div class="dw-form-grid"><label>Известность диагноза<select name="visibility">${options({ hidden: 'Скрыт', symptoms: 'Известны симптомы', diagnosis: 'Известен диагноз' }, 'hidden')}</select></label><label>Заразен<select name="contagious">${options({ unknown: 'Не определено', yes: 'Да', no: 'Нет' }, 'unknown')}</select></label><label class="dw-form-full">Заметка / результат спасброска<textarea name="notes" maxlength="10000" rows="2"></textarea></label></div><label class="dw-check"><input type="checkbox" name="duplicate" /> Отдельный повторный случай той же болезни (решение мастера)</label>`, data => {
+            const m = readMechanics(data), outcome = value(data, 'outcome');
+            const second = outcome === 'stage-two' && !!stageTwo;
+            const infected = outcome === 'infected' || second;
             if (infected && value(data, 'duration') === '')
                 throw new Error('Укажите длительность инкубации или срок.');
             const duration = num(data, 'duration') * num(data, 'durationUnit'), at = num(data, 'exposedAt');
@@ -364,7 +438,9 @@ function mountWorkspace(root: HTMLElement, userId: string): void {
                     charId = newDiseaseId();
                     next.characters.push({ id: charId, name, notes: '' });
                 }
-                const c = createDiseaseCase(e, charId, at, infected ? duration : 0, m, infected ? 'infected' : 'protected');
+                const selected = second ? { ...e, initialStage: 2 } : e;
+                const c = createDiseaseCase(selected, charId, at, infected ? duration : 0, m, infected ? 'infected' : 'protected');
+                if (second) logDiseaseEvent(c, at, 'note', stageTwo);
                 c.visibility = value(data, 'visibility') as LocalDiseaseCase['visibility'];
                 c.contagious = value(data, 'contagious') as LocalDiseaseCase['contagious'];
                 c.notes = value(data, 'notes');
@@ -384,15 +460,19 @@ function mountWorkspace(root: HTMLElement, userId: string): void {
     function resolveEventDialog(event: DueDiseaseEvent): void {
         const c = store.cases.find(c => c.id === event.caseId)!;
         const check = event.kind === 'check' || event.kind === 'rest';
+        const canUseOintment = event.kind === 'rest' && tracksEyebright(c);
         const isScale = check && c.mechanics.mode === 'scale';
+        const maximumLoss = event.kind === 'effect' && c.mechanics.effectKind === 'max-hp';
         const dice = event.kind === 'effect' ? c.mechanics.effectDice : check ? c.mechanics.failureHpDice : null;
-        openDialog(event.label, `<p class="dw-muted"><strong>${esc(characterName(c.characterId))} · ${esc(c.snapshot.name)}</strong><br>${formatGameTime(event.at)}</p><p class="dw-muted">${diseaseInline(c.snapshot.effects)}</p>${event.kind === 'timer' ? '<p class="dw-warning">Срок завершится. Укажите итог по описанию: смерть и превращение не применяются без решения мастера.</p>' : ''}${check && !isScale ? `<label>Результат проверки${c.mechanics.dc ? ` · Сл ${c.mechanics.dc}` : ''}<select name="success"><option value="yes">Успех</option><option value="no">Провал</option></select></label>` : ''}${isScale ? `<p class="dw-muted">Шкала изменится: ${c.scale} → ${c.scale + 1}. Порог: ${c.mechanics.target}. Эффект порога применяет мастер.</p>` : ''}${dice || event.kind === 'effect' ? `<div class="dw-form-grid">${numberInput('amount', event.kind === 'effect' ? 'Учесть урон' : 'Потеря максимума хитов при провале', 0)}<div><p class="dw-form-hint">${dice ? `По профилю: ${esc(dice)}` : 'Введите величину последствия.'}</p>${dice ? `<button class="dw-button" type="button" data-roll="${esc(dice)}" data-roll-target="amount">Бросить ${esc(dice)}</button>` : ''}</div></div>` : ''}<label>Запись мастера${event.kind === 'timer' ? ' (обязательно)' : ''}<textarea name="note" maxlength="10000" rows="3" ${event.kind === 'timer' ? 'required' : ''}></textarea></label>`, data => {
+        const reminder = check || maximumLoss ? '<p class="dw-form-hint">' + diseaseInline(c.snapshot.progression) + '</p>' : '';
+        openDialog(event.label, `<p class="dw-muted"><strong>${esc(characterName(c.characterId))} · ${esc(c.snapshot.name)}</strong><br>${formatGameTime(event.at)}</p><p class="dw-muted">${diseaseInline(c.snapshot.effects)}</p>${reminder}${event.kind === 'timer' ? '<p class="dw-warning">Срок завершится. Укажите итог по описанию: смерть и превращение не применяются без решения мастера.</p>' : ''}${check && !isScale ? `<label>Результат проверки${c.mechanics.dc ? ` · Сл ${c.mechanics.dc}` : ''}<select name="success"><option value="yes">Успех</option><option value="no">Провал</option></select></label>` : ''}${canUseOintment ? `<label><input type="checkbox" name="ointment"> Перед отдыхом применена мазь Eyebright (использовано доз: ${c.successes}/3)</label><p class="dw-muted">Без мази штраф увеличится до −${Math.min(5,c.scale+1)}. Третья доза излечивает болезнь.</p>` : isScale ? `<p class="dw-muted">Шкала изменится: ${c.scale} → ${c.scale + 1}. Порог: ${c.mechanics.target}. Эффект порога применяет мастер.</p>` : ''}${dice || event.kind === 'effect' ? `<div class="dw-form-grid">${numberInput('amount', maximumLoss ? 'Снижение максимума хитов' : event.kind === 'effect' ? 'Учесть урон' : 'Потеря максимума хитов при провале', maximumLoss ? null : 0)}<div><p class="dw-form-hint">${dice ? `По профилю: ${esc(dice)}` : 'Введите величину последствия.'}</p>${dice ? `<button class="dw-button" type="button" data-roll="${esc(dice)}" data-roll-target="amount">Бросить ${esc(dice)}</button>` : ''}</div></div>` : ''}<label>Запись мастера${event.kind === 'timer' ? ' (обязательно)' : ''}<textarea name="note" maxlength="10000" rows="3" ${event.kind === 'timer' ? 'required' : ''}></textarea></label>`, data => {
             const success = value(data, 'success') !== 'no';
-            commit(next => resolveDiseaseEvent(next, event, success, event.kind === 'effect' || !success ? num(data, 'amount') : 0, value(data, 'note')));
+            commit(next => resolveDiseaseEvent(next, event, success, event.kind === 'effect' || !success ? num(data, 'amount') : 0, value(data, 'note'), canUseOintment && data.has('ointment')));
             selectedCase = c.id;
             renderTracker();
             notice('Событие обработано.');
         }, 'Применить и записать');
+        el('dw-dialog-body').querySelector<HTMLElement>('input,select,textarea')?.focus({ preventScroll: true });
     }
     function manualCaseAction(action: string): void {
         const c = store.cases.find(c => c.id === selectedCase);
@@ -407,8 +487,8 @@ function mountWorkspace(root: HTMLElement, userId: string): void {
                 notice('У случая есть наступившее событие. Обработайте его в очереди.', true);
                 return;
             }
-            openDialog(c.mechanics.mode === 'scale' ? 'Дополнительный шаг шкалы' : 'Дополнительная проверка', `<p class="dw-muted">${esc(c.snapshot.name)}. Профиль: ${esc(progressionLabels[c.mechanics.mode])}. Событие вне расписания не переносит следующий срок.</p>${c.mechanics.mode === 'scale' ? `<p class="dw-muted">Шкала изменится: ${c.scale} → ${c.scale + 1}. Порог: ${c.mechanics.target}.</p>` : `<label>Результат<select name="success"><option value="yes">Успех</option><option value="no">Провал</option></select></label>${numberInput('amount', 'Потеря максимума хитов при провале', 0)}`}<label>Запись<textarea name="note" maxlength="10000" rows="3"></textarea></label>`, data => commit(next => { const current = getCase(next, c.id), before = caseState(current); if (current.mechanics.mode === 'scale') {
-                current.scale++;
+            openDialog(c.mechanics.mode === 'scale' ? 'Дополнительный шаг шкалы' : 'Дополнительная проверка', `<p class="dw-muted">${esc(c.snapshot.name)}. Профиль: ${esc(progressionLabels[c.mechanics.mode])}. Событие вне расписания не переносит следующий срок.</p>${c.mechanics.mode === 'scale' ? `<p class="dw-muted">Шкала изменится: ${c.scale} → ${tracksEyebright(c) ? Math.min(5,c.scale + 1) : c.scale + 1}. Порог: ${c.mechanics.target}.</p>` : `<label>Результат<select name="success"><option value="yes">Успех</option><option value="no">Провал</option></select></label>${numberInput('amount', 'Потеря максимума хитов при провале', 0)}`}<label>Запись<textarea name="note" maxlength="10000" rows="3"></textarea></label>`, data => commit(next => { const current = getCase(next, c.id), before = caseState(current); if (current.mechanics.mode === 'scale') {
+                if (!tracksEyebright(current) || current.scale < 5) current.scale++;
                 logDiseaseEvent(current, next.minute, 'scale', `Внеплановый шаг шкалы: ${current.scale}/${current.mechanics.target}. ${value(data, 'note')}`, before);
             }
             else {
@@ -428,7 +508,7 @@ function mountWorkspace(root: HTMLElement, userId: string): void {
             } logDiseaseEvent(current, next.minute, 'treatment', `${phase === 'recovered' ? 'Излечен' : phase === 'closed' ? 'Случай завершён' : 'Лечение без завершения болезни'}: ${value(data, 'note')}`, before); }), 'Применить лечение / итог');
         }
         else if (action === 'case-correct') {
-            openDialog('Коррекция состояния', `<p class="dw-muted">Введите итоговые значения. Изменение сохраняется в журнале и относится только к этому заражению.</p><div class="dw-form-grid"><label>Фаза<select name="phase">${options(phaseLabels, c.phase)}</select></label>${numberInput('onsetAt', 'Проявление / сюжетный срок, минута игры', c.onsetAt, c.exposedAt, MAX_GAME_MINUTE)}${numberInput('stage', 'Стадия', c.stage, 0, 3)}${numberInput('successes', 'Серия успехов', c.successes)}${numberInput('failures', 'Накоплено провалов', c.failures)}${numberInput('scale', 'Числовая шкала', c.scale, -1000000)}${numberInput('damage', 'Всего учтено урона', c.damage)}${numberInput('hpLoss', 'Текущая потеря максимума хитов', c.hpLoss)}${numberInput('exhaustion', 'Истощение от этой болезни', c.exhaustion, 0, 6)}${numberInput('nextCheckAt', 'Следующая проверка, минута игры', c.nextCheckAt, 0, MAX_GAME_MINUTE, false)}${numberInput('nextEffectAt', 'Следующий урон, минута игры', c.nextEffectAt, 0, MAX_GAME_MINUTE, false)}</div><label>Причина<textarea name="note" required maxlength="10000" rows="2"></textarea></label>`, data => commit(next => { const current = getCase(next, c.id), before = caseState(current); current.phase = value(data, 'phase') as LocalDiseaseCase['phase']; current.onsetAt = num(data, 'onsetAt'); for (const k of ['stage', 'successes', 'failures', 'scale', 'damage', 'hpLoss', 'exhaustion'] as const)
+            openDialog('Коррекция состояния', `<p class="dw-muted">Введите итоговые значения. Изменение сохраняется в журнале и относится только к этому заражению.</p><div class="dw-form-grid"><label>Фаза<select name="phase">${options(phaseLabels, c.phase)}</select></label>${numberInput('onsetAt', 'Проявление / сюжетный срок, минута игры', c.onsetAt, c.exposedAt, MAX_GAME_MINUTE)}${numberInput('stage', 'Стадия', c.stage, 0, 3)}${numberInput('successes', tracksEyebright(c) ? 'Дозы мази' : c.mechanics.mode === 'cumulative' ? 'Всего успехов' : 'Серия успехов', c.successes)}${numberInput('failures', 'Накоплено провалов', c.failures)}${numberInput('scale', 'Числовая шкала', c.scale, -1000000)}${numberInput('damage', 'Всего учтено урона', c.damage)}${numberInput('hpLoss', 'Текущая потеря максимума хитов', c.hpLoss)}${numberInput('exhaustion', 'Истощение от этой болезни', c.exhaustion, 0, 6)}${numberInput('nextCheckAt', 'Следующая проверка, минута игры', c.nextCheckAt, 0, MAX_GAME_MINUTE, false)}${numberInput('nextEffectAt', 'Следующий урон, минута игры', c.nextEffectAt, 0, MAX_GAME_MINUTE, false)}</div><label>Причина<textarea name="note" required maxlength="10000" rows="2"></textarea></label>`, data => commit(next => { const current = getCase(next, c.id), before = caseState(current); current.phase = value(data, 'phase') as LocalDiseaseCase['phase']; current.onsetAt = num(data, 'onsetAt'); for (const k of ['stage', 'successes', 'failures', 'scale', 'damage', 'hpLoss', 'exhaustion'] as const)
                 current[k] = num(data, k); current.nextCheckAt = value(data, 'nextCheckAt') ? num(data, 'nextCheckAt') : null; current.nextEffectAt = value(data, 'nextEffectAt') ? num(data, 'nextEffectAt') : null; if (current.phase !== 'active') {
                 current.nextCheckAt = null;
                 current.nextEffectAt = null;
@@ -487,6 +567,7 @@ function mountWorkspace(root: HTMLElement, userId: string): void {
         else if (action === 'back-list') {
             root.querySelector('.dw-catalog-layout')!.classList.remove('dw-reading');
             window.scrollTo({ top: listScroll });
+            (root.querySelector<HTMLElement>('.dw-entry[aria-pressed=true]') ?? input('disease-search')).focus({ preventScroll: true });
         }
         else if (action === 'choose-disease') {
             switchTab('catalog');
@@ -502,7 +583,7 @@ function mountWorkspace(root: HTMLElement, userId: string): void {
             openDialog('Удалить локального персонажа', `<p class="dw-muted">Персонаж <strong>${esc(character.name)}</strong> и все его случаи с историей будут удалены из этой игры. При необходимости сначала экспортируйте JSON.</p>`, () => { commit(next => { next.cases = next.cases.filter(c => c.characterId !== character.id); next.characters = next.characters.filter(c => c.id !== character.id); selectedCharacter = ''; selectedCase = ''; }); }, 'Удалить персонажа и случаи');
         }
         else if (action === 'roll-incubation') {
-            const e = byId.get(selectedEntry)!;
+            const e = currentEntry()!;
             const result = incubationMinutes(e.incubation);
             if (result === null) {
                 el('dw-incubation-result').textContent = 'Этот срок требует решения мастера. Введите точную длительность вручную.';
@@ -544,7 +625,17 @@ function mountWorkspace(root: HTMLElement, userId: string): void {
         if (!target)
             return;
         try {
-            if (target.dataset.entry)
+            if (target.dataset.mechanicsVariant) {
+                const base = byId.get(selectedEntry);
+                const requested = target.dataset.mechanicsVariant;
+                if (!base || (requested !== 'core' && !diseaseEntryVariants(base).some(v => v.conversion?.variantId === requested)))
+                    return;
+                selectedVariant = requested === 'core' ? '' : requested;
+                renderEntry();
+                writeUrl(true);
+                el('dw-reader').querySelector<HTMLButtonElement>(`[data-mechanics-variant="${requested}"]`)?.focus({ preventScroll: true });
+            }
+            else if (target.dataset.entry)
                 selectEntry(target.dataset.entry);
             else if (target.hasAttribute('data-character')) {
                 selectedCharacter = target.dataset.character || '';
@@ -599,6 +690,27 @@ function mountWorkspace(root: HTMLElement, userId: string): void {
     });
     input('dw-show-archive').addEventListener('change', renderTracker);
     input('disease-search').addEventListener('input', () => { pageSize = 32; renderCatalog(); });
+    el('dw-reader').addEventListener('change', event => {
+        const control = event.target;
+        if (!(control instanceof HTMLSelectElement)) return;
+        if (control.id === 'dw-entry-edition') {
+            const nextEntry = byId.get(control.value);
+            if (!nextEntry || nextEntry.family !== byId.get(selectedEntry)?.family) return;
+            selectedEntry = nextEntry.id;
+            selectedVariant = '';
+            selectedDiseaseLevel = null;
+        }
+        else if (control.id === 'dw-disease-level') {
+            const level = Number(control.value);
+            const profile = byId.get(selectedEntry)?.conversion?.fourELevel;
+            if (!profile || !isFourELevel(level, profile.minLevel)) return;
+            selectedDiseaseLevel = level;
+        }
+        else return;
+        renderEntry();
+        writeUrl(true);
+        select(control.id).focus({ preventScroll: true });
+    });
     [...Object.values(filterIds), 'disease-sort', 'dw-favorites'].forEach(id => el(id).addEventListener('change', () => { pageSize = 32; renderCatalog(); }));
     el('disease-reset-filters').addEventListener('click', () => { input('disease-search').value = ''; Object.values(filterIds).forEach(id => select(id).value = 'all'); select('disease-sort').value = 'family'; input('dw-favorites').checked = false; pageSize = 32; renderCatalog(); });
     el('dw-load-more').addEventListener('click', () => { pageSize += 32; renderCatalog(false); });

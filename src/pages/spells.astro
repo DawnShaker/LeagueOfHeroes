@@ -3,12 +3,20 @@ import Layout from '../layouts/Layout.astro';
 import { spells } from '../data/spells/index.ts';
 import { getPublishedMaterial } from '../data/materials';
 import { renderMaterialMetadata } from '../utils/materialPresentation';
-import { getMaterialComponentTraits } from '../utils/spellFilters';
+import SpellFilterRange from '../components/spells/SpellFilterRange.astro';
+import { getMaterialComponentTraits, getSpellFilterStops, getSpellFilterTraits } from '../utils/spellFilters';
 const spellsWithMetadata = spells.map(spell => ({
   ...spell,
+  filterTraits: getSpellFilterTraits(spell),
   materialTraits: getMaterialComponentTraits(spell.components.material),
   materialMetadataHtml: renderMaterialMetadata(getPublishedMaterial('spell', spell.id)),
 }));
+const getStops = (key: Parameters<typeof getSpellFilterStops>[0]) =>
+  getSpellFilterStops(key, spellsWithMetadata.flatMap(spell => spell.filterTraits.values[key]));
+const levelStops = getStops('level');
+const distanceStops = getStops('distance');
+const castingTimeStops = getStops('castingTime');
+const durationStops = getStops('duration');
 const spellSources = [...new Set(spells.map(spell => spell.source.book))].sort((a, b) => a.localeCompare(b, 'ru'));
 import { classes } from '../data/classes';
 import CreatureDisclosure from '../components/creatures/CreatureDisclosure.astro';
@@ -52,7 +60,6 @@ export function getStaticPaths() {
   }));
 }
 
-const spellLevels = ['cantrip', '1', '2', '3', '4', '5', '6', '7', '8', '9'];
 const spellSchools = [
   'ограждение',
   'вызов',
@@ -119,16 +126,10 @@ const spellSchools = [
             </div>
 
             <p class="filter-hint" id="filter-state-help">Нажимайте повторно: нейтрально → включить (+) → исключить (−). Исключения имеют приоритет.</p>
+            <p class="filter-hint">Полный диапазон оставляет все значения. При сужении подходят значения в диапазоне или варианты с «+» в той же группе.</p>
 
             <div class="filter-section">
-              <h4>Уровень</h4>
-              <div class="checkbox-group">
-                {spellLevels.map(level => (
-                  <button type="button" class="tri-filter" data-filter="spell-level" data-value={level} data-state="neutral">
-                    {level === 'cantrip' ? 'Заговор' : `${level} уровень`}
-                  </button>
-                ))}
-              </div>
+              <SpellFilterRange title="Уровень заклинания" rangeKey="level" stops={levelStops} />
             </div>
 
             <div class="filter-section">
@@ -197,6 +198,7 @@ const spellSchools = [
             <div class="filter-section">
               <h4>Доп. фильтры</h4>
               <div class="checkbox-group">
+                <button type="button" class="tri-filter" data-filter="spell-property" data-value="ritual" data-state="neutral">Ритуал</button>
                 <button type="button" class="tri-filter" data-filter="spell-property" data-value="concentration" data-state="neutral">Концентрация</button>
                 <button type="button" class="tri-filter" data-filter="spell-property" data-value="has-table" data-state="neutral">Имеет таблицы</button>
                 <button type="button" class="tri-filter" data-filter="spell-property" data-value="priced-material" data-state="neutral">Материальный компонент с указанной ценой</button>
@@ -205,14 +207,35 @@ const spellSchools = [
             </div>
 
             <div class="filter-section">
-              <h4>Время накладывания</h4>
-              <div class="checkbox-group">
-                <button type="button" class="tri-filter" data-filter="casting-type" data-value="action" data-state="neutral">Действие</button>
-                <button type="button" class="tri-filter" data-filter="casting-type" data-value="bonus" data-state="neutral">Бонусное действие</button>
-                <button type="button" class="tri-filter" data-filter="casting-type" data-value="reaction" data-state="neutral">Реакция</button>
-              </div>
+              <SpellFilterRange title="Время накладывания" rangeKey="castingTime" stops={castingTimeStops}>
+                <div class="checkbox-group">
+                  <button type="button" class="tri-filter" data-filter="castingTime" data-value="action" data-state="neutral">Действие</button>
+                  <button type="button" class="tri-filter" data-filter="castingTime" data-value="bonus" data-state="neutral">Бонусное действие</button>
+                  <button type="button" class="tri-filter" data-filter="castingTime" data-value="reaction" data-state="neutral">Реакция</button>
+                </div>
+              </SpellFilterRange>
+            </div>
+            <div class="filter-section">
+              <SpellFilterRange title="Дальность" rangeKey="distance" stops={distanceStops}>
+                <div class="checkbox-group">
+                  <button type="button" class="tri-filter" data-filter="distance" data-value="self" data-state="neutral">На себя</button>
+                  <button type="button" class="tri-filter" data-filter="distance" data-value="touch" data-state="neutral">Касание</button>
+                  <button type="button" class="tri-filter" data-filter="distance" data-value="sight" data-state="neutral">В пределах видимости</button>
+                  <button type="button" class="tri-filter" data-filter="distance" data-value="unlimited" data-state="neutral">Неограниченная</button>
+                  <button type="button" class="tri-filter" data-filter="distance" data-value="special" data-state="neutral">Особая</button>
+                </div>
+              </SpellFilterRange>
+            </div>
+            <div class="filter-section">
+              <SpellFilterRange title="Длительность" rangeKey="duration" stops={durationStops}>
+                <div class="checkbox-group">
+                  <button type="button" class="tri-filter" data-filter="duration" data-value="until-dispelled" data-state="neutral">До рассеивания</button>
+                  <button type="button" class="tri-filter" data-filter="duration" data-value="special" data-state="neutral">Особая</button>
+                </div>
+              </SpellFilterRange>
             </div>
             <div class="filter-footer">
+              <p id="spell-filter-result" role="status" aria-atomic="true">Найдено: {spells.length} из {spells.length}</p>
               <button class="reset-button" data-reset-filters type="button" disabled>Сбросить всё</button>
               <button class="filter-button" data-close-filters type="button">Показать заклинания</button>
             </div>
@@ -279,11 +302,12 @@ const spellSchools = [
 
 <script>
   import { familiarBestiaryLink } from '../data/creatures/references';
-  import { matchesSpellFilter } from '../utils/spellFilters';
-  import type { SpellFilterOption, SpellFilterState } from '../utils/spellFilters';
+  import { matchesSpellFilter, matchesSpellRange } from '../utils/spellFilters';
+  import type { getSpellFilterTraits, SpellFilterOption, SpellFilterRange, SpellFilterRangeKey, SpellFilterState, SpellFilterStop } from '../utils/spellFilters';
   import type { Spell } from '../types/spell';
 
   type CatalogSpell = Spell & {
+    filterTraits: ReturnType<typeof getSpellFilterTraits>;
     materialTraits: { hasPrice: boolean; hasPricedConsumable: boolean };
     materialMetadataHtml: string;
   };
@@ -291,6 +315,7 @@ const spellSchools = [
   function initializeSpells() {
     const filterCount = document.getElementById('filter-count');
     const spellCountEl = document.getElementById('spell-count');
+    const filterResult = document.getElementById('spell-filter-result');
     const resetButtons = document.querySelectorAll<HTMLButtonElement>('[data-reset-filters]');
     const emptyState = document.getElementById('spells-empty');
     /** @type {HTMLInputElement|null} */
@@ -313,10 +338,32 @@ const spellSchools = [
       updateScrollHint();
     }
     const triButtons = Array.from(filterPopup?.querySelectorAll<HTMLButtonElement>('.tri-filter') || []);
+    const rangeControls = Array.from(filterPopup?.querySelectorAll<HTMLFieldSetElement>('[data-range-key]') || []).flatMap(group => {
+      const [minInput, maxInput] = group.querySelectorAll<HTMLInputElement>('input[type="range"]');
+      const [minLabel, maxLabel] = group.querySelectorAll<HTMLElement>('[data-range-value]');
+      if (!minInput || !maxInput || !minLabel || !maxLabel) return [];
+      return [{
+        key: group.dataset.rangeKey as SpellFilterRangeKey,
+        stops: JSON.parse(group.dataset.stops || '[]') as SpellFilterStop[],
+        minInput, maxInput, minLabel, maxLabel,
+      }];
+    });
     const spellDetails = document.getElementById('spell-details');
     const spells = (JSON.parse(document.getElementById('spells-data')?.getAttribute('data-spells') || '[]') as CatalogSpell[])
       .sort((a, b) => a.name.localeCompare(b.name, 'ru'));
     const spellsById = new Map(spells.map(spell => [spell.id, spell] as const));
+    const filterAccess = new Map(spells.map(spell => {
+      const classValues: string[] = [];
+      const subclassValues: string[] = [];
+      for (const source of spell.sources || []) {
+        if (source.type === 'class') classValues.push(source.name.replace(/<[^>]+>/g, ''));
+        if (source.type === 'subclass') {
+          const parsed = parseAnchorLink(source.name);
+          if (parsed) subclassValues.push(`${parsed.classId}|${parsed.subclassId}`);
+        }
+      }
+      return [spell.id, { classValues, subclassValues }] as const;
+    }));
 
     let previousBodyOverflow = '';
     function openPopup() {
@@ -329,18 +376,18 @@ const spellSchools = [
     }
 
     // helper: parse anchor HTML like <a href="/classes/cleric?subclass=knowledge">Домен Знаний</a>
-    function parseAnchorLink(html) {
+    function parseAnchorLink(html: string) {
       if (!html) return null;
       const div = document.createElement('div');
       div.innerHTML = html;
       const a = div.querySelector('a');
       if (!a) return null;
       try {
-        const url = new URL(a.getAttribute('href'), location.origin);
+        const url = new URL(a.href, location.origin);
         const parts = url.pathname.split('/').filter(Boolean);
         const classId = parts.length >= 2 ? parts[1] : (parts[0] || '');
         const subclassId = url.searchParams.get('subclass') || '';
-        return { classId, subclassId, name: a.textContent.trim() };
+        return { classId, subclassId };
       } catch (e) {
         return null;
       }
@@ -353,7 +400,17 @@ const spellSchools = [
     function filterSpells() {
       const searchTerm = searchInput instanceof HTMLInputElement ? searchInput.value.trim().toLowerCase() : '';
       const selections = new Map<string, SpellFilterOption[]>();
-      let activeFilters = 0;
+      const ranges = new Map<SpellFilterRangeKey, SpellFilterRange>();
+      for (const { key, stops, minInput, maxInput, minLabel, maxLabel } of rangeControls) {
+        const min = minInput.valueAsNumber;
+        const max = maxInput.valueAsNumber;
+        minLabel.textContent = stops[min].label;
+        maxLabel.textContent = stops[max].label;
+        minInput.setAttribute('aria-valuetext', stops[min].label);
+        maxInput.setAttribute('aria-valuetext', stops[max].label);
+        if (min > 0 || max < stops.length - 1) ranges.set(key, { min: stops[min].value, max: stops[max].value });
+      }
+      let activeFilters = ranges.size;
       triButtons.forEach(button => {
         const state = button.dataset.state as SpellFilterState;
         if (state === 'neutral') return;
@@ -365,6 +422,8 @@ const spellSchools = [
       });
       const matchesGroup = (group: string, values: string[], requireAll = false) =>
         matchesSpellFilter(values, selections.get(group) || [], requireAll);
+      const matchesRangeGroup = (key: SpellFilterRangeKey, values: readonly number[], categories?: readonly string[]) =>
+        matchesSpellRange(values, ranges.get(key), categories, selections.get(key));
       if (filterCount) {
         filterCount.textContent = String(activeFilters);
         filterCount.hidden = activeFilters === 0;
@@ -386,47 +445,39 @@ const spellSchools = [
       spellRows.forEach(card => {
         const spellId = card instanceof HTMLElement ? card.dataset.spellId : undefined;
         const spell = spellId ? spellsById.get(spellId) : undefined;
-        
-        if (!spell) return;
+        const access = spellId ? filterAccess.get(spellId) : undefined;
+        if (!spell || !access) return;
 
         const matchesSearch = spell.name.toLowerCase().includes(searchTerm) || 
                             spell.nameEn.toLowerCase().includes(searchTerm);
-        const classValues = [];
-        const subclassValues = [];
-        for (const source of spell.sources || []) {
-          if (source.type === 'class') classValues.push(source.name.replace(/<[^>]+>/g, ''));
-          if (source.type === 'subclass') {
-            const parsed = parseAnchorLink(source.name);
-            if (parsed) subclassValues.push(parsed.classId + '|' + parsed.subclassId);
-          }
-        }
+        const { classValues, subclassValues } = access;
         const components = ['verbal', 'somatic', 'material'].filter(name => Boolean(spell.components?.[name]));
         const properties = [];
+        if (spell.filterTraits.ritual) properties.push('ritual');
         if (/концентрация/i.test(spell.duration)) properties.push('concentration');
         if (/<table/i.test(spell.description)) properties.push('has-table');
         if (spell.materialTraits.hasPrice) properties.push('priced-material');
         if (spell.materialTraits.hasPricedConsumable) properties.push('priced-consumed-material');
-        const castingTime = String(spell.castingTime || '').toLowerCase();
-        const castingType = castingTime.includes('бонус') ? 'bonus'
-          : castingTime.includes('реакц') ? 'reaction'
-          : castingTime.includes('действ') ? 'action' : '';
+        const { values, categories } = spell.filterTraits;
 
         const isVisible = matchesSearch
-          && matchesGroup('spell-level', [spell.level])
+          && matchesRangeGroup('level', values.level)
+          && matchesRangeGroup('castingTime', values.castingTime, categories.castingTime)
+          && matchesRangeGroup('distance', values.distance, categories.distance)
+          && matchesRangeGroup('duration', values.duration, categories.duration)
           && matchesGroup('spell-school', [spell.school])
           && matchesGroup('spell-class', classValues)
           && matchesGroup('spell-subclass', subclassValues)
           && matchesGroup('spell-source', [spell.source.book])
           && matchesGroup('spell-component', components, true)
-          && matchesGroup('spell-property', properties, true)
-          && matchesGroup('casting-type', [castingType]);
+          && matchesGroup('spell-property', properties, true);
         if (card instanceof HTMLElement) card.style.display = isVisible ? '' : 'none';
         if (isVisible) visibleCount++;
       });
 
-      if (spellCountEl) {
-        spellCountEl.textContent = `Найдено: ${visibleCount} из ${spells.length}`;
-      }
+      const result = `Найдено: ${visibleCount} из ${spells.length}`;
+      if (spellCountEl && spellCountEl.textContent !== result) spellCountEl.textContent = result;
+      if (filterResult && filterResult.textContent !== result) filterResult.textContent = result;
       if (emptyState) emptyState.hidden = visibleCount > 0;
     }
 
@@ -565,9 +616,23 @@ const spellSchools = [
       filterButton?.setAttribute('aria-expanded', 'false');
     });
     searchInput?.addEventListener('input', filterSpells);
+    for (const { minInput, maxInput } of rangeControls) {
+      minInput.addEventListener('input', () => {
+        if (minInput.valueAsNumber > maxInput.valueAsNumber) maxInput.value = minInput.value;
+        filterSpells();
+      });
+      maxInput.addEventListener('input', () => {
+        if (maxInput.valueAsNumber < minInput.valueAsNumber) minInput.value = maxInput.value;
+        filterSpells();
+      });
+    }
     resetButtons.forEach(button => button.addEventListener('click', () => {
       if (searchInput instanceof HTMLInputElement) searchInput.value = '';
       triButtons.forEach(button => setFilterState(button, 'neutral'));
+      for (const { minInput, maxInput } of rangeControls) {
+        minInput.value = minInput.defaultValue;
+        maxInput.value = maxInput.defaultValue;
+      }
       filterSpells();
     }));
 
@@ -918,11 +983,15 @@ const spellSchools = [
     font-size: 0.9rem;
   }
 
-  .results-summary p { margin: 0; }
+  .results-summary p,
+  .filter-footer p { margin: 0; }
 
   .filter-footer {
-    padding-top: 1rem;
+    position: sticky;
+    bottom: 0;
+    padding-block: 0.75rem;
     border-top: 1px solid var(--card-border);
+    background: var(--card-bg);
   }
 
   .reset-button {

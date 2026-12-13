@@ -22,7 +22,9 @@ const contents = section.pages.flatMap((page) => page.blocks.flatMap((block) => 
   return heading?.kind === 'heading' ? [{ title: heading.spans.map((span) => span.text).join(''), anchor: block.id }] : [];
 }));
 ---
-<Layout title={`${section.title} — ${book.title}`}>
+<Layout title={`${section.title} — ${book.title} (${book.edition})`}
+  description={section.description || `${section.title} — раздел книги «${book.title}», D&D ${book.edition}.`}
+  socialImage={book.cover}>
   <BookShell book={book} activeSection={section.id}>
     <header class="book-reading-header">
       <p class="books-eyebrow"><a href={`/books/${book.id}/`}>{book.title}</a> · D&D {book.edition}</p>

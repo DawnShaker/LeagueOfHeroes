@@ -13,7 +13,7 @@ export function getStaticPaths() {
 const { spell } = Astro.props;
 ---
 
-<Layout title={`${spell.name}`}>
+<Layout title={spell.name} description={spell.description}>
   <div class="content">
     <a href="/spells" class="back-link">← Назад к заклинаниям</a>
     <SpellDetails spell={spell} />

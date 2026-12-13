@@ -1,19 +1,31 @@
 ---
-import BugReportWidget from '../components/bugReports/BugReportWidget.astro';
 import '../styles/theme.css';
 import '../styles/materialMetadata.css';
 import '../styles/leagueRules.css';
 import TopNav from '../components/navigation/TopNav.astro';
 import ThemeToggle from '../components/ThemeToggle.astro';
+import BugReportWidget from '../components/bugReports/BugReportWidget.astro';
 import ThemeInit from '../components/ThemeInit.astro';
 import DiceRoller from '../components/DiceRoller.astro';
 import QuickSearch from '../components/search/QuickSearch.astro';
+import { configuredSiteUrl, pageDescription } from '../utils/pageMetadata';
 
 interface Props {
   title: string;
+  description?: string;
+  share?: boolean;
+  canonicalPath?: `/${string}`;
+  socialImage?: { src: string; alt: string; width: number; height: number };
 }
 
-const { title } = Astro.props;
+const { title, description, share = true, canonicalPath, socialImage } = Astro.props;
+const pathname = Astro.url.pathname;
+const shareable = share && !pathname.startsWith('/internal/');
+const summary = pageDescription(pathname, title, description);
+const site = Astro.site ?? configuredSiteUrl(import.meta.env.PUBLIC_SITE_URL || process.env.PUBLIC_SITE_URL);
+const preferredPath = canonicalPath ?? (shareable ? `${pathname.replace(/\/$/, '')}/` : undefined);
+const canonical = site && preferredPath ? new URL(preferredPath, site).href : canonicalPath;
+const imageUrl = site && socialImage ? new URL(socialImage.src, site).href : undefined;
 const publicSupabaseUrl = import.meta.env.PUBLIC_SUPABASE_URL || process.env.PUBLIC_SUPABASE_URL || '';
 const publicSupabaseAnonKey = import.meta.env.PUBLIC_SUPABASE_ANON_KEY || process.env.PUBLIC_SUPABASE_ANON_KEY || '';
 ---
@@ -29,11 +41,25 @@ const publicSupabaseAnonKey = import.meta.env.PUBLIC_SUPABASE_ANON_KEY || proces
         supabaseAnonKey: publicSupabaseAnonKey
       };
     </script>
-    <meta name="description" content="League of Heroes" />
+    <meta name="description" content={summary} />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="generator" content={Astro.generator} />
     <title>{title}</title>
+    {canonical && <link rel="canonical" href={canonical} />}
+    {shareable && <>
+      <meta property="og:type" content="website" />
+      <meta property="og:site_name" content="Лига Героев" />
+      <meta property="og:title" content={title} />
+      <meta property="og:description" content={summary} />
+      {canonical && <meta property="og:url" content={canonical} />}
+      {imageUrl && socialImage && <>
+        <meta property="og:image" content={imageUrl} />
+        <meta property="og:image:alt" content={socialImage.alt} />
+        <meta property="og:image:width" content={String(socialImage.width)} />
+        <meta property="og:image:height" content={String(socialImage.height)} />
+      </>}
+    </>}
     <slot name="head" />
   </head>
   <body>
@@ -42,7 +68,6 @@ const publicSupabaseAnonKey = import.meta.env.PUBLIC_SUPABASE_ANON_KEY || proces
     <main>
       <slot />
     </main>
-    <BugReportWidget />
     <ThemeToggle />
     <DiceRoller />
     <div id="spell-tooltip" role="tooltip" aria-hidden="true"></div>
@@ -178,6 +203,7 @@ const publicSupabaseAnonKey = import.meta.env.PUBLIC_SUPABASE_ANON_KEY || proces
         });
       })();
     </script>
+    <BugReportWidget />
   </body>
 </html>
 

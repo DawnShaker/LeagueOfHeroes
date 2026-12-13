@@ -1,0 +1,90 @@
+---
+import type { SpellFilterRangeKey, SpellFilterStop } from '../../utils/spellFilters';
+
+interface Props {
+  rangeKey: SpellFilterRangeKey;
+  title: string;
+  stops: SpellFilterStop[];
+}
+
+const { rangeKey, title, stops } = Astro.props;
+const lastStop = stops.length - 1;
+const bounds = [{ id: 'min', label: 'От', index: 0 }, { id: 'max', label: 'До', index: lastStop }];
+---
+
+<fieldset class="spell-filter-range" data-range-key={rangeKey} data-stops={JSON.stringify(stops)}>
+  <legend>{title}</legend>
+  {lastStop > 0 && (
+    <div class="range-bounds">
+      {bounds.map(({ id, label, index }) => (
+        <div class="range-bound">
+          <div class="range-label">
+            <label for={`spell-${rangeKey}-${id}`}>{label}</label>
+            <span data-range-value aria-hidden="true">{stops[index].label}</span>
+          </div>
+          <input
+            type="range"
+            id={`spell-${rangeKey}-${id}`}
+            min="0"
+            max={lastStop}
+            step="1"
+            value={index}
+            aria-valuetext={stops[index].label}
+          />
+        </div>
+      ))}
+    </div>
+  )}
+  <slot />
+</fieldset>
+
+<style>
+  .spell-filter-range {
+    border: 0;
+    margin: 0;
+    min-inline-size: 0;
+    padding: 0;
+  }
+
+  legend {
+    font-weight: 700;
+    padding: 0;
+  }
+
+  .range-bounds {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.25rem 1rem;
+    margin-top: 0.5rem;
+  }
+
+  .range-label {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.15rem 0.5rem;
+    font-size: 0.9rem;
+  }
+
+  .range-label span {
+    font-weight: 600;
+  }
+
+  input[type='range'] {
+    display: block;
+    width: 100%;
+    min-height: 32px;
+    margin: 0;
+    accent-color: var(--primary);
+  }
+
+  input[type='range']:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
+  }
+
+  @media (max-width: 420px) {
+    .range-bounds {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

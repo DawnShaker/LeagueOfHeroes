@@ -179,6 +179,12 @@ if (dialog) {
     if (!event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey && event.button === 0) open(event);
   });
   document.addEventListener('keydown', event => { if ((event.ctrlKey || event.metaKey) && !event.altKey && event.code === 'KeyK') open(event); });
+  dialog.querySelector<HTMLInputElement>('input[type="search"]')?.addEventListener('keydown', event => {
+    if (event.key !== 'Escape' || event.isComposing) return;
+    // Chromium otherwise clears the native search field before dismissing the dialog.
+    event.preventDefault();
+    dialog.close();
+  });
   dialog.querySelector('[data-close-search]')!.addEventListener('click', () => dialog.close());
   dialog.addEventListener('close', () => { document.documentElement.classList.remove('site-search-open'); opener?.focus(); });
   dialog.addEventListener('click', event => {

@@ -3,7 +3,7 @@ import NavDropdown from './NavDropdown.astro';
 import { rulesLinks, characterLinks, toolsLinks, guideLinks, handbookLinks } from './config/navigationLinks';
 ---
 
-<nav class="top-nav">
+<nav class="top-nav" aria-label="Основная навигация">
   <div class="nav-content">
     <a href="/" class="site-title">League of Heroes 5.5E</a>
     <div class="donate-buttons" aria-hidden="false">
@@ -14,97 +14,120 @@ import { rulesLinks, characterLinks, toolsLinks, guideLinks, handbookLinks } fro
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="m16 16 5 5" /></svg>
       <span>Поиск</span><kbd data-search-shortcut>Ctrl K</kbd>
     </a>
-    <button class="menu-toggle" aria-label="Toggle menu">
-      <span class="bar"></span>
-      <span class="bar"></span>
-      <span class="bar"></span>
+    <button class="menu-toggle" type="button" aria-label="Меню сайта" aria-expanded="false" aria-controls="site-navigation">
+      <span class="bar" aria-hidden="true"></span>
+      <span class="bar" aria-hidden="true"></span>
+      <span class="bar" aria-hidden="true"></span>
     </button>
-    <div class="nav-items">
-      <NavDropdown label="Правила" links={rulesLinks} />
-      <NavDropdown label="Персонаж" links={characterLinks} />
-      <NavDropdown label="Инструменты" links={toolsLinks} />
-      <NavDropdown label="Руководства" links={guideLinks} />
-      <NavDropdown label="Справочник" links={handbookLinks} />
+    <div id="site-navigation" class="nav-items">
+      <NavDropdown id="rules" label="Правила" links={rulesLinks} />
+      <NavDropdown id="character" label="Персонаж" links={characterLinks} />
+      <NavDropdown id="tools" label="Инструменты" links={toolsLinks} />
+      <NavDropdown id="guides" label="Руководства" links={guideLinks} />
+      <NavDropdown id="handbook" label="Справочник" links={handbookLinks} />
     </div>
   </div>
 </nav>
 
 <script>
-  document.addEventListener('DOMContentLoaded', () => {
-    const menuToggle = document.querySelector<HTMLButtonElement>('.menu-toggle');
-    const navItems = document.querySelector<HTMLElement>('.nav-items');
-    const dropdowns = document.querySelectorAll<HTMLElement>('.dropdown');
-    let activeDropdown: HTMLElement | null = null;
+  const nav = document.querySelector<HTMLElement>('.top-nav');
+  const menuToggle = nav?.querySelector<HTMLButtonElement>('.menu-toggle');
+  const navItems = nav?.querySelector<HTMLElement>('#site-navigation');
 
-    menuToggle?.addEventListener('click', () => {
-      navItems?.classList.toggle('active');
-      const isOpen = navItems?.classList.contains('active');
-      
-      const bars = menuToggle.querySelectorAll<HTMLElement>('.bar');
-      if (isOpen) {
-        bars[0].style.transform = 'rotate(45deg) translate(6px, 6px)';
-        bars[1].style.opacity = '0';
-        bars[2].style.transform = 'rotate(-45deg) translate(6px, -6px)';
-      } else {
-        bars[0].style.transform = 'none';
-        bars[1].style.opacity = '1';
-        bars[2].style.transform = 'none';
-      }
+  if (nav && menuToggle && navItems) {
+    const compact = window.matchMedia('(max-width: 1400px)');
+    const hover = window.matchMedia('(any-hover: hover)');
+    let openTrigger: HTMLButtonElement | null = null;
+    let hoverPreview = false;
+
+    function showDropdown(trigger: HTMLButtonElement | null, preview = false) {
+      openTrigger?.setAttribute('aria-expanded', 'false');
+      openTrigger = trigger;
+      hoverPreview = preview;
+      openTrigger?.setAttribute('aria-expanded', 'true');
+    }
+
+    function showMenu(open: boolean) {
+      menuToggle?.setAttribute('aria-expanded', String(open));
+      if (!open) showDropdown(null);
+    }
+
+    menuToggle.addEventListener('click', () => {
+      showMenu(menuToggle.getAttribute('aria-expanded') !== 'true');
     });
 
-    // Handle mobile dropdown toggles
-    dropdowns.forEach(dropdown => {
-      const trigger = dropdown.querySelector('.dropdown-trigger');
-      trigger?.addEventListener('click', (e) => {
-        if (window.innerWidth <= 1400) {
-          e.preventDefault();
-          if (activeDropdown && activeDropdown !== dropdown) {
-            activeDropdown.classList.remove('active');
-          }
-          if (dropdown.classList.contains('active')) {
-            dropdown.classList.remove('active');
-            activeDropdown = null;
-          } else {
-            dropdown.classList.add('active');
-            activeDropdown = dropdown;
-          }
+    for (const trigger of navItems.querySelectorAll<HTMLButtonElement>('.dropdown-trigger')) {
+      const dropdown = trigger.parentElement;
+      trigger.addEventListener('click', () => {
+        showDropdown(openTrigger === trigger && !hoverPreview ? null : trigger);
+      });
+      dropdown?.addEventListener('pointerenter', event => {
+        // Do not hide a link that someone is reaching by keyboard.
+        const focusedLink = openTrigger?.parentElement?.querySelector('.dropdown-content :focus');
+        if (!compact.matches && hover.matches && event.pointerType !== 'touch' && !focusedLink) {
+          if (openTrigger !== trigger) showDropdown(trigger, true);
         }
       });
+      dropdown?.addEventListener('pointerleave', () => {
+        if (hoverPreview && openTrigger === trigger && !dropdown.contains(document.activeElement)) {
+          showDropdown(null);
+        }
+      });
+      dropdown?.addEventListener('focusout', event => {
+        if (!compact.matches && openTrigger === trigger && event.relatedTarget instanceof Node && !dropdown.contains(event.relatedTarget)) {
+          showDropdown(null);
+        }
+      });
+    }
+
+    nav.addEventListener('keydown', event => {
+      if (event.key !== 'Escape') return;
+      if (openTrigger) {
+        const trigger = openTrigger;
+        showDropdown(null);
+        trigger.focus();
+      } else if (menuToggle.getAttribute('aria-expanded') === 'true') {
+        showMenu(false);
+        menuToggle.focus();
+      } else {
+        return;
+      }
+      event.preventDefault();
     });
 
-    // Close dropdowns when clicking outside
-    document.addEventListener('click', (e) => {
-      if (window.innerWidth <= 1400) {
-        const target = e.target as HTMLElement;
-        if (!target.closest('.dropdown')) {
-          dropdowns.forEach(dropdown => {
-            dropdown.classList.remove('active');
-          });
-          activeDropdown = null;
-        }
+    nav.addEventListener('focusout', event => {
+      if (event.relatedTarget instanceof Node && !nav.contains(event.relatedTarget)) showMenu(false);
+    });
+
+    document.addEventListener('click', event => {
+      if (!(event.target instanceof Element)) return;
+      if (!nav.contains(event.target)) {
+        const focusedElement = document.activeElement;
+        if (compact.matches && navItems.contains(focusedElement)) menuToggle.focus({ preventScroll: true });
+        else if (openTrigger?.parentElement?.contains(focusedElement)) openTrigger.focus({ preventScroll: true });
+        showMenu(false);
+      } else if (!event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey && event.target.closest('.dropdown-item')) {
+        const returnFocus = compact.matches ? menuToggle : openTrigger;
+        returnFocus?.focus({ preventScroll: true });
+        showMenu(false);
       }
     });
 
-    // Close mobile menu when clicking a link
-    navItems?.addEventListener('click', (e) => {
-      const target = e.target as HTMLElement;
-      if (window.innerWidth <= 1400 && target.classList.contains('dropdown-item')) {
-        dropdowns.forEach(dropdown => dropdown.classList.remove('active'));
-        activeDropdown = null;
-        navItems.classList.remove('active');
-        const bars = menuToggle?.querySelectorAll<HTMLElement>('.bar');
-        if (bars) {
-          bars[0].style.transform = 'none';
-          bars[1].style.opacity = '1';
-          bars[2].style.transform = 'none';
-        }
+    compact.addEventListener('change', () => {
+      const focusedElement = document.activeElement;
+      if (compact.matches && navItems.contains(focusedElement)) {
+        menuToggle.focus({ preventScroll: true });
+      } else if (openTrigger?.parentElement?.contains(focusedElement)) {
+        openTrigger.focus({ preventScroll: true });
       }
+      showMenu(false);
     });
-  });
+  }
 </script>
 
 <style>
   .top-nav {
+    --nav-height: 4rem;
     background: var(--card-bg);
     border-bottom: 1px solid var(--card-border);
     position: fixed;
@@ -122,7 +145,7 @@ import { rulesLinks, characterLinks, toolsLinks, guideLinks, handbookLinks } fro
     justify-content: space-between;
     gap: .6rem;
     align-items: center;
-    height: 4rem;
+    height: var(--nav-height);
   }
 
   .site-title {
@@ -177,10 +200,13 @@ import { rulesLinks, characterLinks, toolsLinks, guideLinks, handbookLinks } fro
 
   .menu-toggle {
     display: none;
+    flex: 0 0 auto;
     flex-direction: column;
-    justify-content: space-between;
-    width: 30px;
-    height: 21px;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    inline-size: 44px;
+    block-size: 44px;
     background: none;
     border: none;
     cursor: pointer;
@@ -188,11 +214,24 @@ import { rulesLinks, characterLinks, toolsLinks, guideLinks, handbookLinks } fro
   }
 
   .menu-toggle .bar {
-    width: 100%;
+    width: 28px;
     height: 3px;
     background-color: var(--text);
     border-radius: 3px;
-    transition: all 0.3s ease;
+    transition: transform .2s ease, opacity .2s ease;
+  }
+
+  .menu-toggle:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
+  }
+
+  .menu-toggle[aria-expanded="true"] .bar:first-child { transform: translateY(9px) rotate(45deg); }
+  .menu-toggle[aria-expanded="true"] .bar:nth-child(2) { opacity: 0; }
+  .menu-toggle[aria-expanded="true"] .bar:last-child { transform: translateY(-9px) rotate(-45deg); }
+
+  @media (prefers-reduced-motion: reduce) {
+    .menu-toggle .bar { transition: none; }
   }
 
   @media (max-width: 1400px) {
@@ -215,20 +254,23 @@ import { rulesLinks, characterLinks, toolsLinks, guideLinks, handbookLinks } fro
       padding: 1rem;
       border-top: 1px solid var(--card-border);
       box-shadow: var(--card-shadow);
+      max-block-size: calc(100vh - var(--nav-height));
+      max-block-size: calc(100dvh - var(--nav-height));
+      overflow-y: auto;
     }
 
-    .nav-items.active {
+    .menu-toggle[aria-expanded="true"] + .nav-items {
       display: flex;
     }
   }
 
   @media (max-width: 760px) {
     .top-nav {
+      --nav-height: 3.75rem;
       padding: 0 .75rem;
     }
 
     .nav-content {
-      height: 3.75rem;
       padding: 0;
     }
 
@@ -240,10 +282,6 @@ import { rulesLinks, characterLinks, toolsLinks, guideLinks, handbookLinks } fro
       display: none;
     }
 
-    .menu-toggle {
-      width: 28px;
-      height: 20px;
-    }
   }
   @media (max-width: 380px) {
     .site-title { font-size: .9rem; }

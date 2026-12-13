@@ -1,11 +1,13 @@
-import type { DiseaseEntry, MaterialKind, ProgressionMode } from '../types/disease';
+import type { DiseaseEntry, MaterialKind, ProgressionMode } from '../../types/diseases/disease';
 import { diseaseSourcesSearchText } from './diseaseSources.ts';
+import { diseaseEntryVariants } from './diseaseVariants.ts';
 export const materialLabels: Record<MaterialKind, string> = {
     disease: 'Болезнь', curse: 'Проклятие', parasite: 'Паразит', affliction: 'Недуг',
     generator: 'Генератор', track: 'Система треков', event: 'Событие', template: 'Заготовка',
 };
 export const progressionLabels: Record<ProgressionMode, string> = {
     manual: 'Ручное ведение', stages: 'Стадии 0–3', successes: 'Успехи подряд',
+    cumulative: 'Суммарные успехи',
     failures: 'Накопление провалов', scale: 'Числовая шкала', timer: 'Сюжетный таймер',
 };
 export const normalizeDiseaseText = (value: string) => value.normalize('NFKC').toLocaleLowerCase('ru').replaceAll('ё', 'е').trim();
@@ -18,7 +20,9 @@ export function diseaseInline(value: string): string {
 export function diseaseSearchText(e: DiseaseEntry): string {
     return normalizeDiseaseText([e.name, e.nameRu, ...e.aliases, e.sourceGroup, e.infection, e.incubation,
         e.effects, e.progression, e.treatment, e.status, materialLabels[e.kind], ...e.transmissionTags,
-        ...e.impactTags, ...e.progressionTags, ...e.treatmentTags, diseaseSourcesSearchText(e)].join(' '));
+        ...e.impactTags, ...e.progressionTags, ...e.treatmentTags, diseaseSourcesSearchText(e),
+        e.conversion ? [e.conversion.target, e.conversion.source.edition, e.conversion.source.summary, ...e.conversion.changes].join(' ') : '',
+        ...diseaseEntryVariants(e).map(v => [v.name, v.conversion!.source.edition, v.conversion!.source.summary, v.effects, diseaseSourcesSearchText(v)].join(' '))].join(' '));
 }
 export function canTrackDisease(e: DiseaseEntry): boolean {
     return !['generator', 'track', 'event', 'template'].includes(e.kind);

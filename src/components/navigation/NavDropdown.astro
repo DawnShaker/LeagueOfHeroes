@@ -1,17 +1,23 @@
 ---
 interface Props {
+  id: string;
   label: string;
   links: Array<{ href: string; label: string; featured?: boolean; }>;
 }
 
-const { label, links } = Astro.props;
+const { id, label, links } = Astro.props;
+const panelId = `site-nav-${id}`;
+const currentPath = Astro.url.pathname.replace(/\/$/, '');
 ---
 
 <div class="dropdown">
-  <button class="dropdown-trigger" type="button">{label}</button>
-  <div class="dropdown-content">
+  <button class="dropdown-trigger" type="button" aria-expanded="false" aria-controls={panelId}>
+    {label}<span class="dropdown-chevron" aria-hidden="true">▼</span>
+  </button>
+  <div id={panelId} class="dropdown-content">
     {links.map(link => (
-      <a href={link.href} class:list={['dropdown-item', { 'dropdown-item-featured': link.featured }]}> 
+      <a href={link.href} aria-current={link.href.replace(/\/$/, '') === currentPath ? 'page' : undefined}
+        class:list={['dropdown-item', { 'dropdown-item-featured': link.featured }]}>
         <span>{link.label}</span>
         {link.featured && <small>Конструктор</small>}
       </a>
@@ -32,20 +38,18 @@ const { label, links } = Astro.props;
     padding: 1rem;
     cursor: pointer;
     font-size: 1rem;
-    transition: all 0.2s;
     display: flex;
     align-items: center;
     justify-content: space-between;
   }
 
-  .dropdown-trigger::after {
-    content: '▼';
+  .dropdown-chevron {
     font-size: 0.8em;
     margin-left: 0.5rem;
     transition: transform 0.2s;
   }
 
-  .dropdown.active .dropdown-trigger::after {
+  .dropdown-trigger[aria-expanded="true"] .dropdown-chevron {
     transform: rotate(180deg);
   }
 
@@ -66,14 +70,23 @@ const { label, links } = Astro.props;
     z-index: 1000;
   }
 
-  @media (min-width: 1101px) {
-    .dropdown:hover .dropdown-content,
-    .dropdown:focus-within .dropdown-content {
-      display: block;
+  .dropdown-trigger[aria-expanded="true"] + .dropdown-content {
+    display: block;
+  }
+
+  .dropdown-trigger:focus-visible,
+  .dropdown-item:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: -2px;
+  }
+
+  @media (width > 1400px) {
+    .dropdown:last-child .dropdown-content {
+      inset-inline: auto 0;
     }
   }
 
-  @media (max-width: 1100px) {
+  @media (max-width: 1400px) {
     .dropdown {
       width: 100%;
       border-bottom: 1px solid var(--card-border);
@@ -93,14 +106,9 @@ const { label, links } = Astro.props;
       position: static;
       border: none;
       box-shadow: none;
-      display: none;
       width: 100%;
       background: var(--background);
       padding: 0.5rem 0;
-    }
-
-    .dropdown.active .dropdown-content {
-      display: block;
     }
 
     .dropdown-item {
@@ -124,6 +132,15 @@ const { label, links } = Astro.props;
   .dropdown-item:hover {
     background: var(--nav-hover-bg);
     color: var(--primary);
+  }
+
+  .dropdown-item[aria-current="page"] > span {
+    text-decoration: underline;
+    text-underline-offset: .2em;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .dropdown-chevron { transition: none; }
   }
 
   .dropdown-item-featured {

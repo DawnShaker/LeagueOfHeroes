@@ -29,7 +29,7 @@ const attachedCreatures = resolveFeatureCreatures([...new Set([
 
 ---
 
-<Layout title={`${classData.name}`}>
+<Layout title={classData.name} description={classSummaries[classData.id] || classData.description}>
   <div class="content class-detail">
     <div class="page-shell">
       <aside class="sidebar-column">
@@ -91,7 +91,7 @@ const attachedCreatures = resolveFeatureCreatures([...new Set([
     </section>
 
     <div class="class-basics" id="basics">
-      <!--{classData.subclasses.filter(subclass => subclass.artwork).map(subclass => <SubclassArtwork subclass={subclass} />)} -->
+      {classData.subclasses.filter(subclass => subclass.artwork).map(subclass => <SubclassArtwork subclass={subclass} />)}
       <div class="basic-info">
         <h2>Основные характеристики</h2>
         <dl>
