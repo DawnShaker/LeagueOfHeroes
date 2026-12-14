@@ -3,8 +3,13 @@ import { ruleCategories, ruleAudienceOptions, settlements, magicItemPoolPrices, 
 import sourceRules from '../../data/masterRules.json';
 import '../../styles/masterWorkspace.css';
 import TarotGenerator from './TarotGenerator.astro';
+import CabinetToolLinks from './CabinetToolLinks.astro';
+import '../../styles/cabinetTools.css';
+
+interface Props { mode?: 'master' | 'test_master' }
 
 const catalog = validateRuleCatalog(sourceRules);
+const mode = Astro.props.mode ?? (Astro.url.pathname.replace(/\/$/, '').endsWith('/cabinet/test-master') ? 'test_master' : 'master');
 const rewardStudySteps = [
   ['reward-pool', 'Рассчитать пул'],
   ['item-pool-costs', 'Оценить добычу'],
@@ -18,6 +23,11 @@ const rewardStudySteps = [
 ---
 
 <div id="master-workspace" class="master-workspace" aria-busy="true">
+  <!--<nav class="dashboard-card" aria-label="Игры мастера">
+    <h2>{mode === 'test_master' ? 'Мои тестовые игры' : 'Мои игры мастера'}</h2>
+    <a class="primary-button" href="/test/cabinet/games/?scope=hosting" data-cabinet-tool="games" data-tool-mode={mode}>Открыть мои игры</a>
+  </nav>
+  <CabinetToolLinks mode={mode} /> -->
   <header class="mw-heading">
     <div>
       <span class="mw-eyebrow">Открытый стол · Лига Героев</span>
@@ -51,6 +61,7 @@ const rewardStudySteps = [
       </nav>
       <div class="mw-sidebar-tools">
         <span class="mw-sidebar-label">Подготовка игры</span>
+        <a id="master-skills" href={mode === 'test_master' ? '/test/cabinet/master/skills/?from=test' : '/test/cabinet/master/skills/'}>Навыки и разборы сцен →</a>
         <button id="mw-open-tools" class="mw-tools-link" type="button"><span aria-hidden="true">⚒</span> Калькуляторы и генераторы <span aria-hidden="true">↗</span></button>
         <a href="/test/cabinet/master/diseases/" data-mw-master-only hidden>Справочник болезней ↗</a>
         <a href="/tools/encounter-builder/" target="_blank" rel="noopener">Конструктор столкновений ↗</a>

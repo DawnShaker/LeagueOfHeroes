@@ -9,10 +9,13 @@ interface Props {
 
 const { subclass } = Astro.props;
 const artwork = subclass.artwork;
-if (!artwork) throw new Error(`Missing artwork metadata for subclass ${subclass.id}`);
+if (!artwork) return null;
 const originals = import.meta.glob<{ default: ImageMetadata }>('../../../public/images/subclasses/*.png');
 const loadOriginal = originals[`../../../public${artwork.src}`];
-if (!loadOriginal) throw new Error(`Missing artwork for subclass ${subclass.id}`);
+if (!loadOriginal) {
+  console.warn(`[SubclassArtwork] Missing artwork for subclass ${subclass.id}: ${artwork.src}. Skipping image.`);
+  return null;
+}
 const original = (await loadOriginal()).default;
 const optimized = await getImage({
   src: original,

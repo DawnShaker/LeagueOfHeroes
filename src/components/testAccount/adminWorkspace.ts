@@ -13,10 +13,13 @@ interface Profile {
 }
 interface Draft { role: AccountRole; slots: string }
 const escape = (value: unknown) => String(value ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
+const accountId = /^[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}$/i;
 
 export async function initializeAdminWorkspace(userId: string, onSlotsChanged: (slots: number) => void) {
   const root = document.querySelector<HTMLElement>('#admin-dashboard')!;
   const body = root.querySelector<HTMLTableSectionElement>('#admin-users-body')!;
+  const filters = root.querySelector<HTMLFormElement>('#admin-filters')!;
+  const find = filters.querySelector<HTMLButtonElement>('button[type=submit]')!;
   const search = root.querySelector<HTMLInputElement>('#admin-search')!;
   const roleFilter = root.querySelector<HTMLSelectElement>('#admin-role-filter')!;
   const previous = root.querySelector<HTMLButtonElement>('#admin-prev')!;
@@ -25,19 +28,40 @@ export async function initializeAdminWorkspace(userId: string, onSlotsChanged: (
   const summary = root.querySelector<HTMLElement>('#admin-page-summary')!;
   const status = root.querySelector<HTMLElement>('#admin-status')!;
   const stats = root.querySelector<HTMLElement>('#admin-stats')!;
+  const countButtons = Array.from(stats.querySelectorAll<HTMLButtonElement>('[data-role-count]'));
+  const localProfiles: Profile[] = [localAccountPreviewProfile];
   const pageSize = 20;
   const drafts = new Map<string, Draft>();
   let profiles: Profile[] = [], page = 0, total = 0, request = 0, saving = false;
   let searchTimer: ReturnType<typeof setTimeout>;
-  let totals: Record<string, number> = {};
+  let countsRequest = 0;
 
   function message(text: string, error = false) {
     status.textContent = text;
     status.dataset.kind = error ? 'error' : 'success';
     status.hidden = !text;
   }
-  function renderStats() {
-    stats.innerHTML = [['', 'Всего'], ['player', 'Игроки'], ['test_master', 'Тестовые мастера'], ['master', 'Мастера'], ['admin', 'Администраторы']].map(([role, label]) => `<button type="button" data-role-count="${role}" aria-pressed="${roleFilter.value === role}"><span>${label}</span><strong>${totals[role] ?? '—'}</strong></button>`).join('');
+  function syncRoleButtons() {
+    for (const button of countButtons)
+      button.setAttribute('aria-pressed', String(button.dataset.roleCount === roleFilter.value));
+  }
+  async function loadCounts() {
+    const sequence = ++countsRequest;
+    await Promise.all(countButtons.map(async button => {
+      const role = button.dataset.roleCount!;
+      const label = button.querySelector<HTMLElement>('[data-count]')!;
+      if (isLocalAuthBypassEnabled) {
+        label.textContent = String(localProfiles.filter(profile => !role || profile.role === role).length);
+        return;
+      }
+      if (!testAccountSupabase) return;
+      try {
+        let query = testAccountSupabase.from('user_profiles').select('id', { count: 'exact', head: true });
+        if (role) query = query.eq('role', role);
+        const result = await query;
+        if (sequence === countsRequest && !result.error && result.count !== null) label.textContent = String(result.count);
+      } catch { /* The directory remains usable while a count is unavailable. */ }
+    }));
   }
   function render() {
     body.innerHTML = profiles.length ? profiles.map(profile => {
@@ -58,10 +82,9 @@ export async function initializeAdminWorkspace(userId: string, onSlotsChanged: (
     summary.textContent = total ? `${page * pageSize + 1}–${Math.min((page + 1) * pageSize, total)} из ${total}` : 'Нет результатов';
     previous.disabled = saving || page === 0;
     next.disabled = saving || (page + 1) * pageSize >= total;
-    renderStats();
   }
 
-  async function load(loadTotals = false) {
+  async function load() {
     if (saving) return;
     const sequence = ++request;
     body.setAttribute('aria-busy', 'true');
@@ -71,34 +94,26 @@ export async function initializeAdminWorkspace(userId: string, onSlotsChanged: (
     try {
       const queryText = search.value.trim();
       if (isLocalAuthBypassEnabled) {
-        const all: Profile[] = [localAccountPreviewProfile];
-        totals = Object.fromEntries([['', all.length], ...accountRoles.map(role => [role, all.filter(profile => profile.role === role).length])]);
-        const filtered = all.filter(profile => (!roleFilter.value || profile.role === roleFilter.value) && [profile.display_name, profile.email, profile.discord_id].some(value => value?.toLocaleLowerCase('ru').includes(queryText.toLocaleLowerCase('ru'))));
+        const needle = queryText.toLocaleLowerCase('ru');
+        const filtered = localProfiles.filter(profile => (!roleFilter.value || profile.role === roleFilter.value) &&
+          (!needle || [profile.id, profile.display_name, profile.email, profile.discord_id].some(value => value?.toLocaleLowerCase('ru').includes(needle))));
         total = filtered.length;
         profiles = filtered.slice(page * pageSize, (page + 1) * pageSize);
       } else {
         if (!testAccountSupabase) throw new Error('Сеанс недоступен. Войдите в аккаунт повторно.');
         let query = testAccountSupabase.from('user_profiles').select('id,email,discord_id,display_name,avatar_url,role,character_slots,created_at', { count: 'exact' });
         if (roleFilter.value) query = query.eq('role', roleFilter.value);
-        if (queryText) {
+        if (accountId.test(queryText)) {
+          query = query.eq('id', queryText);
+        } else if (queryText) {
           const pattern = JSON.stringify(`%${queryText.replace(/[\\%_]/g, '\\$&')}%`);
           query = query.or(`display_name.ilike.${pattern},email.ilike.${pattern},discord_id.ilike.${pattern}`);
         }
-        const results = await Promise.all([
-          query.order('created_at', { ascending: false }).order('id').range(page * pageSize, (page + 1) * pageSize - 1),
-          loadTotals ? Promise.all(['', ...accountRoles].map(async role => {
-            let countQuery = testAccountSupabase!.from('user_profiles').select('id', { count: 'exact', head: true });
-            if (role) countQuery = countQuery.eq('role', role);
-            const result = await countQuery;
-            if (result.error) throw result.error;
-            return [role, result.count ?? 0] as const;
-          })) : null,
-        ]);
+        const result = await query.order('created_at', { ascending: false }).order('id').range(page * pageSize, (page + 1) * pageSize - 1);
         if (sequence !== request) return;
-        if (results[0].error) throw results[0].error;
-        total = results[0].count ?? 0;
-        profiles = results[0].data || [];
-        if (results[1]) totals = Object.fromEntries(results[1]);
+        if (result.error) throw result.error;
+        total = result.count ?? 0;
+        profiles = result.data || [];
       }
       if (sequence !== request) return;
       if (page > 0 && page * pageSize >= total) {
@@ -110,6 +125,10 @@ export async function initializeAdminWorkspace(userId: string, onSlotsChanged: (
       message('');
     } catch (error) {
       if (sequence !== request) return;
+      profiles = [];
+      total = page = 0;
+      body.replaceChildren();
+      summary.textContent = 'Список недоступен';
       message(`Не удалось загрузить пользователей. ${error instanceof Error ? error.message : String((error as { message?: string })?.message || error)} Нажмите «Обновить», чтобы повторить.`, true);
     } finally {
       if (sequence === request) {
@@ -170,24 +189,27 @@ export async function initializeAdminWorkspace(userId: string, onSlotsChanged: (
     root.querySelectorAll<HTMLInputElement | HTMLButtonElement | HTMLSelectElement>('input, button, select').forEach(control => control.disabled = true);
     rowStatus.dataset.kind = 'success';
     rowStatus.textContent = 'Сохраняем…';
+    let reloadFilteredPage = false;
     try {
       const savedRole = await saveAccountRole(testAccountSupabase, id, draft.role, slots);
       const oldRole = normalizeAccountRole(profile.role);
-      if (oldRole !== savedRole) { totals[oldRole] -= 1; totals[savedRole] += 1; }
+      if (oldRole !== savedRole) {
+        reloadFilteredPage = Boolean(roleFilter.value);
+        void loadCounts();
+      }
       profile.role = savedRole;
       profile.character_slots = slots;
       drafts.delete(id);
       if (id === userId) onSlotsChanged(slots);
       rowStatus.dataset.kind = 'success';
       rowStatus.textContent = `Сохранено: ${accountRoleLabels[savedRole]}, слотов — ${slots}.`;
-      renderStats();
     } catch (error) {
       rowStatus.dataset.kind = 'error';
       rowStatus.textContent = `Не сохранено. ${error instanceof Error ? error.message : String(error)} Повторите сохранение или нажмите «Сбросить».`;
     } finally {
       saving = false;
       body.setAttribute('aria-busy', 'false');
-      search.disabled = roleFilter.disabled = refresh.disabled = false;
+      search.disabled = roleFilter.disabled = find.disabled = refresh.disabled = false;
       stats.querySelectorAll<HTMLButtonElement>('button').forEach(control => control.disabled = false);
       previous.disabled = page === 0;
       next.disabled = (page + 1) * pageSize >= total;
@@ -198,19 +220,33 @@ export async function initializeAdminWorkspace(userId: string, onSlotsChanged: (
         item.querySelector<HTMLButtonElement>('[data-reset-profile]')!.disabled = !drafts.has(item.dataset.profile!);
       });
     }
+    if (reloadFilteredPage) await load();
   });
-  search.addEventListener('input', () => { if (saving) return; clearTimeout(searchTimer); searchTimer = setTimeout(() => { page = 0; void load(); }, 250); });
-  roleFilter.addEventListener('change', () => { page = 0; void load(); });
+  function applyFilters() {
+    clearTimeout(searchTimer);
+    page = 0;
+    syncRoleButtons();
+    void load();
+  }
+  search.addEventListener('input', () => {
+    if (saving) return;
+    clearTimeout(searchTimer);
+    ++request;
+    previous.disabled = next.disabled = true;
+    searchTimer = setTimeout(applyFilters, 250);
+  });
+  filters.addEventListener('submit', event => { event.preventDefault(); if (!saving) applyFilters(); });
+  roleFilter.addEventListener('change', applyFilters);
   stats.addEventListener('click', event => {
     const button = (event.target as HTMLElement).closest<HTMLButtonElement>('[data-role-count]');
     if (!button || saving) return;
     roleFilter.value = button.dataset.roleCount!;
-    page = 0;
-    void load();
+    applyFilters();
   });
   previous.addEventListener('click', () => { page -= 1; void load(); });
   next.addEventListener('click', () => { page += 1; void load(); });
-  refresh.addEventListener('click', () => { void load(true); });
+  refresh.addEventListener('click', () => { void loadCounts(); applyFilters(); });
   window.addEventListener('beforeunload', event => { if (drafts.size || saving) { event.preventDefault(); event.returnValue = ''; } });
-  await load(true);
+  syncRoleButtons();
+  await Promise.all([load(), loadCounts()]);
 }

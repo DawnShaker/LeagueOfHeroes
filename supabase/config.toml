@@ -4,3 +4,7 @@ verify_jwt = false
 
 [functions.portal-support]
 verify_jwt = false
+
+[functions.skill-scenes]
+# Validate the session through Auth.getUser and read the caller's own profile.
+verify_jwt = false

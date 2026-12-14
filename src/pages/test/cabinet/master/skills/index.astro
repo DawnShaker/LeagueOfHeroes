@@ -1,0 +1,11 @@
+---
+import TestAccountLayout from '../../../../../layouts/TestAccountLayout.astro';
+import SkillGuide from '../../../../../components/skills/SkillGuide.astro';
+---
+<TestAccountLayout title="Навыки и разборы сцен — кабинет мастера">
+  <SkillGuide master />
+</TestAccountLayout>
+<script>
+  import { initSkillScenes } from '../../../../../components/skills/skillScenes';
+  initSkillScenes();
+</script>

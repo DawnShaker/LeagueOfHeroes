@@ -37,6 +37,7 @@ export const guideLinks = [
 ];
 export const handbookLinks = [
   { href: '/books', label: 'Библиотека книг' },
+  { href: '/skills/', label: 'Навыки за столом' },
   { href: '/exploration', label: 'Исследование и путешествия' },
   { href: '/deities', label: 'Боги и покровители' },
   { href: '/sigil', label: 'Сигил - город дверей' },

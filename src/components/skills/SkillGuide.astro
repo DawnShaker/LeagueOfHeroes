@@ -1,0 +1,120 @@
+---
+import { skillBasics, skillCards, skillSource } from '../../data/skillGuide';
+import '../../styles/exploration.css';
+interface Props { master?: boolean }
+const { master = false } = Astro.props;
+const cards = [...skillCards].sort((a,b) => a.skill.localeCompare(b.skill, 'ru'));
+const groups = [...new Set(cards.flatMap(card => card.groups))].sort((a,b) => a.localeCompare(b, 'ru'));
+---
+<div id="skill-guide" class:list={['exploration-page', 'skills', { 'skills-master': master }]}>
+  <header class="exploration-heading">
+    <div class="exploration-eyebrow">Лига Героев · D&D 5.5</div>
+    <h1>{master ? 'Навыки и разборы сцен' : 'Навыки за столом'}</h1>
+    <p>{master ? 'В каждой карточке сначала идут общие условия, затем пример для ведущего. Обстоятельства и развязка примера действуют только в его сцене.' : 'Выберите навык или найдите задачу. В карточках собраны примеры заявок, условия проверки и возможные последствия.'}</p>
+    <nav class="exploration-source-links" aria-label="Связанные разделы">
+      <a id="skill-back" href={master ? '/test/cabinet/master/#master-skills' : '/test/cabinet/player/#player-skills'}>{master ? '← Кабинет мастера' : '← Кабинет игрока'}</a>
+      {master && <a href="/skills/">Версия игрока</a>}
+      <a href="/exploration">Исследование и путешествия</a>
+      <a href="/books/phb-2024-ru/d20-tests/#p13-16">Навыки в PHB</a>
+      <a href="/glossary">Глоссарий</a>
+    </nav>
+  </header>
+  {master && <div id="scene-state">
+    <p role="status" id="scene-message">Проверяем доступ к разборам…</p>
+    <button id="scene-retry" type="button" hidden>Повторить загрузку</button>
+    <a id="scene-login" href="/test/cabinet/master/" hidden>Войти в кабинет</a>
+  </div>}
+  <div class="exploration-workspace" id="skill-workspace" hidden={master}>
+    <aside class="exploration-sidebar" aria-label="Поиск и навигация по навыкам">
+      <search class="exploration-controls">
+        <label for="skill-query">Навык или задача</label>
+        <input id="skill-query" type="search" placeholder="Следы, герб, замок…" />
+        <label for="skill-group">Действие или ситуация</label>
+        <select id="skill-group">
+          <option value="">Все ситуации</option>
+          {groups.map(g => <option>{g}</option>)}
+        </select>
+        <p id="skill-count" role="status">Навыков — {cards.length}</p>
+        <button type="button" data-reset>Сбросить фильтры</button>
+      </search>
+      <nav class="exploration-topic-nav" aria-label="К навыку">
+        {cards.map(c => <a href={'#'+c.id} data-jump={c.id}>{c.skill}</a>)}
+      </nav>
+    </aside>
+    <div class="exploration-reading">
+      <details class="exploration-rule" id="skill-basics">
+        <summary><span class="exploration-rule-title">Как проходят проверки и помощь</span><span class="exploration-chevron" aria-hidden="true">⌄</span></summary>
+        <div class="exploration-rule-body exploration-rule-text">
+          {skillBasics.map(t => <p>{t}</p>)}
+          <a href="/books/phb-2024-ru/rules-glossary-4/#p358-13">Помощь в PHB</a>
+        </div>
+      </details>
+      <div class="exploration-empty" id="skill-empty" hidden>
+        <h2>Нет подходящих навыков</h2>
+        <p>Сократите запрос или выберите все ситуации.</p>
+        <button type="button" data-reset>Показать все навыки</button>
+      </div>
+      {cards.map(c => <details class="exploration-rule" id={c.id} data-card data-aliases={c.aliases} data-group={c.groups.join('|')}>
+        <summary>
+          <span class="exploration-rule-title">{c.skill}<span class="skill-goal">{c.goal}</span></span>
+          <span class="exploration-source-label">{c.groups.join(' · ')}</span>
+          <span class="exploration-chevron" aria-hidden="true">⌄</span>
+        </summary>
+        <div class="exploration-rule-body">
+          <div class="exploration-rule-text">
+            {c.paragraphs.map(t => <p>{t}</p>)}
+            {c.sources.some(ref => ref === 'P:rules-glossary-1:350-1') &&
+              <p>Если собеседник сомневается, обычная СЛ «Влияния» равна 15 или значению его Интеллекта, если оно выше. При провале повтор тем же способом возможен через 24 часа или срок мастера.</p>}
+            {master && <section class="scene" hidden></section>}
+          </div>
+          <footer class="exploration-rule-links">
+            <div class="exploration-glossary-links">
+              {c.sources.map(skillSource).map(source => <a href={source.href}>{source.label}</a>)}
+              {c.id === 'animal-handling' && <a href="/rules/downtime-activities">Приручение в Лиге</a>}
+              {c.groups.includes('Изучение') && <>
+                <a href="/rules/downtime-activities">Исследование во время простоя</a>
+                <a href="/bastions">Библиотека и архив бастиона</a>
+              </>}
+            </div>
+            <a class="exploration-permalink" href={master ? '/skills/#'+c.id : '#'+c.id}
+              target={master ? '_blank' : undefined} rel={master ? 'noopener noreferrer' : undefined}>
+              {master ? 'Открыть версию игрока в новой вкладке ↗' : 'Ссылка на навык'}
+            </a>
+          </footer>
+        </div>
+      </details>)}
+      <a href="#skill-query" class="skills-top">↑ К поиску навыков</a>
+    </div>
+  </div>
+</div>
+<script>
+  import { initSkillGuide } from './skillGuide';
+  initSkillGuide();
+</script>
+
+<style>
+  .skills { overflow-wrap: anywhere; }
+  .skills-master { --primary: var(--account-gold); --text: var(--account-text); --card-bg: var(--account-panel); --card-border: var(--account-border); --background: var(--account-field); --nav-hover-bg: var(--account-field); padding: 0 1rem; }
+  .skills-master a { color: var(--account-gold); }
+  .skills-master h1 { font-family: Georgia, serif; }
+  .skills .exploration-controls { display: block; }
+  .skills .exploration-controls :is(input,select) { width: 100%; font: inherit; font-size: 1rem; }
+  .skills select { color: var(--text); background: var(--background); border: 1px solid var(--card-border); border-radius: .4rem; padding: .6rem; }
+  .skills select:focus-visible { outline: 2px solid var(--primary); outline-offset: 3px; }
+  .skills label[for=skill-group] { margin-top: .85rem; }
+  .skills .exploration-source-label { font-size: .86rem; }
+  .skill-goal { display: block; font-size: .9rem; margin-top: .2rem; font-weight: 400; }
+  .skills .exploration-rule-title { min-width: 0; }
+  .scene { border-inline-start: 3px solid var(--account-gold); padding: .5rem 1rem; background: var(--account-field); }
+  .skills .scene :global(h2) { margin: .35rem 0 .7rem; }
+  #skill-basics { margin-bottom: 1.25rem; }
+  #skill-query { scroll-margin-top: 9rem; }
+  #scene-state { margin-bottom: 1rem; }
+  .skills-top { display: inline-block; margin-top: .8rem; }
+  @media(max-width:700px) { .skills .exploration-topic-nav { display: none; } }
+  @media print {
+    .skills :is(.exploration-sidebar,.exploration-source-links,.skills-top,.exploration-rule-links,#scene-state) { display: none; }
+    .skills .exploration-workspace { display: block; }
+    .skills .exploration-rule { break-inside: avoid; }
+  }
+</style>

@@ -9,6 +9,7 @@ import { magicItems } from '../magicItems/index.ts';
 import { glossary } from '../glossary.ts';
 import { deities } from '../deities/index.ts';
 import { explorationTopicDefinitions } from '../explorationTopics.ts';
+import { skillCards } from '../skillGuide.ts';
 import { parseMaterialSource, sourceFromSubclassName } from '../../utils/materialCatalog.ts';
 import { plainSearchText, publicRuleEntries, searchFeatureAnchor } from '../../utils/searchContent.ts';
 import { safeSearchUrl } from '../../utils/siteSearch.ts';
@@ -89,6 +90,11 @@ async function buildCatalog() {
   for (const item of magicItems) add({ id: `magic-item:${encodeURIComponent(item.id)}`, kind: 'magic-item', title: item.name, nameEn: item.nameEn, url: `/magic-items/${encodeURIComponent(item.id)}`, ...sourceFields(item.source.book), text: text(item.description, item.type, item.rarity) });
   for (const item of glossary) add({ id: `glossary:${encodeURIComponent(item.id)}`, kind: 'glossary', title: item.name, nameEn: item.nameEn, url: `/glossary/${encodeURIComponent(item.id)}`, source: 'Глоссарий', text: text(item.html) });
   for (const item of deities) add({ id: `deity:${encodeURIComponent(item.id)}`, kind: 'deity', title: item.name, nameEn: item.originalName, aliases: item.aliases, url: `/deities#${encodeURIComponent(item.id)}`, source: item.reference.sourceName, location: item.pantheon, text: text(item.description, item.reference.summary, item.reference.portfolio, ...item.reference.domains, item.reference.alignment) });
+  for (const card of skillCards) {
+    add({ id: `rule:skill:${card.id}`, kind: 'rule', title: `${card.skill} · ${card.goal}`,
+      aliases: card.aliases.split(' '), url: `/skills/#${card.id}`, source: 'Навыки за столом',
+        edition: '2024', text: text(...card.groups, ...card.paragraphs) });
+  }
   for (const topic of explorationTopicDefinitions) {
     add({ id: `rule:exploration:${topic.id}`, kind: 'rule', title: topic.title, aliases: topic.keywords.split(' '), url: `/exploration#${topic.id}`, source: 'Исследование и путешествия', edition: '2024', text: topic.description });
     for (const rule of topic.rules) add({ id: `rule:exploration:${rule.id}`, kind: 'rule', title: rule.title, url: `/exploration#${rule.id}`, source: sourceFields(rule.source.bookId.startsWith('phb') ? 'PHB24' : 'DMG24').source, edition: '2024', text: topic.description });
