@@ -5,7 +5,7 @@ export const artificer: Class = {
   name: 'Артефактор',
   nameEn: 'Artificer',
   sourceBook: 'ETA24',
-  portrait: '/images/classes/artificer.png',
+  portrait: '/images/classes/artificer.webp',
   description: 'Мастера изобретательности, Артефакторы через искусность и магию раскрывают необыкновенные силы магии вещей. Они рассматривают магию как сложную систему, только и ждущую, когда её расшифруют и используют в изобретениях и заклинаниях.',
   primaryAbility: 'Интеллект',
   hitDice: 8,
@@ -563,6 +563,10 @@ export const artificer: Class = {
       id: 'alchemist',
       name: 'Алхимик',
       nameEn: 'Alchemist EFA24',
+      artwork: {
+        src: '/images/classes/subclasses/artificer_alchemist.webp',
+        alt: 'Артефактор Алхимик',
+      },
       description: 'Алхимик — это эксперт по сочетанию реагентов для получения магических эффектов. Алхимики используют свои творения, чтобы дарить жизнь и отнимать ее.',
       features: [
         {
@@ -634,6 +638,10 @@ export const artificer: Class = {
       id: 'armorer',
       name: 'Бронник',
       nameEn: 'Armorer EFA24',
+      artwork: {
+        src: '/images/classes/subclasses/artificer_armorer.webp',
+        alt: 'Артефактор Бронник',
+      },
       description: 'Бронник модифицирует доспехи так, чтобы они функционировали почти как вторая кожа. Доспехи усовершенствованы, чтобы отточить магию бронника, наносить мощные удары и создавать грозную защиту.',
       features: [
         {
@@ -693,6 +701,10 @@ export const artificer: Class = {
       id: 'artillerist',
       name: 'Артиллерист',
       nameEn: 'Artillerist EFA24',
+      artwork: {
+        src: '/images/classes/subclasses/artificer_artillerist.webp',
+        alt: 'Артефактор Артилерист',
+      },
       description: 'Артиллерист специализируется на использовании магии для метания энергии, снарядов и взрывов на поле боя.',
       features: [
         {
@@ -749,6 +761,10 @@ export const artificer: Class = {
       id: 'smith',
       name: 'Боевой кузнец',
       nameEn: 'Battle Smith EFA24',
+      artwork: {
+        src: '/images/classes/subclasses/artificer_battlesmith.webp',
+        alt: 'Артефактор Боевой Кузнец',
+      },
       description: 'Боевой кузнец — это сочетание защитника и медика, эксперт в защите других и ремонте как техники, так и личного состава. Чтобы помочь в своей работе, боевые кузнецы сопровождаются Стальным защитником, помощником, созданным ими самими.',
       features: [
         {
@@ -809,6 +825,10 @@ export const artificer: Class = {
       id: 'cartographer',
       name: 'Картограф',
       nameEn: 'Cartographer EFA24',
+      artwork: {
+        src: '/images/classes/subclasses/artificer_cartographer.webp',
+        alt: 'Артефактор Картограф',
+      },
       description: 'Картографы — лучшие навигаторы и разведчики. С помощью своих творений картографы могут выявлять угрозы, защищать союзников и создавать порталы в отдаленные места.',
       features: [
         {
@@ -868,6 +888,10 @@ export const artificer: Class = {
       id: 'reanimator',
       name: 'Реаниматор',
       nameEn: 'Reanimator RHW24',
+      artwork: {
+        src: '/images/classes/subclasses/artificer_reanimator.webp',
+        alt: 'Артефактор Реаниматор',
+      },
       description: 'Реаниматоры бросают вызов законам природы в погоне за ужасающими экспериментами. Эти мрачные мастера сшивают слуг из разнородных трупов, используют мерзкую магию для усиления живых и превращают искусство некромантии в ужасающую науку.',
       features: [
         {

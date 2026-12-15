@@ -1,17 +1,18 @@
 ---
-import { speciesSpeed } from '../../utils/speciesPage';
+import { speciesMovement, speciesSpeed } from '../../utils/speciesMovement';
 import type { SpeciesVariant } from '../../types/species';
-import type { MovementSummary } from '../../data/species/movementSummary';
 interface Props {
+  speciesId: string;
   type: string;
   size: string;
   speed: number;
-  movement?: MovementSummary;
   variantSpeed?: SpeciesVariant['speed'];
   speedNote?: string;
 }
 
-const { type, size, speed, movement, variantSpeed, speedNote = movement?.note } = Astro.props;
+const { speciesId, type, size, speed, variantSpeed } = Astro.props;
+const movement = speciesMovement(speciesId);
+const speedNote = Astro.props.speedNote ?? movement?.note;
 const speeds = speciesSpeed(speed, variantSpeed, movement);
 ---
 

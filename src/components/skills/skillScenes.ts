@@ -1,10 +1,14 @@
 import { isLocalAuthBypassEnabled, testAccountSupabase as client, accountModeStorageKey } from '../../utils/testAccount';
+import { initKnowledgePrep, type KnowledgeTemplate } from './knowledgePrep';
 
 interface Scene {
   id: string;
   title: string;
   decision: string;
   consequence: string;
+  notes?: Record<string, string>;
+  knowledge?: KnowledgeTemplate;
+  practice?: KnowledgeTemplate;
 }
 
 export function initSkillScenes() {
@@ -13,6 +17,7 @@ export function initSkillScenes() {
   const message = root.querySelector<HTMLElement>('#scene-message')!;
   const retry = root.querySelector<HTMLButtonElement>('#scene-retry')!;
   const login = root.querySelector<HTMLAnchorElement>('#scene-login')!;
+  const prep = initKnowledgePrep(root);
   const training = new URL(location.href).searchParams.get('from') === 'test';
   if (training) login.href = '/test/cabinet/test-master/';
   let version = 0;
@@ -20,7 +25,8 @@ export function initSkillScenes() {
   function clear() {
     version++;
     workspace.hidden = true;
-    root.querySelectorAll<HTMLElement>('.scene').forEach(el => {
+    prep.reset();
+    root.querySelectorAll<HTMLElement>('.scene, [data-use-note]').forEach(el => {
       el.hidden = true;
       el.replaceChildren();
     });
@@ -71,9 +77,19 @@ export function initSkillScenes() {
           p.textContent = text;
           panel.append(p);
         }
+        for (const note of panel.closest('[data-card]')!.querySelectorAll<HTMLElement>('[data-use-note]')) {
+          const text = scene.notes?.[note.dataset.useNote!];
+          if (typeof text !== 'string' || !text) continue;
+          note.textContent = 'Мастеру. ' + text;
+          note.hidden = false;
+        }
         panel.hidden = false;
       }
       message.textContent = (isLocalAuthBypassEnabled ? 'Локальный просмотр. ' : '') + 'Доступно разборов — ' + scenes.length;
+      if (scenes.some(scene => !scene.notes)) {
+        message.textContent += '. Подсказки к отдельным примерам пока недоступны.';
+      }
+      prep.load(scenes);
       workspace.hidden = false;
       root.dispatchEvent(new Event('skills-ready'));
     } catch {

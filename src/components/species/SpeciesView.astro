@@ -1,11 +1,11 @@
 ---
 import type { Species } from '../../types/species';
-import { speciesMovementSummaries } from '../../data/species/movementSummary';
 import { speciesLoreSourceUrl, speciesSourceLore } from '../../data/species/sourceLore';
 import { speciesPageAbilities, type SpeciesPageVariant } from '../../utils/speciesPage';
 import { speciesVariantMaterialId } from '../../utils/materialCatalog';
 import MaterialMetadata from '../materials/MaterialMetadata.astro';
 import SpeciesStats from './SpeciesStats.astro';
+import SpeciesArtwork from './SpeciesArtwork.astro';
 import SpeciesAbility from './SpeciesAbility.astro';
 import SpeciesText from './SpeciesText.astro';
 interface Props { species: Species; variant?: SpeciesPageVariant; }
@@ -15,14 +15,16 @@ const hasLore = variant?.lore?.trim() && variant.lore.trim() !== '-';
 const bookLore = speciesSourceLore[variant ? `${species.id}/${variant.pageId}` : species.id];
 const leagueLore = variant ? hasLore ? variant.lore : undefined : species.lore;
 ---
-<header class="view-header">
-  <h2>{variant ? `${species.name} → ${variant.name}` : species.variantMode === 'required' ? 'Общие свойства' : species.variants?.length ? 'Базовый вариант' : 'Характеристики и способности'}</h2>
-  {variant && (variant.materialIndex !== undefined
-    ? <MaterialMetadata kind="species-variant" id={speciesVariantMaterialId(species.id, variant, variant.materialIndex)} />
-    : <MaterialMetadata kind="species" id={species.id} />)}
-  {species.variantMode === 'required' && !variant && <p class="selection-notice">Для этого вида нужно выбрать подрасу. Пока показаны только общие свойства; способности подрасы появятся после выбора.</p>}
-</header>
-<SpeciesStats type={species.type} size={species.size} speed={species.speed} movement={speciesMovementSummaries[species.id]} variantSpeed={variant?.speed} speedNote={variant?.speedNote} />
+<SpeciesArtwork species={species} variant={variant}>
+  <header class="view-header">
+    <h2>{variant ? `${species.name} → ${variant.name}` : species.variantMode === 'required' ? 'Общие свойства' : species.variants?.length ? 'Базовый вариант' : 'Характеристики и способности'}</h2>
+    {variant && (variant.materialIndex !== undefined
+      ? <MaterialMetadata kind="species-variant" id={speciesVariantMaterialId(species.id, variant, variant.materialIndex)} />
+      : <MaterialMetadata kind="species" id={species.id} />)}
+    {species.variantMode === 'required' && !variant && <p class="selection-notice">Для этого вида нужно выбрать подрасу. Пока показаны только общие свойства; способности подрасы появятся после выбора.</p>}
+  </header>
+  <SpeciesStats speciesId={species.id} type={species.type} size={species.size} speed={species.speed} variantSpeed={variant?.speed} speedNote={variant?.speedNote} />
+</SpeciesArtwork>
 <div class="abilities">
   {abilities.map((entry, index) => <SpeciesAbility title={entry.ability.title} description={entry.ability.description}
     id={`species-${variant?.pageId || 'base'}-ability-${index}`}

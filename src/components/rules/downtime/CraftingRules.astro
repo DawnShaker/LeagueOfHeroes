@@ -1,5 +1,20 @@
 ---
-interface Props {}
+import masterRules from '../../../data/masterRules.json';
+import { renderRuleMarkdown } from '../../../utils/masterRules';
+
+// На публичную страницу выводим только три таблицы из опубликованного гайда.
+const guide = masterRules.rules.find(rule => rule.id === 'evolving-magic-items' && rule.status === 'published');
+const sections = guide?.body.replace(/\r\n?/g, '\n').split(/^## /m);
+const effectTables = [
+  { title: 'Редкие свойства — 1к12', exceptions: '' },
+  { title: 'Очень редкие свойства — 1к12', exceptions: '«Удачливый» и «Стойкий»' },
+  { title: 'Легендарные свойства — 1к10', exceptions: '«Всевидящий» и «Усиливающий»' },
+].map(({ title, exceptions }) => {
+  const section = sections?.find(text => text.startsWith(title + '\n'));
+  const table = section?.match(/^\|[^\n]+(?:\n\|[^\n]+)*/m)?.[0];
+  if (!table) throw new Error(`В гайде Arcana Unleashed отсутствует таблица «${title}»`);
+  return { title, exceptions, html: renderRuleMarkdown(table).html };
+});
 ---
 
 <div class="crafting-rules">
@@ -160,7 +175,7 @@ interface Props {}
       </div>
 
       <div class="magic-table">
-        <h4>Время и стоимость изготовления магических предметов</h4>
+        <h4 id="magic-item-crafting-costs">Время и стоимость изготовления магических предметов</h4>
         <table>
           <thead>
             <tr>
@@ -178,6 +193,7 @@ interface Props {}
           </tbody>
         </table>
       </div>
+      <p>Можно <a href="#magic-item-upgrades">улучшить имеющийся предмет</a>. Рассчитайте затраты по <a href="#magic-item-upgrade-formula">формуле разности</a>. Для сложной прогрессии откройте <a href="#magic-item-effects">таблицы эффектов</a>.</p>
 
       <h4>Расходники</h4>
       <p>Время и стоимость создания для расходных предметов сокращены вдвое. Правила создания свитков заклинаний указаны выше.</p>
@@ -208,6 +224,43 @@ interface Props {}
     </div>
   </details>
 
+  <details class="rules-section">
+    <summary>Улучшение магических предметов через изготовление (Arcana Unleashed)</summary>
+    <div class="section-content">
+      <p id="magic-item-upgrades">Во время простоя можно повысить редкость магического предмета на одну ступень. Предмет сохраняет прежние свойства и требования к настройке. Если вы уже настроены на него, повторная настройка не нужна. Улучшение можно повторять вплоть до Легендарной редкости. Затраты на каждый шаг рассчитайте по <a href="#magic-item-upgrade-formula">формуле разности</a>.</p>
+
+      <h4>Простая прогрессия</h4>
+      <p>Доспех, Щит, Оружие, Жезл хранителя договора и Волшебную палочку боевого мага можно улучшить с <strong>+1 до +2</strong>, затем с <strong>+2 до +3</strong>. Замените описание предмета на описание следующей версии из <a href="/magic-items">каталога</a>. Бонусы не складываются. Версия +3 завершает простую прогрессию.</p>
+      <p>Сверяйте редкость по карточке конкретной версии. Например, Оружие +1 — Необычное, а Доспех +1 — Редкий.</p>
+
+      <h4>Сложная прогрессия</h4>
+      <p>Предмет должен иметь редкость от Необычной до Очень редкой включительно. Проклятые предметы не подходят.</p>
+      <p>Выберите или определите броском <strong>одно новое свойство</strong> по <a href="#magic-item-effects">таблице эффектов новой редкости</a>. Сохраните ограничения и число использований каждого свойства. Бонусы к КД, броскам атаки и урона, спасброскам и Сл заклинаний остаются прежними.</p>
+      <p>Например, при простой прогрессии Жезл хранителя договора +1 становится жезлом +2. При сложной он может получить редкое свойство «Бдительный» и сохранить бонус +1.</p>
+
+      <h4 id="magic-item-upgrade-formula">Формула разности для улучшения через изготовление</h4>
+      <p>Найдите прежнюю и новую редкость в <a href="#magic-item-crafting-costs">таблице времени и стоимости изготовления</a>. Вычислите разницу отдельно для каждого столбца.</p>
+      <ul>
+        <li><strong>ДП на улучшение</strong> = дни изготовления новой версии − дни изготовления прежней версии.</li>
+        <li><strong>Материалы в зм</strong> = стоимость изготовления новой версии − стоимость изготовления прежней версии.</li>
+      </ul>
+      <p class="note">По таблице Лиги улучшение Необычного предмета до Редкого занимает 50 − 15 = <strong>35 ДП</strong>. На материалы уйдёт 10 000 − 300 = <strong>9 700 зм</strong>.</p>
+      <p>Остальные требования изготовления сохраняются, включая владение Магией и инструментами, подготовку заклинаний и <a href="#stage-interaction">ограничения по этапу для всех участников</a>.</p>
+
+      <h4 id="magic-item-effects">Таблицы эффектов сложной прогрессии</h4>
+      <p>Для применения свойства нужно носить предмет или держать его в руках. Исключения указаны в соответствующих таблицах. Заклинания накладываются из предмета по обычным правилам.</p>
+      {effectTables.map(({ title, exceptions, html }) => (
+        <details class="effect-table">
+          <summary>{title}</summary>
+          {exceptions && <p>Для свойств {exceptions} достаточно настройки на предмет.</p>}
+          <Fragment set:html={html} />
+        </details>
+      ))}
+      <p>После улучшения измените название и облик предмета. При сложной прогрессии включите новое свойство в название. Запишите редкость, действующие свойства, условия настройки, число использований и время их восстановления.</p>
+      <p class="note">Источник — <cite>Arcana Unleashed</cite>, глава 5, стр. 126–133.</p>
+    </div>
+  </details>
+
   <p>Если вы делаете предмет Необычной (или выше) редкости или Редкий (или выше) расходник, у вас есть 15% шанс на осложнение (бросок д100, 1-15)</p>
   <details class="rules-section">
     <summary class="dets">Осложнения (д6)</summary>
@@ -230,6 +283,7 @@ interface Props {}
 
 <style>
   .crafting-rules {
+    contain: inline-size;
     background: var(--card-bg);
     padding: 1.5rem;
     border-radius: 0.5rem;
@@ -259,6 +313,40 @@ interface Props {}
 
   .rules-section {
     margin-bottom: 2rem;
+  }
+
+  .rules-section [id] {
+    scroll-margin-top: 5rem;
+  }
+
+  .effect-table {
+    margin-bottom: 1rem;
+  }
+
+  .effect-table[open] summary {
+    margin-bottom: 0.75rem;
+  }
+
+  .effect-table :global(.rule-table-scroll) {
+    overflow-x: auto;
+  }
+
+  .effect-table :global(table) {
+    min-width: 28rem;
+    line-height: 1.5;
+  }
+
+  .effect-table :global(td) {
+    vertical-align: top;
+  }
+
+  .effect-table :global(td:first-child) {
+    text-align: center;
+  }
+
+  .rules-section :global(:focus-visible) {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
   }
 
   .rules-section:last-child {
@@ -330,19 +418,19 @@ interface Props {}
     line-height: 1.6;
   }
 
-  table {
+  table, .effect-table :global(table) {
     width: 100%;
     border-collapse: collapse;
     margin-top: 0.5rem;
   }
 
-  th, td {
+  th, td, .effect-table :global(th), .effect-table :global(td) {
     padding: 0.5rem;
     border: 1px solid var(--card-border);
     text-align: left;
   }
 
-  th {
+  th, .effect-table :global(th) {
     background: var(--background);
     font-weight: 600;
   }

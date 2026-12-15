@@ -1,0 +1,90 @@
+<dialog id="species-art-viewer" aria-labelledby="species-art-title">
+  <header>
+    <strong id="species-art-title"></strong>
+    <form method="dialog"><button autofocus>Закрыть</button></form>
+  </header>
+  <div class="art-detail"></div>
+  <p role="status" hidden>Не удалось загрузить оригинал. Закройте окно и попробуйте ещё раз.</p>
+</dialog>
+
+<script>
+  const dialog = document.querySelector<HTMLDialogElement>('#species-art-viewer');
+  if (dialog) {
+    const title = dialog.querySelector<HTMLElement>('#species-art-title')!;
+    const detail = dialog.querySelector<HTMLElement>('.art-detail')!;
+    const error = dialog.querySelector<HTMLElement>('[role="status"]')!;
+    const links = document.querySelectorAll<HTMLAnchorElement>('.species-art');
+    const form = document.querySelector<HTMLSelectElement>('#shifter-form');
+    if (form) {
+      const update = () => {
+        for (const link of links) link.hidden = link.dataset.art !== form.value;
+      };
+      form.closest('label')!.hidden = false;
+      form.addEventListener('change', () => {
+        const url = new URL(location.href);
+        if (form.value) url.searchParams.set('form', form.value);
+        else url.searchParams.delete('form');
+        history.pushState(history.state, '', url);
+        update();
+      });
+      const restore = () => {
+        form.value = new URL(location.href).searchParams.get('form') || '';
+        if (form.selectedIndex < 0) form.value = '';
+        update();
+      };
+      window.addEventListener('popstate', restore);
+      restore();
+    }
+    for (const link of links) {
+      const preview = link.querySelector('img')!;
+      const fallback = () => {
+        if (preview.src !== link.href) preview.src = link.href;
+        else link.remove();
+      };
+      preview.addEventListener('error', fallback);
+      if (preview.complete && !preview.naturalWidth) fallback();
+      link.addEventListener('click', event => {
+        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || !dialog.showModal) return;
+        event.preventDefault();
+        title.textContent = preview.alt;
+        error.hidden = true;
+        const full = new Image();
+        full.alt = preview.alt;
+        full.onerror = () => {
+          if (full.isConnected) {
+            full.remove();
+            error.hidden = false;
+          }
+        };
+        full.src = link.href;
+        detail.replaceChildren(full);
+        dialog.showModal();
+      });
+    }
+    dialog.addEventListener('click', event => {
+      if (event.target === dialog) dialog.close();
+    });
+    dialog.addEventListener('close', () => detail.replaceChildren());
+    window.addEventListener('popstate', () => dialog.close());
+  }
+</script>
+
+<style>
+  dialog {
+    width: min(92vw, 50rem);
+    max-height: 94dvh;
+    padding: 1rem;
+    margin: auto;
+    background: var(--card-bg);
+    color: var(--text);
+    border: 1px solid var(--card-border);
+    border-radius: .75rem;
+    box-sizing: border-box;
+  }
+  dialog::backdrop { background: rgb(0 0 0 / .75); }
+  header { display: flex; align-items: center; justify-content: space-between; gap: .75rem; overflow-wrap: anywhere; }
+  button { padding: .65rem .9rem; background: var(--background); color: var(--text); border: 1px solid var(--card-border); border-radius: .5rem; cursor: pointer; }
+  button:focus-visible { outline: 2px solid var(--primary); outline-offset: 3px; }
+  .art-detail :global(img) { display: block; width: 100%; height: 75dvh; object-fit: contain; margin-top: .75rem; }
+  :global(html:has(#species-art-viewer[open])) { overflow: hidden; }
+</style>

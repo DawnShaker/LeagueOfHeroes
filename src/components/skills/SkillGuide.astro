@@ -1,22 +1,29 @@
 ---
 import { skillBasics, skillCards, skillSource } from '../../data/skillGuide';
+import { downtimeLinks, skillUses } from '../../data/skillUses';
+import { knowledgeAreas, skillRulings, witnessSkills } from '../../data/skillSeason';
+import SkillKnowledge from './SkillKnowledge.astro';
+import { items } from '../../data/items';
 import '../../styles/exploration.css';
 interface Props { master?: boolean }
 const { master = false } = Astro.props;
 const cards = [...skillCards].sort((a,b) => a.skill.localeCompare(b.skill, 'ru'));
-const groups = [...new Set(cards.flatMap(card => card.groups))].sort((a,b) => a.localeCompare(b, 'ru'));
+const allGroups = (card: typeof cards[number]) => [...new Set([...card.groups, ...skillUses[card.id].map(use => use.group)])];
+const groups = [...new Set(cards.flatMap(allGroups))].sort((a,b) => a.localeCompare(b, 'ru'));
+const equipmentNames = new Map(items.map(item => [item.id, item.name]));
 ---
 <div id="skill-guide" class:list={['exploration-page', 'skills', { 'skills-master': master }]}>
   <header class="exploration-heading">
     <div class="exploration-eyebrow">Лига Героев · D&D 5.5</div>
     <h1>{master ? 'Навыки и разборы сцен' : 'Навыки за столом'}</h1>
-    <p>{master ? 'В каждой карточке сначала идут общие условия, затем пример для ведущего. Обстоятельства и развязка примера действуют только в его сцене.' : 'Выберите навык или найдите задачу. В карточках собраны примеры заявок, условия проверки и возможные последствия.'}</p>
+    <p>{master ? 'В каждой карточке сначала идут общие условия, затем пример для ведущего. Обстоятельства и развязка примера действуют только в его сцене.' : 'Выберите навык или найдите задачу. В разделе «Применения за столом» внутри каждой карточки можно открыть отдельную задачу и посмотреть, что даст проверка.'}</p>
     <nav class="exploration-source-links" aria-label="Связанные разделы">
       <a id="skill-back" href={master ? '/test/cabinet/master/#master-skills' : '/test/cabinet/player/#player-skills'}>{master ? '← Кабинет мастера' : '← Кабинет игрока'}</a>
       {master && <a href="/skills/">Версия игрока</a>}
       <a href="/exploration">Исследование и путешествия</a>
       <a href="/books/phb-2024-ru/d20-tests/#p13-16">Навыки в PHB</a>
       <a href="/glossary">Глоссарий</a>
+      {master && <a href="#knowledge-prep" id="prep-link" hidden>Подготовить опознание</a>}
     </nav>
   </header>
   {master && <div id="scene-state">
@@ -32,6 +39,7 @@ const groups = [...new Set(cards.flatMap(card => card.groups))].sort((a,b) => a.
         <label for="skill-group">Действие или ситуация</label>
         <select id="skill-group">
           <option value="">Все ситуации</option>
+          <option value="Пробная игра">Пробная игра</option>
           {groups.map(g => <option>{g}</option>)}
         </select>
         <p id="skill-count" role="status">Навыков — {cards.length}</p>
@@ -46,31 +54,67 @@ const groups = [...new Set(cards.flatMap(card => card.groups))].sort((a,b) => a.
         <summary><span class="exploration-rule-title">Как проходят проверки и помощь</span><span class="exploration-chevron" aria-hidden="true">⌄</span></summary>
         <div class="exploration-rule-body exploration-rule-text">
           {skillBasics.map(t => <p>{t}</p>)}
-          <a href="/books/phb-2024-ru/rules-glossary-4/#p358-13">Помощь в PHB</a>
+          <p>Ссылки на Занатара показывают, откуда взята идея. Для проверки используйте действие и СЛ из карточки. Отдельные условия Лиги указаны в каталоге снаряжения.</p>
+          <div class="exploration-glossary-links">
+            <a href="/books/phb-2024-ru/rules-glossary-4/#p358-13">Помощь в PHB</a>
+            <a href="/books/phb-2024-ru/tools/#p212-8">Навык и инструмент в PHB</a>
+            <a href="/books/xge-2017-ru/tools/#p79-16">Сравнить с Занатаром</a>
+          </div>
         </div>
       </details>
+      <SkillKnowledge master={master} />
+      {master && <slot name="master-tools" />}
       <div class="exploration-empty" id="skill-empty" hidden>
         <h2>Нет подходящих навыков</h2>
         <p>Сократите запрос или выберите все ситуации.</p>
         <button type="button" data-reset>Показать все навыки</button>
       </div>
-      {cards.map(c => <details class="exploration-rule" id={c.id} data-card data-aliases={c.aliases} data-group={c.groups.join('|')}>
+      {cards.map(c => <details class="exploration-rule" id={c.id} data-card data-aliases={c.aliases} data-group={allGroups(c).join('|')}>
         <summary>
           <span class="exploration-rule-title">{c.skill}<span class="skill-goal">{c.goal}</span></span>
-          <span class="exploration-source-label">{c.groups.join(' · ')}</span>
+          <span class="exploration-source-label">{allGroups(c).join(' · ')}</span>
           <span class="exploration-chevron" aria-hidden="true">⌄</span>
         </summary>
         <div class="exploration-rule-body">
           <div class="exploration-rule-text">
+            <p class="skill-ruling"><strong>Перед проверкой.</strong> {skillRulings[c.id]}</p>
+            {knowledgeAreas.filter(area=>area.id===c.id).map(area=>
+              <p><a href="#skill-knowledge">Опознание и воспоминание · пробная игра</a> · {area.types}</p>)}
+            {witnessSkills.includes(c.id) && <p><a href="#skill-witness">Найти свидетеля · пробная игра</a></p>}
             {c.paragraphs.map(t => <p>{t}</p>)}
             {c.sources.some(ref => ref === 'P:rules-glossary-1:350-1') &&
               <p>Если собеседник сомневается, обычная СЛ «Влияния» равна 15 или значению его Интеллекта, если оно выше. При провале повтор тем же способом возможен через 24 часа или срок мастера.</p>}
             {master && <section class="scene" hidden></section>}
           </div>
+          <section class="skill-examples" aria-label={'Примеры · '+c.skill}>
+            <h2>Применения за столом</h2>
+            <p>Пометка «Пример СЛ» означает, что мастер выбирает сложность для сцены. Для простоя действуют правила Лиги.</p>
+            {skillUses[c.id].map(use => <details id={use.id} data-use data-group={use.group}>
+              <summary>{use.title} <span>· {use.group}</span></summary>
+              <div class="exploration-rule-text">
+                <p>{use.when}</p>
+                <p><strong>{use.basis}.</strong> {use.check}</p>
+                <p><strong>Успех.</strong> {use.success}</p>
+                <p><strong>Неудача.</strong> {use.failure}</p>
+                {master && <p data-use-note={use.id} hidden></p>}
+              </div>
+              <div class="exploration-glossary-links">
+                {use.sources.map(skillSource).map(source => <a href={source.href}>{source.label}</a>)}
+                {downtimeLinks[use.id] && <a href={downtimeLinks[use.id]!.href}>{downtimeLinks[use.id]!.label}</a>}
+                <a class="use-link" href={master ? '/skills/#'+use.id : '#'+use.id}
+                  target={master ? '_blank' : undefined} rel={master ? 'noopener noreferrer' : undefined}>
+                  {master ? 'Игроку в новой вкладке ↗' : 'Ссылка на пример'}
+                </a>
+              </div>
+            </details>)}
+          </section>
           <footer class="exploration-rule-links">
             <div class="exploration-glossary-links">
               {c.sources.map(skillSource).map(source => <a href={source.href}>{source.label}</a>)}
-              {c.id === 'animal-handling' && <a href="/rules/downtime-activities">Приручение в Лиге</a>}
+              {c.equipment.map(id => <a href={'/items/'+id}>{equipmentNames.get(id)} · Лига</a>)}
+              {c.id === 'medicine' && <a href="/rules/downtime-activities/#downtime-rest-care">Отдых с лекарем</a>}
+              {c.id === 'insight' && <a href="/rules/downtime-activities">Азартные игры во время простоя</a>}
+              {c.id === 'animal-handling' && <a href="/rules/downtime-activities/#pet-domestication">Приручение и дрессировка</a>}
               {c.groups.includes('Изучение') && <>
                 <a href="/rules/downtime-activities">Исследование во время простоя</a>
                 <a href="/bastions">Библиотека и архив бастиона</a>
@@ -105,9 +149,16 @@ const groups = [...new Set(cards.flatMap(card => card.groups))].sort((a,b) => a.
   .skills .exploration-source-label { font-size: .86rem; }
   .skill-goal { display: block; font-size: .9rem; margin-top: .2rem; font-weight: 400; }
   .skills .exploration-rule-title { min-width: 0; }
-  .scene { border-inline-start: 3px solid var(--account-gold); padding: .5rem 1rem; background: var(--account-field); }
+  .skill-ruling { border-inline-start: 3px solid var(--primary); padding-inline-start: .85rem; }
+  .skill-examples { margin-block: 1rem; }
+  .skill-examples h2 { font-size: 1.08rem; margin: 0; }
+  .skill-examples > p { font-size: .92rem; margin: .4rem 0 .8rem; }
+  .skill-examples details { border-top: 1px solid var(--card-border); scroll-margin-top: 9rem; }
+  .skill-examples summary { padding-block: .8rem; font-weight: 600; cursor: pointer; }
+  .skill-examples summary span { font-weight: 400; font-size: .9rem; }
+  .skill-examples .exploration-glossary-links { margin-bottom: .8rem; }
+  .scene, [data-use-note] { border-inline-start: 3px solid var(--account-gold); padding: .5rem 1rem; background: var(--account-field); }
   .skills .scene :global(h2) { margin: .35rem 0 .7rem; }
-  #skill-basics { margin-bottom: 1.25rem; }
   #skill-query { scroll-margin-top: 9rem; }
   #scene-state { margin-bottom: 1rem; }
   .skills-top { display: inline-block; margin-top: .8rem; }
@@ -115,6 +166,8 @@ const groups = [...new Set(cards.flatMap(card => card.groups))].sort((a,b) => a.
   @media print {
     .skills :is(.exploration-sidebar,.exploration-source-links,.skills-top,.exploration-rule-links,#scene-state) { display: none; }
     .skills .exploration-workspace { display: block; }
-    .skills .exploration-rule { break-inside: avoid; }
+    .skills .exploration-rule { break-inside: auto; }
+    .skill-examples details, .scene { break-inside: avoid; }
+    .skill-examples .use-link { display: none; }
   }
 </style>

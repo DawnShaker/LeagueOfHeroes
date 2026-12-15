@@ -1,0 +1,5275 @@
+{
+  "bookId": "xge-2017-ru",
+  "id": "spell-lists",
+  "title": "Списки заклинаний по классам",
+  "description": "",
+  "sourcePages": [
+    145,
+    146,
+    147
+  ],
+  "group": "Глава 3. Заклинания",
+  "pages": [
+    {
+      "number": 145,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Глава 3"
+            }
+          ],
+          "id": "p145-1",
+          "sourcePage": 145
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Заклинания"
+            }
+          ],
+          "id": "p145-2",
+          "sourcePage": 145
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Многие классы из "
+            },
+            {
+              "text": "«Книги игрока»",
+              "italic": true
+            },
+            {
+              "text": " используют магию в форме заклинаний. В этой главе представлены новые заклинания для этих классов, а также для монстров-заклинателей. Мастер решает, какие из этих заклинаний доступны в кампании и как их можно изучить. Например, Мастер может решить, что одни заклинания доступны без ограничений, другие недоступны, а некоторые из них могут быть получены после специального задания, возможно, обнаружены в давно утраченной магической книге. Заклинания волшебника, в частности, могут быть введены в кампанию, появляясь в книгах заклинаний, найденных в сокровищницах."
+            }
+          ],
+          "id": "p145-3",
+          "sourcePage": 145
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Так почему же люди, которые используют магию, не могут делать это постоянно? Я могу уничтожать вещи, когда захочу. Как сейчас. И сейчас. И сейчас. И теперь... Эй, куда все подевались?",
+                  "italic": true
+                }
+              ]
+            }
+          ],
+          "id": "p145-4",
+          "sourcePage": 145
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Когда Мастер добавляет заклинания в кампанию, жрецы, друиды и паладины требуют особого рассмотрения. Когда персонажи этих классов подготавливают свои заклинания, им доступен полный список заклинаний их класса. Учитывая этот факт, Мастер должен проявлять осторожность, делая все эти новые заклинания доступными для игрока, который и так перегружен количеством опций. Для такого игрока подумайте о добавлении только сюжетных заклинаний в список заклинаний персонажа."
+            }
+          ],
+          "id": "p145-5",
+          "sourcePage": 145
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Списки заклинаний"
+            }
+          ],
+          "id": "p145-6",
+          "sourcePage": 145
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Приведённые ниже списки заклинаний показывают, какие заклинания могут быть использованы персонажами каждого из классов. Школа заклинаний отмечена в скобках. Если заклинание может быть наложено как ритуал, в скобках также будет указано «ритуал»."
+            }
+          ],
+          "id": "p145-7",
+          "sourcePage": 145
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Заклинания барда"
+            }
+          ],
+          "id": "p145-8",
+          "sourcePage": 145
+        },
+        {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "З",
+              "bold": true
+            },
+            {
+              "text": "аговоры",
+              "bold": true
+            },
+            {
+              "text": " (0 ",
+              "bold": true
+            },
+            {
+              "text": "уровень",
+              "bold": true
+            },
+            {
+              "text": ")",
+              "bold": true
+            }
+          ],
+          "id": "p145-9",
+          "sourcePage": 145
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Раскат грома "
+            },
+            {
+              "text": "(воплощение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 164,
+          "style": "reference",
+          "id": "p145-10",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-5/#page-164"
+        },
+        {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "1 ",
+              "bold": true
+            },
+            {
+              "text": "уровень",
+              "bold": true
+            }
+          ],
+          "id": "p145-11",
+          "sourcePage": 145
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Дрожь земли "
+            },
+            {
+              "text": "(воплощение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 150,
+          "style": "reference",
+          "id": "p145-12",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-1/#page-150"
+        },
+        {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "2 ",
+              "bold": true
+            },
+            {
+              "text": "уровень",
+              "bold": true
+            }
+          ],
+          "id": "p145-13",
+          "sourcePage": 145
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Защитный ветер "
+            },
+            {
+              "text": "(воплощение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 151,
+          "style": "reference",
+          "id": "p145-14",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-2/#page-151"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Небесные письмена "
+            },
+            {
+              "text": "(преобразование, ритуал)",
+              "italic": true
+            }
+          ],
+          "targetPage": 157,
+          "style": "reference",
+          "id": "p145-15",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-3/#page-157"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Пиротехника "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 159,
+          "style": "reference",
+          "id": "p145-16",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-4/#page-159"
+        },
+        {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "3 ",
+              "bold": true
+            },
+            {
+              "text": "уровень",
+              "bold": true
+            }
+          ],
+          "id": "p145-17",
+          "sourcePage": 145
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Дрёма "
+            },
+            {
+              "text": "(очарование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 150,
+          "style": "reference",
+          "id": "p145-18",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-1/#page-150"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Изобилие врагов "
+            },
+            {
+              "text": "(очарование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 152,
+          "style": "reference",
+          "id": "p145-19",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-2/#page-152"
+        },
+        {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "4 ",
+              "bold": true
+            },
+            {
+              "text": "уровень",
+              "bold": true
+            }
+          ],
+          "id": "p145-20",
+          "sourcePage": 145
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Очарование монстра "
+            },
+            {
+              "text": "(очарование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 159,
+          "style": "reference",
+          "id": "p145-21",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-4/#page-159"
+        },
+        {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "5 ",
+              "bold": true
+            },
+            {
+              "text": "уровень",
+              "bold": true
+            }
+          ],
+          "id": "p145-22",
+          "sourcePage": 145
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Синаптический разряд "
+            },
+            {
+              "text": "(очарование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 165,
+          "style": "reference",
+          "id": "p145-23",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-5/#page-165"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Усиление навыка "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 169,
+          "style": "reference",
+          "id": "p145-24",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-6/#page-169"
+        },
+        {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "9 ",
+              "bold": true
+            },
+            {
+              "text": "уровень",
+              "bold": true
+            }
+          ],
+          "id": "p145-25",
+          "sourcePage": 145
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Множественное превращение "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 156,
+          "style": "reference",
+          "id": "p145-26",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-3/#page-156"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Психический крик "
+            },
+            {
+              "text": "(очарование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 163,
+          "style": "reference",
+          "id": "p145-27",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-5/#page-163"
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Заклинания волшебника"
+            }
+          ],
+          "id": "p145-28",
+          "sourcePage": 145
+        },
+        {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "З",
+              "bold": true
+            },
+            {
+              "text": "аговоры",
+              "bold": true
+            },
+            {
+              "text": " (0 ",
+              "bold": true
+            },
+            {
+              "text": "уровень",
+              "bold": true
+            },
+            {
+              "text": ")",
+              "bold": true
+            }
+          ],
+          "id": "p145-29",
+          "sourcePage": 145
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Власть над огнём "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 148,
+          "style": "reference",
+          "id": "p145-30",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-1/#page-148"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Лепка земли "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 155,
+          "style": "reference",
+          "id": "p145-31",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-3/#page-155"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Нашествие "
+            },
+            {
+              "text": "(вызов)",
+              "italic": true
+            }
+          ],
+          "targetPage": 157,
+          "style": "reference",
+          "id": "p145-32",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-3/#page-157"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Обморожение "
+            },
+            {
+              "text": "(воплощение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 158,
+          "style": "reference",
+          "id": "p145-33",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-3/#page-158"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Погребальный звон "
+            },
+            {
+              "text": "(некромантия)",
+              "italic": true
+            }
+          ],
+          "targetPage": 160,
+          "style": "reference",
+          "id": "p145-34",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-4/#page-160"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Раскат грома "
+            },
+            {
+              "text": "(воплощение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 164,
+          "style": "reference",
+          "id": "p145-35",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-5/#page-164"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Сотворение костра "
+            },
+            {
+              "text": "(вызов)",
+              "italic": true
+            }
+          ],
+          "targetPage": 167,
+          "style": "reference",
+          "id": "p145-36",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-6/#page-167"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Формование воды "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 169,
+          "style": "reference",
+          "id": "p145-37",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-6/#page-169"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Шквал "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 170,
+          "style": "reference",
+          "id": "p145-38",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-6/#page-170"
+        },
+        {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "1 ",
+              "bold": true
+            },
+            {
+              "text": "уровень",
+              "bold": true
+            }
+          ],
+          "id": "p145-39",
+          "sourcePage": 145
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Вызов страха "
+            },
+            {
+              "text": "(некромантия)",
+              "italic": true
+            }
+          ],
+          "targetPage": 149,
+          "style": "reference",
+          "id": "p145-40",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-1/#page-149"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Дрожь земли "
+            },
+            {
+              "text": "(воплощение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 150,
+          "style": "reference",
+          "id": "p145-41",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-1/#page-150"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Катапульта "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 153,
+          "style": "reference",
+          "id": "p145-42",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-2/#page-153"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Ледяной кинжал"
+            },
+            {
+              "text": " (вызов)",
+              "italic": true
+            }
+          ],
+          "targetPage": 155,
+          "style": "reference",
+          "id": "p145-43",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-3/#page-155"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Поглощение стихий "
+            },
+            {
+              "text": "(ограждение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 160,
+          "style": "reference",
+          "id": "p145-44",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-4/#page-160"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Силок"
+            },
+            {
+              "text": " (ограждение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 165,
+          "style": "reference",
+          "id": "p145-45",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-5/#page-165"
+        },
+        {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "2 ",
+              "bold": true
+            },
+            {
+              "text": "уровень",
+              "bold": true
+            }
+          ],
+          "id": "p145-46",
+          "sourcePage": 145
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Дыхание дракона "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 150,
+          "style": "reference",
+          "id": "p145-47",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-1/#page-150"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Защитный ветер "
+            },
+            {
+              "text": "(воплощение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 151,
+          "style": "reference",
+          "id": "p145-48",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-2/#page-151"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Земляная хватка Максимилиана "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 151,
+          "style": "reference",
+          "id": "p145-49",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-2/#page-151"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Небесные письмена "
+            },
+            {
+              "text": "(преобразование, ритуал)",
+              "italic": true
+            }
+          ],
+          "targetPage": 157,
+          "style": "reference",
+          "id": "p145-50",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-3/#page-157"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Пекло Аганаззара "
+            },
+            {
+              "text": "(воплощение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 159,
+          "style": "reference",
+          "id": "p145-51",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-4/#page-159"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Пиротехника "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 159,
+          "style": "reference",
+          "id": "p145-52",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-4/#page-159"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Пронзание разума"
+            },
+            {
+              "text": " (прорицание)",
+              "italic": true
+            }
+          ],
+          "targetPage": 163,
+          "style": "reference",
+          "id": "p145-53",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-5/#page-163"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Пылевой вихрь "
+            },
+            {
+              "text": "(вызов)",
+              "italic": true
+            }
+          ],
+          "targetPage": 163,
+          "style": "reference",
+          "id": "p145-54",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-5/#page-163"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Снежный шквал Сниллока "
+            },
+            {
+              "text": "(воплощение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 166,
+          "style": "reference",
+          "id": "p145-55",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-5/#page-166"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Теневой клинок "
+            },
+            {
+              "text": "(иллюзия)",
+              "italic": true
+            }
+          ],
+          "targetPage": 168,
+          "style": "reference",
+          "id": "p145-56",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-6/#page-168"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Узы земли "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 169,
+          "style": "reference",
+          "id": "p145-57",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-6/#page-169"
+        },
+        {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "3 ",
+              "bold": true
+            },
+            {
+              "text": "уровень",
+              "bold": true
+            }
+          ],
+          "id": "p145-58",
+          "sourcePage": 145
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Водяная стена "
+            },
+            {
+              "text": "(воплощение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 148,
+          "style": "reference",
+          "id": "p145-59",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-1/#page-148"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Громовой шаг"
+            },
+            {
+              "text": " (вызов)",
+              "italic": true
+            }
+          ],
+          "targetPage": 150,
+          "style": "reference",
+          "id": "p145-60",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-1/#page-150"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Дрёма "
+            },
+            {
+              "text": "(очарование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 150,
+          "style": "reference",
+          "id": "p145-61",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-1/#page-150"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Извержение земли "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 152,
+          "style": "reference",
+          "id": "p145-62",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-2/#page-152"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Изобилие врагов "
+            },
+            {
+              "text": "(очарование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 152,
+          "style": "reference",
+          "id": "p145-63",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-2/#page-152"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Крошечный слуга "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 154,
+          "style": "reference",
+          "id": "p145-64",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-2/#page-154"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Мельфовы маленькие метеоры "
+            },
+            {
+              "text": "(воплощение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 155,
+          "style": "reference",
+          "id": "p145-65",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-3/#page-155"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Передача жизни"
+            },
+            {
+              "text": " (некромантия)",
+              "italic": true
+            }
+          ],
+          "targetPage": 159,
+          "style": "reference",
+          "id": "p145-66",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-4/#page-159"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Песчаная стена "
+            },
+            {
+              "text": "(воплощение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 159,
+          "style": "reference",
+          "id": "p145-67",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-4/#page-159"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Призыв низших демонов"
+            },
+            {
+              "text": " (вызов)",
+              "italic": true
+            }
+          ],
+          "targetPage": 162,
+          "style": "reference",
+          "id": "p145-68",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-4/#page-162"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Приливная волна "
+            },
+            {
+              "text": "(вызов)",
+              "italic": true
+            }
+          ],
+          "targetPage": 163,
+          "style": "reference",
+          "id": "p145-69",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-5/#page-163"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Пылающие стрелы "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 163,
+          "style": "reference",
+          "id": "p145-70",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-5/#page-163"
+        },
+        {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "4 ",
+              "bold": true
+            },
+            {
+              "text": "уровень",
+              "bold": true
+            }
+          ],
+          "id": "p145-71",
+          "sourcePage": 145
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Болезненное сияние "
+            },
+            {
+              "text": "(воплощение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 148,
+          "style": "reference",
+          "id": "p145-72",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-1/#page-148"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Водяная сфера"
+            },
+            {
+              "text": " (вызов)",
+              "italic": true
+            }
+          ],
+          "targetPage": 149,
+          "style": "reference",
+          "id": "p145-73",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-1/#page-149"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Едкий шар "
+            },
+            {
+              "text": "(воплощение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 150,
+          "style": "reference",
+          "id": "p145-74",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-1/#page-150"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Очарование монстра "
+            },
+            {
+              "text": "(очарование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 159,
+          "style": "reference",
+          "id": "p145-75",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-4/#page-159"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Призыв высшего демона "
+            },
+            {
+              "text": "(вызов)",
+              "italic": true
+            }
+          ],
+          "targetPage": 162,
+          "style": "reference",
+          "id": "p145-76",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-4/#page-162"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Проклятье стихий"
+            },
+            {
+              "text": " (преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 163,
+          "style": "reference",
+          "id": "p145-77",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-5/#page-163"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Сфера бури"
+            },
+            {
+              "text": " (воплощение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 167,
+          "style": "reference",
+          "id": "p145-78",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-6/#page-167"
+        },
+        {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "5 ",
+              "bold": true
+            },
+            {
+              "text": "уровень",
+              "bold": true
+            }
+          ],
+          "id": "p145-79",
+          "sourcePage": 145
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Власть над ветрами"
+            },
+            {
+              "text": " (преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 148,
+          "style": "reference",
+          "id": "p145-80",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-1/#page-148"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Далекий шаг "
+            },
+            {
+              "text": "(вызов)",
+              "italic": true
+            }
+          ],
+          "targetPage": 150,
+          "style": "reference",
+          "id": "p145-81",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-1/#page-150"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Инфернальный зов"
+            },
+            {
+              "text": " (вызов)",
+              "italic": true
+            }
+          ],
+          "targetPage": 152,
+          "style": "reference",
+          "id": "p145-82",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-2/#page-152"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Испепеление"
+            },
+            {
+              "text": " (воплощение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 153,
+          "style": "reference",
+          "id": "p145-83",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-2/#page-153"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Обессиливание "
+            },
+            {
+              "text": "(некромантия)",
+              "italic": true
+            }
+          ],
+          "targetPage": 157,
+          "style": "reference",
+          "id": "p145-84",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-3/#page-157"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Пляска смерти "
+            },
+            {
+              "text": "(некромантия)",
+              "italic": true
+            }
+          ],
+          "targetPage": 159,
+          "style": "reference",
+          "id": "p145-85",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-4/#page-159"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Поток негативной энергии "
+            },
+            {
+              "text": "(некромантия)",
+              "italic": true
+            }
+          ],
+          "targetPage": 161,
+          "style": "reference",
+          "id": "p145-86",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-4/#page-161"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Преобразование камня "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 162,
+          "style": "reference",
+          "id": "p145-87",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-4/#page-162"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Рассвет"
+            },
+            {
+              "text": " (воплощение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 164,
+          "style": "reference",
+          "id": "p145-88",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-5/#page-164"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Синаптический разряд "
+            },
+            {
+              "text": "(очарование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 165,
+          "style": "reference",
+          "id": "p145-89",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-5/#page-165"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Стена света"
+            },
+            {
+              "text": " (воплощение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 167,
+          "style": "reference",
+          "id": "p145-90",
+          "sourcePage": 145,
+          "link": "/books/xge-2017-ru/spells-6/#page-167"
+        }
+      ]
+    },
+    {
+      "number": 146,
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Удар стального ветра"
+            },
+            {
+              "text": " (вызов)",
+              "italic": true
+            }
+          ],
+          "targetPage": 169,
+          "style": "reference",
+          "id": "p146-1",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-6/#page-169"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Усиление навыка "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 169,
+          "style": "reference",
+          "id": "p146-2",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-6/#page-169"
+        },
+        {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "6 ",
+              "bold": true
+            },
+            {
+              "text": "уровень",
+              "bold": true
+            }
+          ],
+          "id": "p146-3",
+          "sourcePage": 146
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Клетка душ "
+            },
+            {
+              "text": "(некромантия)",
+              "italic": true
+            }
+          ],
+          "targetPage": 153,
+          "style": "reference",
+          "id": "p146-4",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-2/#page-153"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Ментальная тюрьма "
+            },
+            {
+              "text": "(иллюзия)",
+              "italic": true
+            }
+          ],
+          "targetPage": 155,
+          "style": "reference",
+          "id": "p146-5",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-3/#page-155"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Облачение ветра "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 157,
+          "style": "reference",
+          "id": "p146-6",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-3/#page-157"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Облачение камня "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 158,
+          "style": "reference",
+          "id": "p146-7",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-3/#page-158"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Облачение льда "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 158,
+          "style": "reference",
+          "id": "p146-8",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-3/#page-158"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Облачение огня "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 158,
+          "style": "reference",
+          "id": "p146-9",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-3/#page-158"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Раскидывание "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 164,
+          "style": "reference",
+          "id": "p146-10",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-5/#page-164"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Сотворение гомункула "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 166,
+          "style": "reference",
+          "id": "p146-11",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-5/#page-166"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Трансформация Тензера "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 168,
+          "style": "reference",
+          "id": "p146-12",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-6/#page-168"
+        },
+        {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "7 ",
+              "bold": true
+            },
+            {
+              "text": "уровень",
+              "bold": true
+            }
+          ],
+          "id": "p146-13",
+          "sourcePage": 146
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Корона звёзд "
+            },
+            {
+              "text": "(воплощение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 154,
+          "style": "reference",
+          "id": "p146-14",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-2/#page-154"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Слово силы: боль "
+            },
+            {
+              "text": "(очарование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 165,
+          "style": "reference",
+          "id": "p146-15",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-5/#page-165"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Смерч "
+            },
+            {
+              "text": "(воплощение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 166,
+          "style": "reference",
+          "id": "p146-16",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-5/#page-166"
+        },
+        {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "8 ",
+              "bold": true
+            },
+            {
+              "text": "уровень",
+              "bold": true
+            }
+          ],
+          "id": "p146-17",
+          "sourcePage": 146
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Иллюзорный дракон "
+            },
+            {
+              "text": "(иллюзия)",
+              "italic": true
+            }
+          ],
+          "targetPage": 152,
+          "style": "reference",
+          "id": "p146-18",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-2/#page-152"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Могучая крепость "
+            },
+            {
+              "text": "(вызов)",
+              "italic": true
+            }
+          ],
+          "targetPage": 156,
+          "style": "reference",
+          "id": "p146-19",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-3/#page-156"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Одуряющая тьма "
+            },
+            {
+              "text": "(воплощение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 158,
+          "style": "reference",
+          "id": "p146-20",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-3/#page-158"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Ужасное увядание Аби-Далзима "
+            },
+            {
+              "text": "(некромантия)",
+              "italic": true
+            }
+          ],
+          "targetPage": 169,
+          "style": "reference",
+          "id": "p146-21",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-6/#page-169"
+        },
+        {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "9 ",
+              "bold": true
+            },
+            {
+              "text": "уровень",
+              "bold": true
+            }
+          ],
+          "id": "p146-22",
+          "sourcePage": 146
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Множественное превращение "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 156,
+          "style": "reference",
+          "id": "p146-23",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-3/#page-156"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Неуязвимость "
+            },
+            {
+              "text": "(ограждение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 157,
+          "style": "reference",
+          "id": "p146-24",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-3/#page-157"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Психический крик"
+            },
+            {
+              "text": " (очарование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 163,
+          "style": "reference",
+          "id": "p146-25",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-5/#page-163"
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Заклинания друида"
+            }
+          ],
+          "id": "p146-26",
+          "sourcePage": 146
+        },
+        {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "З",
+              "bold": true
+            },
+            {
+              "text": "аговоры",
+              "bold": true
+            },
+            {
+              "text": " (0 ",
+              "bold": true
+            },
+            {
+              "text": "уровень",
+              "bold": true
+            },
+            {
+              "text": ")",
+              "bold": true
+            }
+          ],
+          "id": "p146-27",
+          "sourcePage": 146
+        },
+        {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "5 ",
+              "bold": true
+            },
+            {
+              "text": "уровень",
+              "bold": true
+            }
+          ],
+          "id": "p146-28",
+          "sourcePage": 146
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Власть над ветрами "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 148,
+          "style": "reference",
+          "id": "p146-29",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-1/#page-148"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Водоворот "
+            },
+            {
+              "text": "(воплощение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 148,
+          "style": "reference",
+          "id": "p146-30",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-1/#page-148"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Гнев природы "
+            },
+            {
+              "text": "(воплощение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 149,
+          "style": "reference",
+          "id": "p146-31",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-1/#page-149"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Преобразование камня "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 162,
+          "style": "reference",
+          "id": "p146-32",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-4/#page-162"
+        },
+        {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "6 ",
+              "bold": true
+            },
+            {
+              "text": "уровень",
+              "bold": true
+            }
+          ],
+          "id": "p146-33",
+          "sourcePage": 146
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Кости земли "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 154,
+          "style": "reference",
+          "id": "p146-34",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-2/#page-154"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Облачение ветра "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 157,
+          "style": "reference",
+          "id": "p146-35",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-3/#page-157"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Облачение камня "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 158,
+          "style": "reference",
+          "id": "p146-36",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-3/#page-158"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Облачение льда "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 158,
+          "style": "reference",
+          "id": "p146-37",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-3/#page-158"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Облачение огня "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 158,
+          "style": "reference",
+          "id": "p146-38",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-3/#page-158"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Первородный страж"
+            },
+            {
+              "text": " (ограждение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 159,
+          "style": "reference",
+          "id": "p146-39",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-4/#page-159"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Роща друида"
+            },
+            {
+              "text": " (ограждение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 164,
+          "style": "reference",
+          "id": "p146-40",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-5/#page-164"
+        },
+        {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "7 ",
+              "bold": true
+            },
+            {
+              "text": "уровень",
+              "bold": true
+            }
+          ],
+          "id": "p146-41",
+          "sourcePage": 146
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Смерч "
+            },
+            {
+              "text": "(воплощение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 166,
+          "style": "reference",
+          "id": "p146-42",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-5/#page-166"
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Заклинания жреца"
+            }
+          ],
+          "id": "p146-43",
+          "sourcePage": 146
+        },
+        {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "З",
+              "bold": true
+            },
+            {
+              "text": "аговоры",
+              "bold": true
+            },
+            {
+              "text": " (0 ",
+              "bold": true
+            },
+            {
+              "text": "уровень",
+              "bold": true
+            },
+            {
+              "text": ")",
+              "bold": true
+            }
+          ],
+          "id": "p146-44",
+          "sourcePage": 146
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Погребальный звон"
+            },
+            {
+              "text": " (некромантия)",
+              "italic": true
+            }
+          ],
+          "targetPage": 160,
+          "style": "reference",
+          "id": "p146-45",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-4/#page-160"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Слово сияния "
+            },
+            {
+              "text": "(воплощение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 165,
+          "style": "reference",
+          "id": "p146-46",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-5/#page-165"
+        },
+        {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "1 ",
+              "bold": true
+            },
+            {
+              "text": "уровень",
+              "bold": true
+            }
+          ],
+          "id": "p146-47",
+          "sourcePage": 146
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Церемония "
+            },
+            {
+              "text": "(ограждение, ритуал)",
+              "italic": true
+            }
+          ],
+          "targetPage": 170,
+          "style": "reference",
+          "id": "p146-48",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-6/#page-170"
+        },
+        {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "3 ",
+              "bold": true
+            },
+            {
+              "text": "уровень",
+              "bold": true
+            }
+          ],
+          "id": "p146-49",
+          "sourcePage": 146
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Передача жизни "
+            },
+            {
+              "text": "(некромантия)",
+              "italic": true
+            }
+          ],
+          "targetPage": 159,
+          "style": "reference",
+          "id": "p146-50",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-4/#page-159"
+        },
+        {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "5 ",
+              "bold": true
+            },
+            {
+              "text": "уровень",
+              "bold": true
+            }
+          ],
+          "id": "p146-51",
+          "sourcePage": 146
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Рассвет "
+            },
+            {
+              "text": "(воплощение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 164,
+          "style": "reference",
+          "id": "p146-52",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-5/#page-164"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Священное оружие "
+            },
+            {
+              "text": "(воплощение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 165,
+          "style": "reference",
+          "id": "p146-53",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-5/#page-165"
+        },
+        {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "7 ",
+              "bold": true
+            },
+            {
+              "text": "уровень",
+              "bold": true
+            }
+          ],
+          "id": "p146-54",
+          "sourcePage": 146
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Храм богов"
+            },
+            {
+              "text": " (вызов)",
+              "italic": true
+            }
+          ],
+          "targetPage": 170,
+          "style": "reference",
+          "id": "p146-55",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-6/#page-170"
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Заклинания колдуна"
+            }
+          ],
+          "id": "p146-56",
+          "sourcePage": 146
+        },
+        {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "З",
+              "bold": true
+            },
+            {
+              "text": "аговоры",
+              "bold": true
+            },
+            {
+              "text": " (0 ",
+              "bold": true
+            },
+            {
+              "text": "уровень",
+              "bold": true
+            },
+            {
+              "text": ")",
+              "bold": true
+            }
+          ],
+          "id": "p146-57",
+          "sourcePage": 146
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Волшебный камень "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 149,
+          "style": "reference",
+          "id": "p146-58",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-1/#page-149"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Нашествие"
+            },
+            {
+              "text": " (вызов)",
+              "italic": true
+            }
+          ],
+          "targetPage": 157,
+          "style": "reference",
+          "id": "p146-59",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-3/#page-157"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Обморожение "
+            },
+            {
+              "text": "(воплощение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 158,
+          "style": "reference",
+          "id": "p146-60",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-3/#page-158"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Погребальный звон"
+            },
+            {
+              "text": " (некромантия)",
+              "italic": true
+            }
+          ],
+          "targetPage": 160,
+          "style": "reference",
+          "id": "p146-61",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-4/#page-160"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Раскат грома "
+            },
+            {
+              "text": "(воплощение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 164,
+          "style": "reference",
+          "id": "p146-62",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-5/#page-164"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Сотворение костра"
+            },
+            {
+              "text": " (вызов)",
+              "italic": true
+            }
+          ],
+          "targetPage": 167,
+          "style": "reference",
+          "id": "p146-63",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-6/#page-167"
+        },
+        {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "1 ",
+              "bold": true
+            },
+            {
+              "text": "уровень",
+              "bold": true
+            }
+          ],
+          "id": "p146-64",
+          "sourcePage": 146
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Вызов страха"
+            },
+            {
+              "text": " (некромантия)",
+              "italic": true
+            }
+          ],
+          "targetPage": 149,
+          "style": "reference",
+          "id": "p146-65",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-1/#page-149"
+        },
+        {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "2 ",
+              "bold": true
+            },
+            {
+              "text": "уровень",
+              "bold": true
+            }
+          ],
+          "id": "p146-66",
+          "sourcePage": 146
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Пронзание разума"
+            },
+            {
+              "text": " (прорицание)",
+              "italic": true
+            }
+          ],
+          "targetPage": 163,
+          "style": "reference",
+          "id": "p146-67",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-5/#page-163"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Теневой клинок"
+            },
+            {
+              "text": " (иллюзия)",
+              "italic": true
+            }
+          ],
+          "targetPage": 168,
+          "style": "reference",
+          "id": "p146-68",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-6/#page-168"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Узы земли "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 169,
+          "style": "reference",
+          "id": "p146-69",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-6/#page-169"
+        },
+        {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "3 ",
+              "bold": true
+            },
+            {
+              "text": "уровень",
+              "bold": true
+            }
+          ],
+          "id": "p146-70",
+          "sourcePage": 146
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Громовой шаг"
+            },
+            {
+              "text": " (вызов)",
+              "italic": true
+            }
+          ],
+          "targetPage": 150,
+          "style": "reference",
+          "id": "p146-71",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-1/#page-150"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Изобилие врагов "
+            },
+            {
+              "text": "(очарование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 152,
+          "style": "reference",
+          "id": "p146-72",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-2/#page-152"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Призыв низших демонов"
+            },
+            {
+              "text": " (вызов)",
+              "italic": true
+            }
+          ],
+          "targetPage": 162,
+          "style": "reference",
+          "id": "p146-73",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-4/#page-162"
+        },
+        {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "4 ",
+              "bold": true
+            },
+            {
+              "text": "уровень",
+              "bold": true
+            }
+          ],
+          "id": "p146-74",
+          "sourcePage": 146
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Болезненное сияние "
+            },
+            {
+              "text": "(воплощение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 148,
+          "style": "reference",
+          "id": "p146-75",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-1/#page-148"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Облачение тени "
+            },
+            {
+              "text": "(некромантия)",
+              "italic": true
+            }
+          ],
+          "targetPage": 158,
+          "style": "reference",
+          "id": "p146-76",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-3/#page-158"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Очарование монстра "
+            },
+            {
+              "text": "(очарование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 159,
+          "style": "reference",
+          "id": "p146-77",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-4/#page-159"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Призыв высшего демона "
+            },
+            {
+              "text": "(вызов)",
+              "italic": true
+            }
+          ],
+          "targetPage": 162,
+          "style": "reference",
+          "id": "p146-78",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-4/#page-162"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Проклятье стихий "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 163,
+          "style": "reference",
+          "id": "p146-79",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-5/#page-163"
+        },
+        {
+          "kind": "image",
+          "src": "/images/books/xge-2017-ru/page-146-77c5c6974b.webp",
+          "alt": "Иллюстрация к разделу «Списки заклинаний по классам».",
+          "width": 481,
+          "height": 750,
+          "id": "p146-80",
+          "sourcePage": 146
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Власть над огнём "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 148,
+          "style": "reference",
+          "id": "p146-81",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-1/#page-148"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Волшебный камень "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 149,
+          "style": "reference",
+          "id": "p146-82",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-1/#page-149"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Лепка земли "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 155,
+          "style": "reference",
+          "id": "p146-83",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-3/#page-155"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Нашествие "
+            },
+            {
+              "text": "(вызов)",
+              "italic": true
+            }
+          ],
+          "targetPage": 157,
+          "style": "reference",
+          "id": "p146-84",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-3/#page-157"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Обморожение "
+            },
+            {
+              "text": "(воплощение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 158,
+          "style": "reference",
+          "id": "p146-85",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-3/#page-158"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Первобытная дикость "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 159,
+          "style": "reference",
+          "id": "p146-86",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-4/#page-159"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Раскат грома "
+            },
+            {
+              "text": "(воплощение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 164,
+          "style": "reference",
+          "id": "p146-87",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-5/#page-164"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Сотворение костра"
+            },
+            {
+              "text": " (вызов)",
+              "italic": true
+            }
+          ],
+          "targetPage": 167,
+          "style": "reference",
+          "id": "p146-88",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-6/#page-167"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Формование воды "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 169,
+          "style": "reference",
+          "id": "p146-89",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-6/#page-169"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Шквал "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 170,
+          "style": "reference",
+          "id": "p146-90",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-6/#page-170"
+        },
+        {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "1 ",
+              "bold": true
+            },
+            {
+              "text": "уровень",
+              "bold": true
+            }
+          ],
+          "id": "p146-91",
+          "sourcePage": 146
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Дрожь земли "
+            },
+            {
+              "text": "(воплощение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 150,
+          "style": "reference",
+          "id": "p146-92",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-1/#page-150"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Звериные узы "
+            },
+            {
+              "text": "(прорицание)",
+              "italic": true
+            }
+          ],
+          "targetPage": 151,
+          "style": "reference",
+          "id": "p146-93",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-2/#page-151"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Ледяной кинжал"
+            },
+            {
+              "text": " (вызов)",
+              "italic": true
+            }
+          ],
+          "targetPage": 155,
+          "style": "reference",
+          "id": "p146-94",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-3/#page-155"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Поглощение стихий "
+            },
+            {
+              "text": "(ограждение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 160,
+          "style": "reference",
+          "id": "p146-95",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-4/#page-160"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Силок"
+            },
+            {
+              "text": " (ограждение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 165,
+          "style": "reference",
+          "id": "p146-96",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-5/#page-165"
+        },
+        {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "2 ",
+              "bold": true
+            },
+            {
+              "text": "уровень",
+              "bold": true
+            }
+          ],
+          "id": "p146-97",
+          "sourcePage": 146
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Защитный ветер "
+            },
+            {
+              "text": "(воплощение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 151,
+          "style": "reference",
+          "id": "p146-98",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-2/#page-151"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Исцеляющий дух"
+            },
+            {
+              "text": " (вызов)",
+              "italic": true
+            }
+          ],
+          "targetPage": 153,
+          "style": "reference",
+          "id": "p146-99",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-2/#page-153"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Небесные письмена "
+            },
+            {
+              "text": "(преобразование, ритуал)",
+              "italic": true
+            }
+          ],
+          "targetPage": 157,
+          "style": "reference",
+          "id": "p146-100",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-3/#page-157"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Пылевой вихрь"
+            },
+            {
+              "text": " (вызов)",
+              "italic": true
+            }
+          ],
+          "targetPage": 163,
+          "style": "reference",
+          "id": "p146-101",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-5/#page-163"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Узы земли "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 169,
+          "style": "reference",
+          "id": "p146-102",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-6/#page-169"
+        },
+        {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "3 ",
+              "bold": true
+            },
+            {
+              "text": "уровень",
+              "bold": true
+            }
+          ],
+          "id": "p146-103",
+          "sourcePage": 146
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Водяная стена "
+            },
+            {
+              "text": "(воплощение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 148,
+          "style": "reference",
+          "id": "p146-104",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-1/#page-148"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Извержение земли "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 152,
+          "style": "reference",
+          "id": "p146-105",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-2/#page-152"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Приливная волна"
+            },
+            {
+              "text": " (вызов)",
+              "italic": true
+            }
+          ],
+          "targetPage": 163,
+          "style": "reference",
+          "id": "p146-106",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-5/#page-163"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Пылающие стрелы "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 163,
+          "style": "reference",
+          "id": "p146-107",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-5/#page-163"
+        },
+        {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "4 ",
+              "bold": true
+            },
+            {
+              "text": "уровень",
+              "bold": true
+            }
+          ],
+          "id": "p146-108",
+          "sourcePage": 146
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Водяная сфера"
+            },
+            {
+              "text": " (вызов)",
+              "italic": true
+            }
+          ],
+          "targetPage": 149,
+          "style": "reference",
+          "id": "p146-109",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-1/#page-149"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Очарование монстра "
+            },
+            {
+              "text": "(очарование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 159,
+          "style": "reference",
+          "id": "p146-110",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-4/#page-159"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Проклятье стихий "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 163,
+          "style": "reference",
+          "id": "p146-111",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-5/#page-163"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Страж природы "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 167,
+          "style": "reference",
+          "id": "p146-112",
+          "sourcePage": 146,
+          "link": "/books/xge-2017-ru/spells-6/#page-167"
+        }
+      ]
+    },
+    {
+      "number": 147,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "5 ",
+              "bold": true
+            },
+            {
+              "text": "уровень",
+              "bold": true
+            }
+          ],
+          "id": "p147-1",
+          "sourcePage": 147
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Далекий шаг "
+            },
+            {
+              "text": "(вызов)",
+              "italic": true
+            }
+          ],
+          "targetPage": 150,
+          "style": "reference",
+          "id": "p147-2",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-1/#page-150"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Инфернальный зов "
+            },
+            {
+              "text": "(вызов)",
+              "italic": true
+            }
+          ],
+          "targetPage": 152,
+          "style": "reference",
+          "id": "p147-3",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-2/#page-152"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Обессиливание "
+            },
+            {
+              "text": "(некромантия)",
+              "italic": true
+            }
+          ],
+          "targetPage": 157,
+          "style": "reference",
+          "id": "p147-4",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-3/#page-157"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Пляска смерти "
+            },
+            {
+              "text": "(некромантия)",
+              "italic": true
+            }
+          ],
+          "targetPage": 159,
+          "style": "reference",
+          "id": "p147-5",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-4/#page-159"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Поток негативной энергии "
+            },
+            {
+              "text": "(некромантия)",
+              "italic": true
+            }
+          ],
+          "targetPage": 161,
+          "style": "reference",
+          "id": "p147-6",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-4/#page-161"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Синаптический разряд "
+            },
+            {
+              "text": "(очарование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 165,
+          "style": "reference",
+          "id": "p147-7",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-5/#page-165"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Стена света "
+            },
+            {
+              "text": "(воплощение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 167,
+          "style": "reference",
+          "id": "p147-8",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-6/#page-167"
+        },
+        {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "6 ",
+              "bold": true
+            },
+            {
+              "text": "уровень",
+              "bold": true
+            }
+          ],
+          "id": "p147-9",
+          "sourcePage": 147
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Клетка душ"
+            },
+            {
+              "text": " (некромантия)",
+              "italic": true
+            }
+          ],
+          "targetPage": 153,
+          "style": "reference",
+          "id": "p147-10",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-2/#page-153"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Ментальная тюрьма"
+            },
+            {
+              "text": " (иллюзия)",
+              "italic": true
+            }
+          ],
+          "targetPage": 155,
+          "style": "reference",
+          "id": "p147-11",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-3/#page-155"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Облачение ветра "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 157,
+          "style": "reference",
+          "id": "p147-12",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-3/#page-157"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Облачение камня "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 158,
+          "style": "reference",
+          "id": "p147-13",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-3/#page-158"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Облачение льда "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 158,
+          "style": "reference",
+          "id": "p147-14",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-3/#page-158"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Облачение огня "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 158,
+          "style": "reference",
+          "id": "p147-15",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-3/#page-158"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Раскидывание "
+            },
+            {
+              "text": "(вызов)",
+              "italic": true
+            }
+          ],
+          "targetPage": 164,
+          "style": "reference",
+          "id": "p147-16",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-5/#page-164"
+        },
+        {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "7 ",
+              "bold": true
+            },
+            {
+              "text": "уровень",
+              "bold": true
+            }
+          ],
+          "id": "p147-17",
+          "sourcePage": 147
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Корона звёзд "
+            },
+            {
+              "text": "(воплощение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 154,
+          "style": "reference",
+          "id": "p147-18",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-2/#page-154"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Слово силы: боль "
+            },
+            {
+              "text": "(очарование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 165,
+          "style": "reference",
+          "id": "p147-19",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-5/#page-165"
+        },
+        {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "8 ",
+              "bold": true
+            },
+            {
+              "text": "уровень",
+              "bold": true
+            }
+          ],
+          "id": "p147-20",
+          "sourcePage": 147
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Одуряющая тьма "
+            },
+            {
+              "text": "(воплощение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 158,
+          "style": "reference",
+          "id": "p147-21",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-3/#page-158"
+        },
+        {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "9 ",
+              "bold": true
+            },
+            {
+              "text": "уровень",
+              "bold": true
+            }
+          ],
+          "id": "p147-22",
+          "sourcePage": 147
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Психический крик "
+            },
+            {
+              "text": "(очарование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 163,
+          "style": "reference",
+          "id": "p147-23",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-5/#page-163"
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Заклинания паладина"
+            }
+          ],
+          "id": "p147-24",
+          "sourcePage": 147
+        },
+        {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "1 ",
+              "bold": true
+            },
+            {
+              "text": "уровень",
+              "bold": true
+            }
+          ],
+          "id": "p147-25",
+          "sourcePage": 147
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Церемония "
+            },
+            {
+              "text": "(ограждение, ритуал)",
+              "italic": true
+            }
+          ],
+          "targetPage": 170,
+          "style": "reference",
+          "id": "p147-26",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-6/#page-170"
+        },
+        {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "4 ",
+              "bold": true
+            },
+            {
+              "text": "уровень",
+              "bold": true
+            }
+          ],
+          "id": "p147-27",
+          "sourcePage": 147
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Поиск высшего скакуна "
+            },
+            {
+              "text": "(вызов)",
+              "italic": true
+            }
+          ],
+          "targetPage": 161,
+          "style": "reference",
+          "id": "p147-28",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-4/#page-161"
+        },
+        {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "5 ",
+              "bold": true
+            },
+            {
+              "text": "уровень",
+              "bold": true
+            }
+          ],
+          "id": "p147-29",
+          "sourcePage": 147
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Священное оружие "
+            },
+            {
+              "text": "(воплощение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 165,
+          "style": "reference",
+          "id": "p147-30",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-5/#page-165"
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Заклинания следопыта"
+            }
+          ],
+          "id": "p147-31",
+          "sourcePage": 147
+        },
+        {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "1 ",
+              "bold": true
+            },
+            {
+              "text": "уровень",
+              "bold": true
+            }
+          ],
+          "id": "p147-32",
+          "sourcePage": 147
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Звериные узы"
+            },
+            {
+              "text": " (прорицание)",
+              "italic": true
+            }
+          ],
+          "targetPage": 151,
+          "style": "reference",
+          "id": "p147-33",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-2/#page-151"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Поглощение стихий "
+            },
+            {
+              "text": "(ограждение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 160,
+          "style": "reference",
+          "id": "p147-34",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-4/#page-160"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Силок "
+            },
+            {
+              "text": "(ограждение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 165,
+          "style": "reference",
+          "id": "p147-35",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-5/#page-165"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Удар Зефира "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 169,
+          "style": "reference",
+          "id": "p147-36",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-6/#page-169"
+        },
+        {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "2 ",
+              "bold": true
+            },
+            {
+              "text": "уровень",
+              "bold": true
+            }
+          ],
+          "id": "p147-37",
+          "sourcePage": 147
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Исцеляющий дух "
+            },
+            {
+              "text": "(вызов)",
+              "italic": true
+            }
+          ],
+          "targetPage": 153,
+          "style": "reference",
+          "id": "p147-38",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-2/#page-153"
+        },
+        {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "3 ",
+              "bold": true
+            },
+            {
+              "text": "уровень",
+              "bold": true
+            }
+          ],
+          "id": "p147-39",
+          "sourcePage": 147
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Пылающие стрелы "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 163,
+          "style": "reference",
+          "id": "p147-40",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-5/#page-163"
+        },
+        {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "4 ",
+              "bold": true
+            },
+            {
+              "text": "уровень",
+              "bold": true
+            }
+          ],
+          "id": "p147-41",
+          "sourcePage": 147
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Страж природы "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 167,
+          "style": "reference",
+          "id": "p147-42",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-6/#page-167"
+        },
+        {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "5 ",
+              "bold": true
+            },
+            {
+              "text": "уровень",
+              "bold": true
+            }
+          ],
+          "id": "p147-43",
+          "sourcePage": 147
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Гнев природы "
+            },
+            {
+              "text": "(воплощение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 149,
+          "style": "reference",
+          "id": "p147-44",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-1/#page-149"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Удар стального ветра"
+            },
+            {
+              "text": " (вызов)",
+              "italic": true
+            }
+          ],
+          "targetPage": 169,
+          "style": "reference",
+          "id": "p147-45",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-6/#page-169"
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Заклинания чародея"
+            }
+          ],
+          "id": "p147-46",
+          "sourcePage": 147
+        },
+        {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "З",
+              "bold": true
+            },
+            {
+              "text": "аговоры",
+              "bold": true
+            },
+            {
+              "text": " (0 ",
+              "bold": true
+            },
+            {
+              "text": "уровень",
+              "bold": true
+            },
+            {
+              "text": ")",
+              "bold": true
+            }
+          ],
+          "id": "p147-47",
+          "sourcePage": 147
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Власть над огнём "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 148,
+          "style": "reference",
+          "id": "p147-48",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-1/#page-148"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Лепка земли "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 155,
+          "style": "reference",
+          "id": "p147-49",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-3/#page-155"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Нашествие "
+            },
+            {
+              "text": "(вызов)",
+              "italic": true
+            }
+          ],
+          "targetPage": 157,
+          "style": "reference",
+          "id": "p147-50",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-3/#page-157"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Обморожение "
+            },
+            {
+              "text": "(воплощение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 158,
+          "style": "reference",
+          "id": "p147-51",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-3/#page-158"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Раскат грома "
+            },
+            {
+              "text": "(воплощение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 164,
+          "style": "reference",
+          "id": "p147-52",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-5/#page-164"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Сотворение костра "
+            },
+            {
+              "text": "(вызов)",
+              "italic": true
+            }
+          ],
+          "targetPage": 167,
+          "style": "reference",
+          "id": "p147-53",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-6/#page-167"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Формование воды "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 169,
+          "style": "reference",
+          "id": "p147-54",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-6/#page-169"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Шквал "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 170,
+          "style": "reference",
+          "id": "p147-55",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-6/#page-170"
+        },
+        {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "1 ",
+              "bold": true
+            },
+            {
+              "text": "уровень",
+              "bold": true
+            }
+          ],
+          "id": "p147-56",
+          "sourcePage": 147
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Дрожь земли "
+            },
+            {
+              "text": "(воплощение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 150,
+          "style": "reference",
+          "id": "p147-57",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-1/#page-150"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Катапульта "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 153,
+          "style": "reference",
+          "id": "p147-58",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-2/#page-153"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Ледяной кинжал "
+            },
+            {
+              "text": "(вызов)",
+              "italic": true
+            }
+          ],
+          "targetPage": 155,
+          "style": "reference",
+          "id": "p147-59",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-3/#page-155"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Поглощение стихий "
+            },
+            {
+              "text": "(ограждение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 160,
+          "style": "reference",
+          "id": "p147-60",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-4/#page-160"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Снаряд Хаоса "
+            },
+            {
+              "text": "(воплощение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 166,
+          "style": "reference",
+          "id": "p147-61",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-5/#page-166"
+        },
+        {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "2 ",
+              "bold": true
+            },
+            {
+              "text": "уровень",
+              "bold": true
+            }
+          ],
+          "id": "p147-62",
+          "sourcePage": 147
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Дыхание дракона "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 150,
+          "style": "reference",
+          "id": "p147-63",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-1/#page-150"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Защитный ветер "
+            },
+            {
+              "text": "(воплощение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 151,
+          "style": "reference",
+          "id": "p147-64",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-2/#page-151"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Земляная хватка Максимилиана "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 151,
+          "style": "reference",
+          "id": "p147-65",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-2/#page-151"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Пекло Аганаззара "
+            },
+            {
+              "text": "(воплощение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 159,
+          "style": "reference",
+          "id": "p147-66",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-4/#page-159"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Пиротехника "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 159,
+          "style": "reference",
+          "id": "p147-67",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-4/#page-159"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Пронзание разума"
+            },
+            {
+              "text": " (прорицание)",
+              "italic": true
+            }
+          ],
+          "targetPage": 163,
+          "style": "reference",
+          "id": "p147-68",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-5/#page-163"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Пылевой вихрь "
+            },
+            {
+              "text": "(вызов)",
+              "italic": true
+            }
+          ],
+          "targetPage": 163,
+          "style": "reference",
+          "id": "p147-69",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-5/#page-163"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Снежный шквал Сниллока "
+            },
+            {
+              "text": "(воплощение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 166,
+          "style": "reference",
+          "id": "p147-70",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-5/#page-166"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Теневой клинок "
+            },
+            {
+              "text": "(иллюзия)",
+              "italic": true
+            }
+          ],
+          "targetPage": 168,
+          "style": "reference",
+          "id": "p147-71",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-6/#page-168"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Узы земли "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 169,
+          "style": "reference",
+          "id": "p147-72",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-6/#page-169"
+        },
+        {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "3 ",
+              "bold": true
+            },
+            {
+              "text": "уровень",
+              "bold": true
+            }
+          ],
+          "id": "p147-73",
+          "sourcePage": 147
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Водяная стена "
+            },
+            {
+              "text": "(воплощение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 148,
+          "style": "reference",
+          "id": "p147-74",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-1/#page-148"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Громовой шаг "
+            },
+            {
+              "text": "(вызов)",
+              "italic": true
+            }
+          ],
+          "targetPage": 150,
+          "style": "reference",
+          "id": "p147-75",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-1/#page-150"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Дрёма "
+            },
+            {
+              "text": "(очарование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 150,
+          "style": "reference",
+          "id": "p147-76",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-1/#page-150"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Извержение земли"
+            },
+            {
+              "text": " (преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 152,
+          "style": "reference",
+          "id": "p147-77",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-2/#page-152"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Изобилие врагов "
+            },
+            {
+              "text": "(очарование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 152,
+          "style": "reference",
+          "id": "p147-78",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-2/#page-152"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Мельфовы маленькие метеоры "
+            },
+            {
+              "text": "(воплощение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 155,
+          "style": "reference",
+          "id": "p147-79",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-3/#page-155"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Приливная волна"
+            },
+            {
+              "text": " (вызов)",
+              "italic": true
+            }
+          ],
+          "targetPage": 163,
+          "style": "reference",
+          "id": "p147-80",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-5/#page-163"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Пылающие стрелы"
+            },
+            {
+              "text": " (преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 163,
+          "style": "reference",
+          "id": "p147-81",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-5/#page-163"
+        },
+        {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "4 ",
+              "bold": true
+            },
+            {
+              "text": "уровень",
+              "bold": true
+            }
+          ],
+          "id": "p147-82",
+          "sourcePage": 147
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Болезненное сияние "
+            },
+            {
+              "text": "(воплощение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 148,
+          "style": "reference",
+          "id": "p147-83",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-1/#page-148"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Водяная сфера "
+            },
+            {
+              "text": "(вызов)",
+              "italic": true
+            }
+          ],
+          "targetPage": 149,
+          "style": "reference",
+          "id": "p147-84",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-1/#page-149"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Едкий шар "
+            },
+            {
+              "text": "(воплощение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 150,
+          "style": "reference",
+          "id": "p147-85",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-1/#page-150"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Очарование монстра "
+            },
+            {
+              "text": "(очарование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 159,
+          "style": "reference",
+          "id": "p147-86",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-4/#page-159"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Сфера бури "
+            },
+            {
+              "text": "(воплощение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 167,
+          "style": "reference",
+          "id": "p147-87",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-6/#page-167"
+        },
+        {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "5 ",
+              "bold": true
+            },
+            {
+              "text": "уровень",
+              "bold": true
+            }
+          ],
+          "id": "p147-88",
+          "sourcePage": 147
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Власть над ветрами "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 148,
+          "style": "reference",
+          "id": "p147-89",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-1/#page-148"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Далекий шаг "
+            },
+            {
+              "text": "(вызов)",
+              "italic": true
+            }
+          ],
+          "targetPage": 150,
+          "style": "reference",
+          "id": "p147-90",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-1/#page-150"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Испепеление "
+            },
+            {
+              "text": "(воплощение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 153,
+          "style": "reference",
+          "id": "p147-91",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-2/#page-153"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Обессиливание "
+            },
+            {
+              "text": "(некромантия)",
+              "italic": true
+            }
+          ],
+          "targetPage": 157,
+          "style": "reference",
+          "id": "p147-92",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-3/#page-157"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Синаптический разряд"
+            },
+            {
+              "text": " (очарование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 165,
+          "style": "reference",
+          "id": "p147-93",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-5/#page-165"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Стена света "
+            },
+            {
+              "text": "(воплощение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 167,
+          "style": "reference",
+          "id": "p147-94",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-6/#page-167"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Усиление навыка "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 169,
+          "style": "reference",
+          "id": "p147-95",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-6/#page-169"
+        },
+        {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "6 ",
+              "bold": true
+            },
+            {
+              "text": "уровень",
+              "bold": true
+            }
+          ],
+          "id": "p147-96",
+          "sourcePage": 147
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Ментальная тюрьма "
+            },
+            {
+              "text": "(иллюзия)",
+              "italic": true
+            }
+          ],
+          "targetPage": 155,
+          "style": "reference",
+          "id": "p147-97",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-3/#page-155"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Облачение ветра "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 157,
+          "style": "reference",
+          "id": "p147-98",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-3/#page-157"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Облачение камня"
+            },
+            {
+              "text": " (преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 158,
+          "style": "reference",
+          "id": "p147-99",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-3/#page-158"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Облачение льда "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 158,
+          "style": "reference",
+          "id": "p147-100",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-3/#page-158"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Облачение огня "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 158,
+          "style": "reference",
+          "id": "p147-101",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-3/#page-158"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Раскидывание"
+            },
+            {
+              "text": " (вызов)",
+              "italic": true
+            }
+          ],
+          "targetPage": 164,
+          "style": "reference",
+          "id": "p147-102",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-5/#page-164"
+        },
+        {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "7 ",
+              "bold": true
+            },
+            {
+              "text": "уровень",
+              "bold": true
+            }
+          ],
+          "id": "p147-103",
+          "sourcePage": 147
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Корона звёзд"
+            },
+            {
+              "text": " (воплощение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 154,
+          "style": "reference",
+          "id": "p147-104",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-2/#page-154"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Слово силы: боль"
+            },
+            {
+              "text": " (очарование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 165,
+          "style": "reference",
+          "id": "p147-105",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-5/#page-165"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Смерч"
+            },
+            {
+              "text": " (воплощение)",
+              "italic": true
+            }
+          ],
+          "targetPage": 166,
+          "style": "reference",
+          "id": "p147-106",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-5/#page-166"
+        },
+        {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "8 ",
+              "bold": true
+            },
+            {
+              "text": "уровень",
+              "bold": true
+            }
+          ],
+          "id": "p147-107",
+          "sourcePage": 147
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Ужасное увядание Аби-Далзима "
+            },
+            {
+              "text": "(некромантия)",
+              "italic": true
+            }
+          ],
+          "targetPage": 169,
+          "style": "reference",
+          "id": "p147-108",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-6/#page-169"
+        },
+        {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "9 ",
+              "bold": true
+            },
+            {
+              "text": "уровень",
+              "bold": true
+            }
+          ],
+          "id": "p147-109",
+          "sourcePage": 147
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Множественное превращение "
+            },
+            {
+              "text": "(преобразование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 156,
+          "style": "reference",
+          "id": "p147-110",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-3/#page-156"
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Психический крик "
+            },
+            {
+              "text": "(очарование)",
+              "italic": true
+            }
+          ],
+          "targetPage": 163,
+          "style": "reference",
+          "id": "p147-111",
+          "sourcePage": 147,
+          "link": "/books/xge-2017-ru/spells-5/#page-163"
+        }
+      ]
+    }
+  ]
+}

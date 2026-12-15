@@ -179,6 +179,7 @@
 .mw-tool-card > p { color: var(--mw-muted); margin: .5rem 0 1.2rem; font-size: .78rem; line-height: 1.7; }
 .mw-tool-form { gap: .8rem; }
 .mw-tool-form label { font-size: .7rem; }
+.mw-tool-form label[hidden] { display: none; }
 .mw-tool-form select, .mw-tool-form input { padding: .55rem; font-size: .8rem; }
 .mw-tool-form > button { grid-column: 1 / -1; margin-top: .3rem; font-size: .8rem; }
 .mw-tool-result { display: block; margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--mw-border); color: var(--mw-text); font-size: .8rem; line-height: 1.75; }

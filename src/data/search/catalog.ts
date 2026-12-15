@@ -9,6 +9,8 @@ import { magicItems } from '../magicItems/index.ts';
 import { glossary } from '../glossary.ts';
 import { deities } from '../deities/index.ts';
 import { explorationTopicDefinitions } from '../explorationTopics.ts';
+import { skillUses } from '../skillUses.ts';
+import { skillRulings, knowledgeTitle, knowledgeKeywords, knowledgeIntro, knowledgeAreas, witnessTitle, witnessCheck } from '../skillSeason.ts';
 import { skillCards } from '../skillGuide.ts';
 import { parseMaterialSource, sourceFromSubclassName } from '../../utils/materialCatalog.ts';
 import { plainSearchText, publicRuleEntries, searchFeatureAnchor } from '../../utils/searchContent.ts';
@@ -90,10 +92,20 @@ async function buildCatalog() {
   for (const item of magicItems) add({ id: `magic-item:${encodeURIComponent(item.id)}`, kind: 'magic-item', title: item.name, nameEn: item.nameEn, url: `/magic-items/${encodeURIComponent(item.id)}`, ...sourceFields(item.source.book), text: text(item.description, item.type, item.rarity) });
   for (const item of glossary) add({ id: `glossary:${encodeURIComponent(item.id)}`, kind: 'glossary', title: item.name, nameEn: item.nameEn, url: `/glossary/${encodeURIComponent(item.id)}`, source: 'Глоссарий', text: text(item.html) });
   for (const item of deities) add({ id: `deity:${encodeURIComponent(item.id)}`, kind: 'deity', title: item.name, nameEn: item.originalName, aliases: item.aliases, url: `/deities#${encodeURIComponent(item.id)}`, source: item.reference.sourceName, location: item.pantheon, text: text(item.description, item.reference.summary, item.reference.portfolio, ...item.reference.domains, item.reference.alignment) });
+  add({ id:'rule:season:knowledge',kind:'rule',title:knowledgeTitle+' · пробная игра',url:'/skills/#skill-knowledge',
+    source:'Навыки за столом',edition:'2024',aliases:knowledgeKeywords.split(' '),
+    text:text(knowledgeIntro,...knowledgeAreas.map(a=>a.name+' '+a.types)) });
+  add({ id:'rule:season:witness',kind:'rule',title:witnessTitle+' · пробная игра',url:'/skills/#skill-witness',
+    source:'Навыки за столом',edition:'2024',text:text(witnessCheck,'Очевидец расспросы Выступление Обман') });
   for (const card of skillCards) {
     add({ id: `rule:skill:${card.id}`, kind: 'rule', title: `${card.skill} · ${card.goal}`,
       aliases: card.aliases.split(' '), url: `/skills/#${card.id}`, source: 'Навыки за столом',
-        edition: '2024', text: text(...card.groups, ...card.paragraphs) });
+        edition: '2024', text: text(...card.groups, ...card.paragraphs, skillRulings[card.id]) });
+    for (const use of skillUses[card.id]) {
+      add({ id: `rule:skill-use:${use.id}`, kind: 'rule', title: `${use.title} · ${card.skill}`,
+        url: `/skills/#${use.id}`, source: 'Навыки за столом', edition: '2024',
+        text: text(use.group, use.when, use.check, use.success, use.failure) });
+    }
   }
   for (const topic of explorationTopicDefinitions) {
     add({ id: `rule:exploration:${topic.id}`, kind: 'rule', title: topic.title, aliases: topic.keywords.split(' '), url: `/exploration#${topic.id}`, source: 'Исследование и путешествия', edition: '2024', text: topic.description });
@@ -105,7 +117,8 @@ async function buildCatalog() {
     catalog.push(...publicRuleEntries(html, url, title, ignoredIds));
   }
   for (const book of bookDefinitions) {
-    for (const section of book.sections) add({ id: `book:${book.id}:${section.id}`, kind: 'book', title: section.title, ...sourceFields(`${book.id.startsWith('phb') ? 'PHB' : 'DMG'}${book.edition}`), url: `/books/${book.id}/${section.id}/`, location: book.title, text: text(section.description, book.subtitle) });
+    const source = sourceFields(`${book.id.split('-')[0].toUpperCase()}${book.edition}`);
+    for (const section of book.sections) add({ id: `book:${book.id}:${section.id}`, kind: 'book', title: section.title, ...source, url: `/books/${book.id}/${section.id}/`, location: book.title, text: text(section.description, book.subtitle) });
   }
   const ids = new Set<string>();
   for (const entry of catalog) {

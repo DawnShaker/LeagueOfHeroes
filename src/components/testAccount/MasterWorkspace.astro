@@ -179,7 +179,7 @@ const rewardStudySteps = [
               <label>Тип предмета<select id="mw-item-kind" name="kind"><option value="magic">Магический предмет</option><option value="mundane">Обычный предмет / материал</option><option value="bought">Куплен за деньги персонажей</option></select></label>
               <label>Редкость<select id="mw-item-rarity">{magicItemPoolPrices.map(([name], index) => <option value={index}>{name}</option>)}</select></label>
               <label id="mw-item-price-label">Цена учёта за штуку, зм<input id="mw-item-price" name="price" type="number" min="0" max="1000000000000" step="any" value="50" required /></label>
-              <label>Количество<input name="quantity" type="number" min="1" max="1000000" value="1" required /></label>
+              <label id="mw-pet-xp-label" hidden><span id="mw-pet-xp-name">Опыт одного существа</span><input id="mw-pet-xp" name="petXp" type="number" min="0" max="155000" step="1" required disabled aria-labelledby="mw-pet-xp-name" aria-describedby="mw-pet-xp-help" /><small id="mw-pet-xp-help">Полное значение из статблока до поправок за исход встречи. Например, для ПО 2 введите 450.</small></label>
               <button class="mw-button" type="submit">Рассчитать стоимость</button>
             </form>
             <output id="mw-item-result" class="mw-tool-result" aria-live="polite"></output>

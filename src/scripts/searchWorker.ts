@@ -6,6 +6,9 @@ import { parseMaterialSource } from '../utils/materialCatalog.ts';
 
 const cache = new Map<string, Promise<unknown>>();
 const prepared = new Map<string, Promise<PreparedSearchEntry[]>>();
+function bookSource(book: SearchBook) {
+  return parseMaterialSource(`${book.id.split('-')[0].toUpperCase()}${book.edition}`);
+}
 function fetchJSON<T>(url: string): Promise<T> {
   if (!cache.has(url)) cache.set(url, fetch(url, { cache: 'no-cache' }).then(response => {
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
@@ -18,11 +21,12 @@ function loadEntries(url: string, book?: SearchBook): Promise<PreparedSearchEntr
     let entries: SearchEntry[];
     if (book) {
       const blocks = await fetchJSON<BookSearchEntry[]>(url);
+      const source = bookSource(book);
       entries = blocks.map((block, index) => ({ id: `fragment:${book.id}:${index}`, kind: 'book',
         title: block.kind === 'heading' ? block.text.slice(0, 160) : block.sectionTitle,
         url: `/books/${book.id}/${encodeURIComponent(block.sectionId)}/#${encodeURIComponent(block.anchor)}`,
-        source: parseMaterialSource(`${book.id.startsWith('phb') ? 'PHB' : 'DMG'}${book.edition}`).label, edition: book.edition, location: `${book.title} · с. ${block.pageLabel || block.page}`,
-        aliases: [book.id.startsWith('phb') ? 'PHB' : 'DMG'], text: block.text }));
+        source: source.label, edition: book.edition, location: `${book.title} · с. ${block.pageLabel || block.page}`,
+        aliases: [source.code], text: block.text }));
     } else entries = await fetchJSON<SearchEntry[]>(url);
     const documents = prepareSearchEntries(entries.filter(entry => safeSearchUrl(entry.url)));
     cache.delete(url); // Normalized documents suffice; release the raw book JSON.
@@ -37,7 +41,7 @@ async function search(request: SearchRequest): Promise<SearchResponse> {
   if (request.mode === 'full' && (!request.filters.kinds?.length || request.filters.kinds.includes('book'))) {
     for (const book of manifest.books) {
       if (request.filters.edition && request.filters.edition !== book.edition) continue;
-      if (request.filters.source && request.filters.source !== parseMaterialSource(`${book.id.startsWith('phb') ? 'PHB' : 'DMG'}${book.edition}`).label) continue;
+      if (request.filters.source && request.filters.source !== bookSource(book).label) continue;
       sources.push(loadEntries(book.url, book));
     }
   }

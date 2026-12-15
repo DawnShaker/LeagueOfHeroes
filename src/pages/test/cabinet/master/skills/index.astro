@@ -1,9 +1,16 @@
 ---
 import TestAccountLayout from '../../../../../layouts/TestAccountLayout.astro';
 import SkillGuide from '../../../../../components/skills/SkillGuide.astro';
+import SkillOdds from '../../../../../components/skills/SkillOdds.astro';
+import KnowledgePrep from '../../../../../components/skills/KnowledgePrep.astro';
 ---
 <TestAccountLayout title="Навыки и разборы сцен — кабинет мастера">
-  <SkillGuide master />
+  <SkillGuide master>
+    <Fragment slot="master-tools">
+      <KnowledgePrep />
+      <SkillOdds />
+    </Fragment>
+  </SkillGuide>
 </TestAccountLayout>
 <script>
   import { initSkillScenes } from '../../../../../components/skills/skillScenes';

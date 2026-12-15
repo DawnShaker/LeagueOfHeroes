@@ -9,11 +9,13 @@ function initializeReader(reader: HTMLElement) {
   const sectionId = reader.dataset.sectionId || '';
   const sourceSha256 = reader.dataset.bookSource;
   const content = reader.querySelector<HTMLElement>('.book-content');
-  const sectionIds = new Set(Array.from(reader.querySelectorAll<HTMLAnchorElement>('.book-toc a'))
-    .map((link) => new URL(link.href).pathname.split('/').filter(Boolean).pop()!));
-  const sectionPages = new Map(Array.from(reader.querySelectorAll<HTMLAnchorElement>('.book-toc a'))
-    .map((link) => [new URL(link.href).pathname.split('/').filter(Boolean).pop()!,
-      new Set((link.dataset.bookPages || '').split(',').map(Number))] as const));
+  const sectionPages = new Map<string, Map<number, string>>();
+  for (const link of reader.querySelectorAll<HTMLAnchorElement>('.book-toc a')) {
+    const id = new URL(link.href).pathname.split('/').filter(Boolean).pop()!;
+    const labels = link.dataset.bookLabels?.split(',');
+    const pages = (link.dataset.bookPages || '').split(',');
+    sectionPages.set(id, new Map(pages.map((page, i) => [Number(page), labels?.[i] || page])));
+  }
   const navigation = reader.querySelector<HTMLDetailsElement>('.book-navigation');
   if (navigation && window.matchMedia('(max-width: 767px)').matches) navigation.open = false;
 
@@ -47,14 +49,15 @@ function initializeReader(reader: HTMLElement) {
   const resume = reader.querySelector<HTMLAnchorElement>('[data-book-resume]');
   try {
     const progress = JSON.parse(readStore(progressKey) || 'null');
-    if (resume && progress && sectionIds.has(progress.sectionId)
+    if (resume && progress && sectionPages.has(progress.sectionId)
         && typeof progress.anchor === 'string' && /^p\d+-\d+$/.test(progress.anchor)
         && Number.isInteger(progress.page) && progress.page > 0
         && sectionPages.get(progress.sectionId)?.has(progress.page)
         && progress.anchor.startsWith(`p${progress.page}-`)
         && (!progress.sourceSha256 || progress.sourceSha256 === sourceSha256)) {
       resume.href = `/books/${bookId}/${progress.sectionId}/#${progress.anchor}`;
-      resume.textContent = `Продолжить со страницы ${progress.page} →`;
+      const label = sectionPages.get(progress.sectionId)?.get(progress.page);
+      resume.textContent = `Продолжить со страницы ${label} →`;
       resume.hidden = false;
     }
   } catch { /* Ignore an old or malformed saved position. */ }
@@ -98,7 +101,7 @@ function initializeReader(reader: HTMLElement) {
       const data: unknown = await response.json();
       if (!Array.isArray(data)) throw new Error('Invalid search index');
       return data.filter((entry): entry is BookSearchEntry => entry && typeof entry.text === 'string'
-        && sectionIds.has(entry.sectionId) && typeof entry.sectionTitle === 'string'
+        && sectionPages.has(entry.sectionId) && typeof entry.sectionTitle === 'string'
         && /^p\d+-\d+$/.test(entry.anchor) && Number.isInteger(entry.page) && entry.page > 0);
     }).catch((error) => { index = undefined; throw error; });
     return index;

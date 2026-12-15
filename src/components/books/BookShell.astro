@@ -24,7 +24,9 @@ const groups = bookSectionGroups(book);
             <details class="book-toc-group" open={group.sections.some((section) => section.id === activeSection) || (!activeSection && index === 0)}>
               <summary>{group.title}</summary>
               {group.sections.map((section) => (
-                <a href={bookSectionUrl(book.id, section.id)} data-book-pages={section.sourcePages.join(',')} aria-current={activeSection === section.id ? 'page' : undefined}>
+                <a href={bookSectionUrl(book.id, section.id)} data-book-pages={section.sourcePages.join(',')}
+                  data-book-labels={book.pageLabels && section.sourcePages.map(page => book.pageLabels?.[page] || page).join(',')}
+                  aria-current={activeSection === section.id ? 'page' : undefined}>
                   <span>{section.title}</span><small>стр. {bookPageRange(section.sourcePages, book.pageLabels)}</small>
                 </a>
               ))}

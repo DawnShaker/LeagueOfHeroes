@@ -1,0 +1,105 @@
+---
+import { Image } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
+import type { Species } from '../../types/species';
+import type { SpeciesPageVariant } from '../../utils/speciesPage';
+
+interface Props { species: Species; variant?: SpeciesPageVariant }
+const { species, variant } = Astro.props;
+const originals = import.meta.glob<{ default: ImageMetadata }>('../../../public/images/species/subspecies/*.webp');
+
+// Form illustrations are independent of the shifter's shared rules.
+const choices = species.id === 'shifter' ? [
+  { id: 'beasthide', name: 'Зверошкур' },
+  { id: 'longtooth', name: 'Длиннозуб' },
+  { id: 'swiftstride', name: 'Быстроног' },
+  { id: 'wildhunt', name: 'Дикий охотник' },
+] : variant ? [{ id: variant.pageId, name: variant.name }] : [];
+
+const images = await Promise.all(choices.map(async ({ id, name }) => {
+  // Use the same species_variant convention for "wood-elf" and "wood".
+  const suffix = '-' + species.id;
+  const slug = (id.endsWith(suffix) ? id.slice(0, -suffix.length) : id).replaceAll('-', '');
+  const src = `/images/species/subspecies/${species.id}_${slug}.webp`;
+  const load = originals[`../../../public${src}`];
+  if (!load) return null;
+  const original = (await load()).default;
+  return { id, name, src, original };
+}));
+const available = images.filter(image => image !== null);
+const isShifter = species.id === 'shifter';
+---
+{isShifter && available.length > 0 && (
+  <label class="form-choice" hidden>
+    Иллюстрация формы
+    <select id="shifter-form">
+      <option value="">Выберите форму</option>
+      {available.map(image => <option value={image.id}>{image.name}</option>)}
+    </select>
+  </label>
+)}
+<div class="species-overview">
+  <slot />
+  {available.map(({ id, name, src, original }) => (
+    <a class="species-art" href={src} data-art={id} hidden={isShifter}
+      aria-label={`Увеличить иллюстрацию «${species.name} — ${name}»`}>
+      <Image src={original} height={Math.min(640, original.height)} format="webp" quality={82}
+        alt={`${species.name} — ${name}`} loading="lazy" decoding="async" />
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <circle cx="10" cy="10" r="7" /><path d="M15 15l6 6M10 6v8M6 10h8" />
+      </svg>
+    </a>
+  ))}
+</div>
+<noscript>
+  {isShifter && available.map(image => <p><a href={image.src}>Иллюстрация формы «{image.name}»</a></p>)}
+</noscript>
+
+<style>
+  .species-overview { display: contents; }
+  .species-overview:has(.species-art:not([hidden])) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 230px;
+    gap: 1rem;
+    align-items: center;
+    margin: 1rem 0;
+  }
+  .species-overview:has(.species-art:not([hidden])) :global(.view-header) { align-self: end; margin: 0; }
+  .species-overview:has(.species-art:not([hidden])) :global(.species-stats) { align-self: start; margin: 0; }
+  @container species (max-width: 660px) {
+    .species-overview:has(.species-art:not([hidden])) {
+      grid-template-columns: minmax(0, 1fr) min(42%, 176px);
+      column-gap: .5rem;
+    }
+    :global(.view-header) { grid-column: 1 / -1; }
+    .species-overview:has(.species-art:not([hidden])) :global(.species-stats) {
+      align-self: center;
+      grid-template-columns: minmax(0, 1fr);
+      padding: .65rem;
+      overflow-wrap: anywhere;
+    }
+    .species-overview:has(.species-art:not([hidden])) :global(.stat-block) { text-align: start; }
+  }
+  .form-choice:not([hidden]) { display: grid; gap: .6rem; font-weight: 600; margin: 1rem 0; }
+  select { min-width: 0; padding: .75rem; border: 1px solid var(--card-border); border-radius: .5rem; background: var(--card-bg); color: var(--text); font: inherit; font-weight: 400; }
+  .species-art:not([hidden]) {
+    display: block;
+    position: relative;
+    grid-area: 1 / 2 / 3 / 3;
+    height: 280px;
+    cursor: zoom-in;
+    border-radius: .5rem;
+    background: radial-gradient(ellipse closest-side, rgba(163, 148, 194, .2), transparent);
+  }
+  .species-art :global(img) { display: block; width: 100%; height: 100%; object-fit: contain; object-position: center bottom; }
+  .species-art svg { position: absolute; inset-block-start: 0; inset-inline-end: 0; color: var(--primary); }
+  .species-art:focus-visible, select:focus-visible { outline: 2px solid var(--primary); outline-offset: 3px; }
+  @container species (max-width: 660px) {
+    .species-art:not([hidden]) { grid-area: auto; height: 210px; }
+    .species-art :global(img) { object-position: center; }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .species-art :global(img) { animation: reveal .18s ease-out; }
+    @keyframes reveal { from { opacity: 0; } }
+  }
+</style>

@@ -1,0 +1,31 @@
+{
+  "bookId": "xge-2017-ru",
+  "id": "cover",
+  "title": "Передняя обложка",
+  "description": "",
+  "sourcePages": [
+    1
+  ],
+  "group": "Начало книги",
+  "pages": [
+    {
+      "number": 1,
+      "blocks": [
+        {
+          "kind": "image",
+          "src": "/images/books/xge-2017-ru/page-1-5b87845418.webp",
+          "alt": "Руководство Занатара обо всём. Передняя обложка",
+          "width": 1697,
+          "height": 2400,
+          "smallSrc": "/images/books/xge-2017-ru/page-1-5b87845418-640.webp",
+          "smallWidth": 640,
+          "zoom": true,
+          "text": "РУКОВОДСТВО\nЗАНАТАРА обо ВСЁМ\nИсследуйте множество фантастических вариантов правил\nдля игроков и Мастеров в этом приложении\nдля величайшей ролевой игры в мире",
+          "textLabel": "Текст обложки",
+          "id": "p1-1",
+          "sourcePage": 1
+        }
+      ]
+    }
+  ]
+}

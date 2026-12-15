@@ -20,6 +20,7 @@ const { variants, required = false } = Astro.props;
   select { min-width: 0; width: 100%; padding: 0.75rem; border: 1px solid var(--card-border); border-radius: 0.5rem; background: var(--card-bg); color: var(--text); font: inherit; }
   select:focus-visible, a:focus-visible { outline: 2px solid var(--primary); outline-offset: 3px; }
   a, p { font-size: 0.9rem; margin: 0; overflow-wrap: anywhere; }
+  #variant-status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 </style>
 <script>
   import { resolveSpeciesVariant, speciesViewUrl } from '../../utils/speciesPage';

@@ -1,0 +1,99 @@
+---
+import { knowledgeAreas, knowledgeDCs, knowledgeTasks } from '../../data/skillSeason';
+---
+<details id="knowledge-prep" class="exploration-rule">
+  <summary>
+    <span class="exploration-rule-title">Подготовить ответы на Изучение</span>
+    <span class="exploration-source-label">Мастеру · пробная игра</span>
+    <span class="exploration-chevron" aria-hidden="true">⌄</span>
+  </summary>
+  <div class="exploration-rule-body exploration-rule-text">
+    <p>Выберите заготовку или составьте свою. Дайте уже известное бесплатно, поставьте первым ответ на вопрос игрока. Сверьте свойства с вашей версией существа. <a href="#skill-knowledge">Условия пробы</a></p>
+    <p id="prep-availability"></p>
+    <form id="prep-form" autocomplete="off" aria-label="Подготовка сведений">
+      <div class="pair">
+        <label>Карточка
+          <select id="prep-template"></select>
+        </label>
+        <label>Существо или тема
+          <input id="prep-name" maxlength="120" placeholder="Например, переправа" required />
+        </label>
+      </div>
+      <div class="pair">
+        <label>Интеллект
+          <select id="prep-skill">{knowledgeAreas.map(a=><option value={a.id}>{a.name}</option>)}</select>
+        </label>
+        <label>Сложность
+          <select id="prep-dc">{knowledgeDCs.map(a=><option value={a.dc}>{a.dc} · {a.label}</option>)}</select>
+        </label>
+      </div>
+      <label>Вопрос игрока
+        <input id="prep-question" maxlength="300" placeholder="Чем его задержать?" required />
+      </label>
+      <label>Задача
+        <select id="prep-task" aria-describedby="prep-access">{knowledgeTasks.map(a=><option value={a.id}>{a.label}</option>)}</select>
+      </label>
+      <small id="prep-access"></small>
+      <div id="prep-gate" hidden>
+        <input id="prep-trained" type="checkbox" />
+        <label for="prep-trained">Герой владеет выбранным навыком</label>
+      </div>
+      <label for="prep-facts">Факты в порядке выдачи</label>
+      <small id="prep-hint">Каждая непустая строка — отдельный факт. Для другого вопроса поменяйте порядок строк. Добавляйте только доступные сведения по теме.</small>
+      <textarea id="prep-facts" rows="6" maxlength="8000" required aria-describedby="prep-hint"></textarea>
+      <section id="prep-scale" hidden>
+        <table>
+          <caption>Мастеру · что добавить к предыдущим ответам</caption>
+          <thead><tr><th scope="col">Итог от</th><th scope="col">Новый факт</th></tr></thead>
+          <tbody id="prep-rows"></tbody>
+        </table>
+      </section>
+      <div class="pair roll">
+        <label>Итог с модификаторами
+          <input id="prep-total" type="number" step="1" placeholder="Например, 20" aria-describedby="prep-state" />
+        </label>
+        <p role="status" id="prep-state"></p>
+      </div>
+      <section id="prep-result" hidden>
+        <label for="prep-answer">Игроку · только открытые сведения</label>
+        <textarea rows="4" readonly id="prep-answer"></textarea>
+        <button type="button" id="prep-copy">Скопировать ответ</button>
+      </section>
+      <p>Карточки хранятся до выхода из раздела. Для следующей игры сохраните файл на своём устройстве. В нём все ответы мастера. При открытии файла добавится отдельная карточка.</p>
+      <div class="actions">
+        <button type="submit">Сохранить карточку в файл</button>
+        <button id="prep-new" type="button">Новая карточка</button>
+        <button id="prep-open" type="button">Открыть файл</button>
+        <input id="prep-file" type="file" accept=".json,application/json" hidden />
+      </div>
+      <p id="prep-feedback" role="status"></p>
+    </form>
+  </div>
+</details>
+<style>
+  #knowledge-prep { scroll-margin-top:9rem; }
+  .pair { display:grid; gap:.8rem; grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr)); align-items:end; }
+  .pair,label,section { min-width:0; }
+  label,caption { display:block; font-weight:600; text-align:left; }
+  caption { display:table-caption; margin-bottom:.45rem; }
+  label,input,select,textarea,small { display:block; }
+  form > :is(.pair,label,section) { margin-top:1rem; }
+  #prep-form :is(input,textarea,select) {
+    box-sizing:border-box; width:100%; min-width:0; font:inherit; font-size:1rem; font-weight:400;
+    background:var(--background); color:var(--text); border:1px solid var(--card-border);
+    border-radius:.4rem; padding:.65rem; margin-top:.35rem;
+  }
+  #prep-form :focus-visible { outline:2px solid var(--primary); outline-offset:3px; }
+  #prep-form textarea { resize:vertical; line-height:1.5; }
+  #prep-gate { display:flex; gap:.5rem; margin-top:.6rem; align-items:center; }
+  #prep-gate #prep-trained { width:1.15rem; height:1.15rem; flex:none; margin:0; }
+  #prep-form small { margin-top:.4rem; }
+  #prep-scale :is(th,td) { min-width:0; overflow-wrap:anywhere; padding:.55rem; }
+  #prep-scale tr :first-child { width:4rem; }
+  .roll { align-items:center; }
+  .actions { display:flex; flex-wrap:wrap; gap:.55rem; }
+  #prep-form button { color:var(--account-gold); max-width:100%; }
+  #prep-copy { margin-top:.5rem; }
+  #prep-feedback:empty { margin:0; }
+  @media print { #knowledge-prep { display:none; } }
+</style>

@@ -1,0 +1,85 @@
+---
+import { knowledgeAreas, knowledgeDCs, knowledgeTitle, knowledgeKeywords, knowledgeIntro, witnessTitle, witnessCheck } from '../../data/skillSeason';
+interface Props { master: boolean }
+const {master}=Astro.props;
+---
+<details class="exploration-rule season" id="skill-knowledge" data-season data-aliases={knowledgeKeywords}>
+  <summary>
+    <span class="exploration-rule-title">{knowledgeTitle}</span>
+    <span class="exploration-source-label">Пробная игра</span>
+    <span class="exploration-chevron" aria-hidden="true">⌄</span>
+  </summary>
+  <div class="exploration-rule-body exploration-rule-text">
+    <p><strong>По соглашению с мастером.</strong> В пробной игре действуют указанные ниже условия. В обычной игре действуют правила книги и Лиги. Примеры СЛ в карточках относятся к описанным ситуациям.</p>
+    <p>«Поможет ли холод задержать эту тварь?» или «Что в этом порту заменяет утраченную печать?» Назовите цель и опишите существо, характерный след или источник сведений. Мастер подскажет навык и назовёт СЛ до броска.</p>
+    <p>Уже известное, очевидное и прямо написанное в доступном тексте вы узнаёте без проверки. Если сведений никто не мог получить, мастер скажет об этом до траты действия. Ищите другой источник.</p>
+    <p><strong>В бою и вне боя.</strong> {knowledgeIntro} «Острый ум» позволяет Изучение бонусным действием. По следам можно узнать о существе ещё до встречи.</p>
+    <table class="creature-types">
+      <caption>Опознание по типу существа</caption>
+      <thead><tr><th scope="col">Навык</th><th scope="col">Типы существ</th></tr></thead>
+      <tbody>{knowledgeAreas.map(a=><tr><th scope="row">{a.name}</th><td>{a.types}</td></tr>)}</tbody>
+    </table>
+    <p>Для воспоминания важна тема. О самом драконе спрашивайте Природу, о его культе — Религию. Расследование помогает делать выводы из улик.</p>
+    <h2>Когда нужно владение</h2>
+    <p>Даже при СЛ 20 обычный вопрос доступен без владения. В этой пробе профильное владение обязательно только для двух задач по памяти.</p>
+    <ul>
+      <li>Различить по одному описанию почти одинаковые разновидности и назвать важное отличие. Без владения можно узнать общее свойство вида или найти определитель.</li>
+      <li>Восстановить точное исключение из профессиональной традиции. Без владения можно вспомнить общее правило или прочитать сам текст исключения.</li>
+    </ul>
+    <details class="cases">
+      <summary>Примеры с владением и без него</summary>
+      <p>В пробной сцене у переправы любой может спросить, чем опасен болотный огонёк. Чтобы по рассказу возчика отличить его от почти такого же речного огонька, требуется Магия. Найденная схема отличий решает задачу без броска, если признаки ясны.</p>
+      <p>Общие условия перемирия доступны всем. Чтобы по памяти решить, относится ли оговорка о гонцах к ученику с дорожной печатью, нужна История. Если в руках есть ясный текст оговорки, достаточно его прочитать.</p>
+    </details>
+    <p>Даже высокий итог простого вопроса не открывает сведения, требующие владения. Компетентность даёт обычный бонус.</p>
+    <h2>Что даёт итог проверки</h2>
+    <p>Сложность зависит от доступности сведений. Показатель опасности и кости хитов её не меняют.</p>
+    <table>
+      <caption>Минимальный итог для каждого числа фактов</caption>
+      <thead><tr><th scope="col">Источник</th>{[1,2,3].map(n=><th scope="col">{n} {n===1?'факт':'факта'}</th>)}</tr></thead>
+      <tbody>{knowledgeDCs.map(({dc,label})=><tr><th scope="row">{label}</th>{[0,5,10].map(extra=><td>{dc+extra}</td>)}</tr>)}</tbody>
+    </table>
+    <p>При СЛ 15 итог 14 не даёт новых сведений, 15 даёт один факт, 20 — два, 25 — три, 30 — четыре. Дальше действует тот же шаг. Название опознанного существа входит в ответ бесплатно.</p>
+    <p>Первый факт отвечает на вопрос. Дополнительные факты касаются той же темы, пока в источнике есть полезные сведения. Память о виде не раскрывает тайны конкретной особи. «Знания охотника» по-прежнему дают все соответствующие защиты отмеченной цели.</p>
+    <p><strong>Повтор.</strong> Выберите одного героя для проверки. Остальные могут применить «Помощь» на обычных условиях. Для новой попытки группы на тот же вопрос нужна новая улика или независимый источник.</p>
+    <p>Эта шкала действует только при опознании и припоминании. Распознавание заклинания, диагностика, простой «Исследование» и другие задачи сохраняют свои условия.</p>
+    <div class="exploration-glossary-links">
+      <a href="/books/phb-2024-ru/rules-glossary-2/#p351-30">Изучение в PHB</a>
+      <a href="#skill-witness">Поиск свидетеля</a>
+      {master && <a href="#knowledge-prep">Подготовить ответы</a>}
+      <a href={master?'/skills/#skill-knowledge':'#skill-knowledge'} target={master?'_blank':undefined} rel={master?'noopener noreferrer':undefined}>{master?'Игроку в новой вкладке ↗':'Ссылка на правило пробы'}</a>
+    </div>
+  </div>
+</details>
+<details class="exploration-rule season" id="skill-witness" data-season data-aliases="расспросы очевидец свидетель свидетельства слухи">
+  <summary>
+    <span class="exploration-rule-title">{witnessTitle}</span>
+    <span class="exploration-source-label">Пробная игра</span>
+    <span class="exploration-chevron" aria-hidden="true">⌄</span>
+  </summary>
+  <div class="exploration-rule-body exploration-rule-text">
+    <p><strong>По соглашению с мастером.</strong> Назовите событие, район и доступный круг людей. Если очевидец перед вами и готов рассказать о случившемся, просто поговорите. Если доступа нет, выясните, где его получить.</p>
+    <p>{witnessCheck} По договорённости подойдут Выступление или Обман, если ваш способ вызовет отклик. До броска узнайте, кому могут сообщить о расспросах.</p>
+    <p><strong>Успех.</strong> Имя или описание одного свидетеля и место, где его видели в последний раз. Даже при превышении СЛ на 5 ответ один. Разговор об условиях его помощи — отдельная задача.</p>
+    <p><strong>Провал.</strong> Час потрачен. О расспросах узнаёт тот, кого заранее назвал мастер. Для повтора нужен другой круг людей и ещё час.</p>
+    <div class="exploration-glossary-links">
+      <a href="#skill-knowledge">Опознание и воспоминание</a>
+      <a href={master?'/skills/#skill-witness':'#skill-witness'} target={master?'_blank':undefined} rel={master?'noopener noreferrer':undefined}>{master?'Игроку в новой вкладке ↗':'Ссылка на правило пробы'}</a>
+    </div>
+  </div>
+</details>
+<style>
+  .season { scroll-margin-top:9rem; }
+  .season h2 { font-size:1.1rem; margin:1.2rem 0 .5rem; }
+  .season caption { text-align:left; font-weight:600; margin:.5rem 0; }
+  .season :is(th,td) { min-width:0; overflow-wrap:anywhere; padding:.5rem; }
+  .season .creature-types th { white-space:nowrap; }
+  .season .cases { margin:.7rem 0; }
+  .season .cases summary { cursor:pointer; color:var(--primary); padding:.45rem 0; }
+  .season table { margin-bottom:1rem; break-inside:avoid; }
+  .season ul { padding-inline-start:1.25rem; }
+  @media (max-width:440px) {
+    .season .exploration-rule-body { padding:.8rem; }
+    .season :is(th,td) { padding:.42rem .22rem; }
+  }
+</style>

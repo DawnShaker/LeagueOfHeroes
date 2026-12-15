@@ -6,6 +6,7 @@ import { speciesAbilitySpellIds, speciesSpellIndex } from '../../utils/speciesSp
 import { getRaceData, raceData } from '../../data/raceSizeData.js';
 import SpeciesHeader from '../../components/species/SpeciesHeader.astro';
 import SpeciesView from '../../components/species/SpeciesView.astro';
+import SpeciesArtworkViewer from '../../components/species/SpeciesArtworkViewer.astro';
 import VariantSelector from '../../components/species/VariantSelector.astro';
 import SpeciesSpellTooltip from '../../components/species/SpeciesSpellTooltip.astro';
 import type { Species } from '../../types/species';
@@ -46,6 +47,7 @@ const showCalculator = !!raceSizeEntry;
         <SpeciesView species={species} variant={variant} />
       </details>)}
       <SpeciesSpellTooltip spells={pageSpells} />
+      {(pageVariants.length > 0 || species.id === 'shifter') && <SpeciesArtworkViewer />}
 
       { showCalculator && (
         <div class="size-calculator" aria-label="Калькулятор роста и веса">
@@ -206,6 +208,7 @@ const showCalculator = !!raceSizeEntry;
   }
 
   .content {
+    container: species / inline-size;
     padding: 1rem;
     min-width: 0;
   }

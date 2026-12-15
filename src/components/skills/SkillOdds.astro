@@ -1,0 +1,137 @@
+---
+import { extraDice } from '../../utils/skillCheckOdds';
+---
+<details class="exploration-rule" id="skill-odds">
+  <summary>
+    <span class="exploration-rule-title" id="odds-title">Каков шанс пройти проверку?</span>
+    <span class="exploration-source-label">Калькулятор</span>
+    <span class="exploration-chevron" aria-hidden="true">⌄</span>
+  </summary>
+  <div class="exploration-rule-body exploration-rule-text">
+    <p id="odds-help">Возьмите итоговый модификатор навыка с листа. Владение или компетентность уже учтены. Для примера выбраны +11 и СЛ 25.</p>
+    <form id="odds-form" aria-labelledby="odds-title" aria-describedby="odds-help" autocomplete="off">
+      <div class="odds-fields">
+        <div>
+          <label for="odds-modifier">Модификатор</label>
+          <input id="odds-modifier" name="modifier" type="text" pattern="([+−]|-)?[0-9]+" value="+11" required aria-invalid="false" aria-describedby="odds-modifier-error" />
+          <small id="odds-modifier-error" hidden>Введите целое число, например +7 или −1.</small>
+        </div>
+        <div>
+          <label for="odds-dc">Сложность (СЛ)</label>
+          <input id="odds-dc" name="dc" type="number" inputmode="numeric" step="1" value="25" required aria-invalid="false" aria-describedby="odds-dc-error" />
+          <small id="odds-dc-error" hidden>Укажите СЛ целым числом.</small>
+        </div>
+        <div>
+          <label for="odds-die">Дополнительная кость</label>
+          <select id="odds-die" name="die">
+            {extraDice.map(die => <option value={die}>{die ? '1к'+die : 'Нет'}</option>)}
+          </select>
+        </div>
+      </div>
+      <div class="odds-option">
+        <input type="checkbox" id="odds-reliable" name="reliable" />
+        <label for="odds-reliable">Надёжный талант плута</label>
+      </div>
+      <p>Для проверки с владением навыком или инструментом плут с 7-го уровня может считать выпавшие на к20 значения от 1 до 9 за 10.</p>
+      <output for="odds-modifier odds-dc odds-die odds-reliable" aria-live="polite" aria-atomic="true">
+        <span class="odds-values" hidden>
+          <span>Обычный бросок<strong id="odds-ordinary"></strong></span>
+          <span>С преимуществом<strong id="odds-advantage"></strong></span>
+          <span>С помехой<strong id="odds-disadvantage"></strong></span>
+        </span>
+        <span id="odds-explanation"></span>
+      </output>
+      <noscript>Для расчёта включите JavaScript. Пример для +11 и СЛ 25 без дополнительной кости даёт 35% при обычном броске.</noscript>
+      <button type="reset">Вернуть пример</button>
+    </form>
+    <p>Преимущество и помеха вместе дают обычный бросок. Дополнительная кость применяется один раз, если способность позволяет её добавить. Перебросы и успех с осложнением в расчёт не входят.</p>
+    <p>Сначала определите, возможна ли задача и есть ли цена провала. Расчёт относится к проверкам характеристик. У атаки и спасброска могут быть другие правила.</p>
+    <div class="exploration-glossary-links">
+      <a href="/books/dmg-2024-ru/resolving-outcomes/#p26-8">Типичные СЛ</a>
+      <a href="/books/phb-2024-ru/d20-tests/#p12-2">Преимущество и помеха</a>
+      <a href="/books/phb-2024-ru/rogue/#p138-16">Надёжный талант</a>
+      <a href="/books/phb-2024-ru/cantrips/#p232-32">Наставление</a>
+    </div>
+  </div>
+</details>
+
+<script>
+  import { chanceLabel, extraDice, skillCheckOdds } from '../../utils/skillCheckOdds';
+
+  const form = document.querySelector<HTMLFormElement>('#odds-form')!;
+  const modifier = form.querySelector<HTMLInputElement>('#odds-modifier')!;
+  const dc = form.querySelector<HTMLInputElement>('#odds-dc')!;
+  const die = form.querySelector<HTMLSelectElement>('#odds-die')!;
+  const reliable = form.querySelector<HTMLInputElement>('#odds-reliable')!;
+  const values = form.querySelector<HTMLElement>('.odds-values')!;
+  const explanation = form.querySelector<HTMLElement>('#odds-explanation')!;
+  const edited = new Set<HTMLInputElement>();
+
+  function read(field: HTMLInputElement) {
+    const n = Number(field.value.replace('−', '-'));
+    const valid = field.validity.valid && Number.isSafeInteger(n);
+    const error = form.querySelector<HTMLElement>('#' + field.id + '-error')!;
+    const showError = !valid && edited.has(field);
+    error.hidden = !showError;
+    field.setAttribute('aria-invalid', String(showError));
+    return valid ? n : null;
+  }
+
+  function render() {
+    const target = read(dc);
+    const bonus = read(modifier);
+    const extra = extraDice.find(d => String(d) === die.value);
+    if (target === null || bonus === null || extra === undefined) {
+      values.hidden = true;
+      explanation.textContent = form.querySelector('small:not([hidden])') ? 'Исправьте значения для расчёта.' : '';
+      return;
+    }
+    const odds = skillCheckOdds({dc: target, modifier: bonus, reliable: reliable.checked, die: extra});
+    values.hidden = false;
+    for (const mode of ['ordinary','advantage','disadvantage'] as const) {
+      form.querySelector('#odds-' + mode)!.textContent = chanceLabel(odds[mode]);
+    }
+    const result = odds.ordinary === 1 ? 'Любой бросок достигает СЛ.'
+      : odds.ordinary === 0 ? 'С этими условиями СЛ недостижима.'
+      : extra ? 'Для успеха нужен итог не ниже ' + target + '.'
+      : 'На к20 нужно ' + (target - bonus) + ' или выше.';
+    explanation.textContent = 'Итог от ' + odds.minimum + ' до ' + odds.maximum + '. ' + result;
+  }
+
+  for (const field of [modifier, dc]) {
+    const commit = () => { edited.add(field); render(); };
+    field.addEventListener('blur', commit);
+    field.addEventListener('invalid', commit);
+  }
+  form.addEventListener('input', render);
+  form.addEventListener('submit', event => event.preventDefault());
+  form.addEventListener('reset', () => {
+    edited.clear();
+    setTimeout(render, 0);
+  });
+  window.addEventListener('pageshow', render);
+  render();
+</script>
+
+<style>
+  #skill-odds { margin-bottom: 1.25rem; scroll-margin-top: 7rem; }
+  .odds-fields, .odds-values { display: grid; gap: .85rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); }
+  .odds-fields label { display: block; font-weight: 600; margin-bottom: .3rem; }
+  .odds-fields :is(input, select) {
+    width: 100%; min-width: 0; box-sizing: border-box; font: inherit; font-size: 1rem;
+    color: var(--text); background: var(--background); padding: .6rem;
+    border: 1px solid var(--card-border); border-radius: .4rem;
+  }
+  .odds-fields :is(input,select):focus-visible { outline: 2px solid var(--primary); outline-offset: 3px; }
+  .odds-fields input:is(:user-invalid, [aria-invalid="true"]) { border: 2px solid currentColor; }
+  .odds-fields small { font-size: .88rem; font-weight: 600; }
+  .odds-option { display: flex; gap: .6rem; align-items: center; margin: .75rem 0 .2rem; }
+  .odds-option label { cursor: pointer; padding-block: .35rem; }
+  .odds-option input { margin: 0; width: 1.15rem; height: 1.15rem; flex-shrink: 0; }
+  output { display: block; }
+  .odds-values { margin-bottom: .65rem; }
+  .odds-values > span { padding: .65rem .85rem; border-radius: .4rem; background: var(--background); }
+  .odds-values strong { display: block; font-size: 1.4rem; color: var(--primary); font-variant-numeric: tabular-nums; }
+  form { margin-bottom: 1rem; }
+  button { margin-top: .6rem; }
+</style>
