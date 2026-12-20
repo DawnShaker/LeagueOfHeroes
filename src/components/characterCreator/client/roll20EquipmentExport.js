@@ -530,6 +530,17 @@
       .replace(/ё/g, 'е');
     const isMonk = /(?:^|\s|[-_])(?:monk|монах)(?:$|\s|[-_])/.test(classIdentity);
 
+    if (context.selectedOriginFeats().some(feat => feat.id === 'tavern-brawler')) {
+      exportedAttackRowIds.add(addNaturalAttack(payload, {
+        name: 'Безоружный удар (Драчун)',
+        damage: '?{Перебросить единицу?|Нет,1d4|Да,1d4ro1}',
+        damageType: 'дробящий',
+        attackAbility: '@{strength_mod}',
+        damageAbility: '@{strength_mod}',
+        range: '5'
+      }));
+    }
+
     if (isMonk) {
       const levelOne = Array.isArray(characterClass?.levels)
         ? characterClass.levels.find((entry) => Number(entry?.level) === 1)

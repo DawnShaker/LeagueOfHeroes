@@ -6,8 +6,9 @@ const { featOptions } = Astro.props;
   <div class="origin-feats-step-heading">
     <span class="wizard-kicker">Глава пятая</span>
     <h2>Выбери черты происхождения</h2>
-    <p id="origin-feats-description">Каждая предыстория предоставляет одну на выбор из 12 стандартных черт происхождения.</p>
+    <p id="origin-feats-description">Выберите одну черту происхождения. Доступные варианты зависят от класса и предыстории.</p>
   </div>
+  <p id="origin-feat-notes" aria-live="polite" hidden></p>
   <div class="origin-feats-warning" id="origin-feats-warning" hidden></div>
   <div class="origin-feats-table-wrap">
     <div class="origin-feats-summary" id="origin-feats-summary"></div>

@@ -258,6 +258,7 @@ if (otherTypes.length) typeCategories.push({ id: 'other', name: 'Другие т
     let listScrollY = 0;
     let currentSort = { column: 'name', direction: 'asc' };
 
+    const musicLink = new URLSearchParams(location.search).get('type') === 'music';
     function filterItems() {
       const searchTerm = normalizeItemSearch(searchInput?.value || '');
       const selectedTypes = Array.from(filterPopup.querySelectorAll<HTMLInputElement>('input[name="type"]:checked')).map(cb => cb.value);
@@ -298,7 +299,7 @@ if (otherTypes.length) typeCategories.push({ id: 'other', name: 'Другие т
       document.getElementById('empty-results')!.hidden = visibleCount > 0;
       document.getElementById('apply-filters')!.textContent = `Показать ${visibleCount}`;
       
-      saveFilters();
+      if (!musicLink) saveFilters();
       updateFilterCount();
       updateTypeCategories();
     }
@@ -518,8 +519,14 @@ if (otherTypes.length) typeCategories.push({ id: 'other', name: 'Другие т
     history.replaceState({ ...history.state, itemId: initialId, listScrollY }, '');
     showItemDetails(initialId, false);
     
-    // Initialize filter system
-    loadFilters();
+    // An explicit category link takes precedence for this visit only.
+    if (musicLink) {
+      categories.forEach(category => category.types.forEach(input => {
+        input.checked = input.value === 'Музыкальные инструменты';
+      }));
+    } else {
+      loadFilters();
+    }
     
     // Initialize counter
     filterItems();

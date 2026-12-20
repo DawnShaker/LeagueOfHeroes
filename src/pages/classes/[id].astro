@@ -205,7 +205,12 @@ const attachedCreatures = resolveFeatureCreatures([...new Set([
   </div>
 </Layout>
 
-<script is:inline type="application/json" id="class-page-data" set:html={JSON.stringify({ classData, allSpells, glossary }).replace(/</g, '\\u003c')} />
+<script is:inline type="application/json" id="class-page-data" set:html={JSON.stringify({
+  classData,
+  // The class tooltip uses the spell text and book reference, not the access lists.
+  allSpells: allSpells.map(({ sources: _sources, ...detail }) => detail),
+  glossary,
+}).replace(/</g, '\\u003c')} />
 <script>
   import '../../scripts/classDetail.js';
 </script>

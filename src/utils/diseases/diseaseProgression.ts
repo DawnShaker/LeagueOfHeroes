@@ -94,6 +94,21 @@ export function advanceDiseaseTime(store: DiseaseWorkspaceStore, amount: number)
     integer(amount, 1, MAX_GAME_MINUTE - store.minute, 'Прошедшее время');
     store.minute += amount;
 }
+export function updateDiseaseMechanics(store: DiseaseWorkspaceStore, c: LocalDiseaseCase, mechanics: DiseaseMechanics, note: string): void {
+    if (pendingDiseaseEvents(store).some(event => event.caseId === c.id))
+        throw new Error('Сначала обработайте наступившие события случая.');
+    if (mechanics.mode === 'timer' && c.phase === 'active')
+        throw new Error('Для сюжетного таймера сначала выберите фазу инкубации и задайте срок через коррекцию.');
+    const before = caseState(c);
+    c.mechanics = mechanics;
+    c.nextCheckAt = null;
+    c.nextEffectAt = null;
+    // The last completed rest belongs to the case, even if its trigger changes.
+    c.pendingRestAt = null;
+    if (c.phase === 'active')
+        scheduleActive(c, store.minute);
+    logDiseaseEvent(c, store.minute, 'mechanics', `Изменены настройки: ${note}`, before);
+}
 export function requestDiseaseRest(store: DiseaseWorkspaceStore, characterId: string | null): number {
     if (pendingDiseaseEvents(store).length)
         throw new Error('Сначала обработайте наступившие события, затем отметьте отдых.');

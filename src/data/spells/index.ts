@@ -1,5 +1,6 @@
 import type { Spell } from '../../types/spell';
 
+import { speciesSources } from './speciesSources.ts';
 import { spellStatBlocks } from '../creatures/references.ts';
 
 export const spells: Spell[] = [
@@ -16,7 +17,7 @@ export const spells: Spell[] = [
       somatic: true
     },
     duration: 'Мгновенная',
-    description: `<p>Вы бросаете кислотный шарик в точку в пределах дальности, где он взрывается сферой с радиусом 5 футов. Каждое существо в этой сфере должно преуспеть в спаброске Ловкости или получить 1д6 урона кислотой.</p>
+    description: `<p>Вы бросаете кислотный шарик в точку в пределах дальности, где он взрывается сферой с радиусом 5 футов. Каждое существо в этой сфере должно преуспеть в спасброске Ловкости или получить 1д6 урона кислотой.</p>
 
 <p><strong>Улучшение заговора.</strong> Урон увеличивается на 1д6, когда вы достигаете 5 уровня (2д6), 11 уровня (3д6) и 17 уровня (4д6).</p>`,
     source: {
@@ -34,10 +35,10 @@ export const spells: Spell[] = [
       { type: 'subclass', name: '<a href="/classes/bard?subclass=lore">Коллегия Знания</a>' },
       { type: 'subclass', name: '<a href="/classes/fighter?subclass=eldritch-knight">Мистический рыцарь</a>' },
       { type: 'subclass', name: '<a href="/classes/wizard?subclass=evoker">Воплотитель</a>' },
-      { type: 'species', name: '<a href="/races/elf/">Эльф Высший</a>' },
-      { type: 'species', name: '<a href="/races/genasi/">Дженази Воды</a>' },
-      { type: 'species', name: '<a href="/races/halfelf/">Лунный/Солнечный полуэльф</a>' },
-      { type: 'species', name: '<a href="/races/kobold/">Кобольд</a>' },
+      speciesSources.highElf,
+      speciesSources.waterGenasi,
+      speciesSources.lunarSolarHalfElf,
+      speciesSources.kobold,
       { type: 'background', name: '<a href="/backgrounds/simic%20scientist/">Учёный Симиков</a>' },
       { type: 'feat', name: '<a href="/feats/aberrant-dragonmark/">Искажённая метка дракона</a>' },
       { type: 'feat', name: '<a href="/feats/initiate-of-high-sorcery/">Посвящённый в Высшее волшебство</a>' },
@@ -75,9 +76,9 @@ export const spells: Spell[] = [
       { type: 'subclass', name: '<a href="/classes/bard?subclass=lore">Коллегия Знания</a>' },
       { type: 'subclass', name: '<a href="/classes/fighter?subclass=eldritch-knight">Мистический рыцарь</a>' },
       { type: 'subclass', name: '<a href="/classes/wizard?subclass=necromancer">Некромант</a>' },
-      { type: 'species', name: '<a href="/races/elf/">Эльф Высший</a>' },
-      { type: 'species', name: '<a href="/races/halfelf/">Лунный/Солнечный полуэльф</a>' },
-      { type: 'species', name: '<a href="/races/kobold/">Кобольд</a>' },
+      speciesSources.highElf,
+      speciesSources.lunarSolarHalfElf,
+      speciesSources.kobold,
       { type: 'feat', name: '<a href="/feats/aberrant-dragonmark/">Искажённая метка дракона</a>' },
       { type: 'feat', name: '<a href="/feats/initiate-of-high-sorcery/">Посвящённый в Высшее волшебство</a>' },
       { type: 'feat', name: '<a href="/feats/magic-initiate/">Посвящённый в магию</a>' },
@@ -112,9 +113,9 @@ export const spells: Spell[] = [
       { type: 'subclass', name: '<a href="/classes/bard?subclass=lore">Коллегия Знания</a>' },
       { type: 'subclass', name: '<a href="/classes/fighter?subclass=eldritch-knight">Мистический рыцарь</a>' },
       { type: 'subclass', name: '<a href="/classes/wizard?subclass=evoker">Воплотитель</a>' },
-      { type: 'species', name: '<a href="/races/elf/">Эльф Высший</a>' },
-      { type: 'species', name: '<a href="/races/halfelf/">Лунный/Солнечный полуэльф</a>' },
-      { type: 'species', name: '<a href="/races/kobold/">Кобольд</a>' },
+      speciesSources.highElf,
+      speciesSources.lunarSolarHalfElf,
+      speciesSources.kobold,
       { type: 'feat', name: '<a href="/feats/aberrant-dragonmark/">Искажённая метка дракона</a>' },
       { type: 'feat', name: '<a href="/feats/initiate-of-high-sorcery/">Посвящённый в Высшее волшебство</a>' },
       { type: 'feat', name: '<a href="/feats/magic-initiate/">Посвящённый в магию</a>' },
@@ -151,9 +152,9 @@ export const spells: Spell[] = [
       { type: 'subclass', name: '<a href="/classes/bard?subclass=lore">Коллегия Знания</a>' },
       { type: 'subclass', name: '<a href="/classes/fighter?subclass=eldritch-knight">Мистический рыцарь</a>' },
       { type: 'subclass', name: '<a href="/classes/wizard?subclass=conjurer">Вызыватель</a>' },
-      { type: 'species', name: '<a href="/races/elf/">Эльф Высший</a>' },
-      { type: 'species', name: '<a href="/races/halfelf/">Лунный/Солнечный полуэльф</a>' },
-      { type: 'species', name: '<a href="/races/kobold/">Кобольд</a>' },
+      speciesSources.highElf,
+      speciesSources.lunarSolarHalfElf,
+      speciesSources.kobold,
       { type: 'feat', name: '<a href="/feats/aberrant-dragonmark/">Искажённая метка дракона</a>' },
       { type: 'feat', name: '<a href="/feats/initiate-of-high-sorcery/">Посвящённый в Высшее волшебство</a>' },
       { type: 'feat', name: '<a href="/feats/magic-initiate/">Посвящённый в магию</a>' },
@@ -194,12 +195,13 @@ export const spells: Spell[] = [
       { type: 'subclass', name: '<a href="/classes/fighter?subclass=eldritch-knight">Мистический рыцарь</a>' },
       { type: 'subclass', name: '<a href="/classes/ranger?subclass=swarmkeeper">Хранитель Роя</a>' },
       { type: 'subclass', name: '<a href="/classes/wizard?subclass=conjurer">Вызыватель</a>' },
-      { type: 'species', name: '<a href="/races/elf/">Эльф Высший</a>' },
-      { type: 'species', name: '<a href="/races/gith/">Гит</a>' },
-      { type: 'species', name: '<a href="/races/halfelf/">Лунный/Солнечный полуэльф</a>' },
-      { type: 'species', name: '<a href="/races/kobold/">Кобольд</a>' },
-      { type: 'species', name: '<a href="/races/tiefling/">Тифлинг</a> Маммона' },
-      { type: 'species', name: '<a href="/races/tiefling/">Тифлинг</a> Мефистофеля' },
+      speciesSources.highElf,
+      speciesSources.githzerai,
+      speciesSources.githyanki,
+      speciesSources.lunarSolarHalfElf,
+      speciesSources.kobold,
+      speciesSources.mammonTiefling,
+      speciesSources.mephistophelesTiefling,
       { type: 'background', name: '<a href="/backgrounds/dimir%20operative/">Оперативник Димиров</a>' },
       { type: 'feat', name: '<a href="/feats/aberrant-dragonmark/">Искажённая метка дракона</a>' },
       { type: 'feat', name: '<a href="/feats/initiate-of-high-sorcery/">Посвящённый в Высшее волшебство</a>' },
@@ -239,12 +241,12 @@ export const spells: Spell[] = [
       { type: 'subclass', name: '<a href="/classes/bard?subclass=lore">Коллегия Знания</a>' },
       { type: 'subclass', name: '<a href="/classes/fighter?subclass=eldritch-knight">Мистический рыцарь</a>' },
       { type: 'subclass', name: '<a href="/classes/wizard?subclass=abjurer">Оградитель</a>' },
-      { type: 'species', name: '<a href="/races/elf/">Эльф Высший</a>' },
-      { type: 'species', name: '<a href="/races/genasi/">Дженази Земли</a>' },
-      { type: 'species', name: '<a href="/races/halfelf/">Лунный/Солнечный полуэльф</a>' },
-      { type: 'species', name: '<a href="/races/kobold/">Кобольд</a>' },
-      { type: 'species', name: '<a href="/races/tiefling/">Тифлинг</a> Маммона' },
-      { type: 'species', name: '<a href="/races/tiefling/">Тифлинг</a> Мефистофеля' },
+      speciesSources.highElf,
+      speciesSources.earthGenasi,
+      speciesSources.lunarSolarHalfElf,
+      speciesSources.kobold,
+      speciesSources.mammonTiefling,
+      speciesSources.mephistophelesTiefling,
       { type: 'feat', name: '<a href="/feats/aberrant-dragonmark/">Искажённая метка дракона</a>' },
       { type: 'feat', name: '<a href="/feats/initiate-of-high-sorcery/">Посвящённый в Высшее волшебство</a>' },
       { type: 'feat', name: '<a href="/feats/magic-initiate/">Посвящённый в магию</a>' },
@@ -280,9 +282,9 @@ export const spells: Spell[] = [
       { type: 'subclass', name: '<a href="/classes/bard?subclass=lore">Коллегия Знания</a>' },
       { type: 'subclass', name: '<a href="/classes/fighter?subclass=eldritch-knight">Мистический рыцарь</a>' },
       { type: 'subclass', name: '<a href="/classes/wizard?subclass=evoker">Воплотитель</a>' },
-      { type: 'species', name: '<a href="/races/elf/">Эльф Высший</a>' },
-      { type: 'species', name: '<a href="/races/halfelf/">Лунный/Солнечный полуэльф</a>' },
-      { type: 'species', name: '<a href="/races/kobold/">Кобольд</a>' },
+      speciesSources.highElf,
+      speciesSources.lunarSolarHalfElf,
+      speciesSources.kobold,
       { type: 'feat', name: '<a href="/feats/aberrant-dragonmark/">Искажённая метка дракона</a>' },
       { type: 'feat', name: '<a href="/feats/artificer-initiate/">Посвящённый в артефакторство</a>' },
       { type: 'feat', name: '<a href="/feats/initiate-of-high-sorcery/">Посвящённый в Высшее волшебство</a>' },
@@ -322,9 +324,9 @@ export const spells: Spell[] = [
       { type: 'subclass', name: '<a href="/classes/druid?subclass=spore">Круг Спор</a>' },
       { type: 'subclass', name: '<a href="/classes/fighter?subclass=eldritch-knight">Мистический рыцарь</a>' },
       { type: 'subclass', name: '<a href="/classes/wizard?subclass=necromancer">Некромант</a>' },
-      { type: 'species', name: '<a href="/races/elf/">Эльф Высший</a>' },
-      { type: 'species', name: '<a href="/races/halfelf/">Лунный/Солнечный полуэльф</a>' },
-      { type: 'species', name: '<a href="/races/kobold/">Кобольд</a>' },
+      speciesSources.highElf,
+      speciesSources.lunarSolarHalfElf,
+      speciesSources.kobold,
       { type: 'feat', name: '<a href="/feats/aberrant-dragonmark/">Искажённая метка дракона</a>' },
       { type: 'feat', name: '<a href="/feats/initiate-of-high-sorcery/">Посвящённый в Высшее волшебство</a>' },
       { type: 'feat', name: '<a href="/feats/magic-initiate/">Посвящённый в магию</a>' },
@@ -352,8 +354,8 @@ export const spells: Spell[] = [
     <li>Вы можете наложить в огне изображение, которое будет отдалённо напоминать существо, предмет или место, и двигаться согласно вашим указаниям. Эффект действует 1 час.</li></ul></p>
     <p>Если вы накладываете это заклинание несколько раз, то вы не можете поддерживать более 3 длительных эффектов одновременно. Вы можете действием отменить один из действующих эффектов.</p>`,
     source: {
-      book: 'PHB\'24',
-      page: 249
+      book: 'XGE\'14',
+      page: 152
     },
     sources: [
       { type: 'class', name: '<a href="/classes/sorcerer">Чародей</a>' },
@@ -366,9 +368,9 @@ export const spells: Spell[] = [
       { type: 'subclass', name: '<a href="/classes/druid?subclass=spore">Круг Спор</a>' },
       { type: 'subclass', name: '<a href="/classes/fighter?subclass=eldritch-knight">Мистический рыцарь</a>' },
       { type: 'subclass', name: '<a href="/classes/wizard?subclass=transmuter">Преобразователь</a>' },
-      { type: 'species', name: '<a href="/races/elf/">Эльф Высший</a>' },
-      { type: 'species', name: '<a href="/races/halfelf/">Лунный/Солнечный полуэльф</a>' },
-      { type: 'species', name: '<a href="/races/kobold/">Кобольд</a>' },
+      speciesSources.highElf,
+      speciesSources.lunarSolarHalfElf,
+      speciesSources.kobold,
       { type: 'feat', name: '<a href="/feats/aberrant-dragonmark/">Искажённая метка дракона</a>' },
       { type: 'feat', name: '<a href="/feats/initiate-of-high-sorcery/">Посвящённый в Высшее волшебство</a>' },
       { type: 'feat', name: '<a href="/feats/magic-initiate/">Посвящённый в магию</a>' },
@@ -409,9 +411,9 @@ export const spells: Spell[] = [
       { type: 'subclass', name: '<a href="/classes/druid?subclass=land">Круг Земли</a>' },
       { type: 'subclass', name: '<a href="/classes/fighter?subclass=eldritch-knight">Мистический рыцарь</a>' },
       { type: 'subclass', name: '<a href="/classes/wizard?subclass=conjurer">Вызыватель</a>' },
-      { type: 'species', name: '<a href="/races/elf/">Эльф Высший</a>' },
-      { type: 'species', name: '<a href="/races/halfelf/">Лунный/Солнечный полуэльф</a>' },
-      { type: 'species', name: '<a href="/races/kobold/">Кобольд</a>' },
+      speciesSources.highElf,
+      speciesSources.lunarSolarHalfElf,
+      speciesSources.kobold,
       { type: 'feat', name: '<a href="/feats/aberrant-dragonmark/">Искажённая метка дракона</a>' },
       { type: 'feat', name: '<a href="/feats/initiate-of-high-sorcery/">Посвящённый в Высшее волшебство</a>' },
       { type: 'feat', name: '<a href="/feats/magic-initiate/">Посвящённый в магию</a>' },
@@ -426,7 +428,7 @@ export const spells: Spell[] = [
     name: 'Пляшущие огоньки',
     nameEn: 'Dancing Lights',
     level: 'cantrip',
-    school: 'воплощение',
+    school: 'иллюзия',
     castingTime: '1 действие',
     range: '120 футов',
     components: {
@@ -451,12 +453,12 @@ export const spells: Spell[] = [
       { type: 'subclass', name: '<a href="/classes/bard?subclass=lore">Коллегия Знания</a>' },
       { type: 'subclass', name: '<a href="/classes/fighter?subclass=eldritch-knight">Мистический рыцарь</a>' },
       { type: 'subclass', name: '<a href="/classes/wizard?subclass=illusionist">Иллюзионист</a>' },
-      { type: 'species', name: '<a href="/races/elf/">Эльф Астральный</a>' },
-      { type: 'species', name: '<a href="/races/elf/">Эльф Дроу</a>' },
-      { type: 'species', name: '<a href="/races/elf/">Эльф Высший</a>' },
-      { type: 'species', name: '<a href="/races/halfelf/">Лунный/Солнечный полуэльф</a>' },
-      { type: 'species', name: '<a href="/races/halfelf/">Полуэльф Дроу</a>' },
-      { type: 'species', name: '<a href="/races/kobold/">Кобольд</a>' },
+      speciesSources.astralElf,
+      speciesSources.drow,
+      speciesSources.highElf,
+      speciesSources.lunarSolarHalfElf,
+      speciesSources.drowHalfElf,
+      speciesSources.kobold,
       { type: 'background', name: '<a href="/backgrounds/golgari%20agent/">Агент Голгари</a>' },
       { type: 'feat', name: '<a href="/feats/aberrant-dragonmark/">Искажённая метка дракона</a>' },
       { type: 'feat', name: '<a href="/feats/artificer-initiate/">Посвящённый в артефакторство</a>' },
@@ -474,9 +476,9 @@ export const spells: Spell[] = [
     castingTime: '1 действие',
     range: 'На себя',
     components: {
-        verbal: true,
-        somatic: true,
-        material: 'талисман в виде солнца'
+      verbal: true,
+      somatic: true,
+      material: 'талисман в виде солнца'
     },
     duration: 'Мгновенная',
     description: `<p>Испепеляющее излучение вырывается от вас в 5-радиус-футовой эманации. Каждое существо на ваш выбор, которое вы видите в этой области, должно преуспеть в спасброске Телосложения, иначе получит 1д6 урона излучением.</p>
@@ -504,8 +506,8 @@ export const spells: Spell[] = [
     castingTime: '1 действие',
     range: 'На себя',
     components: {
-        somatic: true,
-        material: 'оружие, которым у вас есть владение, и которое стоит 1+ зм'
+      somatic: true,
+      material: 'оружие стоимостью не менее 1 мм, которым вы владеете'
     },
     duration: 'Мгновенная',
     description: `<p>Ведомый вспышкой магического прозрения, вы совершаете 1 атаку с помощью оружия, использованного при наложении заклинания. Для бросков атаки и урона вместо Силы или Ловкости используется ваша заклинательная характеристика. Если атака наносит урон, то он может быть излучением или нормальным типом урона оружия (по вашему выбору).</p>
@@ -525,9 +527,9 @@ export const spells: Spell[] = [
       { type: 'subclass', name: '<a href="/classes/bard?subclass=lore">Коллегия Знания</a>' },
       { type: 'subclass', name: '<a href="/classes/fighter?subclass=eldritch-knight">Мистический рыцарь</a>' },
       { type: 'subclass', name: '<a href="/classes/wizard?subclass=diviner">Прорицатель</a>' },
-      { type: 'species', name: '<a href="/races/elf/">Эльф Высший</a>' },
-      { type: 'species', name: '<a href="/races/halfelf/">Лунный/Солнечный полуэльф</a>' },
-      { type: 'species', name: '<a href="/races/kobold/">Кобольд</a>' },
+      speciesSources.highElf,
+      speciesSources.lunarSolarHalfElf,
+      speciesSources.kobold,
       { type: 'feat', name: '<a href="/feats/aberrant-dragonmark/">Искажённая метка дракона</a>' },
       { type: 'feat', name: '<a href="/feats/artificer-initiate/">Посвящённый в артефакторство</a>' },
       { type: 'feat', name: '<a href="/feats/initiate-of-high-sorcery/">Посвящённый в Высшее волшебство</a>' },
@@ -591,8 +593,8 @@ export const spells: Spell[] = [
       { type: 'subclass', name: '<a href="/classes/bard?subclass=lore">Коллегия Знания</a>' },
       { type: 'subclass', name: '<a href="/classes/fighter?subclass=eldritch-knight">Мистический рыцарь</a>' },
       { type: 'subclass', name: '<a href="/classes/wizard?subclass=necromancer">Некромант</a>' },
-      { type: 'species', name: '<a href="/races/elf/">Эльф Высший</a>' },
-      { type: 'species', name: '<a href="/races/halfelf/">Лунный/Солнечный полуэльф</a>' },
+      speciesSources.highElf,
+      speciesSources.lunarSolarHalfElf,
       { type: 'feat', name: '<a href="/feats/divinely-favored/">Любимец богов</a>' },
       { type: 'feat', name: '<a href="/feats/initiate-of-high-sorcery/">Посвящённый в Высшее волшебство</a>' },
       { type: 'feat', name: '<a href="/feats/blessed-warrior/">Благословлённый воин</a>' },
@@ -632,9 +634,9 @@ export const spells: Spell[] = [
       { type: 'subclass', name: '<a href="/classes/bard?subclass=lore">Коллегия Знания</a>' },
       { type: 'subclass', name: '<a href="/classes/fighter?subclass=eldritch-knight">Мистический рыцарь</a>' },
       { type: 'subclass', name: '<a href="/classes/wizard?subclass=evoker">Воплотитель</a>' },
-      { type: 'species', name: '<a href="/races/elf/">Эльф Высший</a>' },
-      { type: 'species', name: '<a href="/races/halfelf/">Лунный/Солнечный полуэльф</a>' },
-      { type: 'species', name: '<a href="/races/kobold/">Кобольд</a>' },
+      speciesSources.highElf,
+      speciesSources.lunarSolarHalfElf,
+      speciesSources.kobold,
       { type: 'feat', name: '<a href="/feats/aberrant-dragonmark/">Искажённая метка дракона</a>' },
       { type: 'feat', name: '<a href="/feats/initiate-of-high-sorcery/">Посвящённый в Высшее волшебство</a>' },
       { type: 'feat', name: '<a href="/feats/artificer-initiate/">Посвящённый в артефакторство</a>' },
@@ -682,7 +684,7 @@ export const spells: Spell[] = [
     name: 'Чудотворство',
     nameEn: 'Thaumaturgy',
     level: 'cantrip',
-    school: 'воплощение',
+    school: 'преобразование',
     castingTime: '1 действие',
     range: '30 футов',
     components: {
@@ -707,9 +709,9 @@ export const spells: Spell[] = [
       { type: 'subclass', name: '<a href="/classes/sorcerer?subclass=divine-soul">Божественная душа</a>' },
       { type: 'subclass', name: '<a href="/classes/ranger?subclass=drakewarden">Наезник на дрейке</a>' },
       { type: 'subclass', name: '<a href="/classes/barbarian?subclass=giant">Путь Великанов</a>' },
-      { type: 'species', name: '<a href="/races/tiefling/">Тифлинг</a>' },
-      { type: 'species', name: '<a href="/races/halfelf/">Лунный/Солнечный полуэльф</a>' },
-      { type: 'species', name: '<a href="/races/kobold/">Кобольд</a>' },
+      speciesSources.tiefling,
+      speciesSources.lunarSolarHalfElf,
+      speciesSources.kobold,
       { type: 'feat', name: '<a href="/feats/blessed-warrior/">Благословлённый воин</a>' },
       { type: 'feat', name: '<a href="/feats/divinely-favored/">Любимец богов</a>' },
       { type: 'feat', name: '<a href="/feats/strixhaven-initiate/">Поступивший в Стриксхейвен</a>' },
@@ -745,9 +747,9 @@ export const spells: Spell[] = [
       { type: 'subclass', name: '<a href="/classes/bard?subclass=lore">Коллегия Знания</a>' },
       { type: 'subclass', name: '<a href="/classes/fighter?subclass=eldritch-knight">Мистический рыцарь</a>' },
       { type: 'subclass', name: '<a href="/classes/wizard?subclass=conjurer">Вызыватель</a>' },
-      { type: 'species', name: '<a href="/races/elf/">Эльф Высший</a>' },
-      { type: 'species', name: '<a href="/races/halfelf/">Лунный/Солнечный полуэльф</a>' },
-      { type: 'species', name: '<a href="/races/kobold/">Кобольд</a>' },
+      speciesSources.highElf,
+      speciesSources.lunarSolarHalfElf,
+      speciesSources.kobold,
       { type: 'feat', name: '<a href="/feats/aberrant-dragonmark/">Искажённая метка дракона</a>' },
       { type: 'feat', name: '<a href="/feats/artificer-initiate/">Посвящённый в артефакторство</a>' },
       { type: 'feat', name: '<a href="/feats/initiate-of-high-sorcery/">Посвящённый в Высшее волшебство</a>' },
@@ -814,8 +816,8 @@ export const spells: Spell[] = [
     { type: 'subclass', name: '<a href="/classes/barbarian?subclass=giant">Путь Великанов</a>' },
     { type: 'subclass', name: '<a href="/classes/bard?subclass=lore">Коллегия Знания</a>' },
     { type: 'subclass', name: '<a href="/classes/fighter?subclass=arcane-archer">Мистический лучник</a>' },
-    { type: 'species', name: '<a href="/races/elf/">Эльф Лесной</a>' },
-    { type: 'species', name: '<a href="/races/fairy/">Фэйри</a>' },
+    speciesSources.woodElf,
+    speciesSources.fairy,
     { type: 'background', name: '<a href="/backgrounds/selesnya%20initiate/">Посвящённый Селезнии</a>' },
     { type: 'background', name: '<a href="/backgrounds/simic%20scientist/">Учёный Симиков</a>' },
     { type: 'feat', name: '<a href="/feats/druidic-warrior/">Воин-друид</a>' },
@@ -886,9 +888,9 @@ export const spells: Spell[] = [
     { type: 'subclass', name: '<a href="/classes/bard?subclass=lore">Коллегия Знания</a>' },
     { type: 'subclass', name: '<a href="/classes/fighter?subclass=eldritch-knight">Мистический рыцарь</a>' },
     { type: 'subclass', name: '<a href="/classes/monk?subclass=elements">Мастер Стихий</a>' },
-    { type: 'species', name: '<a href="/races/elf/">Эльф Высший</a>' },
-    { type: 'species', name: '<a href="/races/halfelf/">Лунный/Солнечный полуэльф</a>' },
-    { type: 'species', name: '<a href="/races/kobold/">Кобольд</a>' },
+    speciesSources.highElf,
+    speciesSources.lunarSolarHalfElf,
+    speciesSources.kobold,
     { type: 'feat', name: '<a href="/feats/aberrant-dragonmark/">Искажённая метка дракона</a>' },
     { type: 'feat', name: '<a href="/feats/magic-initiate/">Посвящённый в магию</a>' },
     { type: 'feat', name: '<a href="/feats/druidic-warrior/">Воин-друид</a>' },
@@ -953,9 +955,9 @@ export const spells: Spell[] = [
     { type: 'subclass', name: '<a href="/classes/bard?subclass=lore">Коллегия Знания</a>' },
     { type: 'subclass', name: '<a href="/classes/fighter?subclass=eldritch-knight">Мистический рыцарь</a>' },
     { type: 'subclass', name: '<a href="/classes/wizard?subclass=evoker">Воплотитель</a>' },
-    { type: 'species', name: '<a href="/races/elf/">Эльф Высший</a>' },
-    { type: 'species', name: '<a href="/races/halfelf/">Лунный/Солнечный полуэльф</a>' },
-    { type: 'species', name: '<a href="/races/kobold/">Кобольд</a>' },
+    speciesSources.highElf,
+    speciesSources.lunarSolarHalfElf,
+    speciesSources.kobold,
     { type: 'background', name: '<a href="/backgrounds/boros%20legionnaire/">Легионер Боросов</a>' },
     { type: 'background', name: '<a href="/backgrounds/gruul%20anarch/">Анарх Груулов</a>' },
     { type: 'background', name: '<a href="/backgrounds/rakdos%20cultist/">Культист Ракдосов</a>' },
@@ -997,9 +999,9 @@ export const spells: Spell[] = [
     { type: 'subclass', name: '<a href="/classes/bard?subclass=lore">Коллегия Знания</a>' },
     { type: 'subclass', name: '<a href="/classes/fighter?subclass=eldritch-knight">Мистический рыцарь</a>' },
     { type: 'subclass', name: '<a href="/classes/wizard?subclass=enchanter">Очарователь</a>' },
-    { type: 'species', name: '<a href="/races/elf/">Эльф Высший</a>' },
-    { type: 'species', name: '<a href="/races/halfelf/">Лунный/Солнечный полуэльф</a>' },
-    { type: 'species', name: '<a href="/races/kobold/">Кобольд</a>' },
+    speciesSources.highElf,
+    speciesSources.lunarSolarHalfElf,
+    speciesSources.kobold,
     { type: 'background', name: '<a href="/backgrounds/azorius%20functionary/">Функционер Азориусов</a>' },
     { type: 'background', name: '<a href="/backgrounds/orzhov%20representative//">Представитель Орзовов</a>' },
     { type: 'background', name: '<a href="/backgrounds/selesnya%20initiate/">Посвящённый Селезнии</a>' },
@@ -1042,9 +1044,9 @@ export const spells: Spell[] = [
     { type: 'subclass', name: '<a href="/classes/fighter?subclass=eldritch-knight">Мистический рыцарь</a>' },
     { type: 'subclass', name: '<a href="/classes/wizard?subclass=evoker">Воплотитель</a>' },
     { type: 'subclass', name: '<a href="/classes/cleric?subclass=nature">Домен Природы</a>' },
-    { type: 'species', name: '<a href="/races/elf/">Эльф Высший</a>' },
-    { type: 'species', name: '<a href="/races/halfelf/">Лунный/Солнечный полуэльф</a>' },
-    { type: 'species', name: '<a href="/races/kobold/">Кобольд</a>' },
+    speciesSources.highElf,
+    speciesSources.lunarSolarHalfElf,
+    speciesSources.kobold,
     { type: 'feat', name: '<a href="/feats/aberrant-dragonmark/">Искажённая метка дракона</a>' },
     { type: 'feat', name: '<a href="/feats/magic-initiate/">Посвящённый в магию</a>' },
     { type: 'feat', name: '<a href="/feats/artificer-initiate/">Посвящённый в артефакторство</a>' },
@@ -1086,9 +1088,9 @@ export const spells: Spell[] = [
     { type: 'subclass', name: '<a href="/classes/fighter?subclass=eldritch-knight">Мистический рыцарь</a>' },
     { type: 'subclass', name: '<a href="/classes/wizard?subclass=evoker">Воплотитель</a>' },
     { type: 'subclass', name: '<a href="/classes/wizard?subclass=evoker">Воплотитель</a>' },
-    { type: 'species', name: '<a href="/races/elf/">Эльф Высший</a>' },
-    { type: 'species', name: '<a href="/races/halfelf/">Лунный/Солнечный полуэльф</a>' },
-    { type: 'species', name: '<a href="/races/kobold/">Кобольд</a>' },
+    speciesSources.highElf,
+    speciesSources.lunarSolarHalfElf,
+    speciesSources.kobold,
     { type: 'feat', name: '<a href="/feats/aberrant-dragonmark/">Искажённая метка дракона</a>' },
     { type: 'feat', name: '<a href="/feats/artificer-initiate/">Посвящённый в артефакторство</a>' },
     { type: 'feat', name: '<a href="/feats/magic-initiate/">Посвящённый в магию</a>' },
@@ -1170,9 +1172,9 @@ export const spells: Spell[] = [
     { type: 'subclass', name: '<a href="/classes/bard?subclass=lore">Коллегия Знания</a>' },
     { type: 'subclass', name: '<a href="/classes/cleric?subclass=nature">Домен Природы</a>' },
     { type: 'subclass', name: '<a href="/classes/wizard?subclass=transmuter">Преобразователь</a>' },
-    { type: 'species', name: '<a href="/races/elf/">Эльф Высший</a>' },
-    { type: 'species', name: '<a href="/races/halfelf/">Лунный/Солнечный полуэльф</a>' },
-    { type: 'species', name: '<a href="/races/kobold/">Кобольд</a>' },
+    speciesSources.highElf,
+    speciesSources.lunarSolarHalfElf,
+    speciesSources.kobold,
     { type: 'feat', name: '<a href="/feats/aberrant-dragonmark/">Искажённая метка дракона</a>' },
     { type: 'feat', name: '<a href="/feats/druidic-warrior/">Воин-друид</a>' },
     { type: 'feat', name: '<a href="/feats/magic-initiate/">Посвящённый в магию</a>' },
@@ -1215,9 +1217,9 @@ export const spells: Spell[] = [
     { type: 'subclass', name: '<a href="/classes/bard?subclass=lore">Коллегия Знания</a>' },
     { type: 'subclass', name: '<a href="/classes/cleric?subclass=nature">Домен Природы</a>' },
     { type: 'subclass', name: '<a href="/classes/wizard?subclass=conjurer">Вызыватель</a>' },
-    { type: 'species', name: '<a href="/races/elf/">Эльф Высший</a>' },
-    { type: 'species', name: '<a href="/races/halfelf/">Лунный/Солнечный полуэльф</a>' },
-    { type: 'species', name: '<a href="/races/kobold/">Кобольд</a>' },
+    speciesSources.highElf,
+    speciesSources.lunarSolarHalfElf,
+    speciesSources.kobold,
     { type: 'feat', name: '<a href="/feats/aberrant-dragonmark/">Искажённая метка дракона</a>' },
     { type: 'feat', name: '<a href="/feats/druidic-warrior/">Воин-друид</a>' },
     { type: 'feat', name: '<a href="/feats/magic-initiate/">Посвящённый в магию</a>' },
@@ -1258,12 +1260,12 @@ export const spells: Spell[] = [
     { type: 'subclass', name: '<a href="/classes/fighter?subclass=eldritch-knight">Мистический рыцарь</a> ' },
     { type: 'subclass', name: '<a href="/classes/bard?subclass=lore">Коллегия Знания</a>' },
     { type: 'subclass', name: '<a href="/classes/wizard?subclass=evoker">Воплотитель</a>' },
-    { type: 'species', name: '<a href="/races/aasimar/">Аасимар</a>' },
-    { type: 'species', name: '<a href="/races/elf/">Эльф Астральный</a>' },
-    { type: 'species', name: '<a href="/races/elf/">Эльф Бледный</a>' },
-    { type: 'species', name: '<a href="/races/elf/">Эльф Высший</a>' },
-    { type: 'species', name: '<a href="/races/halfelf/">Лунный/Солнечный полуэльф</a>' },
-    { type: 'species', name: '<a href="/races/kobold/">Кобольд</a>' },
+    speciesSources.aasimar,
+    speciesSources.astralElf,
+    speciesSources.pallidElf,
+    speciesSources.highElf,
+    speciesSources.lunarSolarHalfElf,
+    speciesSources.kobold,
     { type: 'feat', name: '<a href="/feats/aberrant-dragonmark/">Искажённая метка дракона</a>' },
     { type: 'feat', name: '<a href="/feats/blessed-warrior/">Благословлённый воин</a>' },
     { type: 'feat', name: '<a href="/feats/divinely-favored/">Любимец богов</a>' },
@@ -1303,9 +1305,9 @@ export const spells: Spell[] = [
     { type: 'subclass', name: '<a href="/classes/fighter?subclass=eldritch-knight">Мистический рыцарь</a>' },
     { type: 'subclass', name: '<a href="/classes/bard?subclass=lore">Коллегия Знания</a>' },
     { type: 'subclass', name: '<a href="/classes/wizard?subclass=evoker">Воплотитель</a>' },
-    { type: 'species', name: '<a href="/races/elf/">Эльф Высший</a>' },
-    { type: 'species', name: '<a href="/races/halfelf/">Лунный/Солнечный полуэльф</a>' },
-    { type: 'species', name: '<a href="/races/kobold/">Кобольд</a>' },
+    speciesSources.highElf,
+    speciesSources.lunarSolarHalfElf,
+    speciesSources.kobold,
     { type: 'feat', name: '<a href="/feats/aberrant-dragonmark/">Искажённая метка дракона</a>' },
     { type: 'feat', name: '<a href="/feats/artificer-initiate/">Посвящённый в артефакторство</a>' },
     { type: 'feat', name: '<a href="/feats/magic-initiate/">Посвящённый в магию</a>' },
@@ -1381,9 +1383,9 @@ export const spells: Spell[] = [
     { type: 'subclass', name: '<a href="/classes/fighter?subclass=eldritch-knight">Мистический рыцарь</a>' },
     { type: 'subclass', name: '<a href="/classes/cleric?subclass=nature">Домен Природы</a>' },
     { type: 'subclass', name: '<a href="/classes/wizard?subclass=transmuter">Преобразователь</a>' },
-    { type: 'species', name: '<a href="/races/elf/">Эльф Высший</a>' },
-    { type: 'species', name: '<a href="/races/halfelf/">Лунный/Солнечный полуэльф</a>' },
-    { type: 'species', name: '<a href="/races/kobold/">Кобольд</a>' },
+    speciesSources.highElf,
+    speciesSources.lunarSolarHalfElf,
+    speciesSources.kobold,
     { type: 'feat', name: '<a href="/feats/aberrant-dragonmark/">Искажённая метка дракона</a>' },
     { type: 'feat', name: '<a href="/feats/magic-initiate/">Посвящённый в магию</a>' },
     { type: 'feat', name: '<a href="/feats/blessed-warrior/">Благословлённый воин</a>' },
@@ -1428,9 +1430,9 @@ export const spells: Spell[] = [
     { type: 'subclass', name: '<a href="/classes/fighter?subclass=eldritch-knight">Мистический рыцарь</a>' },
     { type: 'subclass', name: '<a href="/classes/cleric?subclass=nature">Домен Природы</a>' },
     { type: 'subclass', name: '<a href="/classes/wizard?subclass=transmuter">Преобразователь</a>' },
-    { type: 'species', name: '<a href="/races/elf/">Эльф Высший</a>' },
-    { type: 'species', name: '<a href="/races/halfelf/">Лунный/Солнечный полуэльф</a>' },
-    { type: 'species', name: '<a href="/races/kobold/">Кобольд</a>' },
+    speciesSources.highElf,
+    speciesSources.lunarSolarHalfElf,
+    speciesSources.kobold,
     { type: 'feat', name: '<a href="/feats/aberrant-dragonmark/">Искажённая метка дракона</a>' },
     { type: 'feat', name: '<a href="/feats/magic-initiate/">Посвящённый в магию</a>' },
     { type: 'feat', name: '<a href="/feats/divinely-favored/">Любимец богов</a>' },
@@ -1453,7 +1455,7 @@ export const spells: Spell[] = [
   components: {
   verbal: true
   },
-  duration: 'Мгновенное',
+  duration: '1 раунд',
   description: `<p>Вы пытаетесь временно пошатнуть разум 1 существа, которое видите в пределах дистанции. Цель должна преуспеть в спасброске Интеллекта или получить 1д6 урона психической энергией и вычесть 1д4 из следующего спасброска, который оно совершит до конца вашего следующего хода.</p>
 <p><strong>Улучшение заговора.</strong> Урон этого заклинания увеличивается на 1д6 при достижении определенных уровней: 5 уровня (2д6), 11-го уровня (3д6) и 17-го уровня (4д6).</p>`,
   source: {
@@ -1472,9 +1474,9 @@ export const spells: Spell[] = [
     { type: 'subclass', name: '<a href="/classes/sorcerer?subclass=divine-soul">Божественная Душа</a>' },
     { type: 'subclass', name: '<a href="/classes/fighter?subclass=eldritch-knight">Мистический рыцарь</a>' },
     { type: 'subclass', name: '<a href="/classes/wizard?subclass=enchanter">Очарователь</a>' },
-    { type: 'species', name: '<a href="/races/elf/">Эльф Высший</a>' },
-    { type: 'species', name: '<a href="/races/halfelf/">Лунный/Солнечный полуэльф</a>' },
-    { type: 'species', name: '<a href="/races/kobold/">Кобольд</a>' },
+    speciesSources.highElf,
+    speciesSources.lunarSolarHalfElf,
+    speciesSources.kobold,
     { type: 'feat', name: '<a href="/feats/aberrant-dragonmark/">Искажённая метка дракона</a>' },
     { type: 'feat', name: '<a href="/feats/magic-initiate/">Посвящённый в магию</a>' },
     { type: 'feat', name: '<a href="/feats/eldrith-warrior/">Мистический боец</a>' },
@@ -1514,10 +1516,10 @@ export const spells: Spell[] = [
     { type: 'subclass', name: '<a href="/classes/fighter?subclass=eldritch-knight">Мистический рыцарь</a>' },
     { type: 'subclass', name: '<a href="/classes/wizard?subclass=illusionist">Иллюзионист</a>' },
     { type: 'subclass', name: '<a href="/classes/monk?subclass=shadow">Мастер Тени</a>' },
-    { type: 'species', name: '<a href="/races/elf/">Эльф Высший</a>' },
-    { type: 'species', name: '<a href="/races/gnome/">Гном Лесной</a>' },
-    { type: 'species', name: '<a href="/races/halfelf/">Лунный/Солнечный полуэльф</a>' },
-    { type: 'species', name: '<a href="/races/kobold/">Кобольд</a>' },
+    speciesSources.highElf,
+    speciesSources.forestGnome,
+    speciesSources.lunarSolarHalfElf,
+    speciesSources.kobold,
     { type: 'feat', name: '<a href="/feats/aberrant-dragonmark/">Искажённая метка дракона</a>' },
     { type: 'feat', name: '<a href="/feats/magic-initiate/">Посвящённый в магию</a>' },
     { type: 'feat', name: '<a href="/feats/eldrith-warrior/">Мистический боец</a>' },
@@ -1558,9 +1560,9 @@ export const spells: Spell[] = [
     { type: 'subclass', name: '<a href="/classes/bard?subclass=lore">Коллегия Знания</a>' },
     { type: 'subclass', name: '<a href="/classes/fighter?subclass=eldritch-knight">Мистический рыцарь</a>' },
     { type: 'subclass', name: '<a href="/classes/wizard?subclass=transmuter">Преобразователь</a>' },
-    { type: 'species', name: '<a href="/races/elf/">Эльф Высший</a>' },
-    { type: 'species', name: '<a href="/races/halfelf/">Лунный/Солнечный полуэльф</a>' },
-    { type: 'species', name: '<a href="/races/kobold/">Кобольд</a>' },
+    speciesSources.highElf,
+    speciesSources.lunarSolarHalfElf,
+    speciesSources.kobold,
     { type: 'feat', name: '<a href="/feats/aberrant-dragonmark/">Искажённая метка дракона</a>' },
     { type: 'feat', name: '<a href="/feats/druidic-warrior/">Воин-друид</a>' },
     { type: 'feat', name: '<a href="/feats/eldrith-warrior/">Мистический боец</a>' },
@@ -1604,10 +1606,10 @@ export const spells: Spell[] = [
     { type: 'subclass', name: '<a href="/classes/bard?subclass=lore">Коллегия Знания</a>' },
     { type: 'subclass', name: '<a href="/classes/fighter?subclass=eldritch-knight">Мистический рыцарь</a>' },
     { type: 'subclass', name: '<a href="/classes/wizard?subclass=necromancer">Некромант</a>' },
-    { type: 'species', name: '<a href="/races/elf/">Эльф Высший</a>' },
-    { type: 'species', name: '<a href="/races/halfelf/">Лунный/Солнечный полуэльф</a>' },
-    { type: 'species', name: '<a href="/races/kobold/">Кобольд</a>' },
-    { type: 'species', name: '<a href="/races/yuan-ti/">Юань-ти</a>' },
+    speciesSources.highElf,
+    speciesSources.lunarSolarHalfElf,
+    speciesSources.kobold,
+    speciesSources.yuanTi,
     { type: 'feat', name: '<a href="/feats/aberrant-dragonmark/">Искажённая метка дракона</a>' },
     { type: 'feat', name: '<a href="/feats/druidic-warrior/">Воин-друид</a>' },
     { type: 'feat', name: '<a href="/feats/eldrith-warrior/">Мистический боец</a>' },
@@ -1654,9 +1656,9 @@ export const spells: Spell[] = [
     { type: 'subclass', name: '<a href="/classes/bard?subclass=lore">Коллегия Знания</a>' },
     { type: 'subclass', name: '<a href="/classes/wizard?subclass=transmuter">Преобразователь</a>' },
     { type: 'subclass', name: '<a href="/classes/fighter?subclass=eldritch-knight">Мистический рыцарь</a>' },
-    { type: 'species', name: '<a href="/races/elf/">Эльф Высший</a>' },
-    { type: 'species', name: '<a href="/races/halfelf/">Лунный/Солнечный полуэльф</a>' },
-    { type: 'species', name: '<a href="/races/kobold/">Кобольд</a>' },
+    speciesSources.highElf,
+    speciesSources.lunarSolarHalfElf,
+    speciesSources.kobold,
     { type: 'feat', name: '<a href="/feats/aberrant-dragonmark/">Искажённая метка дракона</a>' },
     { type: 'feat', name: '<a href="/feats/сartomancer/">Картомант</a>' },
     { type: 'feat', name: '<a href="/feats/magic-initiate/">Посвящённый в магию</a>' },
@@ -1784,14 +1786,14 @@ export const spells: Spell[] = [
 <p><strong>Улучшение заговора.</strong> Урон увеличивается на 1д8, когда вы достигаете 5 уровня (2д8), 11 уровня (3д8) и 17 уровня (4д8).</p>`,
   source: {
     book: 'PHB\'24',
-    page: 312
+    page: 313
   },
   sources: [
     { type: 'class', name: '<a href="/classes/cleric">Жрец</a>' },
     { type: 'subclass', name: '<a href="/classes/warlock?subclass=celestial">Покровитель Небожитель</a>' },
     { type: 'subclass', name: '<a href="/classes/bard?subclass=lore">Колегия Знаний</a>' },
     { type: 'subclass', name: '<a href="/classes/sorcerer?subclass=divine-soul">Божественная Душа</a>' },
-    { type: 'species', name: '<a href="/races/elf/">Эльф Астральный</a>' },
+    speciesSources.astralElf,
     { type: 'background', name: '<a href="/backgrounds/boros%20legionnaire/">Легионер Боросов</a>' },
     { type: 'feat', name: '<a href="/feats/blessed-warrior/">Благословлённый воин</a>' },
     { type: 'feat', name: '<a href="/feats/divinely-favored/">Любимец богов</a>' },
@@ -1836,10 +1838,10 @@ export const spells: Spell[] = [
     { type: 'subclass', name: '<a href="/classes/druid?subclass=land">Круг Земли</a>' },
     { type: 'subclass', name: '<a href="/classes/fighter?subclass=eldritch-knight">Мистический рыцарь</a>' },
     { type: 'subclass', name: '<a href="/classes/wizard?subclass=transmuter">Преобразователь</a>' },
-    { type: 'species', name: '<a href="/races/elf/">Эльф Высший</a>' },
-    { type: 'species', name: '<a href="/races/halfelf/">Лунный/Солнечный полуэльф</a>' },
-    { type: 'species', name: '<a href="/races/kobold/">Кобольд</a>' },
-    { type: 'species', name: '<a href="/races/genasi/">Дженази Воды</a>' },
+    speciesSources.highElf,
+    speciesSources.lunarSolarHalfElf,
+    speciesSources.kobold,
+    speciesSources.waterGenasi,
     { type: 'feat', name: '<a href="/feats/aberrant-dragonmark/">Искажённая метка дракона</a>' },
     { type: 'feat', name: '<a href="/feats/druidic-warrior/">Воин-друид</a>' },
     { type: 'feat', name: '<a href="/feats/eldrith-warrior/">Мистический боец</a>' },
@@ -1911,11 +1913,11 @@ export const spells: Spell[] = [
     { type: 'subclass', name: '<a href="/classes/druid?subclass=land">Круг Земли</a> (Умеренная земля)' },
     { type: 'subclass', name: '<a href="/classes/fighter?subclass=eldritch-knight">Мистический рыцарь</a>' },
     { type: 'subclass', name: '<a href="/classes/wizard?subclass=evoker">Воплотитель</a>' },
-    { type: 'species', name: '<a href="/races/elf/">Эльф Высший</a>' },
-    { type: 'species', name: '<a href="/races/genasi/">Дженази Воздуха</a>' },
-    { type: 'species', name: '<a href="/races/halfelf/">Лунный/Солнечный полуэльф</a>' },
-    { type: 'species', name: '<a href="/races/kobold/">Кобольд</a>' },
-    { type: 'species', name: '<a href="/races/genasi/">Дженази Воды</a>' },
+    speciesSources.highElf,
+    speciesSources.airGenasi,
+    speciesSources.lunarSolarHalfElf,
+    speciesSources.kobold,
+    speciesSources.waterGenasi,
     { type: 'background', name: '<a href="/backgrounds/izzet%20engineer/">Инженер Иззетов</a>' },
     { type: 'feat', name: '<a href="/feats/aberrant-dragonmark/">Искажённая метка дракона</a>' },
     { type: 'feat', name: '<a href="/feats/eldrith-warrior/">Мистический боец</a>' },
@@ -1942,7 +1944,7 @@ export const spells: Spell[] = [
 <p><strong>Улучшение заговора.</strong> Дистанция увеличивается вдвое, когда вы достигаете 5 (30 футов), 11 (60 футов) и 17 (120 футов) уровней.</p>`,
   source: {
     book: 'PHB\'24',
-    page: 316
+    page: 318
   },
   sources: [
     { type: 'class', name: '<a href="/classes/apothecary">Апотекарий</a>' },
@@ -1990,7 +1992,7 @@ export const spells: Spell[] = [
   },
   sources: [
     { type: 'class', name: '<a href="/classes/sorcerer">Чародей</a>' },
-    { type: 'species', name: '<a href="/races/kobold/">Кобольд</a>' },
+    speciesSources.kobold,
     { type: 'feat', name: '<a href="/feats/aberrant-dragonmark/">Искажённая метка дракона</a>' },
     { type: 'feat', name: '<a href="/feats/magic-initiate/">Посвящённый в магию</a>' },
     { type: 'other', name: '<a href="/classes/warlock?featurePart=Договор%20гримуара#feature-таинственные-воззвания-1">Договор гримуара</a>' }
@@ -2011,8 +2013,8 @@ export const spells: Spell[] = [
   description: `<p>Заклинание поглощает часть энергии, направленной на вас, ослабляя эффект и запасая эту энергию для использования во время следующей рукопашной атаки. До начала своего следующего хода вы получаете сопротивление тому виду урона, который спровоцировал данное заклинание. Кроме того, когда вы впервые попадаете рукопашной атакой в своём следующем ходу, цель получает дополнительно 1д6 урона этого вида, после чего заклинание заканчивается.</p>
 <p><strong>Накладывание более высокой ячейкой.</strong> Если вы накладываете это заклинание, используя ячейку 2-го уровня или выше, то дополнительный урон увеличивается на 1д6 за каждый уровень ячейки выше 1-го.</p>`,
   source: {
-    book: 'PHB\'24',
-    page: 239
+    book: 'XGE\'14',
+    page: 150
   },
   sources: [
       { type: 'class', name: '<a href="/classes/artificer">Артефактор</a>' },
@@ -2075,7 +2077,7 @@ export const spells: Spell[] = [
   nameEn: 'Alarm',
   level: '1',
   school: 'ограждение',
-  castingTime: 'Действие или ритуал',
+  castingTime: '1 минута или ритуал',
   range: '30 футов',
   components: {
     verbal: true,
@@ -2148,7 +2150,7 @@ export const spells: Spell[] = [
   nameEn: 'Animal Friendship',
   level: '1',
   school: 'очарование',
-  castingTime: 'Действие или ритуал',
+  castingTime: '1 действие',
   range: '30 футов',
   components: {
     verbal: true,
@@ -2168,7 +2170,7 @@ export const spells: Spell[] = [
     { type: 'class', name: '<a href="/classes/ranger">Следопыт</a>' },
     { type: 'subclass', name: '<a href="/classes/bard?subclass=lore">Коллегия Знания</a>' },
     { type: 'subclass', name: '<a href="/classes/cleric?subclass=nature">Домен Природы</a>' },
-    { type: 'species', name: '<a href="/races/yuan-ti/">Юань-ти</a>' },
+    speciesSources.yuanTi,
     { type: 'background', name: '<a href="/backgrounds/selesnya%20initiate/">Посвящённый Селезнии</a>' },
     { type: 'feat', name: '<a href="/feats/divinely-favored/">Любимец богов</a>' },
     { type: 'feat', name: '<a href="/feats/fey-touched/">Затронутый феями</a>' },
@@ -3162,7 +3164,7 @@ export const spells: Spell[] = [
   sources: [
     { type: 'class', name: '<a href="/classes/warlock">Колдун</a>' },
     { type: 'subclass', name: '<a href="/classes/paladin?subclass=conquest">Клятва Завоевания</a>' },
-    { type: 'species', name: '<a href="/races/tiefling/"><a href="/races/tiefling/">Тифлинг</a> Левистуса' },
+    speciesSources.levistusTiefling,
     { type: 'feat', name: '<a href="/feats/divinely-favored/">Любимец богов</a>' },
     { type: 'feat', name: '<a href="/feats/rune-shaper/">Ваятель рун</a>' }
   ]
@@ -3273,7 +3275,7 @@ export const spells: Spell[] = [
     material: 'святой символ стоимостью 5+ зм'
   },
   duration: 'Концентрация, вплоть до 1 минуты',
-  description: `<p>Вы благословляете до трёх существ на свой выбор в пределах дистанции. Каждый раз, когда до окончания заклинания цель совершает бросок атаки или спасбросок, она может бросить д4 и добавить выпавшее число к результату.</p>
+  description: `<p>Вы благословляете до трёх существ на свой выбор в пределах дистанции. Каждый раз, когда до окончания заклинания цель совершает бросок атаки или спасбросок, она добавляет 1д4 к результату броска.</p>
   <p><strong>Накладывание более высокой ячейкой.</strong> Если вы накладываете это заклинание, используя ячейку 2-го уровня или выше, вы можете сделать целью одно дополнительное существо за каждый уровень ячейки выше 1-го.</p>`,
   source: {
     book: 'PHB\'24',
@@ -3327,9 +3329,9 @@ export const spells: Spell[] = [
     { type: 'subclass', name: '<a href="/classes/warlock?subclass=fiend">Покровитель Исчадие</a>' },
     { type: 'subclass', name: '<a href="/classes/warlock?subclass=genie">Покровитель Гений (Ифрит)</a>' },
     { type: 'subclass', name: '<a href="/classes/monk?subclass=sun-soul">Мастер Солнечной Души</a>' },
-    { type: 'species', name: '<a href="/races/genasi/">Дженази Огня</a>' },
-    { type: 'species', name: '<a href="/races/tiefling/">Тифлинг</a> Мефестофеля' },
-    { type: 'species', name: '<a href="/races/tiefling/">Тифлинг</a> (Инфернальное Происхождение)' },
+    speciesSources.fireGenasi,
+    speciesSources.mephistophelesTiefling,
+    speciesSources.infernalTiefling,
     { type: 'background', name: '<a href="/backgrounds/rakdos%20cultist/">Культист Ракдосов</a>' },
     { type: 'feat', name: '<a href="/feats/aberrant-dragonmark/">Искажённая метка дракона</a>' },
     { type: 'feat', name: '<a href="/feats/rune-shaper/">Ваятель рун</a>' },
@@ -3473,8 +3475,8 @@ export const spells: Spell[] = [
     { type: 'subclass', name: '<a href="/classes/cleric?subclass=trickery">Домен Обмана</a>' },
     { type: 'subclass', name: '<a href="/classes/wizard?subclass=enchanter">Очарователь</a>' },
     { type: 'subclass', name: '<a href="/classes/ranger?subclass=fey-wanderer">Фейский странник</a>' },
-    { type: 'species', name: '<a href="/races/tiefling/">Тифлинг</a> Фьерна' },
-    { type: 'species', name: '<a href="/races/tiefling/">Тифлинг</a> Дьявольский язык' },
+    speciesSources.fiernaTiefling,
+    speciesSources.devilsTongue,
     { type: 'background', name: '<a href="/backgrounds/selesnya%20initiate/">Посвящённый Селезнии</a>' },
     { type: 'feat', name: '<a href="/feats/aberrant-dragonmark/">Искажённая метка дракона</a>' },
     { type: 'feat', name: '<a href="/feats/divinely-favored/">Любимец богов</a>' },
@@ -3705,7 +3707,7 @@ export const spells: Spell[] = [
     { type: 'subclass', name: '<a href="/classes/bard?subclass=lore">Коллегия Знания</a>' },
     { type: 'subclass', name: '<a href="/classes/sorcerer?subclass=divine-soul">Божественная душа</a>' },
     { type: 'subclass', name: '<a href="/classes/warlock?subclass=fathomless">Покровитель Бездонный</a>' },  
-    { type: 'species', name: '<a href="/races/genasi/">Дженази Воды</a>' }, 
+    speciesSources.waterGenasi,
     { type: 'background', name: '<a href="/backgrounds/izzet%20engineer/">Инженер Иззетов</a>' },
     { type: 'feat', name: '<a href="/feats/divinely-favored/">Любимец богов</a>' },
     { type: 'feat', name: '<a href="/feats/magic-initiate/">Посвящённый в магию</a>' },
@@ -3817,7 +3819,7 @@ export const spells: Spell[] = [
   level: '4',
   school: 'вызов',
   castingTime: '1 действие',
-  range: 'На себя',
+  range: '30 футов',
   components: {
     verbal: true,
     somatic: true,
@@ -3850,10 +3852,10 @@ export const spells: Spell[] = [
   castingTime: '1 действие',
   range: '300 футов',
   components: {
-    verbal: true,
-    somatic: true,
-    material: 'смесь воды и песка'
-  },
+      verbal: true,
+      somatic: true,
+      material: 'смесь воды и пыли'
+    },
   duration: 'Концентрация, до 10 минут',
   description: `<p>До окончания действия заклинания вы контролируете любую воду в выбранной вами области, которая представляет собой куб со стороной до 100 футов, используя один из следующих эффектов. В качестве действия магия в ваши последующие ходы вы можете повторить тот же эффект или выбрать другой.</p>
   <p><strong>Наводнение.</strong> Вы заставляете уровень воды во всех стоячих водах в области подняться на 20 футов. Если вы выбрали область в большом водоеме, то вместо этого вы создаете волну высотой 20 футов, которая движется с одной стороны области на другую и затем разбивается. Любые транспортные средства огромного размера или меньше на пути волны переносятся на другую сторону. Любые транспортные средства огромного размера или меньше, по которым ударила волна, имеют 25% шанс перевернуться.</p> 
@@ -3986,7 +3988,7 @@ export const spells: Spell[] = [
   
   source: {
     book: 'PHB\'24',
-    page: 304
+    page: 281
   },
   sources: [
     { type: 'class', name: '<a href="/classes/bard">Бард</a>' },
@@ -4049,7 +4051,7 @@ export const spells: Spell[] = [
   
   source: {
     book: 'PHB\'24',
-    page: 289
+    page: 287
   },
   sources: [
     { type: 'class', name: '<a href="/classes/bard">Бард</a>' },
@@ -4148,7 +4150,7 @@ export const spells: Spell[] = [
   },
   duration: 'Концентрация, до 1 минуты',
   description: `<p>1 существо, которое вы видите в пределах дистанции, должно преуспеть в спасброске Харизмы или быть перенесено в безопасный демиплан на время длительности заклинания.</p>
-  <p>Находясь там, цель получает состояние недееcпособный. Когда заклинание заканчивается, цель возвращается в то пространство, которое покинула, или в ближайшее незанятое пространство, если исходное пространство занято.</p>
+  <p>Находясь там, цель получает состояние недееспособный. Когда заклинание заканчивается, цель возвращается в то пространство, которое покинула, или в ближайшее незанятое пространство, если исходное пространство занято.</p>
   <p>Если целью является существо с типом аберрация, небожитель, элементаль, фея или исчадие и заклинание длится 1 минуту, то цель не возвращается. Вместо этого цель переносится в случайное место на плане (на усмотрение Мастера), ассоциированном с её типом существа.
   <p><strong>Накладывание более высокой ячейкой.</strong> Вы можете выбрать 1 дополнительную цель за каждый уровень ячейки выше 4.</p>`,
   
@@ -4430,7 +4432,7 @@ export const spells: Spell[] = [
   
   source: {
     book: 'PHB\'24',
-    page: 283
+    page: 320
   },
   sources: [
     { type: 'class', name: '<a href="/classes/paladin">Паладин</a>' },
@@ -4901,7 +4903,7 @@ export const spells: Spell[] = [
   
   source: {
     book: 'PHB\'24',
-    page: 337
+    page: 338
   },
   sources: [
     { type: 'class', name: '<a href="/classes/sorcerer">Чародей</a>' },
@@ -5004,7 +5006,7 @@ export const spells: Spell[] = [
   },
   duration: 'Концентрация, до 1 минуты',
   description: `<p>Вы вызываете лозу, которая вырастает из поверхности в незанятом пространстве, которое вы видите в пределах дистанции. Лоза существует на протяжении действия заклинания.</p>
-  <p>Совершите рукопашную атаку заклинанием по существу в пределах 30 футов от лозы. При попадании цель получает 4д8 дробящего урона и притягивается на 30 футов к лозе; если цель огромного или меньшего размера, она получает состояние схваченный (Сл. высвобождения равна вашему Сл. спасброска заклинания). Лоза может захватить только одно существо за раз и вы можете заставить лозу отпустить схваченное существо (не требует действия).</p>
+  <p>Совершите рукопашную атаку заклинанием по существу в пределах 30 футов от лозы. При попадании цель получает 4д8 дробящего урона и притягивается к лозе на расстояние до 30 футов; если цель огромного или меньшего размера, она получает состояние схваченный (Сл. высвобождения равна вашему Сл. спасброска заклинания). Лоза может захватить только одно существо за раз и вы можете заставить лозу отпустить схваченное существо (не требует действия).</p>
   <p>Бонусным действием на ваших последующих ходах вы можете повторить атаку по существу в пределах 30 футов от лозы.</p>
   <p><strong>Накладывание более высокой ячейкой.</strong> Количество существ, которых может схватить лоза, увеличивается на одно за каждый уровень ячейки выше 4.</p>`,
   
@@ -5034,7 +5036,7 @@ export const spells: Spell[] = [
   },
   duration: 'Концентрация, до 1 минуты',
   description: `<p>Чёрные извивающиеся щупальца заполняют квадрат на полу с длиной стороны 20 футов, который вы видите в пределах дистанции. Во время длительности заклинания эти щупальца делают местность Труднопроходимой.</p>
-  <p>Каждое существо в квадрате совершает спасбросок Ловкости, получая 3д6 урона ядом и состояние опутанный до окончания длительности заклинания при неудачном спасброске. Существо также должно совершить этот спасбросок, когда перемещается в область квадрата или завершает свой ход в нём. Существо совершает этот спасбросок только один раз за ход.</p>
+  <p>Каждое существо в квадрате совершает спасбросок Силы. При провале оно получает 3д6 дробящего урона и становится опутанным до окончания заклинания. Существо также должно совершить этот спасбросок, когда перемещается в область квадрата или завершает свой ход в нём. Существо совершает этот спасбросок только один раз за ход.</p>
   <p>Опутанное щупальцами существо может действием совершить проверку Силы (Атлетика) против Сл. ваших заклинаний, заканчивая состояние опутанный на себе при успехе.</p>`,
   
   source: {
@@ -5200,7 +5202,7 @@ export const spells: Spell[] = [
   level: '4',
   school: 'воплощение',
   castingTime: '1 действие',
-  range: 'На себя',
+  range: '120 футов',
   components: {
     verbal: true,
     somatic: true
@@ -5326,14 +5328,14 @@ export const spells: Spell[] = [
     material: 'капля воды'
   },
   duration: 'Концентрация, до 1 минуты',
-  description: `<p>Вы создаёте сферу воды с радиусом 5 футов в указанной точке в пределах дистанции. Сфера может парить в воздухе, однако не выше, чем в 10 футах над землёй. Сфера существует до тех пор, пока действует заклинание.</p>
+  description: `<p>Вы создаёте сферу воды с радиусом 5 футов в точке, которую видите в пределах дистанции. Сфера может парить в воздухе, однако не выше, чем в 10 футах над землёй. Сфера существует до тех пор, пока действует заклинание.</p>
   <p>Все существа, оказавшиеся внутри сферы, должны совершить спасбросок Силы. В случае успеха существо выталкивается из сферы в ближайшее свободное пространство по выбору существа. Существа как минимум Огромного размера автоматически преуспевают в этом спасброске, а существа меньшего размера могут добровольно провалить спасбросок. При провале существо становится опутанным сферой и погружённым в воду. В конце каждого своего хода опутанная цель может повторять спасбросок, оканчивая на себе эффект заклинания при успехе.</p>
   <p>Сфера может опутать до четырёх существ Среднего или меньшего размера или одно Большое существо. Если сфера опутывает существо, превышая при этом данное ограничение, то случайное из уже захваченных существ выпадает из сферы и падает ничком в 5 футах от неё.</p>
   <p>Вы можете действием переместить сферу на расстояние до 30 футов по прямой. Если на её пути оказывается яма, обрыв или другой провал, она безопасно спускается до тех пор, пока не достигнет высоты в 10 футов над полом. Все захваченные существа перемещаются вместе со сферой. Вы можете направить сферу в существ, заставляя их совершить спасбросок.</p>
   <p>Когда заклинание заканчивается, сфера падает на землю и гасит все источники огня немагического происхождения в пределах 30 футов. Все существа, которые находились в ней, ничком падают на землю. После этого вода исчезает.</p>`,
   source: {
     book: 'XGE\'14',
-    page: 166
+    page: 170
   },
   sources: [
     { type: 'class', name: '<a href="/classes/druid">Друид</a>' },
@@ -5462,20 +5464,20 @@ export const spells: Spell[] = [
   nameEn: 'Conjure Celestial',
   level: '7',
   school: 'вызов',
-  castingTime: '1 минута',
+  castingTime: '1 действие',
   range: '90 футов',
   components: {
     verbal: true,
     somatic: true
 
   },
-  duration: 'Концентрация, до 1 часа',
+  duration: 'Концентрация, вплоть до 10 минут',
   description: `<p>Вы вызываете дух с Верхних планов, который проявляется в виде столба света в цилиндре радиусом 10 футов и высотой 40 футов с центром на точке в пределах дистанции. Для каждого существа, которое вы видите в цилиндре, выберите, какой свет из указанных ниже освещает его: Исцеляющий свет. Цель восстанавливает хиты в количестве, равном 4д12 плюс ваш модификатор характеристики заклинания. Жгучий свет. Цель совершает спасбросок Ловкости, получая 6д12 урона излучением при провале или половину этого урона при успешном спасброске. Пока заклинание активно, яркий свет наполняет цилиндр, и когда вы перемещаетесь в свой ход, то вы также можете переместить цилиндр на расстояние до 30 футов. Когда цилиндр перемещается в пространство существа, которое вы видите, или когда существо, которое вы видите, входит в цилиндр или заканчивает свой ход там, то вы можете осветить его одним из светов. Существо может быть затронуто этим заклинанием только 1 раз за ход.</p>
   <p><strong>Накладывание более высокой ячейкой.</strong> Восстановление хитов и урон увеличиваются на 1д12 за каждый уровень ячейки выше 7.</p>`,
   
   source: {
     book: 'PHB\'24',
-    page: 306
+    page: 254
   },
   sources: [
     { type: 'class', name: '<a href="/classes/bard">Бард</a>' },
@@ -6199,7 +6201,7 @@ export const spells: Spell[] = [
     nameEn: 'Blinding Smite',
     level: '3',
     school: 'воплощение',
-    castingTime: 'Бонусное действие, совершаемое вами немедленно после попадания по цели Рукопашным оружием или Безоружным ударом',
+    castingTime: 'Бонусное действие сразу после попадания по существу рукопашным оружием или безоружным ударом',
     range: 'На себя',
     components: {
       verbal: true
@@ -6225,7 +6227,8 @@ export const spells: Spell[] = [
     castingTime: '1 действие',
     range: '120 футов',
     components: {
-      verbal: true
+      verbal: true,
+      somatic: true
     },
     duration: 'Концентрация, вплоть до 10 минут',
     description: `<p>В видимой вами над вашей головой точке в пределах дистанции появляется туча, принимающая форму Цилиндра высотой 10 футов и радиусом 60 футов.</p>
@@ -6706,8 +6709,8 @@ export const spells: Spell[] = [
       { type: 'subclass', name: '<a href="/classes/wizard?subclass=diviner">Прорицатель</a>' },
       { type: 'subclass', name: '<a href="/classes/cleric?subclass=knowledge">Домен Знаний</a>' },
       { type: 'subclass', name: '<a href="/classes/paladin?subclass=watchers">Клятва Смотрителей</a>' },
-      { type: 'species', name: '<a href="/races/elf/">Эльф Высший</a>' },
-      { type: 'species', name: '<a href="/races/firbolg/">Фирболг</a>' },
+      speciesSources.highElf,
+      speciesSources.firbolg,
       { type: 'feat', name: '<a href="/feats/aberrant-dragonmark/">Искажённая метка дракона</a>' },
       { type: 'feat', name: '<a href="/feats/drow-high-magic/">Высшая магия дроу</a>' },
       { type: 'feat', name: '<a href="/feats/fey-touched/">Затронутый феями</a>' },
@@ -6788,11 +6791,11 @@ export const spells: Spell[] = [
       { type: 'subclass', name: '<a href="/classes/ranger?subclass=gloom-stalker">Сумрачный охотник</a>' },
       { type: 'subclass', name: '<a href="/classes/wizard?subclass=illusionist">Иллюзионист</a>' },
       { type: 'subclass', name: '<a href="/classes/cleric?subclass=trickery">Домен Обмана</a>' },
-      { type: 'species', name: '<a href="/races/gnome/">Глубинный гном</a>' },
-      { type: 'species', name: '<a href="/races/firbolg/">Фирболг</a>' },
-      { type: 'species', name: '<a href="/races/hexblood/">Глубинный гном</a>' },
-      { type: 'species', name: '<a href="/races/tiefling/">Тифлинг</a> Диспатера' },
-      { type: 'species', name: '<a href="/races/tiefling/">Тифлинг</a> Гласии' },
+      speciesSources.deepGnome,
+      speciesSources.firbolg,
+      speciesSources.hexblood,
+      speciesSources.dispaterTiefling,
+      speciesSources.glasyaTiefling,
       { type: 'background', name: '<a href="/backgrounds/dimir%20operative/">Оперативник Димиров</a>' },
       { type: 'feat', name: '<a href="/feats/aberrant-dragonmark/">Искажённая метка дракона</a>' },
       { type: 'feat', name: '<a href="/feats/initiate-of-high-sorcery/">Посвящённый в Высшее волшебство</a>' },
@@ -6818,7 +6821,7 @@ export const spells: Spell[] = [
       verbal: true
     },
     duration: 'Мгновенная',
-    description: `<p>1 существо по вашему выбору в пределах дистанции слышит нестройную мелодию в своём сознании. Цель совершает спасбросок Мудрости. При провале она получает урон психической энергией 3д6 и должна немедленно использовать свою реакцию, если она доступна, чтобы переместиться прочь от вас настолько далеко, насколько она может, используя самый безопасный путь. При успехе цель только получает половину урона.</p>
+    description: `<p>Одно выбранное вами существо, которое вы видите в пределах дистанции, слышит нестройную мелодию в своём сознании. Цель совершает спасбросок Мудрости. При провале она получает урон психической энергией 3д6 и должна немедленно использовать свою реакцию, если она доступна, чтобы переместиться прочь от вас настолько далеко, насколько она может, используя самый безопасный путь. При успехе цель только получает половину урона.</p>
 <p><strong>Накладывание более высокой ячейкой.</strong> Урон увеличивается на 1д6 за каждый уровень ячейки выше 1.</p>`,
     
     source: {
@@ -6867,7 +6870,7 @@ export const spells: Spell[] = [
     nameEn: 'Divine Smite',
     level: '1',
     school: 'воплощение',
-    castingTime: 'Бонусное действие, которое вы совершаете сразу после попадания по существу рукопашным оружием или безоружным ударом.',
+    castingTime: 'Бонусное действие сразу после попадания по цели рукопашным оружием или безоружным ударом',
     range: 'На себя',
     components: {
       verbal: true
@@ -6957,7 +6960,7 @@ export const spells: Spell[] = [
     description: `<p>Вы совершаете действие рывок и до окончания действия заклинания вы можете совершить это действие снова бонусным действием.</p>`,
     source: {
       book: 'PHB\'24',
-      page: 268
+      page: 270
     },
     sources: [
       { type: 'class', name: '<a href="/classes/artificer">Артефактор</a>' },
@@ -6986,14 +6989,13 @@ export const spells: Spell[] = [
     castingTime: '1 действие',
     range: '60 футов',
     components: {
-      verbal: true,
-      somatic: true
+      verbal: true
     },
-    duration: 'Концентрация, до 10 минут',
+    duration: 'Концентрация, вплоть до 1 минуты',
     description: `<p>Объекты в пределах 20-футового куба в пределах дистанции выделяются синим, зелёным или фиолетовым светом (на ваш выбор). Каждое существо в кубе также выделяется, если не проходит спасбросок Ловкости. В течение длительности объекты и поражённые существа излучают тусклый свет в радиусе 10 футов и не могут воспользоваться состоянием невидимый. Броски атаки по затронутым существам или объектам совершаются с Преимуществом, если атакующий может их видеть.</p>`,
     source: {
       book: 'PHB\'24',
-      page: 268
+      page: 271
     },
     sources: [
       { type: 'class', name: '<a href="/classes/artificer">Артефактор</a>' },
@@ -7004,9 +7006,9 @@ export const spells: Spell[] = [
       { type: 'subclass', name: '<a href="/classes/cleric?subclass=light">Домен Света</a>' },
       { type: 'subclass', name: '<a href="/classes/cleric?subclass=twilight">Домен Сумерек</a>' },
       { type: 'subclass', name: '<a href="/classes/ranger?subclass=swarmkeeper">Хранитель роя</a>' },
-      { type: 'species', name: '<a href="/races/elf/">Эльф Дроу</a>' },
-      { type: 'species', name: '<a href="/races/halfelf/">Полуэльф Дроу</a>' },
-      { type: 'species', name: '<a href="/races/fairy/">Фэйри</a>' },
+      speciesSources.drow,
+      speciesSources.drowHalfElf,
+      speciesSources.fairy,
       { type: 'feat', name: '<a href="/feats/divinely-favored/">Любимец богов</a>' },
       { type: 'feat', name: '<a href="/feats/artificer-initiate/">Посвящённый в артефакторство</a>' },
       { type: 'feat', name: '<a href="/feats/magic-initiate/">Посвящённый в магию</a>' },
@@ -7064,7 +7066,7 @@ export const spells: Spell[] = [
     nameEn: 'Feather Fall',
     level: '1',
     school: 'преобразование',
-    castingTime: 'Реакция, совершаемая вами, когда вы или существо в пределах 60 футов от вас начинаете падать',
+    castingTime: 'Реакция, когда вы падаете или видите, как существо в пределах 60 футов от вас падает',
     range: '60 футов',
     components: {
       verbal: true,
@@ -7086,7 +7088,7 @@ export const spells: Spell[] = [
       { type: 'subclass', name: '<a href="/classes/rogue?subclass=arcane-trickster">Мистический ловкач</a>' },
       { type: 'subclass', name: '<a href="/classes/fighter?subclass=eldritch-knight">Мистический рыцарь</a>' },
       { type: 'subclass', name: '<a href="/classes/wizard?subclass=transmuter">Преобразователь</a>' },
-      { type: 'species', name: '<a href="/races/genasi/">Дженази Воздуха</a>' },
+      speciesSources.airGenasi,
       { type: 'feat', name: '<a href="/feats/aberrant-dragonmark/">Искажённая метка дракона</a>' },
       { type: 'feat', name: '<a href="/feats/initiate-of-high-sorcery/">Посвящённый в Высшее волшебство</a>' },
       { type: 'feat', name: '<a href="/feats/magic-initiate/">Посвящённый в магию</a>' },
@@ -7115,7 +7117,7 @@ export const spells: Spell[] = [
 <p><strong>Только один фамильяр.</strong> Вы не можете иметь более 1 фамильяра одновременно. Если вы накладываете это заклинание, имея фамильяра, то вы вместо этого заставляете его принять новую допустимую форму.</p>`,
     source: {
       book: 'PHB\'24',
-      page: 271
+      page: 272
     },
     sources: [
       { type: 'class', name: '<a href="/classes/wizard">Волшебник</a>' },
@@ -7165,7 +7167,7 @@ export const spells: Spell[] = [
       { type: 'subclass', name: '<a href="/classes/rogue?subclass=arcane-trickster">Мистический ловкач</a>' },
       { type: 'subclass', name: '<a href="/classes/fighter?subclass=eldritch-knight">Мистический рыцарь</a>' },
       { type: 'subclass', name: '<a href="/classes/wizard?subclass=conjurer">Вызыватель</a>' },
-      { type: 'species', name: '<a href="/races/triton/">Тритон</a>' },
+      speciesSources.triton,
       { type: 'feat', name: '<a href="/feats/aberrant-dragonmark/">Искажённая метка дракона</a>' },
       { type: 'feat', name: '<a href="/feats/divinely-favored/">Любимец богов</a>' },
       { type: 'feat', name: '<a href="/feats/cloying-mists/">Ползучий туман</a>' },
@@ -7182,7 +7184,7 @@ export const spells: Spell[] = [
     level: '1',
     school: 'вызов',
     castingTime: '1 действие',
-    range: 'На себя',
+    range: 'Касание',
     components: {
       verbal: true,
       somatic: true,
@@ -7212,7 +7214,7 @@ export const spells: Spell[] = [
     level: '1',
     school: 'вызов',
     castingTime: '1 действие',
-    range: '120 футов',
+    range: '60 футов',
     components: {
       verbal: true,
       somatic: true,
@@ -7258,7 +7260,7 @@ export const spells: Spell[] = [
 <p><strong>Накладывание более высокой ячейкой.</strong> Урон увеличивается на 1д6 за каждый уровень ячейки выше 1.</p>`,
     source: {
       book: 'PHB\'24',
-      page: 280
+      page: 282
     },
     sources: [
       { type: 'class', name: '<a href="/classes/cleric">Жрец</a>' },
@@ -7356,7 +7358,7 @@ export const spells: Spell[] = [
       { type: 'class', name: '<a href="/classes/warlock">Колдун</a>' },
       { type: 'subclass', name: '<a href="/classes/paladin?subclass=oathbreaker">Клятвопреступник</a>' },
       { type: 'subclass', name: '<a href="/classes/sorcerer?subclass=divine-soul">Божественная душа</a>' },
-      { type: 'species', name: '<a href="/races/tiefling/">Тифлинг</a> Асмодея' },
+      speciesSources.asmodeusTiefling,
       { type: 'background', name: '<a href="/backgrounds/rakdos%20cultist/">Культист Ракдосов</a>' },
       { type: 'feat', name: '<a href="/feats/divinely-favored/">Любимец богов</a>' }
     ]
@@ -7374,7 +7376,7 @@ export const spells: Spell[] = [
       somatic: true
     },
     duration: 'Концентрация, до 1 минуты',
-    description: `<p>Существо по вашему выбору, которого вы касаетесь, наполняется смелостью. Пока заклинание действует, существо становится невосприимчивым к состоянию испуганный и получает временные хиты, равные вашему модификатору заклинательной характеристики, в начале каждого своего хода.</p>
+    description: `<p>Согласное существо, которого вы касаетесь, наполняется смелостью. Пока заклинание действует, существо становится невосприимчивым к состоянию испуганный и получает временные хиты, равные вашему модификатору заклинательной характеристики, в начале каждого своего хода.</p>
 <p><strong>Накладывание более высокой ячейкой.</strong> Вы можете выбрать одно дополнительное существо за каждый уровень ячейки заклинаний выше 1.</p>`,
     source: {
       book: 'PHB\'24',
@@ -7387,7 +7389,7 @@ export const spells: Spell[] = [
       { type: 'subclass', name: '<a href="/classes/paladin?subclass=glory">Клятва Славы</a>' },
       { type: 'subclass', name: '<a href="/classes/cleric?subclass=order">Домен Порядка</a>' },
       { type: 'subclass', name: '<a href="/classes/cleric?subclass=peace">Домен Мира</a>' },
-      { type: 'species', name: '<a href="/races/tiefling/">Тифлинг</a> Асмодея' },
+      speciesSources.asmodeusTiefling,
       { type: 'background', name: '<a href="/backgrounds/boros%20legionnaire/">Легионер Боросов</a>' },
       { type: 'feat', name: '<a href="/feats/fey-touched/">Затронутый феями</a>' },
       { type: 'feat', name: '<a href="/feats/vampire-touched/">Затронутый вампиром</a>' },
@@ -7420,7 +7422,7 @@ export const spells: Spell[] = [
     sources: [
       { type: 'class', name: '<a href="/classes/warlock">Колдун</a>' },
       { type: 'subclass', name: '<a href="/classes/wizard?subclass=diviner">Покровитель Великий древний</a>' },
-      { type: 'species', name: '<a href="/races/hexblood/">Глубинный гном</a>' },
+      speciesSources.hexblood,
       { type: 'background', name: '<a href="/backgrounds/boros%20legionnaire/">Легионер Боросов</a>' },
       { type: 'feat', name: '<a href="/feats/fey-touched/">Затронутый феями</a>' },
       { type: 'feat', name: '<a href="/feats/vampire-touched/">Затронутый вампиром</a>' },
@@ -7462,7 +7464,6 @@ export const spells: Spell[] = [
     castingTime: '1 действие',
     range: '60 футов',
     components: {
-      verbal: true,
       somatic: true,
       material: 'капля воды или кусочек льда'
     },
@@ -7533,7 +7534,6 @@ export const spells: Spell[] = [
     castingTime: '1 минута или ритуал',
     range: 'Касание',
     components: {
-      verbal: true,
       somatic: true,
       material: 'чернила стоимостью 10+ зм, расходуемые заклинанием'
     },
@@ -7669,7 +7669,7 @@ export const spells: Spell[] = [
       { type: 'subclass', name: '<a href="/classes/fighter?subclass=eldritch-knight">Мистический рыцарь</a>' },
       { type: 'subclass', name: '<a href="/classes/bard?subclass=lore">Коллегия Знания</a>' },
       { type: 'subclass', name: '<a href="/classes/wizard?subclass=transmuter">Преобразователь</a>' },
-      { type: 'species', name: '<a href="/races/elf/">Эльф Высший</a>' },
+      speciesSources.woodElf,
       { type: 'feat', name: '<a href="/feats/rune-shaper/">Ваятель рун</a>' },
       { type: 'feat', name: '<a href="/feats/divinely-favored/">Любимец богов</a>' },
       { type: 'feat', name: '<a href="/feats/initiate-of-high-sorcery/">Посвящённый в Высшее волшебство</a>' },
@@ -7705,7 +7705,7 @@ export const spells: Spell[] = [
       { type: 'subclass', name: '<a href="/classes/fighter?subclass=eldritch-knight">Мистический рыцарь</a>' },
       { type: 'subclass', name: '<a href="/classes/bard?subclass=lore">Коллегия Знания</a>' },
       { type: 'subclass', name: '<a href="/classes/wizard?subclass=abjurer">Оградитель</a>' },
-      { type: 'species', name: '<a href="/races/elf/">Эльф Высший</a>' },
+      speciesSources.highElf,
       { type: 'feat', name: '<a href="/feats/aberrant-dragonmark/">Искажённая метка дракона</a>' },
       { type: 'feat', name: '<a href="/feats/divinely-favored/">Любимец богов</a>' },
       { type: 'feat', name: '<a href="/feats/strixhaven-initiate/">Поступивший в Стриксхейвен</a>' },
@@ -7764,7 +7764,7 @@ export const spells: Spell[] = [
 <p>Защита предоставляет несколько эффектов. Существа этих типов совершают атаки по цели с Помехой. Цель также не может быть одержима и получать состояния очарованный или испуганный от таких существ. Если цель уже одержима, очарована или испугана таким существом, то она получает Преимущество на любые новые спасброски против соответствующего эффекта.</p>`,
     source: {
       book: 'PHB\'24',
-      page: 295
+      page: 309
     },
     sources: [
       { type: 'class', name: '<a href="/classes/cleric">Жрец</a>' },
@@ -7855,7 +7855,7 @@ export const spells: Spell[] = [
       { type: 'subclass', name: '<a href="/classes/sorcerer?subclass=lunar">Лунное чародейство</a>' },
       { type: 'subclass', name: '<a href="/classes/warlock?subclass=undying">Покровитель Бессмертный</a>' },
       { type: 'subclass', name: '<a href="/classes/warlock?subclass=undead">Покровитель Нежить</a>' },
-      { type: 'species', name: '<a href="/races/tiefling/">Тифлинг</a> Вельзевула' },
+      speciesSources.baalzebulTiefling,
       { type: 'background', name: '<a href="/backgrounds/golgari%20agent/">Агент Голгари</a>' },
       { type: 'feat', name: '<a href="/feats/divinely-favored/">Любимец богов</a>' },
       { type: 'feat', name: '<a href="/feats/strixhaven-initiate/">Поступивший в Стриксхейвен</a>' },
@@ -7870,7 +7870,7 @@ export const spells: Spell[] = [
     nameEn: 'Searing Smite',
     level: '1',
     school: 'воплощение',
-    castingTime: 'Бонусное действие, которое вы совершаете сразу после попадания по существу рукопашным оружием или безоружным ударом.',
+    castingTime: 'Бонусное действие сразу после попадания по цели рукопашным оружием или безоружным ударом',
     range: 'На себя',
     components: {
       verbal: true
@@ -7886,7 +7886,7 @@ export const spells: Spell[] = [
     sources: [
       { type: 'class', name: '<a href="/classes/paladin">Паладин</a>' },
       { type: 'subclass', name: '<a href="/classes/cleric?subclass=forge">Домен Кузни</a>' },
-      { type: 'species', name: '<a href="/races/tiefling/">Тифлинг</a> Зариэль' }
+      speciesSources.zarielTiefling
     ]
   },
   {
@@ -7918,7 +7918,7 @@ export const spells: Spell[] = [
       { type: 'subclass', name: '<a href="/classes/sorcerer?subclass=lunar">Лунное чародейство</a>' },
       { type: 'subclass', name: '<a href="/classes/warlock?subclass=hexblade">Покровитель Ведьмовской Клинок</a>' },
       { type: 'subclass', name: '<a href="/classes/wizard?subclass=abjurer">Оградитель</a>' },
-      { type: 'species', name: '<a href="/races/gith/">Гит</a>цераи' },
+      speciesSources.githzerai,
       { type: 'feat', name: '<a href="/feats/aberrant-dragonmark/">Искажённая метка дракона</a>' },
       { type: 'feat', name: '<a href="/feats/strixhaven-initiate/">Поступивший в Стриксхейвен</a>' },
       { type: 'feat', name: '<a href="/feats/initiate-of-high-sorcery/">Посвящённый в Высшее волшебство</a>' },
@@ -8028,7 +8028,7 @@ export const spells: Spell[] = [
       { type: 'subclass', name: '<a href="/classes/wizard?subclass=enchanter">Очарователь</a>' },
       { type: 'subclass', name: '<a href="/classes/paladin?subclass=redemption">Клятва Искупления</a>' },
       { type: 'subclass', name: '<a href="/classes/cleric?subclass=twilight">Домен Сумерек</a>' },
-      { type: 'species', name: '<a href="/races/elf/">Эльф</a> Бледный' },
+      speciesSources.pallidElf,
       { type: 'background', name: '<a href="/backgrounds/dimir%20operative/">Оперативник Димиров</a>' },
       { type: 'feat', name: '<a href="/feats/aberrant-dragonmark/">Искажённая метка дракона</a>' },
       { type: 'feat', name: '<a href="/feats/fey-touched/">Затронутый феями</a>' },
@@ -8121,7 +8121,7 @@ export const spells: Spell[] = [
     nameEn: 'Thunderous Smite',
     level: '1',
     school: 'воплощение',
-    castingTime: 'Бонусное действие, которое вы совершаете сразу после попадания по существу рукопашным оружием или безоружным ударом.',
+    castingTime: 'Бонусное действие сразу после попадания по цели рукопашным оружием или безоружным ударом',
     range: 'На себя',
     components: {
       verbal: true
@@ -8188,7 +8188,7 @@ export const spells: Spell[] = [
     level: '1',
     school: 'вызов',
     castingTime: 'Действие или ритуал',
-    range: 'На себя',
+    range: '60 футов',
     components: {
       verbal: true,
       somatic: true,
@@ -8240,7 +8240,7 @@ export const spells: Spell[] = [
 <p><strong>Накладывание более высокой ячейкой.</strong> Начальный урон увеличивается на 1д12 за каждую ячейку заклинания выше 1.</p>`,
     source: {
       book: 'PHB\'24',
-      page: 336
+      page: 343
     },
     sources: [
       { type: 'class', name: '<a href="/classes/warlock">Колдун</a>' },
@@ -8426,7 +8426,6 @@ export const spells: Spell[] = [
     castingTime: '1 минута',
     range: 'Касание',
     components: {
-      verbal: true,
       somatic: true,
       material: '25 футов верёвки, расходуемые заклинанием'
     },
@@ -8507,10 +8506,10 @@ export const spells: Spell[] = [
       { type: 'subclass', name: '<a href="/classes/fighter?subclass=eldritch-knight">Мистический рыцарь</a>' },
       { type: 'subclass', name: '<a href="/classes/bard?subclass=lore">Коллегия Знания</a>' },
       { type: 'subclass', name: '<a href="/classes/wizard?subclass=evoker">Воплотитель</a>' },
-      { type: 'species', name: '<a href="/races/elf/">Эльф Высший</a>' },
-      { type: 'species', name: '<a href="/races/halfelf/">Полуэльф Лунный/Солнечный</a>' },
-      { type: 'species', name: '<a href="/races/kobold/">Кобольд</a>' },
-      { type: 'species', name: '<a href="/races/tiefling/">Тифлинг</a> Левистуса' },
+      speciesSources.highElf,
+      speciesSources.lunarSolarHalfElf,
+      speciesSources.kobold,
+      speciesSources.levistusTiefling,
       { type: 'feat', name: '<a href="/feats/aberrant-dragonmark/">Искажённая метка дракона</a>' },
       { type: 'feat', name: '<a href="/feats/magic-initiate/">Посвящённый в магию</a>' },
       { type: 'feat', name: '<a href="/feats/strixhaven-initiate/">Поступивший в Стриксхейвен</a>' }
@@ -8943,7 +8942,7 @@ export const spells: Spell[] = [
     <p><strong>Удобрение.</strong> Все растения в радиусе полумили с центром в точке в пределах дистанции становятся удобренными на 365 дней. Эти растения приносят удвоенный урожай. Они могут получить эффект Роста растений только раз в год.</p>`,
     source: {
       book: 'PHB\'24',
-      page: 304
+      page: 305
     },
     sources: [
       { type: 'class', name: '<a href="/classes/bard">Бард</a>' },
@@ -9279,7 +9278,8 @@ export const spells: Spell[] = [
     },
     duration: 'Концентрация, вплоть до 1 часа',
     description: `<p>Вы призываете духа феи. Он появляется в видимом вами в пределах дистанции незанятом пространстве и использует блок статистики Духа феи. При накладывании заклинания выберите настроение: Сердитое, Довольное или Игривое. Дух принимает облик существа-Феи на ваш выбор и имеет отчётливые проявления выбранного настроения. Настроение определяет некоторые особенности духа, описанные в блоке статистики. Существо исчезает, когда его Хиты опускаются до 0 или когда заклинание заканчивается.</p>
-    <p>Это существо — союзник вам и вашим союзникам. В бою оно имеет то же значение Инициативы, что и вы, и ходит сразу после вас. Оно подчиняется вашим словесным командам (от вас действий не требуется). Если вы ничего не приказываете, оно применяет действие Уклонение и перемещается так, чтобы избегать опасности.</p>`,
+    <p>Это существо — союзник вам и вашим союзникам. В бою оно имеет то же значение Инициативы, что и вы, и ходит сразу после вас. Оно подчиняется вашим словесным командам (от вас действий не требуется). Если вы ничего не приказываете, оно применяет действие Уклонение и перемещается так, чтобы избегать опасности.</p>
+    <p><strong>Накладывание более высокой ячейкой.</strong> В блоке статистики духа используйте уровень потраченной ячейки как уровень заклинания.</p>`,
     source: {
       book: 'PHB\'24',
       page: 326
@@ -9630,7 +9630,7 @@ export const spells: Spell[] = [
       material: 'короткий тростник'
     },
     duration: '24 часа',
-    description: `<p>Это заклинание даёт до 10 существам по вашему выбору в пределах дистанции способность дышать под водой до окончания действия заклинания. Затронутые существа сохраняют свой обычный способ дыхания.</p>`,
+    description: `<p>Это заклинание даёт до 10 согласным существам по вашему выбору в пределах дистанции способность дышать под водой до окончания действия заклинания. Затронутые существа сохраняют свой обычный способ дыхания.</p>`,
     source: {
       book: 'PHB\'24',
       page: 340
@@ -9670,7 +9670,7 @@ export const spells: Spell[] = [
     <p>Заклинание заканчивается, если защищаемое существо совершает бросок атаки, накладывает заклинание или наносит урон.</p>`,
     source: {
       book: 'PHB\'24',
-      page: 334
+      page: 313
     },
     sources: [
       { type: 'class', name: '<a href="/classes/artificer">Артефактор</a>' },
@@ -9786,7 +9786,7 @@ export const spells: Spell[] = [
     <p><strong>Накладывание более высокой ячейкой.</strong> При использовании ячейки 5 или 6-го уровней бонус к броскам атаки увеличивается до +2, а дополнительный урон — до 2д4. При использовании ячейки 7-го уровня или выше бонус к броскам атаки увеличивается до +3, а дополнительный урон — до 3д4.</p>`,
     source: {
       book: 'PHB\'24',
-      page: 309
+      page: 267
     },
     sources: [
       { type: 'class', name: '<a href="/classes/artificer">Артефактор</a>' },
@@ -10011,7 +10011,7 @@ export const spells: Spell[] = [
       verbal: true,
       somatic: true
     },
-    duration: '10 минут',
+    duration: 'Концентрация, вплоть до 1 часа',
     description: `<p>Вы касаетесь колчана, в котором находятся стрелы или болты. Когда дальнобойная атака оружием с использованием боеприпаса, вынутого из этого колчана, попадает по цели, цель получает дополнительно 1д6 урона огнём. Действие магии на боеприпасе заканчивается после попадания или промаха. Заклинание заканчивается, когда из колчана было извлечено 12 боеприпасов.</p>
     <p><strong>На больших уровнях.</strong> Если вы накладываете это заклинание, используя ячейку 4-го уровня или выше, количество боеприпасов, на которые действует заклинание, увеличивается на 2 за каждый уровень ячейки выше 3-го.</p>`,
     source: {
@@ -10046,7 +10046,7 @@ export const spells: Spell[] = [
     },
     duration: 'Пока не рассеяно или не сработает',
     description: `<p>Вы начертали руну, впоследствии она высвободит магический эффект. Руну можно начертать либо на поверхности (такой как стол или часть пола), либо внутри объекта, который можно закрыть (как книга, свиток или сундук), спрятав руну. Руна может покрывать площадь диаметром не больше 10 футов. Если этот объект или поверхность окажется более чем в 10 футах от места, где вы наложили заклинание, магия руны нарушается, и заклинание заканчивается, не срабатывая.</p>
-    <p>Руну практически нельзя заметить, и для её обнаружения требуется успешная проверка Интеллекта (Расследование) против вашей Сл спасброска заклинаний.</p>
+    <p>Руну практически нельзя заметить, и для её обнаружения требуется успешная проверка Мудрости (Восприятие) против вашей Сл спасброска заклинаний.</p>
     <p>При начертании руны вы определяете условие срабатывания руны, и будет это взрывная руна или руна заклинания (см. ниже).</p>
     <p><strong>Условие срабатывания.</strong> Вы решаете, что вызовет срабатывание руны, когда накладываете это заклинание. Руны, написанные на поверхности, обычно срабатывают при касании, вставании на неё, снимании стоящего на руне объекта или приближении к ней на определённое расстояние. Руна, начертанная внутри объекта, зачастую срабатывает при открывании этого объекта, приближении на определённое расстояние или когда руну увидят. После того, как руна сработает, заклинание оканчивается.</p>
     <p>Вы можете уточнить условия, чтобы руну могли активировать только определённые типы существа (например, руна срабатывает только на Аберраций).</p>
@@ -10057,7 +10057,7 @@ export const spells: Spell[] = [
     <p><strong>Накладывание более высокой ячейкой.</strong> Урон взрывной руны увеличивается на 1д8 за каждый уровень ячейки выше 3-го. Если вы создаёте руну заклинания, вы можете сохранить в ней заклинание, уровнем не превышающее уровень ячейки, использованной для накладывания Охранной руны.</p>`,
     source: {
       book: 'PHB\'24',
-      page: 156
+      page: 279
     },
     sources: [
       { type: 'class', name: '<a href="/classes/apothecary">Апотекарий</a>' },
@@ -10111,7 +10111,7 @@ export const spells: Spell[] = [
     level: '3',
     school: 'преобразование',
     castingTime: '1 минута',
-    range: '30 футов',
+    range: 'Касание',
     components: {
       verbal: true,
       somatic: true
@@ -10378,7 +10378,8 @@ export const spells: Spell[] = [
     castingTime: '1 действие',
     range: '60 футов',
     components: {
-      verbal: true
+      verbal: true,
+      somatic: true
     },
     duration: 'Мгновенная',
     description: `<p>Волна целебной энергии омывает одно видимое вами в пределах дистанции существо. Цель восстанавливает все свои Хиты. Состояния Испуганный, Отравленный, Очарованный, Ошеломлённый и Парализованный на цели оканчиваются, если они есть. Если у цели есть состояние Опрокинутый, она может Реакцией подняться.</p>`,
@@ -10581,8 +10582,7 @@ export const spells: Spell[] = [
     castingTime: '1 действие',
     range: 'На себя',
     components: {
-      verbal: true,
-      somatic: true
+      verbal: true
     },
     duration: 'Мгновенная',
     description: `<p>Вы ненадолго останавливаете поток времени для всех, кроме себя. Для всех остальных существ время замирает, вы же совершаете 1д4 + 1 ходов подряд, во время которых можете предпринимать действия и перемещаться как обычно.</p>
@@ -10835,7 +10835,9 @@ export const spells: Spell[] = [
       material: 'редкие масла стоимостью 1 000+ зм, расходуемые заклинанием'
     },
     duration: 'Мгновенная',
-    description: `<p>Вы касаетесь мёртвого гуманоидa или его части. Если существо мертво не более 10 дней, то заклинание создаёт для него новое тело и призывает душу войти в это тело. Бросьте 1д54 и воспользуйтесь таблицей ниже, чтобы определить вид тела, или Мастер выбирает другой доступный вид.</p>
+    description: `<p>Вы касаетесь мёртвого Гуманоида или его части. Если существо мертво не более 10 дней, то заклинание создаёт для него новое тело и призывает душу войти в это тело. Чтобы определить вид нового тела, бросьте 1д10. Вместо броска Мастер может выбрать другой доступный для игры вид.</p>
+    <p><strong>Виды по PHB’24.</strong> 1 — аасимар, 2 — драконорождённый, 3 — дварф, 4 — эльф, 5 — гном, 6 — голиаф, 7 — полурослик, 8 — человек, 9 — орк, 10 — тифлинг.</p>
+    <p><strong>Расширенная таблица.</strong> Если Мастер использует этот вариант, бросьте 1д54 вместо 1д10 и найдите вид в таблице ниже.</p>
     
     <table>
         <thead>
@@ -11419,7 +11421,7 @@ export const spells: Spell[] = [
     `,
     source: {
       book: 'PHB\'24',
-      page: 251
+      page: 257
     },
     sources: [
       { type: 'class', name: '<a href="/classes/wizard">Волшебник</a>' },
@@ -11461,7 +11463,7 @@ export const spells: Spell[] = [
     level: '8',
     school: 'очарование',
     castingTime: '1 действие',
-    range: 'Касание',
+    range: '60 футов',
     components: {
       verbal: true,
       somatic: true
@@ -11531,7 +11533,7 @@ export const spells: Spell[] = [
     description: `<p>Пока заклинание действует, вы при совершении вами проверок Харизмы можете заменять выпавший на кости результат на «15». Кроме того, что бы вы ни говорили, определяющая правдивость магия считает, что вы говорите правду.</p>`,
     source: {
       book: 'PHB\'24',
-      page: 267
+      page: 279
     },
     sources: [
       { type: 'class', name: '<a href="/classes/bard">Бард</a>' },
@@ -11630,10 +11632,9 @@ export const spells: Spell[] = [
     range: '150 футов',
     components: {
       verbal: true,
-      somatic: true,
       material: 'капля смолы, смешанная с каплей ртути'
     },
-    duration: 'Концентрация, вплоть до 1 минуты',
+    duration: 'Концентрация, вплоть до 10 минут',
     description: `<p>Из точки, выбранной вами в пределах дистанции, расползается и остаётся в течение времени действия заклинания магическая тьма сферой с радиусом 60 футов. Тьма огибает углы. Существа с тёмным зрением не могут видеть сквозь эту тьму. Немагический свет, а также свет, созданный заклинаниями 8-го уровня или ниже, не могут осветить эту область.</p>
     <p>В этой сфере можно услышать крики, бормотание и безумный смех. Всякий раз, когда существо начинает свой ход в сфере, оно должно совершить спасбросок Мудрости, получая 8д8 урона психической энергией при провале или половину этого урона при успехе.</p>`,
     source: {
@@ -11776,7 +11777,7 @@ export const spells: Spell[] = [
     <p>Это заклинание рассеивает в области своего воздействия любую созданную заклинанием Темноту.</p>`,
     source: {
       book: 'PHB\'24',
-      page: 306
+      page: 329
     },
     sources: [
       { type: 'class', name: '<a href="/classes/cleric">Жрец</a>' },
@@ -11799,14 +11800,14 @@ export const spells: Spell[] = [
     components: {
       verbal: true,
       somatic: true,
-      material: 'пара серебряных колец из колец'
+      material: 'пара соединённых серебряных колец'
     },
     duration: '24 часов',
     description: `<p>Вы создаёте телепатическую связь между собой и знакомым вам согласным существом. Это существо может находиться где угодно на одном с вами плане бытия. Заклинание оканчивается, если вы с целью перестанете находиться на одном плане.</p>
     <p>Пока заклинание действует, вы и цель можете мгновенно обмениваться друг с другом словами, образами, звуками и прочими сенсорными посланиями через эту связь, и цель понимает, что общается с вами. Это заклинание позволяет существу понимать смысл ваших слов и иных посылаемых вами сенсорных посланий.</p>`,
     source: {
       book: 'PHB\'24',
-      page: 329
+      page: 331
     },
     sources: [
       { type: 'class', name: '<a href="/classes/wizard">Волшебник</a>' },
@@ -11825,8 +11826,7 @@ export const spells: Spell[] = [
     range: '1 миля',
     components: {
       verbal: true,
-      somatic: true,
-      material: 'пара серебряных колец из колец'
+      somatic: true
     },
     duration: 'Концентрация, вплоть до 6 раундов',
     description: `<p>В выбранной вами точке в пределах дистанции появляется стена из воды. Вы можете создать стену вплоть до 300 футов длиной, 300 футов высотой и 50 футов толщиной. Стена существует, пока действует заклинание.</p>
@@ -11888,8 +11888,8 @@ export const spells: Spell[] = [
     description: `<p>Выберите до трёх существ в пределах дистанции. На время действия заклинания максимум Хитов и текущие Хиты всех целей увеличиваются на 5.</p>
     <p><strong>На больших уровнях.</strong> Максимум Хитов и текущие Хиты целей увеличиваются ещё на 5 за каждый уровень ячейки выше 2-го.</p>`,
     source: {
-      book: 'XGE\'14',
-      page: 150
+      book: 'PHB\'24',
+      page: 239
     },
     sources: [
       { type: 'class', name: '<a href="/classes/apothecary">Апотекарий</a>' },
@@ -12050,11 +12050,10 @@ export const spells: Spell[] = [
     level: '2',
     school: 'ограждение',
     castingTime: 'Бонусное действие',
-    range: 'Касание',
+    range: 'На себя',
     components: {
       verbal: true,
-      somatic: true,
-      material: 'золотая пыль стоимостью не менее 25 ЗМ, расходуемая заклинанием'
+      somatic: true
     },
     duration: 'Мгновенная',
     description: `<p>Вы зачерпываете собственной жизненной силы, чтобы исцелиться. Бросьте одну или две из ваших непотраченных Костей хитов, вы восстанавливаете Хиты в количестве, равном результату этого броска + модификатор вашей заклинательной характеристики, после чего эти Кости хитов тратятся.</p>
@@ -12466,7 +12465,7 @@ export const spells: Spell[] = [
       { type: 'subclass', name: '<a href="/classes/bard?subclass=lore">Коллегия Знания</a>' },
       { type: 'subclass', name: '<a href="/classes/fighter?subclass=eldritch-knight">Мистический рыцарь</a>' },
       { type: 'subclass', name: '<a href="/classes/paladin?subclass=oathbreaker">Клятвопреступник</a>' },
-      { type: 'species', name: '<a href="/races/tiefling/">Тифлинг</a> Вельзевула' },
+      speciesSources.baalzebulTiefling,
       { type: 'background', name: '<a href="/backgrounds/rakdos%20cultist/">Культист Ракдосов</a>' },
       { type: 'feat', name: '<a href="/feats/adept-of-the-red-robes/">Адепт Красных одежд</a>' },
       { type: 'feat', name: '<a href="/feats/magic-connoisseur/">Знаток магии</a>' }
@@ -12505,8 +12504,8 @@ export const spells: Spell[] = [
       { type: 'subclass', name: '<a href="/classes/paladin?subclass=oathbreaker">Клятвопреступник</a>' },
       { type: 'subclass', name: '<a href="/classes/sorcerer?subclass=shadow">Теневая Магия</a>' },
       { type: 'subclass', name: '<a href="/classes/monk?subclass=shadow">Мастер Тени</a>' },
-      { type: 'species', name: '<a href="/races/elf/">Эльф</a> (Дроу)' },
-      { type: 'species', name: '<a href="/races/halfelf/">Полуэльф</a> (Дроу)' },
+      speciesSources.drow,
+      speciesSources.drowHalfElf,
       { type: 'background', name: '<a href="/backgrounds/silverquill%20student/">Студент Сильверквилла</a>' },
       { type: 'feat', name: '<a href="/feats/magic-connoisseur/">Знаток магии</a>' }
     ]
@@ -12581,8 +12580,8 @@ export const spells: Spell[] = [
       { type: 'subclass', name: '<a href="/classes/wizard?subclass=diviner">Прорицатель</a>' },
       { type: 'subclass', name: '<a href="/classes/fighter?subclass=eldritch-knight">Мистический рыцарь</a>' },
       { type: 'subclass', name: '<a href="/classes/wizard?subclass=diviner">Покровитель Великий древний</a>' },
-      { type: 'species', name: '<a href="/races/gith/">Гит</a> (гитцерай)' },
-      { type: 'species', name: '<a href="/races/tiefling/">Тифлинг</a> Диспатера' },
+      speciesSources.githzerai,
+      speciesSources.dispaterTiefling,
       { type: 'background', name: '<a href="/backgrounds/dimir%20operative/">Оперативник Димиров</a>' },
       { type: 'feat', name: '<a href="/feats/adept-of-the-red-robes/">Адепт Красных одежд</a>' },
       { type: 'feat', name: '<a href="/feats/adept-of-the-white-robes/">Адепт Белых одежд</a>' },
@@ -12702,7 +12701,7 @@ export const spells: Spell[] = [
     },
     duration: 'Концентрация, вплоть до 1 минуты',
     description: `
-    <p>На время действия заклинания вы увеличиваете или уменьшаете существо или предмет, которые вы видите в пределах дистанции. Выберите либо существо, либо предмет, который никто не несёт и не носит. Если цель хочет, она может совершить спасбросок Телосложения. При успехе заклинание не оказывает на неё никакого влияния.</p>
+    <p>На время действия заклинания вы увеличиваете или уменьшаете существо или предмет, которые вы видите в пределах дистанции. Выберите либо существо, либо предмет, который никто не несёт и не носит. Если цель — несогласное существо, она может совершить спасбросок Телосложения. При успехе заклинание не оказывает на неё никакого влияния.</p>
     <p>Если цель — существо, всё, что она носит и несёт, изменяет размер вместе с ней. Все, что это существо бросит, тут же обретает свой нормальный размер.</p>
     <p><strong>Увеличение.</strong> Размеры цели удваиваются по всем измерениям, а вес увеличивается в восемь раз. Это увеличивает размер на одну категорию — от Среднего до Большого, например. Если для цели не хватает пространства, она приобретает максимально возможный размер. Пока заклинание активно, цель совершает с Преимуществом проверки и спасброски Силы. Оружие цели тоже увеличивается. Атаки увеличенным оружием дополнительно причиняют 1д4 урона.</p>
     <p><strong>Уменьшение.</strong> Размеры цели уменьшаются вдвое по всем измерениям, а вес уменьшается до одной восьмой от обычного. Это уменьшает размер на одну категорию — от Среднего до Маленького, например. Пока заклинание активно, цель совершает с Помехой проверки и спасброски Силы. Оружие цели тоже уменьшается. Атаки уменьшенным оружием причиняют на 1д4 меньше урона (урон не может быть меньше 1).</p>
@@ -12721,8 +12720,8 @@ export const spells: Spell[] = [
       { type: 'subclass', name: '<a href="/classes/rogue?subclass=arcane-trickster">Мистический ловкач</a>' },
       { type: 'subclass', name: '<a href="/classes/bard?subclass=lore">Коллегия Знания</a>' },
       { type: 'subclass', name: '<a href="/classes/fighter?subclass=eldritch-knight">Мистический рыцарь</a>' },
-      { type: 'species', name: '<a href="/races/dwarf/">Дварф (Дуергар)</a>' },
-      { type: 'species', name: '<a href="/races/fairy/">Фэйри</a>' },
+      speciesSources.duergar,
+      speciesSources.fairy,
       { type: 'background', name: '<a href="/backgrounds/quandrix%20student/">Студент Квандрикса</a>' },
       { type: 'background', name: '<a href="/backgrounds/simic%20scientist/">Учёный Симиков</a>' },
       { type: 'feat', name: '<a href="/feats/adept-of-the-red-robes/">Адепт Красных одежд</a>' },
@@ -12741,9 +12740,9 @@ export const spells: Spell[] = [
       verbal: true,
       somatic: true
     },
-    duration: '1 минута',
+    duration: 'Концентрация, вплоть до 1 минуты',
     description: `
-    <p>Вы сплетаете слова в отвлекающую внимание речь. Существа в пределах дистанции по вашему выбору должны совершить спасбросок Мудрости, существа, сражающиеся с вами или вашими товарищами, автоматически преуспевают в этом спасброске. При провале существо получает штраф −10 к проверкам Мудрости (Восприятие) и Пассивному Восприятию до окончания действия заклинания.</p>
+    <p>Вы сплетаете слова в отвлекающую внимание речь. Выбранные вами существа, которых вы видите в пределах дистанции, должны совершить спасбросок Мудрости, существа, сражающиеся с вами или вашими товарищами, автоматически преуспевают в этом спасброске. При провале существо получает штраф −10 к проверкам Мудрости (Восприятие) и Пассивному Восприятию до окончания действия заклинания.</p>
     `,
     source: {
       book: 'PHB\'24',
@@ -12752,7 +12751,7 @@ export const spells: Spell[] = [
     sources: [
       { type: 'class', name: '<a href="/classes/bard">Бард</a>' },
       { type: 'class', name: '<a href="/classes/warlock">Колдун</a>' },
-      { type: 'species', name: '<a href="/races/tiefling/">Тифлинг</a>(Дьявольский язык)' },      
+      speciesSources.devilsTongue,
       { type: 'background', name: '<a href="/backgrounds/orzhov%20representative/">Представитель Орзовов</a>' },
       { type: 'background', name: '<a href="/backgrounds/rakdos%20cultist/">Культист Ракдосов</a>' },
       { type: 'feat', name: '<a href="/feats/adept-of-the-black-robes/">Адепт Чёрных одежд</a>' }
@@ -12764,7 +12763,7 @@ export const spells: Spell[] = [
     nameEn: 'Find Steed',
     level: '2',
     school: 'вызов',
-    castingTime: '10 минут',
+    castingTime: '1 действие',
     range: '30 футов',
     components: {
       verbal: true,
@@ -12845,8 +12844,8 @@ export const spells: Spell[] = [
       { type: 'class', name: '<a href="/classes/druid">Друид</a>' },
       { type: 'class', name: '<a href="/classes/sorcerer">Чародей</a>' },
       { type: 'subclass', name: '<a href="/classes/bard?subclass=lore">Коллегия Знания</a>' },
-      { type: 'species', name: '<a href="/races/genasi">Дженази</a> Огня' },
-      { type: 'species', name: '<a href="/races/tiefling/">Тифлинг</a> Мефестофеля' },
+      speciesSources.fireGenasi,
+      speciesSources.mephistophelesTiefling,
       { type: 'feat', name: '<a href="/feats/magic-connoisseur/">Знаток магии</a>' }
     ]
   },
@@ -12965,8 +12964,8 @@ export const spells: Spell[] = [
       { type: 'subclass', name: '<a href="/classes/cleric?subclass=tempest">Домен Бури</a>' },
       { type: 'subclass', name: '<a href="/classes/warlock?subclass=fathomless">Покровитель Бездонный</a>' },
       { type: 'subclass', name: '<a href="/classes/warlock?subclass=genie">Покровитель Гений</a> (Джинн)' },
-      { type: 'species', name: '<a href="/races/aarakokra/">Ааракокра</a>' },
-      { type: 'species', name: '<a href="/races/triton/">Тритон</a>' },
+      speciesSources.aarakocra,
+      speciesSources.triton,
       { type: 'feat', name: '<a href="/feats/magic-connoisseur/">Знаток магии</a>' }
     ]
   },
@@ -13002,8 +13001,8 @@ export const spells: Spell[] = [
       { type: 'subclass', name: '<a href="/classes/sorcerer?subclass=divine-soul">Божественная душа</a>' },
       { type: 'subclass', name: '<a href="/classes/warlock?subclass=fathomless">Покровитель Бездонный</a>' },
       { type: 'subclass', name: '<a href="/classes/warlock?subclass=genie">Покровитель Гений</a> (Джинн)' },
-      { type: 'species', name: '<a href="/races/aarakokra/">Ааракокра</a>' },
-      { type: 'species', name: '<a href="/races/triton/">Тритон</a>' },
+      speciesSources.aarakocra,
+      speciesSources.triton,
       { type: 'feat', name: '<a href="/feats/genie-magic/">Магия гениев</a>' }
     ]
   },
@@ -13091,7 +13090,7 @@ export const spells: Spell[] = [
     `,
     source: {
       book: 'PHB\'24',
-      page: 284
+      page: 286
     },
     sources: [
       { type: 'class', name: '<a href="/classes/apothecary">Апотекарий</a>' },
@@ -13146,8 +13145,8 @@ export const spells: Spell[] = [
       { type: 'subclass', name: '<a href="/classes/fighter?subclass=eldritch-knight">Мистический рыцарь</a>' },
       { type: 'subclass', name: '<a href="/classes/wizard?subclass=illusionist">Иллюзионист</a>' },
       { type: 'subclass', name: '<a href="/classes/cleric?subclass=trickery">Домен Обмана</a>' },
-      { type: 'species', name: '<a href="/races/dwarf/">Дварф (Дуергар)</a>' },
-      { type: 'species', name: '<a href="/races/tiefling/">Тифлинг</a> Гласии' },
+      speciesSources.duergar,
+      speciesSources.glasyaTiefling,
       { type: 'feat', name: '<a href="/feats/adept-of-the-red-robes/">Адепт Красных одежд</a>' },
       { type: 'feat', name: '<a href="/feats/shadow-touched/">Затронутый тенью</a>' },
       { type: 'feat', name: '<a href="/feats/magic-connoisseur/">Знаток магии</a>' },
@@ -13238,7 +13237,7 @@ export const spells: Spell[] = [
     },
     duration: 'Мгновенная',
     description: `
-    <p>Вы касаетесь существа и снимаете с него одно состояние из следующих: Оглушённый, Ослеплённый, Отравленный или Парализованный.</p>
+    <p>Вы касаетесь существа и снимаете с него одно состояние из следующих: Оглохший, Ослеплённый, Отравленный или Парализованный.</p>
     `,
     source: {
       book: 'PHB\'24',
@@ -13295,7 +13294,7 @@ export const spells: Spell[] = [
       { type: 'subclass', name: '<a href="/classes/rogue?subclass=arcane-trickster">Мистический ловкач</a>' },
       { type: 'subclass', name: '<a href="/classes/bard?subclass=lore">Коллегия Знания</a>' },
       { type: 'subclass', name: '<a href="/classes/fighter?subclass=eldritch-knight">Мистический рыцарь</a>' },
-      { type: 'species', name: '<a href="/races/genasi/">Дженази Воздуха</a>' },
+      speciesSources.airGenasi,
       { type: 'feat', name: '<a href="/feats/adept-of-the-red-robes/">Адепт Красных одежд</a>' },
       { type: 'feat', name: '<a href="/feats/drow-high-magic/">Высшая магия дроу</a>' },
       { type: 'feat', name: '<a href="/feats/magic-connoisseur/">Знаток магии</a>' },
@@ -13499,7 +13498,7 @@ export const spells: Spell[] = [
     `,
     source: {
       book: 'PHB\'24',
-      page: 298
+      page: 297
     },
     sources: [
       { type: 'class', name: '<a href="/classes/wizard">Волшебник</a>' },
@@ -13613,7 +13612,7 @@ export const spells: Spell[] = [
       { type: 'subclass', name: '<a href="/classes/ranger?subclass=fey-wanderer">Фейский странник</a>' },
       { type: 'subclass', name: '<a href="/classes/paladin?subclass=vengeance">Клятва Мести</a>' },
       { type: 'subclass', name: '<a href="/classes/paladin?subclass=ancients">Клятва Древних</a>' },
-      { type: 'species', name: '<a href="/races/gith/">Гит</a> (Гитъянки)' },
+      speciesSources.githyanki,
       { type: 'feat', name: '<a href="/feats/fey-teleportation/">Телепортация фей</a>' },
       { type: 'feat', name: '<a href="/feats/fey-touched/">Затронутый феями</a>' },
       { type: 'feat', name: '<a href="/feats/magic-connoisseur/">Знаток магии</a>' }
@@ -13663,7 +13662,7 @@ export const spells: Spell[] = [
     castingTime: '1 действие',
     range: '60 футов',
     components: {
-      verbal: true,
+      somatic: true,
       material: 'кусочек корочки яблочного пирога'
     },
     duration: 'Концентрация, вплоть до 1 минуты',
@@ -13775,8 +13774,8 @@ export const spells: Spell[] = [
       { type: 'subclass', name: '<a href="/classes/bard?subclass=lore">Коллегия Знания</a>' },
       { type: 'subclass', name: '<a href="/classes/cleric?subclass=trickery">Домен Обмана</a>' },
       { type: 'subclass', name: '<a href="/classes/sorcerer?subclass=shadow">Теневая Магия</a>' },
-      { type: 'species', name: '<a href="/races/elf/">Эльф</a>' },
-      { type: 'species', name: '<a href="/races/genasi">Дженази</a> Земли' },
+      speciesSources.woodElf,
+      speciesSources.earthGenasi,
       { type: 'background', name: '<a href="/backgrounds/dimir%20operative/">Оперативник Димиров</a>' },
       { type: 'feat', name: '<a href="/feats/adept-of-the-white-robes/">Адепт Белых одежд</a>' },
       { type: 'feat', name: '<a href="/feats/wood-elf-magic/">Магия лесных эльфов</a>'},
@@ -13841,7 +13840,7 @@ export const spells: Spell[] = [
     `,
     source: {
       book: 'PHB\'24',
-      page: 304
+      page: 307
     },
     sources: [
       { type: 'class', name: '<a href="/classes/cleric">Жрец</a>' },
@@ -14178,7 +14177,7 @@ export const spells: Spell[] = [
     nameEn: 'Shining Smite',
     level: '2',
     school: 'преобразование',
-    castingTime: 'Бонусное действие, совершаемое вами немедленно после попадания по цели Рукопашным оружием или Безоружным ударом',
+    castingTime: 'Бонусное действие сразу после попадания по существу рукопашным оружием или безоружным ударом',
     range: 'На себя',
     components: {
       verbal: true
@@ -14196,7 +14195,7 @@ export const spells: Spell[] = [
       { type: 'class', name: '<a href="/classes/paladin">Паладин</a>' },
       { type: 'subclass', name: '<a href="/classes/artificer?subclass=smith">Боевой кузнец</a>' },
       { type: 'subclass', name: '<a href="/classes/warlock?subclass=hexblade">Покровитель Ведьмовской Клинок</a>' },
-      { type: 'species', name: '<a href="/races/tiefling/">Тифлинг</a> Зариэль' },
+      speciesSources.zarielTiefling,
       { type: 'feat', name: '<a href="/feats/adept-of-the-red-robes/">Адепт Красных одежд</a>' },
       { type: 'feat', name: '<a href="/feats/magic-connoisseur/">Знаток магии</a>' }
     ]
@@ -14346,7 +14345,7 @@ export const spells: Spell[] = [
     components: {
       verbal: true,
       somatic: true,
-      material: 'капля битума и паук'
+      material: 'семь шипов'
     },
     duration: 'Концентрация, вплоть до 10 минут',
     description: `
@@ -14467,8 +14466,8 @@ export const spells: Spell[] = [
       { type: 'subclass', name: '<a href="/classes/fighter?subclass=eldritch-knight">Мистический рыцарь</a>' },
       { type: 'subclass', name: '<a href="/classes/warlock?subclass=fiend">Покровитель Исчадие</a>' },
       { type: 'subclass', name: '<a href="/classes/cleric?subclass=knowledge">Домен Знаний</a>' },
-      { type: 'species', name: '<a href="/races/tiefling/">Тифлинг</a> Фьерна' },
-      { type: 'species', name: '<a href="/races/yuan-ti/">Юань-ти</a>' },
+      speciesSources.fiernaTiefling,
+      speciesSources.yuanTi,
       { type: 'feat', name: '<a href="/feats/adept-of-the-black-robes/">Адепт Чёрных одежд</a>' },
       { type: 'feat', name: '<a href="/feats/magic-connoisseur/">Знаток магии</a>' }
     ]
@@ -14770,7 +14769,7 @@ export const spells: Spell[] = [
     `,
     source: {
       book: 'PHB\'24',
-      page: 38
+      page: 343
     },
     sources: [
       { type: 'class', name: '<a href="/classes/bard">Бард</a>' },
@@ -14808,7 +14807,7 @@ export const spells: Spell[] = [
     `,
     source: {
       book: 'PHB\'24',
-      page: 241
+      page: 240
     },
     sources: [
       { type: 'class', name: '<a href="/classes/artificer">Артефактор</a>' },
@@ -14871,7 +14870,7 @@ export const spells: Spell[] = [
     `,
     source: {
       book: 'PHB\'24',
-      page: 241
+      page: 244
     },
     sources: [
       { type: 'class', name: '<a href="/classes/bard">Бард</a>' },
@@ -14885,7 +14884,7 @@ export const spells: Spell[] = [
     nameEn: 'Banishing Smite',
     level: '5',
     school: 'вызов',
-    castingTime: 'Бонусное действие, совершаемое вами немедленно после попадания по цели Рукопашным оружием или Безоружным ударом',
+    castingTime: 'Бонусное действие сразу после попадания по существу рукопашным оружием или безоружным ударом',
     range: 'На себя',
     components: {
       verbal: true
@@ -15009,7 +15008,7 @@ export const spells: Spell[] = [
     nameEn: 'Commune with Nature',
     level: '5',
     school: 'прорицание',
-    castingTime: 'Действие или ритуал',
+    castingTime: '1 минута или ритуал',
     range: 'На себя',
     components: {
       verbal: true,
@@ -15095,7 +15094,7 @@ export const spells: Spell[] = [
     `,
     source: {
       book: 'PHB\'24',
-      page: 253
+      page: 254
     },
     sources: [
       { type: 'class', name: '<a href="/classes/druid">Друид</a>' },
@@ -15138,7 +15137,7 @@ export const spells: Spell[] = [
     nameEn: 'Contact Other Plane',
     level: '5',
     school: 'прорицание',
-    castingTime: 'Действие или ритуал',
+    castingTime: '1 минута или ритуал',
     range: 'На себя',
     components: {
       verbal: true
@@ -15444,10 +15443,10 @@ export const spells: Spell[] = [
     },
     duration: 'Концентрация, вплоть до 1 минуты',
     description: `
-    <p>Выберите одного Гуманоида в пределах дистанции. Он должен преуспеть в спасброске Мудрости, иначе получит состояние Очарованный на время действия заклинания. Цель совершает этот спасбросок с Преимуществом, если вы или ваши союзники сражаетесь с ним. Каждый раз, когда цель получает урон, она повторяет спасбросок, при успехе оканчивая на себе этот эффект.</p>
+    <p>Выберите одного Гуманоида, которого видите в пределах дистанции. Он должен преуспеть в спасброске Мудрости, иначе получит состояние Очарованный на время действия заклинания. Цель совершает этот спасбросок с Преимуществом, если вы или ваши союзники сражаетесь с ним. Каждый раз, когда цель получает урон, она повторяет спасбросок, при успехе оканчивая на себе этот эффект.</p>
     <p>Пока вы и Очарованная цель находитесь на одном плане бытия, между вами и целью существует телепатическая связь. В ваш ход вы можете отдавать приказы цели через эту связь (действий не требуется), такие как «атакуй вон то существо», «беги туда» или «принеси вот это». В свой ход цель в меру своих сил пытается выполнить приказ, если приказ выполнен, и она не получает от вас дальнейших указаний, она будет действовать на своё усмотрение, в первую очередь сосредотачиваясь на самозащите.</p>
     <p>Вы можете отдать цели приказ как-либо использовать её Реакцию, но такой приказ затрачивает вашу собственную Реакцию.</p>
-    <p><strong>Накладывание более высокой ячейкой.</strong>Вы можете поддерживать Концентрацию вплоть до 10 минут при использовании ячейки 6-го уровня, вплоть до 1 часа с ячейкой 7-го уровня и вплоть до 8 часов с ячейкой 8-го или 9-го уровня.</p>
+    <p><strong>Накладывание более высокой ячейкой.</strong> Вы можете поддерживать Концентрацию вплоть до 10 минут при использовании ячейки 6-го уровня, вплоть до 1 часа с ячейкой 7-го уровня и вплоть до 8 часов с ячейкой 8-го или 9-го уровня.</p>
     `,
     source: {
       book: 'PHB\'24',
@@ -15950,8 +15949,8 @@ export const spells: Spell[] = [
     },
     duration: 'Мгновенная',
     description: `
-    <p>Волна целительной энергии исходит из выбранной вами в пределах дистанции точки. Выберите до шести существ в 30-радиус-футовой Сфере с центром на этой точке, каждая цель восстанавливает Хиты в количестве, равном 5д8 + ваш модификатор заклинательной характеристики.</p>
-    <p><strong>Накладывание более высокой ячейкой.</strong>Лечение увеличивается на 1д8 за каждый уровень ячейки выше 5.</p>
+    <p>Волна целительной энергии исходит из точки, которую вы видите в пределах дистанции. Выберите до шести существ в Сфере радиусом 30 футов с центром на этой точке, каждая цель восстанавливает Хиты в количестве, равном 5д8 + ваш модификатор заклинательной характеристики.</p>
+    <p><strong>Накладывание более высокой ячейкой.</strong> Лечение увеличивается на 1д8 за каждый уровень ячейки выше 5.</p>
     `,
     source: {
       book: 'PHB\'24',
@@ -16012,7 +16011,7 @@ export const spells: Spell[] = [
       verbal: true,
       somatic: true
     },
-    duration: 'Мгновенная',
+    duration: 'Концентрация, вплоть до 1 минуты',
     description: `
     <p>Вы пытаетесь изменить воспоминания другого существа. Одно видимое вами в пределах дистанции существо должно совершить спасбросок Мудрости, если вы с ним сражаетесь, оно совершает спасбросок с Преимуществом. При провале цель получает состояние Очарованный на время действия заклинания. Очарованная таким образом цель также имеет состояние Недееспособный и не осознаёт окружение, но всё ещё может слышать вас. Если цель получит урон или станет целью другого заклинания, это заклинание оканчивается, не изменив ни одного воспоминания.</p>
     <p>Пока длится эффект заклинания, вы можете повлиять на воспоминания цели о событии, произошедшем в течение последних 24 часов и длящемся не больше 10 минут. Вы можете полностью стереть воспоминания об этом событии, позволить цели вспомнить всё с абсолютной точностью, изменить детали этих воспоминаний, или заменить их на совершенно иное событие.</p>
@@ -16076,7 +16075,7 @@ export const spells: Spell[] = [
       somatic: true,
       material: 'щепотка кунжутных семян'
     },
-    duration: 'Концентрация, вплоть до 1 минуты',
+    duration: '1 час',
     description: `
     <p>В точке, которую вы видите в пределах дистанции на деревянной, оштукатуренной или каменной поверхности (такой, как стена, потолок или пол) появляется проход, существующий, пока действует заклинание. Вы сами определяете габариты прохода: до 5 футов в ширину, до 8 футов в высоту и до 20 футов в глубину. Существование этого прохода не влияет на устойчивость зданий, в которых он находится</p>
     <p>Когда проход исчезает, все находящиеся в нём существа и объекты безопасно выталкиваются в незанятое пространство, ближайшее к поверхности, на которую вы наложили это заклинание.</p>
@@ -16256,7 +16255,7 @@ export const spells: Spell[] = [
     },
     duration: '8 часов',
     description: `
-    <p>Вы накладываете иллюзорный облик на выбранных вами в пределах дистанции существ. Несогласная цель может совершить спасбросок Харизмы, в случае успеха заклинание не действует на эту цель.</p>
+    <p>Вы накладываете иллюзорный облик на выбранных вами существ, которых видите в пределах дистанции. Несогласная цель может совершить спасбросок Харизмы, в случае успеха заклинание не действует на эту цель.</p>
     <p>Вы можете накладывать как одинаковые, так и различные облики разным целям. Заклинание может менять облик тел и снаряжения целей, вы можете сделать каждое существо на 1 фут (30 сантиметров) ниже или выше, можете сделать так, что цель будет выглядеть грузнее или стройнее. Новый облик должен иметь те же набор и расположение конечностей, но в остальном иллюзию определяете вы. Иллюзия длится, пока действует заклинание.</p>
     <p>Внесённые этим заклинанием изменения не проходят проверку физическим исследованием. Например, если заклинание добавит к облику существа шляпу, объекты будут проходить сквозь неё.</p>
     <p>Существо может действием Изучение исследовать цель заклинания, совершая проверку Интеллекта (Расследование) против вашей Сл спасброска заклинаний, при успехе оно понимает, что облик этой цели изменён.</p>
@@ -16323,7 +16322,7 @@ export const spells: Spell[] = [
     `,
     source: {
       book: 'PHB\'24',
-      page: 314
+      page: 320
     },
     sources: [
       { type: 'class', name: '<a href="/classes/ranger">Следопыт</a>' },
@@ -16656,12 +16655,12 @@ export const spells: Spell[] = [
     components: {
       verbal: true,
       somatic: true,
-      material: 'небольшой кусочек гранита'
+      material: 'кубик гранита'
     },
     duration: 'Концентрация, вплоть до 10 минут',
     description: `
     <p>В точке, выбранной вами в пределах дистанции, появляется немагическая стена из камня. Стена толщиной 6 дюймов (15 сантиметров) и составлена из десяти плит 10 × 10 футов. Каждая плита должна соседствовать как минимум с одной другой плитой. В качестве альтернативы, вы можете создать плиты 10 × 20 футов, но толщиной только 3 дюйма (7,5 сантиметров). Если стена при появлении проходит по пространству существа, это существо выталкивается по одну из сторон стены (на ваш выбор). Если существо со всех сторон окружается стеной (или стеной и другой сплошной поверхностью), это существо может совершить спасбросок Ловкости. При успехе оно может реакцией переместиться на расстояние, равное своей скорости, чтобы не быть окружённым стеной. Стена может иметь любую форму, хотя и не может занимать одно пространство с существами и предметами. Стена не обязана быть вертикальной, и не обязана целиком покоиться на твёрдом основании. Однако, она должна сливаться с существующим камнем, опираясь на него.</p>
-    <p>Таким образом, вы можете создать этим заклинанием мост через пропасть или наклонный спуск. Если вы создаёте пролёт длиной больше 20 футов, вы должны уменьшить вдвое размер каждой плиты, чтобы создать поддержку. Вы можете придавать стене грубую форму, создавая бойницы, зубцы, и так далее. Стена является предметом, изготовленным из камня, которому можно причинить урон и, тем самым, пробить. У каждой плиты КД 15 и по 30 хитов за каждый 1 дюйм (2,5 сантиметра) толщины. Уменьшение хитов плиты до 0 уничтожает её, и по решению Мастера, может вызвать обвал смежных плит. Если вы поддерживаете концентрацию на этом заклинании в течение всей длительности, стена становится постоянной, и с этого момента её уже нельзя будет рассеять. В противном случае стена исчезает, когда заклинание будет окончено.</p>
+    <p>Таким образом, вы можете создать этим заклинанием мост через пропасть или наклонный спуск. Если вы создаёте пролёт длиной больше 20 футов, вы должны уменьшить вдвое размер каждой плиты, чтобы создать поддержку. Вы можете придавать стене грубую форму, создавая бойницы, зубцы, и так далее. Стена является предметом, изготовленным из камня, которому можно причинить урон и, тем самым, пробить. У каждой плиты КД 15 и по 30 хитов за каждый дюйм (2,5 сантиметра) толщины. Каждая плита обладает иммунитетом к урону ядом и психической энергией. Уменьшение хитов плиты до 0 уничтожает её, и по решению Мастера, может вызвать обвал смежных плит. Если вы поддерживаете концентрацию на этом заклинании в течение всей длительности, стена становится постоянной, и с этого момента её уже нельзя будет рассеять. В противном случае стена исчезает, когда заклинание будет окончено.</p>
     `,
     source: {
       book: 'PHB\'24',
@@ -16724,7 +16723,7 @@ export const spells: Spell[] = [
     `,
     source: {
       book: 'PHB\'24',
-      page: 340
+      page: 268
     },
     sources: [
       { type: 'class', name: '<a href="/classes/apothecary">Апотекарий</a>' },
@@ -16769,7 +16768,7 @@ export const spells: Spell[] = [
     `,
     source: {
       book: 'PHB\'24',
-      page: 343
+      page: 251
     },
     sources: [
       { type: 'class', name: '<a href="/classes/apothecary">Апотекарий</a>' },
@@ -16921,7 +16920,7 @@ export const spells: Spell[] = [
   {
     id: 'derians-dutiful-homunculi',
     name: 'Услужливые гомункулы Дериан',
-    nameEn: 'Derian’s Dutiful Homunculi',
+    nameEn: 'Deryan’s Helpful Homunculi',
     level: '2',
     school: 'вызов',
     castingTime: 'Действие или ритуал',
@@ -16998,7 +16997,7 @@ export const spells: Spell[] = [
       somatic: true,
       material: 'латунная шестерня'
     },
-    duration: '1 час',
+    duration: 'Концентрация, вплоть до 10 минут',
     description: `
     <p>Вы призываете несколько нематериальных, аккуратных духов, принимающих облик Среднего размера группы модронов или иных Конструктов, в видимом вами в пределах дистанции незанятом пространстве. Духи существуют, пока действует заклинание.</p>
     <p>Когда вы накладываете это заклинание, а также действием Магия в последующие ходы, вы можете приказать духам нацелиться на одно существо или объект, видимые вами в пределах 5 футов от духов, и создать один из следующих эффектов:</p>
@@ -17094,12 +17093,12 @@ export const spells: Spell[] = [
     level: '4',
     school: 'воплощение',
     castingTime: '1 действие',
-    range: 'На себя',
+    range: '60 футов',
     components: {
       verbal: true,
       somatic: true
     },
-    duration: 'Концентрация, вплоть до 10 минут',
+    duration: 'Концентрация, вплоть до 1 минуты',
     description: `
     <p>Вы создаёте столп чаропламени в виде Цилиндра радиусом 20 футов и высотой 20 футов с центром в точке в пределах дистанции. Область этого цилиндра залита Ярким светом, и каждое существо, находящееся в области, когда она появляется, совершает спасбросок Телосложения, получая 4д10 урона Излучением при провале или половину этого урона при успехе. Существо также совершает этот спасбросок, когда впервые за ход входит в область воздействия или заканчивает там свой ход. Существо совершает этот спасбросок только раз в ход.</p>
     <p>Кроме того, каждый раз, когда существо в Цилиндре накладывает заклинание, оно совершает спасбросок Телосложения; при провале это заклинание развеивается без эффекта, а действие, бонусное действие или Реакция, использованные при его накладывании, теряются. Если заклинание накладывалось с ячейкой заклинаний, ячейка не тратится.</p>
@@ -17123,7 +17122,7 @@ export const spells: Spell[] = [
     name: 'Гибель',
     nameEn: 'Doomtide',
     level: '4',
-    school: 'воплощение',
+    school: 'вызов',
     castingTime: '1 действие',
     range: '120 футов',
     components: {
@@ -17131,7 +17130,7 @@ export const spells: Spell[] = [
       somatic: true,
       material: 'сажа и сушёный угорь'
     },
-    duration: 'Концентрация, вплоть до 10 минут',
+    duration: 'Концентрация, вплоть до 1 минуты',
     description: `
     <p>Вы создаёте 20-футовую Сферу чернильно-тёмного тумана в пределах дистанции. Этот туман считается магической Темнотой и существует, пока заклинание действует или пока сильный ветер (такой как созданный Порывом ветра) не рассеет его, оканчивая заклинание.</p>
     <p>Каждое существо, находящееся в области Сферы, когда она появляется, совершает спасбросок Мудрости. При провале существо получает 5д6 Психического урона, а также вычитает 1д6 из всех спасбросков до конца его следующего хода. При успехе существо только получает половину этого урона. Каждый раз, когда Сфера входит в пространство существа, когда существо входит в Сферу, и когда существо заканчивает в ней свой ход, это существо также совершает этот спасбросок. Каждое существо совершает этот спасбросок только раз в ход.</p>
@@ -17155,7 +17154,7 @@ export const spells: Spell[] = [
     level: '4',
     school: 'ограждение',
     castingTime: 'Реакция, совершаемая вами, когда вы получаете урон',
-    range: '120 футов',
+    range: '60 футов',
     components: {
       verbal: true
     },
@@ -17367,7 +17366,7 @@ export const spells: Spell[] = [
     level: '9',
     school: 'вызов',
     castingTime: 'Бонусное действие',
-    range: 'На себя',
+    range: '60 футов',
     components: {
       verbal: true,
       somatic: true
@@ -17380,7 +17379,7 @@ export const spells: Spell[] = [
     `,
     source: {
       book: 'FRHoF\'24',
-      page: 145
+      page: 143
     },
     sources: [
       { type: 'class', name: '<a href="/classes/sorcerer">Чародей</a>' },
@@ -17589,7 +17588,7 @@ export const spells: Spell[] = [
     
     source: {
       book: 'PHB\'24',
-      page: 276
+      page: 336
     },
     sources: [
       { type: 'class', name: '<a href="/classes/apothecary">Апотекарий</a>' },
@@ -17703,7 +17702,7 @@ export const spells: Spell[] = [
     
     source: {
       book: 'PHB\'24',
-      page: 250
+      page: 303
     },
     sources: [
       { type: 'class', name: '<a href="/classes/bard">Бард</a>' },
@@ -17787,7 +17786,7 @@ export const spells: Spell[] = [
     
     source: {
       book: 'PHB\'24',
-      page: 250
+      page: 284
     },
     sources: [
       { type: 'class', name: '<a href="/classes/cleric">Жрец</a>' },
@@ -17989,7 +17988,7 @@ export const spells: Spell[] = [
     components: {
       verbal: true,
       somatic: true,
-      material: 'магнетид и прах'
+      material: 'магнитный железняк и пыль'
     },
     duration: 'Мгновенная',
     description: `<p>Вы выпускаете зелёный луч в цель, которую видите в пределах дистанции. Целью может быть существо, немагический предмет или творение из магической силы, например, стена, созданная заклинанием Стена силы. Существо, на которое направлено это заклинание, совершает спасбросок Ловкости. При провале, цель получает 10д6 + 40 урона силовым полем. Если этот урон снижает хиты цели до 0, то цель и также всё, что она несёт и носит, кроме магических предметов, превращается в кучку мелкого серого праха. Цель может быть возвращена к жизни только заклинаниями Истинное воскрешение или Желание. Это заклинание автоматически уничтожает не магический предмет Большого размера или меньший или творение из магической силы. Если такой целью является объект огромного размера или больше, то это заклинание уничтожает 10-футовый куб его части</p>
@@ -18229,7 +18228,7 @@ export const spells: Spell[] = [
     components: {
       verbal: true,
       somatic: true,
-      material: 'три серебряных контакта'
+      material: 'три серебряные булавки'
     },
     duration: 'Мгновенно',
     description: `<p>Вы выпускаете молнию в цель, которую видите в пределах дистанции. Затем 3 молнии прыгают от этой цели к 3 другим целям по вашему выбору, каждая из которых должна находиться в пределах 30 футов от первой цели. Целью может быть существо или объект, и 1 молния может поразить только 1 цель. Каждая цель совершает спасбросок Ловкости, получая 10д8 урона электричеством при провале или половину этого урона при успехе.</p>
@@ -18287,8 +18286,11 @@ export const spells: Spell[] = [
       somatic: true
     },
     duration: 'Мгновенная',
-    description: `<p>Это заклинание захватывает душу Гуманоида, когда он умирает, и запирает её внутри крошечной клетки, которую вы используете в качестве материального компонента. Украденная душа остаётся внутри клетки до тех пор, пока заклинание не закончится или пока вы не уничтожите клетку, что также окончит заклинание. Пока у вас есть душа внутри клетки, вы можете использовать её любым из способов, описанных ниже. Вы можете использовать захваченную душу до шести раз. Как только вы используете душу в шестой раз, она высвобождается, и заклинание заканчивается. Пока душа находится в клетке, мёртвый Гуманоид, которому она принадлежит, не может быть возрождён. Кража жизни. Вы можете бонусным действием впитать жизненную силу души и восстановить себе 2д8 хитов. Вопрос душе. Вы задаёте душе вопрос, действие не требуется, и получаете короткий телепатический ответ, который можете понять независимо от используемого языка. Душа знает только то, что она знала при жизни, но она должна отвечать вам максимально правдиво, ничего не скрывая. Ответ должен состоять не более чем из одного-двух предложений и может звучать загадочно. Заимствование опыта. Вы можете бонусным действием усилить себя жизненным опытом души, чтобы совершить свой следующий бросок атаки, проверку характеристик или спасбросок с Преимуществом. Если вы не используете это Преимущество до начала своего следующего хода, оно будет потеряно. Глаза мертвеца. Вы можете использовать действие, чтобы назвать место, которое Гуманоид видел при жизни, что создаст в этом месте невидимый сенсор, если оно находится на одном плане существования с вами. Сенсор остаётся до тех пор, пока вы удерживаете концентрацию, вплоть до 10 минут, как если бы вы концентрировались на заклинании.Вы можете видеть и слышать с помощью этого сенсора, как будто бы вы сами находитесь в том месте и используете свои собственные органы чувств. Существо, которое может видеть сенсор, например, если оно использует видение невидимого или истинное зрение, видит полупрозрачный образ истерзанного Гуманоида, чью душу вы заперли в клетке.</p>
-    <p><strong>Накладывание более высокой ячейкой.</strong>Если вы накладываете это заклинание, используя ячейку 7-го уровня или выше, вы можете создать два дополнительных столба за каждый уровень ячейки выше 6-го.</p>`,
+    description: `<p>Вы вызываете до шести каменных столбов из земли. Для каждого столба выберите место, которое видите в пределах дистанции. Каждый столб представляет собой цилиндр диаметром 5 футов и высотой до 30 футов. Для основания каждого столба должно быть достаточно места. Вы можете создать столб под существом Среднего размера или меньше.</p>
+    <p>У каждого столба КД 5 и 30 хитов. Когда хиты столба опускаются до 0, он рассыпается на обломки. Пока обломки не убраны, область в радиусе 10 футов становится труднопроходимой местностью. На расчистку вручную каждого участка диаметром 5 футов требуется не менее 1 минуты.</p>
+    <p>Если столб появляется под существом, оно должно преуспеть в спасброске Ловкости, иначе столб поднимает его. Существо может добровольно провалить этот спасбросок.</p>
+    <p>Если потолок или другое препятствие мешает столбу достичь полной высоты, существо на столбе оказывается зажато между столбом и препятствием, получает 6д6 дробящего урона и становится опутанным. Чтобы освободиться, существо может действием совершить проверку Силы или Ловкости (на свой выбор) против Сл спасброска от ваших заклинаний. При успехе существо перестаёт быть опутанным и должно либо сойти со столба, либо упасть с него.</p>
+    <p><strong>Накладывание более высокой ячейкой.</strong> За каждый уровень ячейки выше 6-го вы можете создать два дополнительных столба.</p>`,
     
     source: {
       book: 'XGE\'14',
@@ -18341,7 +18343,7 @@ export const spells: Spell[] = [
     
     source: {
       book: 'XGE\'14',
-      page: 169
+      page: 163
     },
     sources: [
       { type: 'class', name: '<a href="/classes/druid">Друид</a>' },
@@ -18659,7 +18661,7 @@ export const spells: Spell[] = [
     `,
     source: {
       book: 'PHB\'24',
-      page: 154
+      page: 310
     },
     sources: [
       { type: 'class', name: '<a href="/classes/apothecary">Апотекарий</a>' },
@@ -18778,7 +18780,7 @@ export const spells: Spell[] = [
     components: {
       verbal: true,
       somatic: true,
-      material: 'предмет с выгравированным символом Внешних планов стоимостью не менее 500 зм'
+      material: 'серебряный жезл стоимостью не менее 10 зм'
     },
     duration: '24 часов',
     description: `
@@ -18814,7 +18816,7 @@ export const spells: Spell[] = [
     nameEn: 'Eyebite',
     level: '6',
     school: 'некромантия',
-    castingTime: '1 час',
+    castingTime: '1 действие',
     range: 'На себя',
     components: {
       verbal: true,
@@ -18851,12 +18853,12 @@ export const spells: Spell[] = [
     castingTime: '1 действие',
     range: '300 футов',
     components: {
-      somatic: true,
+      verbal: true,
       material: 'соломинка'
     },
     duration: 'Концентрация, вплоть до 1 минуты',
     description: `
-    <p>В указанной вами точке на поверхности земли возникает ревущий смерч. Он представляет собой цилиндр с радиусом 10 футов и высотой 30 футов. Пока заклинание действует, вы можете действием переместить его на расстояние до 30 футов в любом направлении вдоль земли. Смерч засасывает любые предметы с размером не больше Среднего, никем не носимые и не переносимые.</p>
+    <p>Выберите точку на земле, которую видите в пределах дистанции. В ней возникает ревущий смерч. Он представляет собой цилиндр с радиусом 10 футов и высотой 30 футов. Пока заклинание действует, вы можете действием переместить его на расстояние до 30 футов в любом направлении вдоль земли. Смерч засасывает любые предметы с размером не больше Среднего, никем не носимые и не переносимые.</p>
     <p>Существо должно совершить спасбросок Ловкости в момент, когда в первый раз за ход входит в область смерча или когда область смерча входит в пространство существа, включая момент первоначального возникновения смерча. При провале существо получает 10д6 дробящего урона, а при успехе — половину этого урона. Кроме того, существо с размером не больше Большого, провалившее спасбросок, должно преуспеть в спасброске Силы, иначе будет опутано смерчем на время действия заклинания. В начале каждого хода опутанное существо подтягивается на 5 футов вверх, пока не окажется на вершине смерча. Опутанное существо перемещается вместе со смерчем и падает на землю, когда заклинание заканчивается, если у него нет возможности остаться в воздухе.</p>
     <p>Опутанное существо может действием совершить проверку Силы или Ловкости против Сл ваших заклинаний. В случае успеха оно перестаёт быть опутанным и вылетает из смерча на 3д6 × 10 футов в случайном направлении.</p>
     `,
@@ -18942,7 +18944,7 @@ export const spells: Spell[] = [
     level: '7',
     school: 'воплощение',
     castingTime: '1 действие',
-    range: '60 футов',
+    range: 'На себя',
     components: {
       verbal: true,
       somatic: true
@@ -19040,7 +19042,7 @@ export const spells: Spell[] = [
       somatic: true,
       material: 'статуэтка дракона стоимостью не менее 500 зм'
     },
-    duration: 'Мгновенная',
+    duration: 'Концентрация, вплоть до 1 минуты',
     description: `
     <p>Издав громкий рык, вы прибегаете к драконьей магии, чтобы преобразить себя подобно драконам. Пока заклинание активно, вы получаете следующие Преимущества:</p>
     <p><strong>Слепое зрение.</strong> Вы получаете слепое зрение в пределах 30 футов. В пределах этой дистанции вы можете видеть всё, что не находится за полным укрытием, даже если вы ослеплены или находитесь в темноте. Более того, вы можете увидеть невидимое существо в пределах этой дистанции, если только оно не преуспело в попытке спрятаться от вас.</p>

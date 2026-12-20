@@ -16,6 +16,8 @@
       getSpeciesSpeed,
       selectedOriginFeats,
       selectedOriginFeatEntries,
+      featSkillUpgrades,
+      getExpertiseConfiguration,
       getEffectiveAbilities,
       normalizeEquipmentName,
       equipmentShopItems,
@@ -44,6 +46,14 @@
       ? payload.character.attribs.map((attribute) => ({ ...attribute }))
       : [];
     payload.character.abilities = [];
+    // В чистом шаблоне отмечены временные заклинания. Даже когда персонаж
+    // их знает, создание листа не означает, что на него их уже наложили.
+    for (const attribute of payload.character.attribs) {
+      if (/^repeating_(?:skillmod|savemod|tohitmod)_.+_global_(?:skill|save|attack)_active_flag$/.test(attribute.name)) {
+        attribute.current = '0';
+      }
+      if (/^global_(?:skill|save|attack)_mod$/.test(attribute.name)) attribute.current = '';
+    }
 
     const species = findSpecies();
     const variant = findVariant(species);
@@ -162,10 +172,10 @@
     const bedsideMannersSkills = selectedEsotericTheoryName === 'Прикроватные манеры'
       ? ['Проницательность', 'Убеждение']
       : [];
-    const skills = [...new Set([...skillsWithoutBedsideManners, ...bedsideMannersSkills])];
+    const skills = [...new Set([...skillsWithoutBedsideManners, ...bedsideMannersSkills, ...featSkillUpgrades()])];
     const expertiseSkills = new Set([
       ...(state.choices['class:expertise'] || []),
-      ...bedsideMannersSkills.filter((skill) => skillsWithoutBedsideManners.includes(skill))
+      ...getExpertiseConfiguration().fixed
     ]);
     const originFeatEntries = typeof selectedOriginFeatEntries === 'function'
       ? selectedOriginFeatEntries()
@@ -603,7 +613,8 @@
       addRepeatingRow('tool', {
         toolname: name,
         toolattr: 'QUERY',
-        toolbonus: '?{Attribute?|Strength,@{strength_mod}|Dexterity,@{dexterity_mod}|Constitution,@{constitution_mod}|Intelligence,@{intelligence_mod}|Wisdom,@{wisdom_mod}|Charisma,@{charisma_mod}}+0+@{pb}',
+        toolbonus: '?{Attribute?|Strength,@{strength_mod}|Dexterity,@{dexterity_mod}|Constitution,@{constitution_mod}|Intelligence,@{intelligence_mod}|Wisdom,@{wisdom_mod}|Charisma,@{charisma_mod}}+0+@{pb}'
+          + (isVedalkenSpecies && state.choices['species:tools']?.includes(name) ? '+1d4' : ''),
         toolbonus_display: '?',
         toolroll: '@{wtype}&{template:simple} {{rname=@{toolname}}} {{mod=@{toolbonus}}} {{r1=[[@{d20}+@{toolbonus}[Mods]@{pbd_safe}]]}} @{advantagetoggle}+@{toolbonus}[Mods]@{pbd_safe}]]}} {{global=@{global_skill_mod}}} @{charname_output}',
         toolattr_base: '?{Attribute?|Strength,@{strength_mod}|Dexterity,@{dexterity_mod}|Constitution,@{constitution_mod}|Intelligence,@{intelligence_mod}|Wisdom,@{wisdom_mod}|Charisma,@{charisma_mod}}',
@@ -746,14 +757,14 @@
 
       const first = resources.shift();
       upsert('class_resource_name', first.name);
-      upsert('class_resource', first.maximum, first.maximum);
+      upsert('class_resource', first.current ?? first.maximum, first.maximum);
       upsert('options-flag-resource', 'on');
       upsert('class_resource_reset', first.reset);
 
       const second = resources.shift();
       if (second) {
         upsert('other_resource_name', second.name);
-        upsert('other_resource', second.maximum, second.maximum);
+        upsert('other_resource', second.current ?? second.maximum, second.maximum);
         upsert('options-flag-resource2', 'on');
         upsert('other_resource_reset', second.reset);
       }
@@ -772,7 +783,7 @@
             },
             {
               name: `repeating_resource_${rowId}_resource_${side}`,
-              current: resource.maximum,
+              current: resource.current ?? resource.maximum,
               max: resource.maximum,
               id: createRoll20Id()
             },
@@ -1085,6 +1096,7 @@
       upsert(`${key}_save_bonus`, modifier(score));
     });
 
+    const optionalChecks = context.featCheckBonuses();
     const proficientSkillIds = new Set(
       skills.map((skillName) => ROLL20_SKILLS[skillName]).filter(Boolean)
     );
@@ -1099,6 +1111,12 @@
       const abilityModifier = modifier(totalScore(abilityKey));
       const proficiencyBonus = hasExpertise ? 4 : (isProficient ? 2 : 0);
       const totalBonus = abilityModifier + proficiencyBonus;
+      const bonus = optionalChecks.find(rule => rule.skills.includes(localizedSkill));
+      // Запрос только в броске подходящего навыка. Общий модификатор,
+      // владение и пассивные значения остаются без этой кости.
+      const optionalDie = bonus ? '+?{' + bonus.name + ' — добавить 1д4?|Нет,0|Да,1d4}' : '';
+      const precision = vedalkenPrecisionSkill === localizedSkill ? '+1d4' : '';
+      const roll = `+@{${roll20Name}_bonus}[Mods]@{pbd_safe}${precision}${optionalDie}`;
 
       // `_type` — это множитель бонуса мастерства, а не флаг владения.
       // Даже у невладенного навыка он должен быть 1, чтобы Roll20 мог
@@ -1111,30 +1129,9 @@
       upsert(`${roll20Name}_bonus`, String(totalBonus));
       upsert(
         `${roll20Name}_roll`,
-        `@{wtype}&{template:simple} {{rname=^{${roll20Name.replaceAll('_', '-')}-u}}} {{mod=@{${roll20Name}_bonus}}} {{r1=[[@{d20}+@{${roll20Name}_bonus}[Mods]@{pbd_safe}]]}} @{advantagetoggle}+@{${roll20Name}_bonus}[Mods]@{pbd_safe}]]}} {{global=@{global_skill_mod}}} @{charname_output}`
+        `@{wtype}&{template:simple} {{rname=^{${roll20Name.replaceAll('_', '-')}-u}}} {{mod=@{${roll20Name}_bonus}}} {{r1=[[@{d20}${roll}]]}} @{advantagetoggle}${roll}]]}} {{global=@{global_skill_mod}}} @{charname_output}`
       );
     });
-
-    if (vedalkenPrecisionSkill) {
-      const modifierName = `Неустанная скрупулёзность (${vedalkenPrecisionSkill})`;
-      addRepeatingRow('skillmod', {
-        global_skill_roll: '1d4',
-        global_skill_name: modifierName,
-        global_skill_active_flag: '1'
-      });
-
-      // Сводное поле обычно пересчитывает worker листа Roll20. Заполняем его
-      // сразу, чтобы новый модификатор работал и отображался после импорта JSON.
-      const currentGlobalSkillMod = String(
-        payload.character.attribs.find((attribute) => attribute.name === 'global_skill_mod')?.current || ''
-      ).trim();
-      const precisionRoll = `[[1d4[${modifierName}]]]`;
-      upsert(
-        'global_skill_mod',
-        [currentGlobalSkillMod, precisionRoll].filter(Boolean).join(' ')
-      );
-      upsert('global_skill_mod_flag', '1');
-    }
 
     upsert(
       'passive_wisdom',
@@ -1147,7 +1144,9 @@
     const classSavingThrows = Array.isArray(classProficiencies.savingThrows)
       ? classProficiencies.savingThrows
       : [];
-    classSavingThrows.forEach((saveName) => {
+    const featSaves = originFeatEntries.filter(entry => entry.id === 'resilient')
+      .flatMap(entry => state.choices['feat:' + entry.source + ':save'] || []);
+    [...classSavingThrows, ...featSaves].forEach((saveName) => {
       const key = abilityKeyFromRussian(saveName);
       if (!key) return;
       upsert(`${key}_save_prof`, '(@{pb})');
@@ -1308,8 +1307,18 @@
     }
     const grantedArmor = selectedClassEffects.filter((effect) => effect.type === 'armorTraining').flatMap((effect) => effect.categories || []);
     const grantedWeapons = selectedClassEffects.filter((effect) => effect.type === 'weaponProficiency').flatMap((effect) => effect.categories || []);
-    const armorProficiencies = [...new Set([...(Array.isArray(classProficiencies.armor) ? classProficiencies.armor : []), ...grantedArmor])];
-    const weaponProficiencies = [...new Set([...(Array.isArray(classProficiencies.weapons) ? classProficiencies.weapons : []), ...grantedWeapons])];
+    if (hasOriginFeat('lightly-armored')) grantedArmor.push('Лёгкие', 'Щиты');
+    if (hasOriginFeat('moderately-armored')) grantedArmor.push('Средние');
+    if (hasOriginFeat('heavily-armored')) grantedArmor.push('Тяжёлые');
+    if (hasOriginFeat('tavern-brawler')) grantedWeapons.push('Импровизированное оружие');
+    if (hasOriginFeat('martial-weapon-training')) grantedWeapons.push('Воинское оружие');
+    if (state.choices['species:woodHalfElfLegacy']?.[0] === 'Владение эльфийским оружием') {
+      grantedWeapons.push('Длинный меч', 'Короткий меч', 'Короткий лук', 'Длинный лук');
+    }
+    const temporaryWeapons = (state.choices['species:adaptiveProficiencies'] || [])
+      .filter(value => value.startsWith('Оружие: ')).map(value => value.slice('Оружие: '.length));
+    const armorProficiencies = [...new Set([...(classProficiencies.armor || []), ...grantedArmor].filter(name => name !== '—'))];
+    const weaponProficiencies = [...new Set([...(classProficiencies.weapons || []), ...grantedWeapons, ...temporaryWeapons])];
     const classTools = Array.isArray(classProficiencies.tools) ? classProficiencies.tools : [];
     // В массиве класса могут быть не конкретные владения, а инструкции выбора
     // вроде «3 музыкальных инструмента». Такие строки не экспортируем отдельным инструментом:
@@ -1503,6 +1512,10 @@
       });
     });
 
+    const speciesChoices = context.speciesChoiceLabels();
+    if (speciesChoices.length) {
+      addTrait('Выбранные особенности вида', speciesChoices.map(([name, value]) => name + ' — ' + value).join('\n'), 'Раса', speciesName);
+    }
     effectiveSpeciesAbilities.forEach((feature) => {
       const featureName = feature?.title || feature?.name || 'Особенность вида';
       let featureDescription = feature?.description || '';
@@ -1602,6 +1615,7 @@
       addTrait(
         traitName,
         [
+          ...(context.featChoiceLabels?.(originFeatEntry) || []),
           ...magicInitiateDetails,
           ...scionDetails,
           giantStrike ? `Выбранное преимущество: ${giantStrike}` : '',
@@ -1612,47 +1626,21 @@
         'Черта',
         source
       );
-      traitEffects.forEach((effect) => {
-        collectRestResource(traitName, effect, source);
-      });
+      if (originFeat.type !== 'origin') {
+        traitEffects.forEach(effect => collectRestResource(traitName, effect, source));
+      }
     });
 
-    // «Посвящённый в магию» даёт одно бесплатное применение выбранного
-    // заклинания 1-го уровня за продолжительный отдых. Карточка заклинания
-    // экспортируется ниже, а здесь создаём отдельный счётчик этого бесплатного
-    // применения. Заговоры не расходуют применение и ресурсами не становятся.
-    const spellSourcesForResources = typeof getSpellSources === 'function'
-      ? getSpellSources()
-      : [];
-    const spellSourceById = new Map(
-      spellSourcesForResources.map((spellSource) => [spellSource.id, spellSource])
-    );
-
-    originFeatEntries
-      .filter((entry) => entry?.feat?.id === 'magic-initiate' || entry?.id === 'magic-initiate')
-      .forEach((entry) => {
-        const spellSource = spellSourceById.get(`feat-${entry.source}`);
-        if (!spellSource) return;
-
-        const selectedLevel1Ids = new Set(
-          state.spells?.sources?.[spellSource.id]?.level1 || []
-        );
-        const availableSpells = [
-          ...(spellSource.fixed || []),
-          ...(spellSource.options || [])
-        ];
-
-        availableSpells
-          .filter((spell) => spell?.level === '1' && selectedLevel1Ids.has(spell.id))
-          .forEach((spell) => {
-            collectRestResource(
-              spell.name || spell.id,
-              'Вы можете наложить это заклинание один раз без траты ячейки заклинаний. Вы восстанавливаете это использование после Продолжительного отдыха.',
-              spellSource.spellLabel || spellSource.title || 'Черта: Посвящённый в магию',
-              1
-            );
-          });
+    // Счётчики черт совпадают с итоговым листом Кузницы. У одной черты
+    // могут быть разные лимиты для заклинания и другого преимущества.
+    for (const resource of context.getFeatResources()) {
+      restResources.push({
+        name: resource.name,
+        maximum: String(resource.maximum),
+        current: String(state.resources?.[resource.id] ?? resource.maximum),
+        reset: resource.rest
       });
+    }
 
     writeTraits();
     writeRestResources();
@@ -1870,7 +1858,11 @@
 
     function addSpellCard(spell, source) {
       if (!spell) return;
-      const section = spell.level === 'cantrip' ? 'cantrip' : '1';
+      const section = spell.level;
+      const prepared = section === 'cantrip' ? '0' :
+        source.id === 'class' && state.class === 'wizard' && !state.spells.sources.class?.prepared?.includes(spell.id) ? '0' : '1';
+      const ability = abilityKeyFromRussian(source.ability || '');
+      const spellAbility = ability ? '@{' + ability + '_mod}+' : 'spell';
       const uniqueKey = `${section}:${spell.id || spell.name}`;
       if (exportedSpellKeys.has(uniqueKey)) return;
       exportedSpellKeys.add(uniqueKey);
@@ -1880,7 +1872,7 @@
       const normalizedSourceAttributes = sourceAttributes
         .map((sourceAttribute) => {
           const field = String(sourceAttribute?.field || '').trim()
-            || String(sourceAttribute?.name || '').match(/^repeating_spell-(?:cantrip|1)_[^_]+_(.+)$/)?.[1]
+            || String(sourceAttribute?.name || '').match(/^repeating_spell-(?:cantrip|1|2)_[^_]+_(.+)$/)?.[1]
             || '';
           return field ? { ...sourceAttribute, field } : null;
         })
@@ -1924,7 +1916,9 @@
         copiedFields.add(field);
         let current = sourceAttribute.current ?? '';
         if (field === 'spellprepared') {
-          current = section === 'cantrip' ? '0' : '1';
+          current = prepared;
+        } else if (field === 'spell_ability') {
+          current = spellAbility;
         } else if (field === 'spelllevel') {
           // Roll20 uses the literal "cantrip" here. A numeric 0 makes its
           // sheet worker write links to repeating_spell-0 instead of the real
@@ -2014,8 +2008,8 @@
         spelldescription: spellText.description,
         spellathigherlevels: spellText.higherLevels,
         spelloutput: (healingSpell || inferredDamage) ? 'ATTACK' : 'SPELLCARD',
-        spellprepared: section === 'cantrip' ? '0' : '1',
-        spell_ability: 'spell',
+        spellprepared: prepared,
+        spell_ability: spellAbility,
         'details-flag': '0',
         'options-flag': '0'
       };
@@ -2090,7 +2084,8 @@
       upsert('lvl1_slots_total', classHasSpellSlots ? String(slots) : '0');
       if (!classHasSpellSlots) upsert('lvl1_slots_mod', '0');
       const castingAbilityMap = { wizard: 'intelligence', artificer: 'intelligence', apothecary: 'intelligence', cleric: 'wisdom', druid: 'wisdom', ranger: 'wisdom', bard: 'charisma', sorcerer: 'charisma', warlock: 'charisma', paladin: 'charisma' };
-      const castingAbility = castingAbilityMap[state.class] || '';
+      const castingAbility = castingAbilityMap[state.class]
+        || spellSources.map(source => abilityKeyFromRussian(source.ability)).find(Boolean);
       if (castingAbility) {
         upsert('spellcasting_ability', `@{${castingAbility}_mod}+`);
         upsert('spell_attack_bonus', modifier(totalScore(castingAbility)) + 2);

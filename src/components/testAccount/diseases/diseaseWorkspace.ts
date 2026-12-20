@@ -6,7 +6,7 @@ import { diseaseAtFourELevel, fourELevels, isFourELevel } from '../../../utils/d
 import type { DiseaseMechanics, DiseaseWorkspaceStore, DueDiseaseEvent, LocalDiseaseCase } from '../../../types/diseases/disease';
 import { canTrackDisease, diseaseInline, diseaseSearchText, escapeDiseaseHtml as esc, formatDuration, formatGameTime, materialLabels, normalizeDiseaseText, progressionLabels } from '../../../utils/diseases/diseaseCatalog';
 import { diseaseCitationKey, diseaseSourceBook, diseaseSourceSummary, matchesDiseaseSource, sourceKindLabels, sourceScopeLabels, sourceStatusLabels } from '../../../utils/diseases/diseaseSources';
-import { tracksEyebright, advanceDiseaseTime, applyDiseaseCheck, caseState, correctLastDiseaseEvent, createDiseaseCase, incubationMinutes, logDiseaseEvent, MAX_GAME_MINUTE, newDiseaseId, newDiseaseStore, parseDiseaseStore, pendingDiseaseEvents, requestDiseaseRest, resolveDiseaseEvent, rollDiseaseDice, validateMechanics } from '../../../utils/diseases/diseaseProgression';
+import { tracksEyebright, advanceDiseaseTime, applyDiseaseCheck, caseState, correctLastDiseaseEvent, createDiseaseCase, incubationMinutes, logDiseaseEvent, MAX_GAME_MINUTE, newDiseaseId, newDiseaseStore, parseDiseaseStore, pendingDiseaseEvents, requestDiseaseRest, resolveDiseaseEvent, rollDiseaseDice, updateDiseaseMechanics, validateMechanics } from '../../../utils/diseases/diseaseProgression';
 import { accountModePath, defaultAccountMode, isLocalAuthBypassEnabled, isTestAccountConfigured, localAccountPreviewProfile, normalizeAccountRole, testAccountSupabase } from '../../../utils/testAccount';
 const byId = new Map(diseaseEntries.map(e => [e.id, e]));
 const byFamily = new Map<string, typeof diseaseEntries>();
@@ -520,18 +520,7 @@ function mountWorkspace(root: HTMLElement, userId: string): void {
         }
         else if (action === 'case-mechanics') {
             openDialog('Настройки механики случая', `<p class="dw-muted">Настройки изменятся только для этого заражения. При активной болезни новые интервалы отсчитываются от текущего игрового времени. Уже наступившие события обработайте до изменения настроек.</p>${mechanicsForm(c.mechanics)}<label>Причина изменения<textarea name="note" required maxlength="10000" rows="2"></textarea></label>`, data => commit(next => {
-                const current = getCase(next, c.id), before = caseState(current);
-                if (pendingDiseaseEvents(next).some(e => e.caseId === c.id))
-                    throw new Error('Сначала обработайте наступившие события случая.');
-                const m = readMechanics(data);
-                if (m.mode === 'timer' && current.phase === 'active')
-                    throw new Error('Для сюжетного таймера сначала выберите фазу инкубации и задайте срок через коррекцию.');
-                current.mechanics = m;
-                current.nextCheckAt = current.phase === 'active' && m.trigger === 'interval' ? next.minute + m.intervalMinutes! : null;
-                current.nextEffectAt = current.phase === 'active' && m.effectIntervalMinutes ? next.minute + m.effectIntervalMinutes : null;
-                current.pendingRestAt = null;
-                current.lastRestAt = null;
-                logDiseaseEvent(current, next.minute, 'mechanics', `Изменены настройки: ${value(data, 'note')}`, before);
+                updateDiseaseMechanics(next, getCase(next, c.id), readMechanics(data), value(data, 'note'));
             }));
         }
         else if (action === 'case-notes') {

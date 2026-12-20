@@ -1,10 +1,11 @@
 import type { magicItems } from '../data/magicItems';
+import {itemRarityLabels, itemRarityStage, type ItemRarity} from '../../supabase/functions/_shared/itemStageRules';
 
 export type CatalogItem = (typeof magicItems)[number] & { materialMetadataHtml: string };
-export const rarityLabels: Record<string, string> = {
-  Common: 'Обычный', Uncommon: 'Необычный', Rare: 'Редкий',
-  'Very Rare': 'Очень редкий', Legendary: 'Легендарный', Artifact: 'Артефакт',
-};
+const catalogRarities = {
+  Common:'COMMON', Uncommon:'UNCOMMON', Rare:'RARE', 'Very Rare':'VERY_RARE', Legendary:'LEGENDARY', Artifact:'ARTIFACT',
+} as const satisfies Record<CatalogItem['rarity'], ItemRarity>;
+export const rarityLabels = Object.fromEntries(Object.entries(catalogRarities).map(([key, value]) => [key, itemRarityLabels[value]]));
 export const tableLabels: Record<string, string> = { A: 'Магия', Ar: 'Вооружения', I: 'Инструменты', R: 'Реликвии' };
 export const craftingTools: Record<number, string> = {
   0: 'См. инструменты для немагического аналога',
@@ -20,19 +21,23 @@ export const craftingTools: Record<number, string> = {
 export function escapeHtml(value: string): string {
   return value.replace(/[&<>"']/g, character => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[character]!));
 }
-export function renderMagicItemDetails(item: CatalogItem): string {
+export function renderMagicItemDescription(item: CatalogItem): string {
   const rarityClass = item.rarity.toLowerCase().replaceAll(' ', '-');
-  const tools = item.craftingTools.map(index => craftingTools[index]).filter(Boolean);
-  const tables = (Array.isArray(item.table) ? item.table : item.table ? [item.table] : []).map(code => tableLabels[code] || code);
+  const minimumStage = itemRarityStage[catalogRarities[item.rarity]];
   // Descriptions, base analog links and metadata are trusted, repository-owned HTML.
   return `<header class="item-header">
     <h2 id="selected-item-title" tabindex="-1">${escapeHtml(item.name)}</h2>
     <p class="item-name-en" lang="en">${escapeHtml(item.nameEn)}</p>
     <div class="item-badges"><span class="rarity ${rarityClass}">${rarityLabels[item.rarity]}</span><span>${escapeHtml(item.type)}</span></div>
     <p class="attunement-status">${item.attunement ? `Требует настройки${item.attunementRequirement ? ` ${escapeHtml(item.attunementRequirement)}` : ''}` : 'Не требует настройки'}</p>
+    <p><a href="/general-rules#stage-magic-items">Доступен с ${minimumStage}-го этапа</a></p>
   </header>
-  <div class="item-description">${item.description}</div>
-  ${item.developerComment ? `<aside class="developer-comment"><h3>Комментарий разработчика</h3>${item.developerComment}</aside>` : ''}
+  <div class="item-description">${item.description}</div>`;
+}
+export function renderMagicItemReference(item: CatalogItem): string {
+  const tools = item.craftingTools.map(index => craftingTools[index]).filter(Boolean);
+  const tables = (Array.isArray(item.table) ? item.table : item.table ? [item.table] : []).map(code => tableLabels[code] || code);
+  return `${item.developerComment ? `<aside class="developer-comment"><h3>Комментарий разработчика</h3>${item.developerComment}</aside>` : ''}
   <details class="item-reference"><summary>Изготовление и справочные сведения</summary><div class="item-reference-body">
     ${tables.length ? `<p><strong>Таблица:</strong> ${tables.join(', ')}</p>` : ''}
     <p><strong>Вес:</strong> ${escapeHtml(item.weight)}</p>
@@ -40,4 +45,10 @@ export function renderMagicItemDetails(item: CatalogItem): string {
     ${tools.length ? `<p><strong>Инструменты для изготовления:</strong> ${tools.map(escapeHtml).join('; ')}</p>` : ''}
   </div></details>
   ${item.materialMetadataHtml}`;
+}
+export function renderMagicItemDetails(item: CatalogItem): string {
+  const creatures = item.statBlockIds?.length
+    ? `<section aria-label="Статблоки предмета" data-creature-ids="${escapeHtml(JSON.stringify(item.statBlockIds))}"></section>`
+    : '';
+  return renderMagicItemDescription(item) + creatures + renderMagicItemReference(item);
 }

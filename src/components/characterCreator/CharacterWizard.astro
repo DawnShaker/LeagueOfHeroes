@@ -41,6 +41,8 @@ import {
   RARE_LANGUAGES
 } from './config/proficiencies.ts';
 import { EQUIPMENT_PACK_CONTENTS } from './config/equipmentPacks.ts';
+import { classes } from '../../data/classes';
+import { featMagic, moonSpells, innateSpells } from './config/firstLevel.ts';
 import { SPELL_LIMITS } from './config/spellLimits.ts';
 import { CLASS_SPELL_NAME_OVERRIDES } from './config/classSpellOverrides.ts';
 import { SKILL_ALIASES, CLASS_SKILL_OPTIONS } from './config/skills.ts';
@@ -167,6 +169,9 @@ const allResolvedFeatOptions = Array.from(
   ).values()
 );
 
+const maneuvers = classes.find(c => c.id === 'fighter')?.subclasses
+  ?.find(s => s.id === 'battle-master')?.features.find(f => f.name === 'Боевое превосходство')
+  ?.collapsible?.map((item: any) => ({ id: item.title, name: item.title, description: item.description })) ?? [];
 const fightingStyleOptions = buildFightingStyleOptions(featsData);
 
 
@@ -227,6 +232,16 @@ const classSpellOptions = buildClassSpellOptions({
   spellBelongsToClass,
   roll20RowsByName
 });
+
+const listedIds = new Set(Object.values(classSpellOptions).flat().map((spell: any) => spell.id));
+const featGrants = new Set(Object.values(featMagic).flatMap(rule => 'fixed' in rule ? [rule.fixed] : []));
+const additionalSpells = buildClassSpellOptions({
+  classOptions: [{ id: 'additional' }],
+  spells: spells.filter(spell => !listedIds.has(spell.id) &&
+    (spell.level === 'cantrip' || spell.level === '1' || featGrants.has(spell.id))),
+  levels: ['cantrip', '1', '2'],
+  normalizeSpellLevel, normalizeSpellName, spellBelongsToClass: () => true, roll20RowsByName
+}).additional;
 
 // «Посвящённый в магию» должен экспортировать те же полноценные строки
 // Roll20, что и классовые заклинания. Сокращённые объекты без
@@ -322,9 +337,15 @@ const creatorOptions = {
 <script is:inline set:html={roll20EquipmentExportClientRaw}></script>
 <script is:inline set:html={characterStateClientRaw}></script>
 
-<script define:vars={{ materialMetadataHtml, speciesOptions, classOptions, backgroundOptions, featOptions, customLineageGeneralFeatOptions, allSelectableFeatOptions, backgroundSpecialFeatOptions, allResolvedFeatOptions, magicInitiateSpellOptions, creatorOptions, roll20Template, classSpellOptions, classSpellLimits, classFeatureOptions, weaponMasteryOptions, rogueWeaponMasteryIds, bloodCurseOptions, WEAPON_MASTERY_COUNTS, WEAPON_MASTERY_DESCRIPTIONS, equipmentShopItems, EQUIPMENT_PACK_CONTENTS, SKILL_ALIASES, CLASS_SKILL_OPTIONS, GENERIC_BACKGROUND_CHARACTERISTICS, EQUIPMENT_NAME_ALIASES, PACKAGED_EQUIPMENT_NAMES, ROLL20_SKILLS, ROLL20_SKILL_ABILITIES, ALIGNMENTS, CHARACTER_STORAGE_KEY, CREATOR_STEPS, ABILITY_KEYS, POINT_BUY_COSTS, DEFAULT_CHARACTER_STATE }}>
+<script define:vars={{ featMagic, moonSpells, innateSpells, maneuvers, additionalSpells, materialMetadataHtml, speciesOptions, classOptions, backgroundOptions, featOptions, customLineageGeneralFeatOptions, allSelectableFeatOptions, backgroundSpecialFeatOptions, allResolvedFeatOptions, magicInitiateSpellOptions, creatorOptions, roll20Template, classSpellOptions, classSpellLimits, classFeatureOptions, weaponMasteryOptions, rogueWeaponMasteryIds, bloodCurseOptions, WEAPON_MASTERY_COUNTS, WEAPON_MASTERY_DESCRIPTIONS, equipmentShopItems, EQUIPMENT_PACK_CONTENTS, SKILL_ALIASES, CLASS_SKILL_OPTIONS, GENERIC_BACKGROUND_CHARACTERISTICS, EQUIPMENT_NAME_ALIASES, PACKAGED_EQUIPMENT_NAMES, ROLL20_SKILLS, ROLL20_SKILL_ABILITIES, ALIGNMENTS, CHARACTER_STORAGE_KEY, CREATOR_STEPS, ABILITY_KEYS, POINT_BUY_COSTS, DEFAULT_CHARACTER_STATE }}>
+  const spellCatalog = new Map([...Object.values(classSpellOptions).flat(), ...additionalSpells].map(spell => [spell.id, spell]));
+  const castingStats = ['Интеллект', 'Мудрость', 'Харизма'];
   const materialInfo = (kind, id) => materialMetadataHtml[`${kind}:${id}`] || '';
-  const STORAGE_KEY = CHARACTER_STORAGE_KEY;
+  const cloudSync = document.getElementById('character-cloud-sync');
+  const draftStorage = cloudSync ? sessionStorage : localStorage;
+  const STORAGE_KEY = cloudSync
+    ? CHARACTER_STORAGE_KEY + ':cloud:' + new URLSearchParams(location.search).get('character')
+    : CHARACTER_STORAGE_KEY;
   const steps = [...CREATOR_STEPS];
   const abilityKeys = [...ABILITY_KEYS];
   const COST_TABLE = { ...POINT_BUY_COSTS };
@@ -451,7 +472,8 @@ const creatorOptions = {
     state = getStateModule().loadState(
       STORAGE_KEY,
       defaultState,
-      abilityKeys
+      abilityKeys,
+      draftStorage
     );
     Object.keys(state.choices || {}).forEach((key) => {
       if (Array.isArray(state.choices[key])) {
@@ -486,7 +508,7 @@ const creatorOptions = {
   }
 
   function saveState() {
-    getStateModule().saveState(STORAGE_KEY, state);
+    getStateModule().saveState(STORAGE_KEY, state, draftStorage);
     window.dispatchEvent(new CustomEvent('loh:character-state-changed', {
       detail: { state: structuredClone(state) }
     }));
@@ -550,11 +572,12 @@ const creatorOptions = {
 
   function speciesNeedsSpellAbility(species = findSpecies(), variant = findVariant(species)) {
     if (!species || (speciesRequiresVariant(species) && !variant)) return false;
+    if (species.id === 'kobold') return state.choices['species:koboldLegacy']?.[0] === 'sorcery';
+    if (species.id === 'tiefling' || isEladrinSpecies(species) || species.id === 'kender') return true;
     const text = activeSpeciesFeatureText(species, variant);
     return text.includes('интеллект')
       && text.includes('мудрость')
       && text.includes('харизма')
-      && /выбер|выберите/.test(text)
       && /заклинательн|базов.+характерист/.test(text);
   }
 
@@ -580,6 +603,11 @@ const creatorOptions = {
   }
 
   function speciesCantripChoice(species = findSpecies(), variant = findVariant(species)) {
+    if (variant?.nameEn === 'High Elf' || variant?.nameEn === 'Khoravar') {
+      const lists = variant.nameEn === 'High Elf' ? ['wizard'] : ['wizard', 'cleric', 'druid'];
+      return { title: 'Заговор после продолжительного отдыха', optional: true,
+        options: uniqueSpells(lists.flatMap(id => classSpellOptions[id].filter(s => s.level === 'cantrip'))).map(s => s.name) };
+    }
     const identity = `${species?.id || ''} ${species?.name || ''} ${variant?.id || ''} ${variant?.name || ''} ${variant?.nameEn || ''}`
       .toLocaleLowerCase('ru')
       .replace(/ё/g, 'е');
@@ -614,12 +642,8 @@ const creatorOptions = {
       && /(?:^|[\s_-])wood(?:$|[\s_-])|лесной/.test(identity);
   }
 
-  const ADAPTIVE_WEAPONS = [
-    'Боевой топор', 'Булава', 'Длинное копьё', 'Длинный лук', 'Длинный меч',
-    'Дубинка', 'Кинжал', 'Короткий лук', 'Короткий меч', 'Копьё',
-    'Лёгкий арбалет', 'Молот', 'Палица', 'Рапира', 'Ручной топор',
-    'Тяжёлый арбалет', 'Боевой молот', 'Двуручный меч', 'Алебарда'
-  ];
+  const ADAPTIVE_WEAPONS = weaponMasteryOptions.map(weapon => weapon.name)
+    .sort((a, b) => a.localeCompare(b, 'ru'));
 
   function adaptiveSpeciesProficiencyConfig(species = findSpecies(), variant = findVariant(species)) {
     const identity = `${species?.id || ''} ${species?.name || ''} ${species?.nameEn || ''} ${variant?.id || ''} ${variant?.name || ''} ${variant?.nameEn || ''}`
@@ -790,15 +814,6 @@ const creatorOptions = {
       .toLocaleLowerCase('ru')
       .replace(/ё/g, 'е');
     return /kobold|кобольд/.test(identity);
-  }
-
-  function elfTranceChoiceVariant(variant = findVariant(findSpecies())) {
-    const identity = `${variant?.id || ''} ${variant?.name || ''} ${variant?.nameEn || ''}`
-      .toLocaleLowerCase('ru')
-      .replace(/ё/g, 'е');
-    if (/shadar[\s_-]?kai|шадар[\s-]?кай/.test(identity)) return 'Шадар-кай';
-    if (/eladrin|эладрин/.test(identity)) return 'Эладрин';
-    return null;
   }
 
   function preferredRequiredVariantId(species) {
@@ -1205,8 +1220,30 @@ const creatorOptions = {
     return state.customBackground;
   }
 
+  function speciesBenefit(species = findSpecies()) {
+    const title = { goliath: 'Великанье происхождение', shifter: 'Смена формы', simichybrid: 'Животное усиление' }[species?.id];
+    if (!title) return null;
+    const index = species.abilities.findIndex(a => a.title === title);
+    const list = species.abilities[index + 1];
+    if (index < 0 || !list?.description?.includes('•')) return null;
+    const options = list.description.split('•').map(item => item.trim()).filter(Boolean)
+      .map(text => ({ name: text.split('.')[0], text }));
+    const selected = options.find(item => item.name === state.choices['species:benefit']?.[0]);
+    return { title, options, selected, list };
+  }
+
+  function speciesCantripComplete() {
+    const choice = speciesCantripChoice();
+    const current = state.choices['species:cantrip']?.[0];
+    return !choice || (!current && choice.optional) || choice.options.includes(current);
+  }
+
   function getEffectiveAbilities(species, variant) {
-    const abilities = getStateModule().getEffectiveAbilities(species, variant);
+    const benefit = speciesBenefit(species);
+    const abilities = getStateModule().getEffectiveAbilities(species, variant).map(ability =>
+      benefit?.selected && ability.description === benefit.list.description
+        ? { title: benefit.selected.name, description: benefit.selected.text.slice(benefit.selected.name.length + 1).trim() }
+        : ability);
     if (!isWoodHalfElfVariant(species, variant)) return abilities;
     const selectableTitles = new Set([
       'Владение эльфийским оружием',
@@ -1577,6 +1614,7 @@ const creatorOptions = {
 
     const variant = findVariant(species);
     const abilities = effectiveSpeciesAbilities(species, variant);
+    const benefit = speciesBenefit(species);
 
     initialisePhysique(species);
 
@@ -1872,6 +1910,17 @@ const creatorOptions = {
             : ''
         }
 
+        ${benefit ? `
+          <section class="content-section custom-lineage-section">
+            <h3>${escapeHtml(benefit.title)}</h3>
+            <div class="dynamic-option-grid">
+              ${benefit.options.map(option => `<label class="dynamic-option">
+                <input type="radio" name="species-benefit" value="${escapeHtml(option.name)}" ${benefit.selected === option ? 'checked' : ''}>
+                <span>${escapeHtml(option.text)}</span>
+              </label>`).join('')}
+            </div>
+          </section>` : ''}
+
         ${
           speciesNeedsSpellAbility(species, variant)
             ? `
@@ -1936,7 +1985,7 @@ const creatorOptions = {
                 <label class="variant-field">
                   <span>Выберите один заговор</span>
                   <select id="species-cantrip-select">
-                    <option value="" ${(state.choices['species:cantrip'] || [])[0] ? '' : 'selected'} disabled>Выберите заговор</option>
+                    <option value="" ${(state.choices['species:cantrip'] || [])[0] ? '' : 'selected'} ${speciesCantripChoice().optional ? '' : 'disabled'}>${speciesCantripChoice().optional ? 'Оставить исходный заговор' : 'Выберите заговор'}</option>
                     ${speciesCantripChoice(species, variant).options.map((name) => `
                       <option value="${escapeHtml(name)}" ${(state.choices['species:cantrip'] || [])[0] === name ? 'selected' : ''}>${escapeHtml(name)}</option>
                     `).join('')}
@@ -2036,6 +2085,10 @@ const creatorOptions = {
   }
 
   function bindSpeciesDetailEvents() {
+    $$('[name="species-benefit"]').forEach(input => input.addEventListener('change', () => {
+      state.choices['species:benefit'] = [input.value];
+      renderSpeciesDetails();
+    }));
     const species = findSpecies();
     if (!species) return;
 
@@ -2082,6 +2135,7 @@ const creatorOptions = {
       if (!input.checked) return;
       state.choices['species:koboldLegacy'] = [input.value];
       if (input.value !== 'cunning') state.choices['species:skill'] = [];
+      if (input.value !== 'sorcery') delete state.choices['species:spellAbility'];
       saveState();
       renderSpeciesDetails();
       updatePreview();
@@ -2453,7 +2507,7 @@ const creatorOptions = {
   function backgroundGrantsOriginFeat(background = findBackground()) {
     // В конструкторе каждая предыстория предоставляет одну стандартную
     // черту происхождения. Явное правило предыстории может расширить список
-    // особой чертой, но не отменяет двенадцать основных вариантов.
+    // особой чертой, сохраняя доступ к обычным чертам происхождения.
     return Boolean(background);
   }
 
@@ -2507,12 +2561,14 @@ const creatorOptions = {
         return ['fighter', 'paladin'].includes(classId)
           || hasBackground('knight of solamnia');
       case 'strike-of-the-giants':
-        return /воинск.*оруж/.test(classWeapons)
+        return selectedClassFeatureOption('divine-order') === 'protector'
+          || selectedClassFeatureOption('primal-order') === 'warden' || hasApothecaryTheory('Боевой медик')
+          || /воинск.*оруж/.test(classWeapons)
           || hasBackground('giantfoundling');
       case 'initiate-of-high-sorcery':
         return hasBackground('mage of high sorcery');
       case 'scion-of-the-outer-planes':
-        return hasBackground('gate warden');
+        return hasBackground('gate warden', 'astral drifter', 'wildspacer', 'planar philosopher');
       case 'rune-shaper':
         return hasBackground('rune carver');
       case 'strixhaven-initiate':
@@ -2576,11 +2632,20 @@ const creatorOptions = {
       });
     }
 
+    const style = state.choices['classFeature:fighting-style']?.[0];
+    if (classId === 'fighter' && style === 'superior-technique') {
+      groups.push({ id: 'superior-maneuver', name: 'Боевой приём', count: 1, options: maneuvers });
+    }
+    if (classId === 'fighter' && style === 'arcane-warrior') {
+      groups.push({ id: 'style-ability', name: 'Заклинательная характеристика боевого стиля', count: 1,
+        options: castingStats.map(name => ({ id: name, name })) });
+    }
+
     const masteryEntry = Object.entries(WEAPON_MASTERY_COUNTS).find(([key]) =>
       classId === key || classId.includes(key) || className.includes(key)
     );
 
-    if (masteryEntry) {
+    if (masteryEntry && !groups.some(group => group.id === 'weapon-mastery')) {
       const isRogue = classId === 'rogue' || classId.includes('rogue') || /плут/.test(className);
       const allowedMasteryOptions = isRogue
         ? weaponMasteryOptions.filter((option) => rogueWeaponMasteryIds.includes(option.id))
@@ -3433,6 +3498,10 @@ const creatorOptions = {
           : selected.filter((value) => value !== input.value);
       }
 
+      if (group.id === 'fighting-style') {
+        delete state.choices['classFeature:superior-maneuver'];
+        delete state.choices['classFeature:style-ability'];
+      }
       if (group.id === 'paladin-oath' || group.id === 'warlock-patron-path') {
         state.choices['class:subclass'] = [...state.choices[key]];
         state.subclass = state.choices[key][0] || null;
@@ -3443,6 +3512,27 @@ const creatorOptions = {
       renderProfileClassRelationships();
     }));
 
+  }
+
+  function normalizeOriginFeats() {
+    const eligible = (source, options) => {
+      const id = state.choices[source + ':originFeat']?.[0];
+      const feat = options.find(item => item.id === id);
+      return feat && originFeatEligibility(feat) ? [id] : [];
+    };
+    const backgroundSelected = backgroundGrantsOriginFeat() ? eligible('background', featOptions) : [];
+    const speciesSelected = speciesGrantsExtraFeat()
+      ? eligible('species', isCustomLineageSpecies() ? allSelectableFeatOptions : featOptions) : [];
+    if (backgroundSelected[0] && backgroundSelected[0] === speciesSelected[0] && !isRepeatableOriginFeat(backgroundSelected[0])) {
+      speciesSelected.length = 0;
+    }
+    for (const [source, selected] of [['background', backgroundSelected], ['species', speciesSelected]]) {
+      const key = source + ':originFeat';
+      if (!selected.length && state.choices[key]?.length) clearOriginFeatSourceChoices(source);
+      state.choices[key] = selected;
+    }
+    normalizeFeatTraining();
+    return { backgroundSelected, speciesSelected };
   }
 
   function renderOriginFeats(message = '') {
@@ -3461,34 +3551,7 @@ const creatorOptions = {
     const speciesBonusFeat = speciesGrantsExtraFeat();
     const customLineage = isCustomLineageSpecies();
     const backgroundFeatGrant = backgroundGrantsOriginFeat();
-    const backgroundSelected = backgroundFeatGrant
-      ? (state.choices['background:originFeat'] || []).slice(0, 1)
-      : [];
-    const speciesSelected = speciesBonusFeat ? (state.choices['species:originFeat'] || []).slice(0, 1) : [];
-
-    if (backgroundSelected[0]) {
-      const selectedFeat = allResolvedFeatOptions.find((feat) => feat.id === backgroundSelected[0]);
-      if (!selectedFeat || !originFeatEligibility(selectedFeat)) backgroundSelected.length = 0;
-    }
-    if (speciesSelected[0]) {
-      const selectedFeat = allResolvedFeatOptions.find((feat) => feat.id === speciesSelected[0]);
-      if (!selectedFeat || !originFeatEligibility(selectedFeat)) speciesSelected.length = 0;
-    }
-
-    // Старые сохранения могли содержать одну и ту же неповторяемую черту
-    // одновременно от предыстории и от вида. Сохраняем выбор предыстории,
-    // а конфликтующий дополнительный выбор сбрасываем.
-    if (
-      backgroundSelected[0] &&
-      speciesSelected[0] &&
-      backgroundSelected[0] === speciesSelected[0] &&
-      !isRepeatableOriginFeat(backgroundSelected[0])
-    ) {
-      speciesSelected.length = 0;
-    }
-
-    state.choices['background:originFeat'] = backgroundSelected;
-    state.choices['species:originFeat'] = speciesSelected;
+    const { backgroundSelected, speciesSelected } = normalizeOriginFeats();
 
     summary.innerHTML = `
       ${backgroundFeatGrant ? `<div class="origin-feats-summary-card"><span>Предыстория</span><strong>${backgroundSelected.length}/1</strong></div>` : ''}
@@ -3504,15 +3567,9 @@ const creatorOptions = {
     }
 
     if (description) {
-      description.textContent = isCustomBackground()
-        ? '«Своя предыстория» предоставляет одну на выбор из 12 основных черт происхождения.'
-        : backgroundFeatGrant
-        ? (speciesBonusFeat
-          ? 'Предыстория предоставляет одну из 12 стандартных черт происхождения. Вид также даёт дополнительную черту; неповторяемую черту нельзя выбрать из двух источников одновременно.'
-          : 'Выберите одну из 12 стандартных черт происхождения, предоставленных предысторией.')
-        : speciesBonusFeat
-          ? 'Выбранная предыстория не предоставляет черту. Здесь показана только дополнительная черта от вида.'
-          : 'Выбранные предыстория и вид не предоставляют черту. Этап можно продолжить без выбора.';
+      description.textContent = speciesBonusFeat
+        ? 'Выберите черту от предыстории и дополнительную черту от вида. Повторять можно «Одарённый» и «Посвящённый в магию».'
+        : 'Выберите одну черту происхождения. Список учитывает ваш класс и предысторию.';
     }
 
     const backgroundFeatOptions = getBackgroundOriginFeatOptions();
@@ -3603,8 +3660,7 @@ const creatorOptions = {
       // Единственный источник истины — state. DOM никогда не переключаем вручную.
       // Повторный клик по уже выбранной черте снимает выбор; клик по другой заменяет его.
       state.choices[key] = current === value ? [] : [value];
-      state.choices['feat:skills'] = [];
-      state.choices['feat:tools'] = [];
+      normalizeFeatTraining();
       state.choices['feat:languages'] = [];
 
       saveState();
@@ -3646,6 +3702,70 @@ const creatorOptions = {
       customSearch.oninput = renderCustomLineageTable;
     }
     renderOriginFeatExtraChoices();
+    const notes = $('#origin-feat-notes');
+    notes.textContent = featCheckBonuses().map(checkBonusDescription).join(' ');
+    notes.hidden = !notes.textContent;
+  }
+
+  function additionalFeatChoices() {
+    const choices = [];
+    for (const entry of selectedOriginFeatEntries()) {
+      const { id, source, feat } = entry;
+      const key = 'feat:' + source + ':';
+      const add = (suffix, title, options, count = 1) => choices.push({
+        id: key + suffix, source: feat.name, title, options, count
+      });
+      const styles = classFeatureOptions.fighter.find(group => group.id === 'fighting-style').options;
+      if (id === 'fighting-initiate') {
+        add('style', 'Боевой стиль', styles.filter(style => style.id !== selectedClassFeatureOption('fighting-style'))
+          .map(style => ({ value: style.id, label: style.name })));
+      }
+      const style = id === 'fighting-initiate' && state.choices[key + 'style']?.[0];
+      if (style === 'superior-technique' || id === 'martial-adept') {
+        add('maneuvers', 'Боевые приёмы', maneuvers.map(m => m.name)
+          .filter(name => name !== selectedClassFeatureOption('superior-maneuver')), id === 'martial-adept' ? 2 : 1);
+      }
+      if (featMagic[id] || style === 'arcane-warrior' ||
+        ['rune-shaper', 'strixhaven-initiate', 'initiate-of-high-sorcery', 'genie-magic', 'gift-of-gem-dragon', 'mythal-touched'].includes(id)) {
+        add('spell-ability', ['gift-of-gem-dragon', 'mythal-touched'].includes(id) ? 'Характеристика для Сл' : 'Заклинательная характеристика', castingStats);
+      }
+      if (id === 'initiate-of-high-sorcery') add('moon', 'Луна Кринна', Object.keys(moonSpells));
+      if (id === 'portal-jumper' || id === 'spell-resistant') {
+        const damage = ['Некротический', 'Психический', 'Излучение'];
+        if (id === 'spell-resistant') damage.push('Звук');
+        add('resistance', 'Сопротивление урону', damage);
+      }
+      if (id === 'poisoner') add('poison-stat', 'Характеристика для Сл яда', ['Ловкость', 'Интеллект']);
+      if (id === 'inspiring-leader') add('leadership', 'Характеристика для временных хитов', ['Мудрость', 'Харизма']);
+      if (id === 'observant' || id === 'keen-mind') {
+        add('proficiency', 'Навык или компетентность при повторном выборе', id === 'observant'
+          ? ['Проницательность', 'Расследование', 'Восприятие']
+          : ['Магия', 'История', 'Расследование', 'Природа', 'Религия']);
+      }
+      if (id === 'resilient') {
+        const known = findClass()?.proficiencies?.savingThrows || [];
+        add('save', 'Владение спасброском', Object.values(ABILITY_NAMES).filter(name => !known.includes(name)));
+      }
+      if (id === 'weapon-master') {
+        const selected = state.choices['classFeature:weapon-mastery'] || [];
+        const martial = findClass()?.proficiencies?.weapons?.includes('Воинское оружие') ||
+          selectedClassFeatureOption('divine-order') === 'protector' || selectedClassFeatureOption('primal-order') === 'warden' ||
+          hasApothecaryTheory('Боевой медик');
+        add('mastery', 'Оружейный приём', weaponMasteryOptions.filter(w => !selected.includes(w.id) &&
+          (martial || w.category === 'simple' || (state.class === 'rogue' && rogueWeaponMasteryIds.includes(w.id))
+            || (state.class === 'monk' && ['shortsword', 'scimitar', 'hand-crossbow'].includes(w.id))
+            || (state.class === 'apothecary' && ['shortsword', 'hand-crossbow'].includes(w.id))
+            || selectedAdaptiveWeapons().includes('Оружие: ' + w.name))).map(w => ({value: w.name, label: w.name + ' — ' + w.detail})));
+      }
+    }
+    return choices;
+  }
+
+  function completeChoice(choice) {
+    const selected = state.choices[choice.id] || [];
+    const allowed = normalizeOptions(choice.options).map(option => option.value);
+    return selected.length === choice.count && new Set(selected).size === choice.count &&
+      selected.every(value => allowed.includes(value));
   }
 
   function renderOriginFeatExtraChoices() {
@@ -3656,7 +3776,9 @@ const creatorOptions = {
     const scionEntries = selectedOriginFeatEntries().filter((entry) => entry.id === 'scion-of-the-outer-planes');
     const giantStrikeEntries = selectedOriginFeatEntries().filter((entry) => entry.id === 'strike-of-the-giants');
     const activeMagicSources = new Set(magicEntries.map((entry) => entry.source));
+    const extraChoices = additionalFeatChoices();
     const activeSpellAbilitySources = new Set([
+      ...extraChoices.filter(choice => choice.id.endsWith(':spell-ability')).map(choice => choice.id.split(':')[1]),
       ...magicEntries.map((entry) => entry.source),
       ...artificerInitiateEntries.map((entry) => entry.source)
     ]);
@@ -3677,7 +3799,7 @@ const creatorOptions = {
         delete state.choices[`feat:${source}:giant-strike`];
       }
     });
-    if (!magicEntries.length && !artificerInitiateEntries.length && !scionEntries.length && !giantStrikeEntries.length) {
+    if (!extraChoices.length && !magicEntries.length && !artificerInitiateEntries.length && !scionEntries.length && !giantStrikeEntries.length) {
       container.innerHTML = '';
       return;
     }
@@ -3750,7 +3872,7 @@ const creatorOptions = {
         source: `Черта: ${entry.feat.name} (${sourceNames[entry.source]})`
       });
     }
-    renderBackgroundChoiceCards(container, choices);
+    renderBackgroundChoiceCards(container, [...choices, ...extraChoices]);
   }
 
   function originFeatsComplete() {
@@ -3761,9 +3883,13 @@ const creatorOptions = {
       && (!speciesGrantsExtraFeat() || Boolean(speciesId))
       && !(backgroundId && speciesId && backgroundId === speciesId && !isRepeatableOriginFeat(backgroundId));
     if (!basicComplete) return false;
+    if (backgroundId && !featOptions.some(feat => feat.id === backgroundId)) return false;
+    const eligibleSpeciesFeats = isCustomLineageSpecies() ? allSelectableFeatOptions : featOptions;
+    if (speciesId && (!speciesGrantsExtraFeat() || !eligibleSpeciesFeats.some(feat => feat.id === speciesId))) return false;
     const magicEntries = selectedOriginFeatEntries().filter((entry) => entry.id === 'magic-initiate');
     const magicLists = magicEntries.map((entry) => (state.choices[`feat:${entry.source}:magic-list`] || [])[0]).filter(Boolean);
-    const magicComplete = new Set(magicLists).size === magicLists.length
+    const magicComplete = magicLists.every(list => ['cleric', 'druid', 'wizard'].includes(list))
+      && new Set(magicLists).size === magicLists.length
       && magicEntries.every((entry) =>
         (state.choices[`feat:${entry.source}:magic-list`] || []).length === 1
         && (state.choices[`feat:${entry.source}:spell-ability`] || []).length === 1
@@ -3774,14 +3900,17 @@ const creatorOptions = {
     );
     const scionEntries = selectedOriginFeatEntries().filter((entry) => entry.id === 'scion-of-the-outer-planes');
     const scionComplete = scionEntries.every((entry) =>
-      (state.choices[`feat:${entry.source}:scion-plane`] || []).length === 1
-      && (state.choices[`feat:${entry.source}:scion-spell-ability`] || []).length === 1
+      SCION_PLAN_OPTIONS.some(plan => plan.value === state.choices[`feat:${entry.source}:scion-plane`]?.[0])
+      && castingStats.includes(state.choices[`feat:${entry.source}:scion-spell-ability`]?.[0])
     );
     const giantStrikeEntries = selectedOriginFeatEntries().filter((entry) => entry.id === 'strike-of-the-giants');
     const giantStrikeComplete = giantStrikeEntries.every((entry) =>
-      (state.choices[`feat:${entry.source}:giant-strike`] || []).length === 1
+      GIANT_STRIKE_OPTIONS.some(strike => strike.value === state.choices[`feat:${entry.source}:giant-strike`]?.[0])
     );
-    return magicComplete && artificerInitiateComplete && scionComplete && giantStrikeComplete;
+    return magicComplete && artificerInitiateComplete && scionComplete && giantStrikeComplete
+      && [...magicEntries, ...artificerInitiateEntries].every(entry => castingStats.includes(state.choices['feat:' + entry.source + ':spell-ability']?.[0]))
+      && additionalFeatChoices().every(completeChoice)
+      && selectedOriginFeatEntries().every(entry => originFeatEligibility(entry.feat));
   }
 
   function renderBackgroundChoiceCards(container, choices) {
@@ -3915,7 +4044,7 @@ const creatorOptions = {
         }).join('')}
       </div>`;
 
-    $$('[data-random-choice]').forEach((button) => button.addEventListener('click', () => {
+    container.querySelectorAll('[data-random-choice]').forEach((button) => button.addEventListener('click', () => {
       const id = button.dataset.randomChoice;
       const choice = choices.find((item) => item.id === id);
       if (!choice) return;
@@ -3930,7 +4059,7 @@ const creatorOptions = {
       renderBackgroundDetails();
     }));
 
-    $$('[data-background-choice]').forEach((input) => input.addEventListener('change', () => {
+    container.querySelectorAll('[data-background-choice]').forEach((input) => input.addEventListener('change', () => {
       const id = input.dataset.backgroundChoice;
       const choice = choices.find((item) => item.id === id);
       let selected = Array.isArray(state.choices[id]) ? [...state.choices[id]] : [];
@@ -3951,12 +4080,13 @@ const creatorOptions = {
       } else selected = selected.filter((value) => value !== input.value);
 
       state.choices[id] = selected;
+      if (id.endsWith(':style')) delete state.choices[id.replace(/:style$/, ':maneuvers')];
       saveState();
       if (input.closest('#origin-feats-extra-choices')) renderOriginFeats();
       else renderBackgroundDetails();
     }));
 
-    $$('[data-custom-characteristic]').forEach((field) => field.addEventListener('input', () => {
+    container.querySelectorAll('[data-custom-characteristic]').forEach((field) => field.addEventListener('input', () => {
       const key = field.dataset.customCharacteristic;
       const index = Number(field.dataset.customCharacteristicIndex);
       const choice = choices.find((item) => characteristicConfigs[item.id]?.key === key);
@@ -4130,7 +4260,7 @@ const creatorOptions = {
 
     const portrait = $('#preview-portrait');
     if (portrait) {
-      const nextPortrait = characterClass?.portrait || species?.portrait || '/images/classes/fighter.png';
+      const nextPortrait = characterClass?.portrait || species?.portrait || '/images/classes/fighter.webp';
       if (portrait.getAttribute('src') !== nextPortrait) {
         portrait.src = nextPortrait;
       }
@@ -4145,6 +4275,7 @@ const creatorOptions = {
 
     $$('.species-card').forEach((card) => {
       card.classList.toggle('is-selected', card.dataset.speciesId === state.species);
+      card.setAttribute('aria-pressed', String(card.dataset.speciesId === state.species));
     });
 
     $$('.class-card').forEach((card) => {
@@ -4155,6 +4286,7 @@ const creatorOptions = {
 
     $$('.background-card').forEach((card) => {
       card.classList.toggle('is-selected', card.dataset.backgroundId === state.background);
+      card.setAttribute('aria-pressed', String(card.dataset.backgroundId === state.background));
     });
 
     updateForgeTheme();
@@ -4290,7 +4422,7 @@ const creatorOptions = {
 
   function spellByName(name, level = null) {
     const normalized = normalizeSpellNameClient(name);
-    const pools = Object.values(classSpellOptions).flat();
+    const pools = [...spellCatalog.values()];
     return pools.find((spell) => normalizeSpellNameClient(spell.name) === normalized && (!level || spell.level === level)) || null;
   }
 
@@ -4301,123 +4433,19 @@ const creatorOptions = {
 
   function getSpeciesSpellSource() {
     const species = findSpecies();
-    if (!species) return null;
-
     const variant = findVariant(species);
-    const abilities = getEffectiveAbilities(species, variant);
-    const abilityText = abilities
-      .map((ability) => `${ability?.title || ''} ${ability?.description || ''}`)
-      .join(' ')
-      .toLocaleLowerCase('ru');
-
-    const allCantrips = uniqueSpells(Object.values(classSpellOptions)
-      .flat()
-      .filter((spell) => spell.level === 'cantrip'));
-
-    // В расовых описаниях заклинания часто записаны обычным текстом.
-    // Берём только формулировки «знаете/изучаете заговор», чтобы не
-    // подтягивать заклинания 3-го и 5-го уровней из таблиц происхождения.
-    let explicitlyKnown = allCantrips.filter((spell) => {
-      const name = String(spell.name || '').toLocaleLowerCase('ru');
-      return abilityText.includes(`знаете заговор ${name}`)
-        || abilityText.includes(`изучаете заговор ${name}`)
-        || abilityText.includes(`вам известен заговор ${name}`)
-        || abilityText.includes(`знаете заговором ${name}`)
-        || abilityText.includes(`изучаете заговором ${name}`);
-    });
-    const selectedSpeciesCantrip = (state.choices['species:cantrip'] || [])[0];
-    if (selectedSpeciesCantrip) {
-      explicitlyKnown = uniqueSpells([
-        ...explicitlyKnown,
-        spellByName(selectedSpeciesCantrip, 'cantrip')
-      ]);
-    }
-
-    const speciesName = `${species.id || ''} ${species.name || ''} ${species.nameEn || ''}`;
-    const isTiefling = /tiefling|тифлинг/i.test(speciesName);
-    const isHexblood = /hexblood|ведьмовская\s+кровь/i.test(speciesName);
-
-    if (isHexblood) {
-      const fixed = uniqueSpells([
-        spellByName('Маскировка', '1'),
-        spellByName('Сглаз', '1')
-      ]);
-      if (fixed.length) {
-        return {
-          id: 'species-hexblood-magic',
-          category: 'Вид',
-          title: 'Ведьмовская кровь — Ведьмовская магия',
-          description: `«Маскировка» и «Сглаз» всегда подготовлены. Каждое можно один раз наложить без траты ячейки. Заклинательная характеристика: ${(state.choices['species:spellAbility'] || [])[0] || 'не выбрана'}.`,
-          limits: { cantrip: 0, level1: 0 },
-          fixed,
-          options: []
-        };
-      }
-    }
-
-    if (isCoreElfSpecies(species) && isCoreElfVariant(variant)) {
-      const lineageCantripName = {
-        drow: 'Пляшущие огоньки',
-        'high-elf': 'Фокусы',
-        'wood-elf': 'Искусство друидов'
-      }[variant?.id || 'high-elf'];
-      const lineageCantrip = spellByName(lineageCantripName, 'cantrip');
-      if (!lineageCantrip) return null;
-      return {
-        id: `species-elf-${variant?.id || 'high-elf'}`,
-        category: 'Вид',
-        title: `Эльф — ${variant?.name || 'Высший эльф'}`,
-        description: 'Заговор автоматически получен от выбранного происхождения эльфа.',
-        limits: { cantrip: 0, level1: 0 },
-        fixed: [lineageCantrip],
-        options: []
-      };
-    }
-
-    if (isCoreGnomeSpecies(species) && isCoreGnomeVariant(variant)) {
-      const fixed = variant?.id === 'rock-gnome'
-        ? uniqueSpells([
-            spellByName('Починка', 'cantrip'),
-            spellByName('Фокусы', 'cantrip')
-          ])
-        : uniqueSpells([
-            spellByName('Малая иллюзия', 'cantrip'),
-            spellByName('Разговор с животными', '1') || spellByName('Разговор с животными')
-          ]);
-      if (!fixed.length) return null;
-      return {
-        id: `species-gnome-${variant?.id || 'forest-gnome'}`,
-        category: 'Вид',
-        title: `Гном — ${variant?.name || 'Лесной гном'}`,
-        description: `Заклинания автоматически получены от выбранного гномьего происхождения. Заклинательная характеристика: ${(state.choices['species:spellAbility'] || [])[0] || 'не выбрана'}.`,
-        limits: { cantrip: 0, level1: 0 },
-        fixed,
-        options: []
-      };
-    }
-
-    if (isTiefling && isCoreTieflingVariant(variant)) {
-      const lineageCantripName = {
-        'abyssal-tiefling': 'Ядовитые брызги',
-        'chthonic-tiefling': 'Леденящее прикосновение',
-        'infernal-tiefling': 'Огненный снаряд'
-      }[variant?.id || 'infernal-tiefling'];
-      const lineageCantrip = spellByName(lineageCantripName, 'cantrip');
-      const thaumaturgy = spellByName('Чудотворство', 'cantrip');
-      const fixed = uniqueSpells([thaumaturgy, lineageCantrip]);
-      if (!fixed.length) return null;
-
-      return {
-        id: `species-tiefling-${variant?.id || 'infernal-tiefling'}`,
-        category: 'Вид',
-        title: `Тифлинг — ${variant?.name || 'Инфернальный тифлинг'}`,
-        description: 'Заговоры автоматически получены от выбранного происхождения исчадия.',
-        limits: { cantrip: 0, level1: 0 },
-        fixed,
-        options: []
-      };
-    }
-
+    if (!species || (speciesRequiresVariant(species) && !variant)) return null;
+    const lineage = species.id + '/' + (variant?.nameEn || '');
+    const chosen = state.choices['species:cantrip']?.[0];
+    const choice = speciesCantripChoice(species, variant);
+    const selected = choice?.options.includes(chosen) && spellByName(chosen, 'cantrip');
+    const fixed = uniqueSpells([
+      ...(innateSpells[species.id] || []).map(id => spellCatalog.get(id)),
+      ...(selected ? [selected] : (innateSpells[lineage] || []).map(id => spellCatalog.get(id)))
+    ]);
+    const ability = speciesNeedsSpellAbility(species, variant) ? state.choices['species:spellAbility']?.[0]
+      : ({ aasimar: 'Харизма', 'elf/Pallid': 'Мудрость', 'halfelf/Drow': 'Харизма',
+        'halfelf/Lunar/Solar': 'Интеллект', 'halfling/Lotusden': 'Мудрость' })[variant ? lineage : species.id];
     if (
       isKoboldSpecies(species)
       && (state.choices['species:koboldLegacy'] || [])[0] === 'sorcery'
@@ -4426,7 +4454,7 @@ const creatorOptions = {
         (classSpellOptions.sorcerer || []).filter((spell) => spell.level === 'cantrip')
       );
       return {
-        id: 'species-kobold-sorcery',
+        id: 'species-kobold-sorcery', ability,
         category: 'Вид',
         title: 'Кобольд — Драконье чародейство',
         description: 'Выберите один заговор из списка заклинаний чародея.',
@@ -4436,15 +4464,18 @@ const creatorOptions = {
       };
     }
 
-    if (!explicitlyKnown.length) return null;
+    if (!fixed.length) return null;
+    const note = species.id === 'yuan-ti' ? '«Дружба с животными» действует только на змей.'
+      : species.id === 'hexblood' ? 'Каждое из этих заклинаний можно наложить один раз без траты ячейки до следующего продолжительного отдыха.'
+      : 'Получены от выбранного вида и не занимают места в списке класса.';
 
     return {
       id: `species-${species.id || 'selected'}`,
       category: 'Вид',
       title: [species.name, variant?.name].filter(Boolean).join(' — '),
-      description: 'Заклинания и заговоры, автоматически полученные от выбранного вида.',
+      ability, description: [note, ability && 'Заклинательная характеристика — ' + ability + '.'].filter(Boolean).join(' '),
       limits: { cantrip: 0, level1: 0 },
-      fixed: explicitlyKnown,
+      fixed,
       options: []
     };
   }
@@ -4510,16 +4541,17 @@ const creatorOptions = {
       .some((entry) => entry.id === 'strixhaven-initiate');
     const backgroundSpellTableUnlocked =
       !backgroundRequiresStrixhavenFeat || hasStrixhavenFeat;
-    const backgroundLevel1Names = (backgroundSpellTableUnlocked
-      ? background?.spellTable?.spells || []
-      : [])
-      .filter((row) => /1/.test(String(row.level || '')))
-      .flatMap((row) => row.spells || []);
     const backgroundAdded = uniqueSpells(withSpellAvailability(
-      backgroundLevel1Names.map((name)=>spellByName(name,'1')),
-      `Предыстория: ${background?.name || 'не указана'}`
+      (backgroundSpellTableUnlocked ? background?.spellTable?.spells || [] : []).flatMap(row => {
+        const level = /^заговор/i.test(row.level) ? 'cantrip' : /^1\b/.test(row.level) ? '1' : null;
+        if (!level) return [];
+        return row.spells.map(name => spellByName(name === 'Невидимое письмо' ? 'Иллюзорные письмена' : name, level));
+      }),
+      'Предыстория: ' + background?.name
     ));
-    classOptions = uniqueSpells([...classOptions, ...backgroundAdded]);
+    const mending = state.class === 'artificer' && spellCatalog.get('mending');
+    classOptions = uniqueSpells([...classOptions, ...backgroundAdded]).filter(spell =>
+      !theorySpellIds.has(spell.id) && ![mending?.id, rangerHuntersMark?.id, druidSpeakWithAnimals?.id].includes(spell.id));
     if (Number(base.cantrips||0) || Number(base.level1||0)) sources.push({
       id:'class', category:'Класс', title:className, spellLabel:`Класс: ${className}`, description:backgroundAdded.length
         ? `Список класса дополнен заклинаниями предыстории «${background?.name}».`
@@ -4529,6 +4561,11 @@ const creatorOptions = {
       limits:{cantrip:Number(base.cantrips||0), level1:Number(base.level1||0)}, options:classOptions
     });
 
+    if (mending) sources.push({
+      id: 'class-feature-artificer-mending', category: 'Умение класса', title: 'Магия вещей',
+      description: 'Артефактор знает «Починку» дополнительно к двум выбранным заговорам.',
+      limits: { cantrip: 0, level1: 0 }, fixed: [mending], options: []
+    });
     if (rangerHuntersMark) {
       const sourceLabel = 'Умение класса: Избранный враг';
       sources.push({
@@ -4621,7 +4658,7 @@ const creatorOptions = {
       if (!entry.listId) continue;
       const classLabel = magicInitiateClassLabel(entry.listId);
       const sourceLabel = magicInitiateSourceLabel(entry.listId, entry.ability);
-      sources.push({ id:`feat-${entry.source}`, category:'Черта', title:`${entry.feat.name}: ${classLabel}`, spellLabel:sourceLabel, description:`Заклинательная характеристика: ${entry.ability || 'не выбрана'}.`, limits:{cantrip:2,level1:1}, options:uniqueSpells(withSpellAvailability(magicInitiateSpellOptions[entry.listId] || [], sourceLabel)) });
+      sources.push({ id:`feat-${entry.source}`, category:'Черта', title:`${entry.feat.name}: ${classLabel}`, spellLabel:sourceLabel, description:`Заклинательная характеристика: ${entry.ability || 'не выбрана'}.`, ability: entry.ability, limits:{cantrip:2,level1:1}, options:uniqueSpells(withSpellAvailability(magicInitiateSpellOptions[entry.listId] || [], sourceLabel)) });
     }
 
     const feats = selectedOriginFeatEntries();
@@ -4633,7 +4670,7 @@ const creatorOptions = {
       const options = (classSpellOptions.artificer || [])
         .filter((spell) => spell.level === 'cantrip' || spell.level === '1');
       sources.push({
-        id: `feat-artificer-initiate-${artificerInitiateEntry.source}`,
+        id: `feat-artificer-initiate-${artificerInitiateEntry.source}`, ability: spellAbility,
         category: 'Черта',
         title: 'Посвящённый в артефакторство',
         spellLabel: sourceLabel,
@@ -4651,7 +4688,7 @@ const creatorOptions = {
       if (plan && cantrip) {
         const sourceLabel = `Черта: Наследник внешних планов (${plan.label}, ${spellAbility || 'характеристика не выбрана'})`;
         sources.push({
-          id: `feat-scion-${scionEntry.source}`,
+          id: `feat-scion-${scionEntry.source}`, ability: spellAbility,
           category: 'Черта',
           title: `Наследник внешних планов: ${plan.label}`,
           spellLabel: sourceLabel,
@@ -4663,8 +4700,15 @@ const creatorOptions = {
       }
     }
     if (hasFeat('initiate-of-high-sorcery')) {
-      const lunar=['Диссонирующий шёпот','Псевдожизнь','Сглаз','Луч болезни','Сверкающие брызги','Маскировка','Падение пёрышком','Скороход','Понимание языков','Обнаружение зла и добра','Защита от зла и добра','Щит'];
-      sources.push({id:'feat-high-sorcery',category:'Черта',title:'Посвящённый в Высшее волшебство',spellLabel:'Черта: Посвящённый в Высшее волшебство',description:'Выберите 1 заговор волшебника и 2 заклинания выбранной луны.',limits:{cantrip:1,level1:2},options:uniqueSpells([...(classSpellOptions.wizard||[]).filter((s)=>s.level==='cantrip'),...lunar.map((n)=>spellByName(n,'1'))])});
+      const entry = feats.find(entry => entry.id === 'initiate-of-high-sorcery');
+      const moon = state.choices['feat:' + entry.source + ':moon']?.[0];
+      const lunar = (moonSpells[moon] || []).map(id => spellCatalog.get(id));
+      sources.push({
+        id: 'feat-high-sorcery', category: 'Черта', title: entry.feat.name,
+        description: 'Выберите заговор волшебника и два заклинания луны ' + (moon || 'Кринна') + '.',
+        limits: { cantrip: 1, level1: 2 },
+        options: uniqueSpells([...classSpellOptions.wizard.filter(spell => spell.level === 'cantrip'), ...lunar])
+      });
     }
     if (hasFeat('rune-shaper')) {
       const runeSpells = [
@@ -4701,8 +4745,50 @@ const creatorOptions = {
       const opts=[...cfg[0].map((n)=>spellByName(n,'cantrip')),...cfg[1].flatMap((id)=>(classSpellOptions[id]||[]).filter((s)=>s.level==='1'))];
       sources.push({id:'feat-strixhaven',category:'Черта',title:`Поступивший в Стриксхейвен${college?` (${college})`:''}`,spellLabel:`Предыстория: ${background?.name || (college ? `Студент ${college}` : 'Стриксхейвен')}`,description:'Выберите 2 заговора факультета и 1 заклинание 1 уровня из разрешённых списков.',limits:{cantrip:2,level1:1},options:uniqueSpells(opts)});
     }
+    for (const entry of feats) {
+      const ability = state.choices['feat:' + entry.source + ':spell-ability']?.[0];
+      const existing = { 'initiate-of-high-sorcery': 'feat-high-sorcery', 'rune-shaper': 'feat-rune-shaper',
+        'strixhaven-initiate': 'feat-strixhaven' }[entry.id];
+      const source = existing && sources.find(source => source.id === existing);
+      if (source) {
+        source.ability = ability;
+        if (ability) source.description += ' Заклинательная характеристика — ' + ability + '.';
+      }
+      const rule = featMagic[entry.id];
+      if (!rule) continue;
+      const options = [];
+      const fixed = spellCatalog.get(rule.fixed);
+      const alternate = rule.alternate && (sources.some(s => s.fixed?.some(spell => spell.id === rule.fixed)) ||
+        sources.some(s => state.spells.sources[s.id]?.cantrip?.includes(rule.fixed)));
+      const lists = alternate ? [rule.alternate] : rule.cantrips;
+      if (lists) options.push(...lists.flatMap(id => classSpellOptions[id])
+        .filter(spell => spell.level === 'cantrip' && (!rule.school || spell.school === rule.school)));
+      if (rule.schools || rule.rituals) options.push(...[...spellCatalog.values()].filter(spell =>
+        spell.level === '1' && (rule.rituals ? /ритуал/i.test(spell.castingTime) : rule.schools.includes(spell.school))));
+      if (rule.alignment) {
+        const list = state.alignment?.endsWith('-evil') ? 'warlock' : state.alignment?.endsWith('-good') ? 'cleric' : 'druid';
+        options.push(...classSpellOptions[list].filter(spell => spell.level === '1'));
+      }
+      sources.push({
+        id: 'feat-' + entry.id, category: 'Черта', title: entry.feat.name, ability,
+        spellLabel: 'Черта: ' + entry.feat.name,
+        description: 'Заклинательная характеристика — ' + (ability || 'не выбрана') + '.',
+        limits: { cantrip: lists ? 1 : 0, level1: rule.rituals || (rule.schools || rule.alignment ? 1 : 0) },
+        fixed: fixed && !alternate ? [fixed] : [], options: uniqueSpells(options)
+      });
+    }
+    const styleFeat = feats.find(entry => entry.id === 'fighting-initiate' &&
+      state.choices['feat:' + entry.source + ':style']?.[0] === 'arcane-warrior');
+    if (selectedClassFeatureOption('fighting-style') === 'arcane-warrior' || styleFeat) {
+      const ability = styleFeat ? state.choices['feat:' + styleFeat.source + ':spell-ability']?.[0]
+        : selectedClassFeatureOption('style-ability');
+      sources.push({ id: 'style-arcane-warrior', category: 'Боевой стиль',
+        title: classFeatureOptions.fighter.find(group => group.id === 'fighting-style').options.find(o => o.id === 'arcane-warrior').name,
+        description: 'Выберите два заговора волшебника. Заклинательная характеристика — ' + (ability || 'не выбрана') + '.',
+        ability, limits: { cantrip: 2, level1: 0 }, options: classSpellOptions.wizard.filter(spell => spell.level === 'cantrip') });
+    }
     const invocation = selectedClassFeatureOption('eldritch-invocation');
-    if (invocation?.id === 'pact-of-the-tome') {
+    if (invocation === 'pact-of-the-tome') {
       const allSpellOptions = uniqueSpells(Object.values(classSpellOptions).flat());
       const pactTomeOptions = allSpellOptions
         .filter((spell) =>
@@ -4736,7 +4822,7 @@ const creatorOptions = {
       });
     }
     if (invocation === 'armor-of-shadows') {
-      const mageArmor = spellByName('Доспех мага', '1');
+      const mageArmor = spellByName('Доспехи мага', '1');
       if (mageArmor) sources.push({
         id: 'class-feature-armor-shadows', category: 'Умение класса', title: 'Доспехи теней', spellLabel: 'Умение класса: Доспехи теней',
         description: 'Вы можете накладывать «Доспех мага» на себя без траты ячейки заклинаний.',
@@ -4771,62 +4857,49 @@ const creatorOptions = {
   }
 
 
-  function selectedSkilledFeatCount() {
-    return selectedOriginFeats().filter((feat) => {
-      const id = String(feat?.id || '').toLocaleLowerCase('ru');
-      const name = String(feat?.name || '').toLocaleLowerCase('ru');
-      return id === 'skilled' || /одар[её]нн|умелост/.test(name);
-    }).length;
+  function normalizeFeatTraining() {
+    const ids = selectedOriginFeatEntries().map(entry => entry.id);
+    getStateModule().normalizeFeatTraining(ids, creatorOptions, state.choices);
+    // Старые черновики могли дать владение за простое упоминание навыка.
+    const expertise = getExpertiseConfiguration();
+    state.choices[expertise.key] = (state.choices[expertise.key] || [])
+      .filter(skill => expertise.allowed.includes(skill)).slice(0, expertise.count);
+  }
+
+  function featCheckBonuses() {
+    return getStateModule().featCheckBonuses(selectedOriginFeatEntries());
+  }
+
+  function checkBonusDescription(bonus) {
+    const checks = bonus.skills.map(skillDisplayName);
+    const last = checks.pop();
+    return bonus.name + '. При проверке навыка ' + checks.join(', ') + ' или ' + last +
+      ' можно добавить 1д4 даже без владения. Черта не даёт владения этими навыками.';
+  }
+
+  function getFeatResources() {
+    return getStateModule().featResources(selectedOriginFeatEntries(), getSpellSources(), state.spells.sources);
+  }
+
+  function featProficiencies() {
+    return getStateModule().featProficiencies(selectedOriginFeatEntries().map(entry => entry.id), creatorOptions, state.choices);
   }
 
   function skilledSharedChoiceLimit() {
-    return selectedSkilledFeatCount() * 3;
+    return featProficiencies().flexible;
   }
 
   function skilledSharedSelectedCount() {
-    const skills = Array.isArray(state.choices['feat:skills']) ? state.choices['feat:skills'] : [];
-    const tools = Array.isArray(state.choices['feat:tools']) ? state.choices['feat:tools'] : [];
-    return new Set([...skills, ...tools]).size;
+    return featProficiencies().used;
   }
 
   function getFeatSkillConfiguration() {
-    const feats = selectedOriginFeats();
-    if (!feats.length) return { key: 'feat:skills', count: 0, allowed: [] };
-    let count = 0;
-    const allowed = new Set();
-    for (const feat of feats) {
-      const featText = [feat.name, ...(feat.effects || [])].join(' ');
-      const mentioned = skillsMentioned(featText);
-      const normalizedId = String(feat.id || '').toLowerCase();
-      const normalizedName = String(feat.name || '').toLocaleLowerCase('ru');
-
-      // «Ваятель рун» не даёт владение навыком. В описании черты могут
-      // встречаться названия навыков, но они не должны создавать выбор
-      // в колонке «Черта» на этапе навыков.
-      if (
-        normalizedId === 'rune-shaper'
-        || normalizedId === 'rune-carver'
-        || /ваятель\s+рун|резчик\s+рун|rune\s+(?:shaper|carver)/i.test(normalizedName)
-      ) {
-        continue;
-      }
-
-      if (normalizedId === 'skilled' || /одар[её]нн|умелост/.test(normalizedName)) {
-        count += 3;
-        creatorOptions.allSkills.forEach((skill) => allowed.add(skill));
-        continue;
-      }
-      const countMatch = featText.match(/(?:владение|выберите|получаете)[^.!?]{0,70}?(\d+)\s+(?:люб(?:ым|ыми)?\s+)?навык/i);
-      const hasChoice = /навык[^.!?]{0,45}(?:на выбор|любой|любых)/i.test(featText);
-      const featCount = countMatch ? Number(countMatch[1]) : (mentioned.length ? mentioned.length : (hasChoice ? 1 : 0));
-      count += featCount;
-      (mentioned.length && !hasChoice ? mentioned : (featCount ? creatorOptions.allSkills : [])).forEach((skill) => allowed.add(skill));
-    }
+    const grants = featProficiencies();
     return {
       key: 'feat:skills',
-      count,
-      allowed: [...allowed],
-      sharedSkilledLimit: skilledSharedChoiceLimit()
+      count: grants.flexible + grants.skills,
+      allowed: grants.flexible || grants.skills ? creatorOptions.allSkills : [],
+      sharedSkilledLimit: grants.flexible
     };
   }
 
@@ -4891,11 +4964,11 @@ const creatorOptions = {
     const normalizedSpeciesId = String(species?.id || '').toLocaleLowerCase('ru');
     const normalizedSpeciesName = String(species?.name || '').toLocaleLowerCase('ru').replace(/ё/g, 'е');
     const singleSpeciesSkillChoice =
-      ['kender', 'centaur', 'kobold', 'leonin', 'lupin', 'tortle', 'elf', 'vedalken', 'horavar', 'half-elf-horavar'].includes(normalizedSpeciesId)
+      ['shifter', 'kender', 'centaur', 'kobold', 'leonin', 'lupin', 'tortle', 'elf', 'vedalken', 'horavar', 'half-elf-horavar'].includes(normalizedSpeciesId)
       || /(?:кендер|кентавр|кобольд|леонин|люпин|тортл|ведалкен|хоравар|полуэльф.*хоравар|^эльф$)/i.test(normalizedSpeciesName);
 
-    if (singleSpeciesSkillChoice) {
-      speciesCount = 1;
+    if (singleSpeciesSkillChoice || normalizedSpeciesId === 'lizardfolk') {
+      speciesCount = normalizedSpeciesId === 'lizardfolk' ? 2 : 1;
       // Для этих видов доступны только навыки, прямо перечисленные в их
       // особенности. Это также не даёт базовому эльфу выбирать любой навык.
       speciesAllowed = speciesMatches;
@@ -4907,22 +4980,6 @@ const creatorOptions = {
     if (normalizedSpeciesId === 'changeling' || /(?:изменяющ|чейнджлинг)/i.test(normalizedSpeciesName)) {
       speciesCount = 2;
       speciesAllowed = ['Запугивание', 'Обман', 'Проницательность', 'Выступление', 'Убеждение'];
-      speciesFixed = [];
-    }
-
-    // «Обострённые чувства» эладрина всегда дают владение одним из этих
-    // трёх навыков. Явное правило не зависит от распознавания текста черты.
-    const normalizedVariantId = String(variant?.id || '').toLocaleLowerCase('ru');
-    const normalizedVariantName = `${variant?.name || ''} ${variant?.nameEn || ''}`
-      .toLocaleLowerCase('ru')
-      .replace(/ё/g, 'е');
-    const isEladrinVariant = normalizedVariantId === 'elf-eladrin'
-      || /(?:^|-)eladrin$/.test(normalizedVariantId)
-      || /(?:эладрин|eladrin)/i.test(normalizedVariantName);
-
-    if (isEladrinVariant) {
-      speciesCount = 1;
-      speciesAllowed = ['Проницательность', 'Восприятие', 'Выживание'];
       speciesFixed = [];
     }
 
@@ -4949,13 +5006,10 @@ const creatorOptions = {
       speciesFixed = [];
     }
 
-    // Выбор временного владения от «Транса» не должен затирать постоянный
-    // навык эладрина от «Обострённых чувств».
-    if (elfTranceChoiceVariant(variant) && !isEladrinVariant) {
-      const choosesSkill =
-        (state.choices['species:elfTranceProficiencyType'] || [])[0] === 'skill';
-      speciesCount = choosesSkill ? 1 : 0;
-      speciesAllowed = choosesSkill ? [...creatorOptions.allSkills] : [];
+    // Обострённые чувства сохраняются и у эльфов с особым трансом.
+    if (isCoreElfSpecies(species)) {
+      speciesCount = 1;
+      speciesAllowed = ['Проницательность', 'Восприятие', 'Выживание'];
       speciesFixed = [];
     }
 
@@ -4977,33 +5031,20 @@ const creatorOptions = {
         speciesFixed = [];
       } else {
         const selectedSkill = (state.choices['species:adaptiveSkill'] || [])[0];
-        speciesCount = selectedSkill ? 1 : 0;
-        speciesAllowed = selectedSkill ? [selectedSkill] : [];
-        speciesFixed = selectedSkill ? [selectedSkill] : [];
+        // Навык астрального транса выбирают на шаге особенностей класса.
+        if (selectedSkill) {
+          speciesCount += 1;
+          speciesAllowed = [...new Set([...speciesAllowed, selectedSkill])];
+          speciesFixed = [selectedSkill];
+        }
       }
     }
 
     const classMatches = skillsMentioned(classDescription);
-    const normalizedClassId = String(characterClass?.id || state.class || '')
-      .toLocaleLowerCase('ru')
-      .replace(/ё/g, 'е')
-      .trim();
-    const normalizedClassName = `${characterClass?.name || ''} ${characterClass?.nameEn || ''}`
-      .toLocaleLowerCase('ru')
-      .replace(/ё/g, 'е');
-
-    let explicitClassOptions = CLASS_SKILL_OPTIONS[normalizedClassId];
-
-    // В данных дополнительных классов id может отличаться по написанию.
-    // Поэтому для Артефактора и Кровавого охотника используем также имя класса.
-    if (!Array.isArray(explicitClassOptions) && /artificer|артефактор|артификатор|изобретатель/i.test(`${normalizedClassId} ${normalizedClassName}`)) {
-      explicitClassOptions = CLASS_SKILL_OPTIONS.artificer;
-    }
-    if (!Array.isArray(explicitClassOptions) && /blood[-_\s]?hunter|кровав(?:ый|ого)\s+охотник/i.test(`${normalizedClassId} ${normalizedClassName}`)) {
-      explicitClassOptions = CLASS_SKILL_OPTIONS.bloodhunter;
-    }
-
-    const baseClassAllowed = Array.isArray(explicitClassOptions) ? [...explicitClassOptions] : classMatches;
+    const classList = characterClass?.proficiencies?.skills?.list || [];
+    const classSkills = classList.map(name => normalizeSkillName(name.replace('заживотными', 'за животными')));
+    const baseClassAllowed = classSkills.includes('Любой') ? creatorOptions.allSkills
+      : classSkills.length ? classSkills : (CLASS_SKILL_OPTIONS[state.class] || classMatches);
     const classAllowed = hasApothecaryTheory('Прикроватные манеры')
       ? [...new Set([...baseClassAllowed, 'Проницательность', 'Убеждение'])]
       : baseClassAllowed;
@@ -5041,9 +5082,7 @@ const creatorOptions = {
         && !fixed.includes(skill)
         && !(fixedByAnySource.has(skill) && !fixed.includes(skill))
       );
-      state.choices[item.key] = source === 'feat' && item.sharedSkilledLimit
-        ? [...fixed, ...filtered].slice(0, item.sharedSkilledLimit)
-        : [...fixed, ...filtered].slice(0, item.count);
+      state.choices[item.key] = [...fixed, ...filtered].slice(0, item.count);
     }
 
     summary.innerHTML = sources.map(([source, label]) => {
@@ -5055,8 +5094,8 @@ const creatorOptions = {
       const shownLimit = source === 'feat' && item.sharedSkilledLimit
         ? item.sharedSkilledLimit
         : item.count;
-      const featSkillCount = (state.choices['feat:skills'] || []).length;
-      const featToolCount = (state.choices['feat:tools'] || []).length;
+      const featSkillCount = featProficiencies().flexSkills;
+      const featToolCount = featProficiencies().flexTools;
       return `<div class="skills-summary-card">
         <span>${source === 'feat' && item.sharedSkilledLimit ? 'Черта «Одарённый»' : label}</span>
         <strong>${shownCount}/${shownLimit}</strong>
@@ -5065,7 +5104,7 @@ const creatorOptions = {
     }).join('');
 
     body.innerHTML = creatorOptions.allSkills.map((skill) => {
-      const cells = sources.map(([source]) => {
+      const cells = sources.map(([source, sourceLabel]) => {
         const item = config[source];
         const selected = (state.choices[item.key] || []).includes(skill);
         const fixed = (item.fixed || []).includes(skill);
@@ -5085,7 +5124,7 @@ const creatorOptions = {
           : selectedElsewhere
             ? `Уже выбрано от источника «${elsewhereLabel}»`
             : '';
-        return `<td class="${selectedElsewhere ? 'skill-selected-elsewhere' : ''}"><input class="skill-source-check ${selectedElsewhere ? 'is-selected-elsewhere' : ''}" type="checkbox" data-skill-source="${source}" value="${escapeHtml(skill)}" ${selected ? 'checked' : ''} ${disabled ? 'disabled' : ''} ${fixed ? 'data-fixed-skill="true"' : ''} ${title ? `title="${escapeHtml(title)}"` : ''} aria-label="${escapeHtml(skillDisplayName(skill))}: ${source}"></td>`;
+        return `<td class="${selectedElsewhere ? 'skill-selected-elsewhere' : ''}"><input class="skill-source-check ${selectedElsewhere ? 'is-selected-elsewhere' : ''}" type="checkbox" data-skill-source="${source}" value="${escapeHtml(skill)}" ${selected ? 'checked' : ''} ${disabled ? 'disabled' : ''} ${fixed ? 'data-fixed-skill="true"' : ''} ${title ? `title="${escapeHtml(title)}"` : ''} aria-label="${escapeHtml(skillDisplayName(skill))} · ${sourceLabel}"></td>`;
       }).join('');
       return `<tr><td class="skill-name">${escapeHtml(skillDisplayName(skill))}</td>${cells}</tr>`;
     }).join('');
@@ -5093,8 +5132,8 @@ const creatorOptions = {
     const sharedLimit = Number(config.feat.sharedSkilledLimit || 0);
     const sharedSelected = skilledSharedSelectedCount();
     const sharedRemaining = Math.max(0, sharedLimit - sharedSelected);
-    const featSkillCount = (state.choices['feat:skills'] || []).length;
-    const featToolCount = (state.choices['feat:tools'] || []).length;
+    const featSkillCount = featProficiencies().flexSkills;
+    const featToolCount = featProficiencies().flexTools;
     const skilledInfo = sharedLimit > 0
       ? sharedRemaining > 0
         ? `Черта «Одарённый»: навыки ${featSkillCount}, инструменты ${featToolCount}. Осталось распределить: ${sharedRemaining}. Остаток можно потратить на инструменты на соответствующем шаге.`
@@ -5112,7 +5151,9 @@ const creatorOptions = {
     const bedsideInfo = hasApothecaryTheory('Прикроватные манеры')
       ? `Вы уже владеете навыками «Проницательность» и «Убеждение» благодаря эзотерической теории «Прикроватные манеры». Если выберете один из этих навыков ещё раз в таблице ниже, он получит Компетентность, а следующим шагом откроется страница «Компетентность»${bedsideExpertise.length ? `. Сейчас Компетентность получают: ${bedsideExpertise.map(skillDisplayName).join(', ')}` : ''}.`
       : '';
-    const skillsInfo = [skilledInfo, adaptiveInfo, bedsideInfo].filter(Boolean).join(' ');
+    const featInfo = featProficiencies().skills && sharedLimit
+      ? 'Дополнительно выберите один навык от черты «Эксперт в навыке».' : '';
+    const skillsInfo = [...featCheckBonuses().map(checkBonusDescription), featInfo, skilledInfo, adaptiveInfo, bedsideInfo].filter(Boolean).join(' ');
     warning.textContent = message || skillsInfo;
     warning.hidden = !(message || skillsInfo);
     warning.classList.toggle('is-info', !message && Boolean(skillsInfo));
@@ -5129,7 +5170,7 @@ const creatorOptions = {
       if (input.checked) {
         const selected = state.choices[item.key] || [];
         if (source === 'feat' && item.sharedSkilledLimit) {
-          if (skilledSharedSelectedCount() >= item.sharedSkilledLimit) {
+          if (selected.length >= featProficiencies().skills && skilledSharedSelectedCount() >= item.sharedSkilledLimit) {
             renderSkills(`Черта «Одарённый» уже дала ${item.sharedSkilledLimit} владения навыками или инструментами.`);
             return;
           }
@@ -5151,7 +5192,8 @@ const creatorOptions = {
         // «Одарённый» даёт общий выбор навыков ИЛИ инструментов.
         // Не заставляем тратить все выборы на шаге навыков: остаток
         // пользователь сможет заполнить на шаге инструментов.
-        return skilledSharedSelectedCount() <= config.feat.sharedSkilledLimit;
+        return (state.choices['feat:skills'] || []).length >= featProficiencies().skills &&
+          skilledSharedSelectedCount() <= config.feat.sharedSkilledLimit;
       }
       return (state.choices[config[source].key] || []).length === config[source].count;
     });
@@ -5163,15 +5205,19 @@ const creatorOptions = {
   }
 
 
-  function getKnownSkills() {
+  function featSkillUpgrades() {
+    return selectedOriginFeatEntries().filter(entry => ['observant', 'keen-mind'].includes(entry.id))
+      .flatMap(entry => state.choices['feat:' + entry.source + ':proficiency'] || []);
+  }
+
+  function getKnownSkills(includeUpgrades = true) {
     return [...new Set([
       ...(state.choices['class:skills'] || []),
       ...(state.choices['background:skills'] || []),
       ...(state.choices['species:skill'] || []),
-      ...(adaptiveSpeciesProficiencyConfig()?.skillSelectionStep === 'skills'
-        ? state.choices['species:adaptiveSkill'] || []
-        : []),
+      ...(state.choices['species:adaptiveSkill'] || []),
       ...(state.choices['feat:skills'] || []),
+      ...(includeUpgrades ? featSkillUpgrades() : []),
       ...bedsideMannersSkills()
     ])];
   }
@@ -5181,11 +5227,12 @@ const creatorOptions = {
     const classId = String(characterClass?.id || state.class || '').toLocaleLowerCase('ru');
     const className = `${characterClass?.name || ''} ${characterClass?.nameEn || ''}`.toLocaleLowerCase('ru');
     const isRogue = classId === 'rogue' || classId === 'плут' || /(?:^|\\s)плут(?:$|\\s)|rogue/.test(className);
-    const fixed = bedsideMannersExpertiseSkills();
+    const fixed = [...new Set([...bedsideMannersExpertiseSkills(),
+      ...featSkillUpgrades().filter(skill => getKnownSkills(false).includes(skill))])];
     return {
       key: 'class:expertise',
-      count: isRogue ? 2 : 0,
-      allowed: isRogue ? getKnownSkills().filter((skill) => !fixed.includes(skill)) : [],
+      count: (isRogue ? 2 : 0) + Number(selectedOriginFeats().some(feat => feat.id === 'skill-expert')),
+      allowed: isRogue || selectedOriginFeats().some(feat => feat.id === 'skill-expert') ? getKnownSkills().filter((skill) => !fixed.includes(skill)) : [],
       fixed
     };
   }
@@ -5215,7 +5262,7 @@ const creatorOptions = {
     summary.innerHTML = `<span>Компетентность</span><strong>${state.choices[config.key].length + config.fixed.length}/${config.count + config.fixed.length}</strong>`;
     const fixedCards = config.fixed.map((skill) => `<label class="expertise-option is-selected is-fixed">
       <input type="checkbox" checked disabled>
-      <span><strong>${escapeHtml(skillDisplayName(skill))}</strong><small>Автоматически: эзотерическая теория «Прикроватные манеры» и повторное владение навыком</small></span>
+      <span><strong>${escapeHtml(skillDisplayName(skill))}</strong><small>Компетентность за повторное владение навыком</small></span>
     </label>`).join('');
     const selectableCards = config.allowed.map((skill) => {
       const checked = state.choices[config.key].includes(skill);
@@ -5228,7 +5275,7 @@ const creatorOptions = {
     root.innerHTML = fixedCards + selectableCards || '<p class="expertise-no-skills">Сначала выберите навыки, которыми владеет персонаж.</p>';
 
     const theoryMessage = config.fixed.length
-      ? `Компетентность получена автоматически: ${config.fixed.map(skillDisplayName).join(', ')}. Эти навыки были выбраны повторно при наличии владения от теории «Прикроватные манеры».`
+      ? `Компетентность получена автоматически: ${config.fixed.map(skillDisplayName).join(', ')}. Эти навыки выбраны повторно благодаря черте или теории.`
       : '';
     warning.textContent = message || theoryMessage;
     warning.hidden = !(message || theoryMessage);
@@ -5373,11 +5420,11 @@ const creatorOptions = {
     const background = findBackground();
     const species = findSpecies();
     const variant = findVariant(species);
-    const feats = selectedOriginFeats();
     if (source === 'class') return `${characterClass?.proficiencies?.languages?.description || ''} ${characterClass?.languages || ''}`;
     if (source === 'background') return `${background?.languageText || ''}`;
     if (source === 'species') return getEffectiveAbilities(species, variant).map((item) => `${item?.title || ''} ${item?.description || ''}`).join(' ');
-    return feats.map((feat) => `${feat?.name || ''} ${(feat?.effects || []).join(' ')}`).join(' ');
+    // «Понимание языков» и другие заклинания не дают владения языками.
+    return '';
   }
 
   function getLanguageConfiguration() {
@@ -5385,6 +5432,7 @@ const creatorOptions = {
     for (const source of ['class','background','species','feat']) {
       const parsed = parseLanguageSource(sourceTextForLanguages(source));
       const characterClass = findClass();
+      if (source === 'feat' && selectedOriginFeats().some(feat => feat.id === 'linguist')) parsed.bonusChoices = 3;
       if (source === 'background' && isCustomBackground()) {
         parsed.fixed = [];
         parsed.bonusChoices = 0;
@@ -5423,11 +5471,11 @@ const creatorOptions = {
   }
 
   function sourceTextForTools(source) {
-    const characterClass = findClass(); const background = findBackground(); const species = findSpecies(); const variant = findVariant(species); const feats = selectedOriginFeats();
+    const characterClass = findClass();
+    const background = findBackground();
     if (source === 'class') return `${characterClass?.proficiencies?.tools?.description || ''} ${characterClass?.tools || ''}`;
     if (source === 'background') return `${background?.tools || ''}`;
-    if (source === 'species') return getEffectiveAbilities(species, variant).map((item) => `${item?.title || ''} ${item?.description || ''}`).join(' ');
-    return feats.map((feat) => `${feat?.name || ''} ${(feat?.effects || []).join(' ')}`).join(' ');
+    return '';
   }
 
   function numberWordToValue(value) {
@@ -5441,13 +5489,6 @@ const creatorOptions = {
     const matches = [...normalized.matchAll(/(?:выберите|получаете владение|владение|владеете)?[^.!?]{0,55}?(\d+|один|одно|одним|одну|два|две|три|тремя|четыре)\s+(?:люб(?:ой|ого|ым|ыми)?\s+)?(?:музыкальн(?:ым|ыми)?\s+)?(?:инструмент(?:ом|ами|а|ов)?|набор(?:ом|ами|а|ов)?)/gi)];
     if (matches.length) return Math.max(...matches.map((match) => numberWordToValue(match[1])));
     return /инструмент|набор для|игров(?:ой|ого) набор|транспорт/i.test(value) ? 1 : 0;
-  }
-
-  function toolsMentioned(value) {
-    const text = String(value || '').toLocaleLowerCase('ru').replace(/ё/g, 'е');
-    return creatorOptions.allTools.filter((tool) =>
-      text.includes(tool.toLocaleLowerCase('ru').replace(/ё/g, 'е'))
-    );
   }
 
   function getToolConfiguration() {
@@ -5473,12 +5514,10 @@ const creatorOptions = {
         }
       }
 
-      if (source === 'species' && isCoreElfSpecies(findSpecies())) {
-        const choosesTool =
-          elfTranceChoiceVariant(findVariant(findSpecies()))
-          && (state.choices['species:elfTranceProficiencyType'] || [])[0] === 'tool';
-        count = choosesTool ? 1 : 0;
-        allowed = choosesTool ? [...creatorOptions.allTools] : [];
+      if (source === 'species') {
+        const id = findSpecies()?.id;
+        count = ['warforged', 'vedalken', 'satyr'].includes(id) ? 1 : 0;
+        allowed = id === 'satyr' ? [...musicalToolNames] : count ? [...creatorOptions.allTools] : [];
       }
 
       if (source === 'species' && isKhoravarVariant()) {
@@ -5504,16 +5543,6 @@ const creatorOptions = {
         allowed = [...creatorOptions.allTools];
       }
 
-      if (source === 'species') {
-        const mentioned = toolsMentioned(text);
-        const offersChoice = /выберите|на выбор|по вашему выбору|люб(?:ой|ого|ым)|\sили\s/i.test(text);
-        if (mentioned.length && !offersChoice) {
-          fixed = mentioned;
-          count = Math.max(count, fixed.length);
-          allowed = [...new Set([...allowed, ...fixed])];
-        }
-      }
-
       // У классов список может содержать несколько отдельных владений.
       // Например, изобретатель получает два фиксированных инструмента и один на выбор.
       if (source === 'class' && Array.isArray(characterClass?.proficiencies?.tools)) {
@@ -5531,41 +5560,16 @@ const creatorOptions = {
           );
           if (exact) classFixed.push(exact);
         }
-        count = total;
-        allowed = [...classAllowed];
         fixed = [...new Set(classFixed)];
+        count = Math.max(total, fixed.length);
+        allowed = [...new Set([...classAllowed, ...fixed])];
       }
 
-      // Только черта «Ремесленник» даёт три инструмента. Слово
-      // «ремесленника» встречается и в других чертах (например,
-      // «Посвящённый в артефакторство»), но не меняет их лимит до трёх.
-      if (source === 'feat' && selectedOriginFeatEntries().some((entry) => entry.id === 'crafter')) {
-        count = 3;
-        allowed = [...creatorOptions.artisanTools];
-      }
-
-      // «Посвящённый в артефакторство» даёт ровно один инструмент
-      // ремесленника. Общий текстовый парсер может принять встречающиеся в
-      // описании числительные (заговор, заклинание и инструмент) за несколько
-      // отдельных выборов, поэтому для этой черты задаём лимит явно.
       if (source === 'feat') {
-        const selectedFeatEntries = selectedOriginFeatEntries();
-        const hasArtificerInitiate = selectedFeatEntries.some((entry) => entry.id === 'artificer-initiate');
-        const hasOtherToolFeat = selectedFeatEntries.some((entry) => {
-          if (entry.id === 'artificer-initiate') return false;
-          const featText = `${entry?.feat?.name || ''} ${(entry?.feat?.effects || []).join(' ')}`;
-          return /инструмент|набор для|игров(?:ой|ого) набор|транспорт/i.test(featText);
-        });
-        if (hasArtificerInitiate && !hasOtherToolFeat) {
-          count = 1;
-          allowed = [...creatorOptions.artisanTools];
-          fixed = [];
-        }
-      }
-
-      if (source === 'feat' && skilledSharedChoiceLimit() > 0) {
-        count = Math.max(count, skilledSharedChoiceLimit());
-        allowed = [...new Set([...allowed, ...creatorOptions.allTools])];
+        const grants = featProficiencies();
+        fixed = grants.fixed;
+        count = grants.tools + grants.flexible;
+        allowed = grants.allowed;
       }
 
       // Артифактор: два фиксированных владения и один инструмент ремесленника на выбор.
@@ -5733,15 +5737,13 @@ const creatorOptions = {
       if (source === 'class' && isApothecaryClassSelected()) {
         selectable = normalizeApothecaryToolChoices(selectable);
       }
-      state.choices[item.key] = source === 'feat' && skilledSharedChoiceLimit() > 0
-        ? [...fixed, ...selectable].slice(0, skilledSharedChoiceLimit())
-        : [...fixed, ...selectable].slice(0, item.count);
+      state.choices[item.key] = [...fixed, ...selectable].slice(0, item.count);
     }
     if (adaptiveSpeciesProficiencyConfig()) syncAdaptiveSpeciesToolChoices();
 
     const skilledLimit = skilledSharedChoiceLimit();
-    const skilledSkillCount = (state.choices['feat:skills'] || []).length;
-    const skilledToolCount = (state.choices['feat:tools'] || []).length;
+    const skilledSkillCount = featProficiencies().flexSkills;
+    const skilledToolCount = featProficiencies().flexTools;
     const skilledTotal = skilledSharedSelectedCount();
     const skilledRemaining = Math.max(0, skilledLimit - skilledTotal);
 
@@ -5755,7 +5757,8 @@ const creatorOptions = {
         ${source === 'feat' && sharedLimit ? `<small>Навыки: ${skilledSkillCount} · Инструменты: ${skilledToolCount}</small>` : ''}
       </div>`;
     }).join('');
-    const renderToolRow = (option) => `<tr><td class="choice-name">${escapeHtml(option)}</td>${sources.map(([source]) => {
+    const featGrants = featProficiencies();
+    const renderToolRow = (option) => `<tr><td class="choice-name">${escapeHtml(option)}</td>${sources.map(([source, sourceLabel]) => {
         const item=config[source];
         const fixed=(item.fixed||[]).includes(option);
         const selectedElsewhereSource=sources.find(([otherSource])=>otherSource!==source&&(state.choices[config[otherSource].key]||[]).includes(option));
@@ -5766,7 +5769,7 @@ const creatorOptions = {
         // видимым после достижения лимита. Обработчик ниже отклонит выбор и
         // покажет объяснение, но таблица не будет превращаться в прочерки.
         const available=item.count>0&&item.allowed.includes(option);
-        const sharedLimitReached = source === 'feat' && skilledLimit > 0 && skilledTotal >= skilledLimit && !checked;
+        const sharedLimitReached = source === 'feat' && !checked && !featGrants.available.includes(option);
         const disabled=fixed||selectedElsewhere||sharedLimitReached;
         const elsewhereLabel=selectedElsewhereSource?.[1]||'другого источника';
         const title=fixed
@@ -5774,9 +5777,9 @@ const creatorOptions = {
           : selectedElsewhere
             ? `Уже выбрано от источника «${elsewhereLabel}»`
             : sharedLimitReached
-              ? 'Все выборы «Одарённого» уже потрачены'
+              ? 'Выберите инструмент из оставшейся категории'
               : '';
-        return available ? `<td class="${selectedElsewhere?'choice-selected-elsewhere':''}"><input class="${selectedElsewhere?'is-selected-elsewhere':''}" type="checkbox" data-tools-source="${source}" value="${escapeHtml(option)}" ${checked?'checked':''} ${disabled?'disabled':''} ${fixed?'data-fixed-tool="true"':''} ${title?`title="${escapeHtml(title)}"`:''}></td>` : '<td class="choice-unavailable">—</td>';
+        return available ? `<td class="${selectedElsewhere?'choice-selected-elsewhere':''}"><input class="${selectedElsewhere?'is-selected-elsewhere':''}" type="checkbox" data-tools-source="${source}" aria-label="${escapeHtml(option)} · ${sourceLabel}" value="${escapeHtml(option)}" ${checked?'checked':''} ${disabled?'disabled':''} ${fixed?'data-fixed-tool="true"':''} ${title?`title="${escapeHtml(title)}"`:''}></td>` : '<td class="choice-unavailable">—</td>';
       }).join('')}</tr>`;
     const artisanToolRows = creatorOptions.allTools
       .filter((option) => creatorOptions.artisanTools.includes(option))
@@ -5825,7 +5828,14 @@ const creatorOptions = {
     const adaptiveInfo = adaptiveConfig
       ? `Особенность вида «${adaptiveConfig.title}»: оружие ${adaptiveWeapons.length}/${adaptiveConfig.flexibleCount}, инструменты ${adaptiveTools.length}/${adaptiveToolLimit}. Незанятые оружием владения выберите здесь; после продолжительного отдыха их можно заменить.`
       : '';
-    const toolsInfo = [skilledInfo, adaptiveInfo].filter(Boolean).join(' ');
+    const toolRequirements = [
+      featGrants.tools && featGrants.flexible ? 'Выбрано инструментов от второй черты — ' +
+        (featGrants.tools - featGrants.missingTools) + '/' + featGrants.tools + '.' : '',
+      featGrants.quickCraft ? 'От «Ремесленника» выберите три инструмента из таблицы «Быстрое создание». Инструменты портного в списке называются инструментами ткача.' : '',
+      featGrants.artisan ? 'Инструменты ремесленника от черт — ' + featGrants.artisan : '',
+      featGrants.music ? 'Музыкальные инструменты от черт — ' + featGrants.music : ''
+    ].filter(Boolean).join('. ');
+    const toolsInfo = [toolRequirements, skilledInfo, adaptiveInfo].filter(Boolean).join(' ');
     warning.textContent = message || toolsInfo;
     warning.hidden = !(message || toolsInfo);
     warning.classList.toggle('is-info', !message && Boolean(toolsInfo));
@@ -5835,9 +5845,9 @@ const creatorOptions = {
       if (input.dataset.fixedTool === 'true') return;
       const selected=(state.choices[item.key]||[]).filter((entry)=>entry!==value);
       if (input.checked) {
-        if (source === 'feat' && skilledSharedChoiceLimit() > 0) {
-          if (skilledSharedSelectedCount() >= skilledSharedChoiceLimit()) {
-            renderToolsTable(`Черта «Одарённый» уже дала ${skilledSharedChoiceLimit()} владения навыками или инструментами.`);
+        if (source === 'feat') {
+          if (!featGrants.available.includes(value)) {
+            renderToolsTable('Выберите инструмент из оставшейся категории.');
             return;
           }
         } else if(selected.length>=item.count){
@@ -5902,8 +5912,9 @@ const creatorOptions = {
     const config = getToolConfiguration();
 
     return ['class', 'background', 'species', 'feat'].every((source) => {
-      if (source === 'feat' && skilledSharedChoiceLimit() > 0) {
-        return skilledSharedSelectedCount() === skilledSharedChoiceLimit();
+      if (source === 'feat') {
+        const grants = featProficiencies();
+        return grants.used === grants.flexible && grants.missingTools === 0;
       }
       return (state.choices[config[source].key] || []).length === config[source].count;
     });
@@ -6327,15 +6338,36 @@ const creatorOptions = {
     saveState();
   }
 
+  // В магазине Кузницы только обычное снаряжение. Магические предметы
+  // находятся в отдельном каталоге. Цены хранятся в целых медных монетах.
+  function purchasePrice(item, discount) {
+    return discount ? Math.ceil(item.costCopper * 4 / 5) : item.costCopper;
+  }
+
+  function repricePurchases(discount) {
+    for (const entry of state.equipment.inventory) {
+      if (entry.source !== 'purchased') continue;
+      const item = equipmentShopItems.find(candidate => candidate.id === entry.id);
+      if (!item) continue;
+      const price = purchasePrice(item, discount);
+      const difference = (entry.unitPrice ?? item.costCopper) - price;
+      if (difference) {
+        state.equipment.goldCopper += entry.quantity * difference;
+        state.equipment.purchaseConfirmed = false;
+      }
+      entry.unitPrice = price;
+    }
+  }
+
   function sellAllEquipment() {
     let proceeds = 0;
 
     for (const entry of getEquipmentInventoryDetailed()) {
-      proceeds += Math.max(0, Number(entry.item.costCopper || 0)) * Math.max(1, Number(entry.quantity || 1));
+      proceeds += (entry.unitPrice ?? entry.item.costCopper) * entry.quantity;
     }
 
     state.equipment.inventory = [];
-    state.equipment.goldCopper = Math.max(0, Number(state.equipment.goldCopper || 0)) + proceeds;
+    state.equipment.goldCopper += proceeds;
     state.equipment.initializedFor = equipmentStartingKey();
     saveState();
 
@@ -6399,23 +6431,30 @@ const creatorOptions = {
     }
 
     const goldMode = isGoldEquipmentMode();
+    const discount = selectedOriginFeats().some(feat => feat.id === 'crafter');
+    if (goldMode) repricePurchases(discount);
+    const deficit = state.equipment.goldCopper < 0;
+    if (deficit) message = 'После пересчёта цен не хватает ' + formatCopper(-state.equipment.goldCopper) + '. Продайте часть снаряжения.';
     const purchaseConfirmed = goldMode && Boolean(state.equipment.purchaseConfirmed);
     if (shopPanel) shopPanel.hidden = !goldMode || purchaseConfirmed;
     if (equipmentLayout) equipmentLayout.classList.toggle('is-inventory-only', !goldMode || purchaseConfirmed);
     if (equipmentActions) equipmentActions.hidden = !goldMode;
     if (sellAllButton) sellAllButton.hidden = purchaseConfirmed;
-    if (confirmButton) confirmButton.hidden = !goldMode || purchaseConfirmed;
+    if (confirmButton) {
+      confirmButton.hidden = !goldMode || purchaseConfirmed;
+      confirmButton.disabled = deficit;
+    }
     if (repurchaseButton) repurchaseButton.hidden = !purchaseConfirmed;
     if (modeNote) {
       modeNote.innerHTML = !goldMode
         ? `<strong>Готовый набор.</strong> Снаряжение уже добавлено в инвентарь. Магазин скрыт.`
         : purchaseConfirmed
           ? `<strong>Закупка подтверждена.</strong> Выбранное снаряжение сохранено. Для изменения нажмите «Перезакупиться».`
-          : `<strong>Самостоятельная закупка.</strong> Купите необходимые предметы и затем подтвердите закупку.`;
+          : `<strong>Самостоятельная закупка.</strong> ${discount ? 'В цены уже включена скидка 20% от «Ремесленника». ' : ''}Купите необходимые предметы и затем подтвердите закупку.`;
     }
 
     const detailed = getEquipmentInventoryDetailed();
-    gold.textContent = formatCopper(state.equipment.goldCopper);
+    gold.textContent = (deficit ? '−' : '') + formatCopper(Math.abs(state.equipment.goldCopper));
     weight.textContent = `${detailed.reduce((sum, entry) => sum + Number(entry.item.weight || 0) * entry.quantity, 0).toFixed(1)} фнт.`;
 
     inventory.innerHTML = detailed.length ? detailed.map((entry) => {
@@ -6448,12 +6487,13 @@ const creatorOptions = {
       .filter((item) => category === 'all' || item.categoryGroup === category);
 
     shop.innerHTML = filtered.map((item) => {
-      const affordable = item.costCopper > 0 && state.equipment.goldCopper >= item.costCopper;
+      const price = purchasePrice(item, discount);
+      const affordable = price > 0 && state.equipment.goldCopper >= price;
       const owned = Number(state.equipment.inventory.find((entry) => entry.id === item.id)?.quantity || 0);
       return `<tr>
         <td><a href="${item.href}" target="_blank" rel="noopener">${escapeHtml(item.name)} ↗</a><small>${escapeHtml(item.category)}</small>${materialInfo('item', item.id)}</td>
         <td>${owned > 0 ? `<span class="equipment-owned-count">${owned}</span>` : '—'}</td>
-        <td>${escapeHtml(item.cost)}</td>
+        <td>${discount && price ? `<s>${escapeHtml(item.cost)}</s> ${formatCopper(price)}` : escapeHtml(item.cost)}</td>
         <td>${item.weight} фнт.</td>
         <td><button class="equipment-buy" type="button" data-equipment-buy="${escapeHtml(item.id)}" ${affordable ? '' : 'disabled'}>Купить</button></td>
       </tr>`;
@@ -6491,26 +6531,16 @@ const creatorOptions = {
       };
     }
 
-    $$('[data-equipment-buy]').forEach((button) => button.addEventListener('click', () => {
-      const item = equipmentShopItems.find((candidate) => candidate.id === button.dataset.equipmentBuy);
-      if (!item || item.costCopper <= 0 || state.equipment.goldCopper < item.costCopper) return;
-      state.equipment.goldCopper -= item.costCopper;
-      const existing = state.equipment.inventory.find((entry) => entry.id === item.id);
+    $$('[data-equipment-buy], [data-equipment-add]').forEach(button => button.addEventListener('click', () => {
+      const id = button.dataset.equipmentBuy || button.dataset.equipmentAdd;
+      const item = equipmentShopItems.find(candidate => candidate.id === id);
+      if (!item) return;
+      const price = purchasePrice(item, discount);
+      if (price <= 0 || state.equipment.goldCopper < price) return renderEquipment('Недостаточно золота.');
+      state.equipment.goldCopper -= price;
+      const existing = state.equipment.inventory.find(entry => entry.id === id);
       if (existing) existing.quantity += 1;
-      else state.equipment.inventory.push({ id: item.id, quantity: 1, source: 'purchased' });
-      saveState();
-      renderEquipment();
-    }));
-
-    $$('[data-equipment-add]').forEach((button) => button.addEventListener('click', () => {
-      const item = equipmentShopItems.find((candidate) => candidate.id === button.dataset.equipmentAdd);
-      if (!item || item.costCopper <= 0 || state.equipment.goldCopper < item.costCopper) {
-        renderEquipment('Недостаточно золота.');
-        return;
-      }
-      state.equipment.goldCopper -= item.costCopper;
-      const existing = state.equipment.inventory.find((entry) => entry.id === item.id);
-      if (existing) existing.quantity += 1;
+      else state.equipment.inventory.push({ id, quantity: 1, source: 'purchased', unitPrice: price });
       saveState();
       renderEquipment();
     }));
@@ -6521,9 +6551,8 @@ const creatorOptions = {
       if (!entry || !shopItem) return;
       entry.quantity -= 1;
 
-      // Кнопка «−» продаёт одну единицу предмета за полную стоимость.
-      // Для стартовых предметов цена тоже возвращается.
-      state.equipment.goldCopper += Math.max(0, Number(shopItem.costCopper || 0));
+      const refund = entry.unitPrice ?? shopItem.costCopper;
+      state.equipment.goldCopper += refund;
 
       if (entry.quantity <= 0) {
         state.equipment.inventory = state.equipment.inventory.filter((item) => item !== entry);
@@ -6531,8 +6560,8 @@ const creatorOptions = {
 
       saveState();
       renderEquipment(
-        shopItem.costCopper > 0
-          ? `Продано: ${shopItem.name} за ${formatCopper(shopItem.costCopper)}.`
+        refund > 0
+          ? `Продано: ${shopItem.name} за ${formatCopper(refund)}.`
           : `Удалено: ${shopItem.name}. У предмета нет указанной цены.`
       );
     }));
@@ -6557,7 +6586,11 @@ const creatorOptions = {
     const sources = getSpellSources();
     picker.hidden = !sources.length;
     nonCaster.hidden = !!sources.length;
-    if (!sources.length) return;
+    if (!sources.length) {
+      state.spells = { cantrips: [], level1: [], sources: {} };
+      root.innerHTML = '';
+      return;
+    }
 
     // В старых сохранениях дополнительный заговор «Мага»/«Чудотворца»
     // лежал в общем источнике класса. Переносим выбор в новый отдельный
@@ -6614,6 +6647,12 @@ const creatorOptions = {
         });
       }
       state.spells.sources[source.id] = buckets;
+    }
+
+    const book = state.spells.sources.class;
+    const preparedLimit = state.class === 'wizard' ? classSpellLimits.wizard.prepared : 0;
+    if (preparedLimit && book) {
+      book.prepared = [...new Set((book.prepared || []).filter(id => book.level1.includes(id)))].slice(0, preparedLimit);
     }
 
     const spellOwner = (spellId) => fixedSpellOwners.get(spellId) || selectedSpellOwners.get(spellId) || null;
@@ -6713,6 +6752,21 @@ const creatorOptions = {
             <div class="spell-columns ${hasCantrips && hasLevel1 ? '' : 'is-single'}">
               ${cantripSection}${level1Section}
             </div>
+            ${source.id === 'class' && preparedLimit ? `
+              <section class="spell-section">
+                <div class="spell-section-heading">
+                  <h4>Подготовлены из книги заклинаний</h4>
+                  <strong>${book.prepared.length}/${preparedLimit}</strong>
+                </div>
+                <p>Запишите шесть заклинаний в книгу и отметьте четыре подготовленных.</p>
+                <div class="dynamic-option-grid">
+                  ${book.level1.map(id => `<label class="dynamic-option">
+                    <input type="checkbox" data-prepared-spell value="${escapeHtml(id)}"
+                      ${book.prepared.includes(id) ? 'checked' : book.prepared.length >= preparedLimit ? 'disabled' : ''}>
+                    <span>${escapeHtml(spellCatalog.get(id).name)}</span>
+                  </label>`).join('')}
+                </div>
+              </section>` : ''}
           </div>
         </section>`;
     }).join('');
@@ -6739,6 +6793,12 @@ const creatorOptions = {
       }
     }));
 
+    $$('[data-prepared-spell]').forEach(input => input.addEventListener('change', () => {
+      book.prepared = input.checked ? [...book.prepared, input.value] : book.prepared.filter(id => id !== input.value);
+      renderSpells();
+      saveState();
+    }));
+
     $$('[data-spell-source]').forEach((input) => input.addEventListener('change', () => {
       const source = sources.find((item) => item.id === input.dataset.spellSource);
       if (!source) return;
@@ -6756,9 +6816,8 @@ const creatorOptions = {
         state.spells.sources[source.id][level] = bucket.filter((id) => id !== input.value);
       }
 
-      syncLegacySpellBuckets();
-      saveState();
       renderSpells();
+      saveState();
     }));
 
     const toggleSpellCard = (card) => {
@@ -6799,10 +6858,21 @@ const creatorOptions = {
 
   function spellStepComplete() {
     const sources = getSpellSources();
+    const used = new Set(sources.flatMap(source => (source.fixed || []).map(spell => spell.id)));
     return sources.every((source) => {
       const selected = state.spells.sources?.[source.id] || { cantrip: [], level1: [] };
-      return selected.cantrip.length === Number(source.limits.cantrip || 0)
-        && selected.level1.length === Number(source.limits.level1 || 0);
+      if (source.id === 'class' && state.class === 'wizard') {
+        const prepared = new Set(selected.prepared || []);
+        if (prepared.size !== classSpellLimits.wizard.prepared || [...prepared].some(id => !selected.level1?.includes(id))) return false;
+      }
+      return ['cantrip', 'level1'].every(key => {
+        const ids = selected[key] || [];
+        return ids.length === source.limits[key] && ids.every(id => {
+          if (used.has(id) || !source.options.some(spell => spell.id === id && spell.level === (key === 'cantrip' ? key : '1'))) return false;
+          used.add(id);
+          return true;
+        });
+      });
     });
   }
 
@@ -6810,7 +6880,7 @@ const creatorOptions = {
     if (step === 'identity') return Boolean(String(state.name || '').trim());
     if (step === 'species') {
       const species = findSpecies();
-      return Boolean(state.species && (!speciesRequiresVariant(species) || findVariant(species)));
+      return Boolean(species && stepAllowsAdvance('species'));
     }
     if (step === 'class') return Boolean(state.class);
     if (step === 'class-features') return Boolean(state.class) && classFeaturesComplete();
@@ -6823,7 +6893,7 @@ const creatorOptions = {
     if (step === 'expertise') return Boolean(state.class) && expertiseComplete();
     if (step === 'languages') return Boolean(state.species && state.class && state.background) && choiceTableComplete('languages');
     if (step === 'tools') return Boolean(state.species && state.class && state.background) && choiceTableComplete('tools');
-    if (step === 'equipment') return Boolean(state.equipment?.initializedFor);
+    if (step === 'equipment') return Boolean(state.equipment?.initializedFor) && state.equipment.goldCopper >= 0;
     if (step === 'abilities') return usedPointBuy() === 27 && usedBackgroundBonus() === 3;
     if (step === 'spells') return Boolean(state.class) && spellStepComplete();
     if (step === 'summary') return false;
@@ -6840,7 +6910,7 @@ const creatorOptions = {
       if (isKoboldSpecies() && !(state.choices['species:koboldLegacy'] || [])[0]) return false;
       if (speciesNeedsSpellAbility() && !(state.choices['species:spellAbility'] || [])[0]) return false;
       if (dragonAncestryOptions().length && !(state.choices['species:dragonAncestry'] || [])[0]) return false;
-      if (speciesCantripChoice() && !(state.choices['species:cantrip'] || [])[0]) return false;
+      if (!speciesCantripComplete() || (speciesBenefit() && !speciesBenefit().selected)) return false;
       if (isKhoravarVariant() && !(state.choices['species:khoravarProficiencyType'] || [])[0]) return false;
       if (isWoodHalfElfVariant() && !(state.choices['species:woodHalfElfLegacy'] || [])[0]) return false;
       if (isEladrinSpecies() && !selectedEladrinSeason()) return false;
@@ -6852,22 +6922,14 @@ const creatorOptions = {
     if (step === 'class-features') return classFeaturesComplete();
     if (step === 'alignment') return Boolean(state.alignment);
 
-    if (step === 'background') {
-      if (!state.background || !backgroundStepComplete()) return false;
-      return !Array.from(document.querySelectorAll('#background-rule-choices .pending-choice-card')).some((card) => {
-        const values = (card.querySelector('.choice-head-actions > strong')?.textContent || '0/0')
-          .split('/')
-          .map(Number);
-        return values[0] !== values[1];
-      });
-    }
+    if (step === 'background') return backgroundStepComplete();
 
     if (step === 'origin-feats') return originFeatsComplete();
-    if (step === 'skills') return skillsComplete() && skilledChoicesFullyResolved();
+    if (step === 'skills') return skillsComplete();
     if (step === 'expertise') return expertiseComplete();
     if (step === 'languages') return choiceTableComplete('languages');
     if (step === 'tools') return choiceTableComplete('tools');
-    if (step === 'equipment') return true;
+    if (step === 'equipment') return state.equipment.goldCopper >= 0;
     if (step === 'abilities') return usedPointBuy() === 27 && usedBackgroundBonus() === 3;
     if (step === 'spells') return spellStepComplete();
     return true;
@@ -6939,6 +7001,8 @@ const creatorOptions = {
         ? 'Сначала завершите предыдущие этапы'
         : '';
       button.classList.toggle('is-active', available && step === steps[state.step]);
+      if (available && step === steps[state.step]) button.setAttribute('aria-current', 'step');
+      else button.removeAttribute('aria-current');
       button.classList.toggle('is-complete', available && stepIsComplete(step));
     });
     $('#previous-step').disabled = currentVisiblePosition <= 0;
@@ -6981,9 +7045,9 @@ const creatorOptions = {
     });
   }
 
-  function ensureSpeciesResourceState() {
+  function ensureCharacterResources() {
     if (!state.resources || typeof state.resources !== 'object') state.resources = {};
-    const resources = getSpeciesResources();
+    const resources = [...getSpeciesResources(), ...getFeatResources()];
     for (const resource of resources) {
       const value = Number(state.resources[resource.id]);
       if (!Number.isFinite(value)) state.resources[resource.id] = resource.maximum;
@@ -6994,7 +7058,7 @@ const creatorOptions = {
 
   function bindSummaryResourceControls() {
     $$('[data-resource-action]').forEach((button) => button.addEventListener('click', () => {
-      const resource = ensureSpeciesResourceState().find((item) => item.id === button.dataset.resourceId);
+      const resource = ensureCharacterResources().find((item) => item.id === button.dataset.resourceId);
       if (!resource) return;
       const change = button.dataset.resourceAction === 'spend' ? -1 : 1;
       state.resources[resource.id] = Math.max(0, Math.min(resource.maximum, Number(state.resources[resource.id]) + change));
@@ -7003,7 +7067,7 @@ const creatorOptions = {
     }));
     $$('[data-rest-type]').forEach((button) => button.addEventListener('click', () => {
       const rest = button.dataset.restType;
-      for (const resource of ensureSpeciesResourceState()) {
+      for (const resource of ensureCharacterResources()) {
         if (rest === 'long' || resource.rest === 'short') state.resources[resource.id] = resource.maximum;
       }
       saveState();
@@ -7011,7 +7075,66 @@ const creatorOptions = {
     }));
   }
 
+  function speciesChoiceLabels() {
+    const choices = state.choices;
+    const legacy = { cunning: 'Хитрость', defiance: 'Неповиновение', sorcery: 'Драконье чародейство' };
+    const lineage = { darkvision: 'Тёмное зрение 60 футов', skill: 'Владение навыком' };
+    return [
+      ['Сезон эладрина', ELADRIN_SEASONS[selectedEladrinSeason()]?.name],
+      ['Драконий предок', choices['species:dragonAncestry']?.[0]?.replace(':', ' — ')],
+      ['Драконье наследство', legacy[choices['species:koboldLegacy']?.[0]]],
+      ['Выборочная особенность', lineage[choices['species:customLineageFeature']?.[0]]],
+      ['Наследие лесного полуэльфа', choices['species:woodHalfElfLegacy']?.[0]],
+      ['Заклинательная характеристика вида', choices['species:spellAbility']?.[0]],
+      ['Заговор вида', choices['species:cantrip']?.[0]],
+      ['Временный навык вида', choices['species:adaptiveSkill']?.[0]],
+      ['Временные владения вида', choices['species:adaptiveProficiencies']?.join(', ')]
+    ].filter(([, value]) => value);
+  }
+
+  function featChoiceLabels(entry) {
+    const key = 'feat:' + entry.source + ':';
+    return additionalFeatChoices().filter(choice => choice.id.startsWith(key)).map(choice => {
+      const options = normalizeOptions(choice.options);
+      const labels = (state.choices[choice.id] || []).map(value => options.find(option => option.value === value)?.label).filter(Boolean);
+      return labels.length ? choice.title + ' — ' + labels.join(', ') : '';
+    }).filter(Boolean);
+  }
+
+  function renderOriginFeatSummary(entry) {
+    if (entry.feat.type !== 'origin') return '';
+    const choice = suffix => state.choices['feat:' + entry.source + ':' + suffix]?.[0];
+    const labels = featChoiceLabels(entry);
+    if (entry.id === 'magic-initiate') labels.push('Список заклинаний — ' + magicInitiateClassLabel(choice('magic-list')));
+    if (['magic-initiate', 'artificer-initiate'].includes(entry.id)) {
+      labels.push('Заклинательная характеристика — ' + choice('spell-ability'));
+    }
+    if (entry.id === 'scion-of-the-outer-planes') {
+      const plane = SCION_PLAN_OPTIONS.find(o => o.value === choice('scion-plane'));
+      if (plane) labels.push(plane.label + ', сопротивление — ' + plane.resistance + ', ' + plane.cantrip + ' (' + choice('scion-spell-ability') + ')');
+    }
+    if (entry.id === 'strike-of-the-giants') {
+      const strike = GIANT_STRIKE_OPTIONS.find(o => o.value === choice('giant-strike'));
+      if (strike) labels.push(strike.label + ' — ' + strike.summary);
+    }
+    if (entry.id === 'rune-shaper') {
+      const rune = getSpellSources().find(s => s.id === 'feat-rune-shaper')?.options
+        .find(o => state.spells.sources['feat-rune-shaper']?.level1?.includes(o.id));
+      if (rune) labels.push(rune.choiceLabel + ' — ' + rune.name);
+    }
+    const rules = entry.feat.effects.map(effect => String(effect)
+      .replace(/<table[\s\S]*?<\/table>/gi, '').replace(/<[^>]*>/g, '').trim()).filter(Boolean);
+    return `<details class="feat-summary">
+      <summary>${escapeHtml(entry.feat.name)} · ${entry.source === 'species' ? 'от вида' : 'от предыстории'}</summary>
+      ${labels.map(label => `<p><strong>${escapeHtml(label)}</strong></p>`).join('')}
+      ${rules.map(text => loreToHtml(text)).join('')}
+      <a href="/feats/${encodeURIComponent(entry.id)}" target="_blank" rel="noopener">Полное описание черты</a>
+    </details>`;
+  }
+
   function renderSummary() {
+    normalizeOriginFeats();
+    syncLegacySpellBuckets();
     const species = findSpecies(), variant = findVariant(species), characterClass = findClass(), background = findBackground();
     const labels = {strength:'СИЛ',dexterity:'ЛОВ',constitution:'ТЕЛ',intelligence:'ИНТ',wisdom:'МДР',charisma:'ХАР'};
     const languages = [...new Set([
@@ -7019,19 +7142,34 @@ const creatorOptions = {
       ...(state.choices['languages:selected'] || []),
       state.class === 'druid' ? 'Друидический' : ''
     ].filter(Boolean))];
-    const skills = [...new Set([...(state.choices['class:skills'] || []), ...(state.choices['background:skills'] || []), ...(state.choices['species:skill'] || []), ...(state.choices['species:adaptiveSkill'] || []), ...(state.choices['feat:skills'] || []), ...bedsideMannersSkills()])];
+    const skills = getKnownSkills();
     const root = $('#final-sheet'); if (!root) return;
-    const resources = ensureSpeciesResourceState();
+    const resources = ensureCharacterResources();
     const resourceSection = resources.length ? `<section class="final-resource-section">
-      <div class="final-resource-heading"><div><span>Особенности вида</span><h4>Использования и отдых</h4></div><div><button type="button" data-rest-type="short">Короткий отдых</button><button type="button" data-rest-type="long">Продолжительный отдых</button></div></div>
+      <div class="final-resource-heading"><div><span>Вид и черты</span><h4>Использования и отдых</h4></div><div><button type="button" data-rest-type="short">Короткий отдых</button><button type="button" data-rest-type="long">Продолжительный отдых</button></div></div>
       <div class="final-resource-grid">${resources.map((resource) => `<article><div><strong>${escapeHtml(resource.name)}</strong><small>Восстановление: ${resource.rest === 'short' ? 'короткий или продолжительный отдых' : 'продолжительный отдых'}</small></div><div class="resource-counter"><button type="button" data-resource-action="spend" data-resource-id="${escapeHtml(resource.id)}" ${state.resources[resource.id] <= 0 ? 'disabled' : ''}>−</button><strong>${state.resources[resource.id]}/${resource.maximum}</strong><button type="button" data-resource-action="restore" data-resource-id="${escapeHtml(resource.id)}" ${state.resources[resource.id] >= resource.maximum ? 'disabled' : ''}>+</button></div></article>`).join('')}</div>
     </section>` : '';
-    const summaryExpertise = [...new Set([...(state.choices['class:expertise'] || []), ...bedsideMannersExpertiseSkills()])];
-    root.innerHTML = `<div class="final-identity"><span>Персонаж 1 уровня</span><h3>${escapeHtml(state.name || 'Безымянный герой')}</h3><p>${escapeHtml([[species?.name, variant?.name].filter(Boolean).join(' — '), characterClass?.name, background?.name].filter(Boolean).join(' · ') || 'Выбор не завершён')}</p></div><div class="final-stats">${abilityKeys.map((key) => `<div><span>${labels[key]}</span><strong>${totalScore(key)}</strong><small>${formatModifier(modifier(totalScore(key)))}</small></div>`).join('')}</div>${resourceSection}<div class="final-details"><p><strong>Сезон Эладрина:</strong> ${escapeHtml(ELADRIN_SEASONS[selectedEladrinSeason()]?.name || '—')}</p><p><strong>Драконий предок:</strong> ${escapeHtml((state.choices['species:dragonAncestry'] || [])[0] || '—')}</p><p><strong>Заклинательная характеристика вида:</strong> ${escapeHtml((state.choices['species:spellAbility'] || [])[0] || '—')}</p><p><strong>Заговор вида:</strong> ${escapeHtml((state.choices['species:cantrip'] || [])[0] || '—')}</p><p><strong>Временный навык вида:</strong> ${escapeHtml((state.choices['species:adaptiveSkill'] || [])[0] || '—')}</p><p><strong>Временные владения вида:</strong> ${escapeHtml((state.choices['species:adaptiveProficiencies'] || []).join(', ') || '—')}</p><p><strong>Рост и вес:</strong> ${state.physique.heightInches ? `${Math.floor(state.physique.heightInches/12)}′ ${state.physique.heightInches%12}″ · ${state.physique.weightPounds} фун.` : '—'}</p><p><strong>Мировоззрение:</strong> ${escapeHtml(ALIGNMENTS[state.alignment] || '—')}</p><p><strong>Языки:</strong> ${escapeHtml([...new Set(languages)].join(', '))}</p><p><strong>Навыки:</strong> ${escapeHtml(skills.map(skillDisplayName).join(', ') || '—')}</p><p><strong>Компетентность:</strong> ${escapeHtml(summaryExpertise.map(skillDisplayName).join(', ') || '—')}</p><p><strong>Черта происхождения:</strong> ${escapeHtml(selectedOriginFeats().map((feat) => feat.name).join(', ') || '—')}</p><p><strong>Выборы класса:</strong> ${escapeHtml(getClassFeatureGroups().flatMap((group) => (state.choices[`classFeature:${group.id}`] || []).map((id) => group.options.find((option) => option.id === id)?.name || id)).join(', ') || '—')}</p><p><strong>Заговоры:</strong> ${escapeHtml(getClassSpells().filter((spell) => state.spells.cantrips.includes(spell.id)).map((spell) => spell.name).join(', ') || '—')}</p><p><strong>Заклинания 1 уровня:</strong> ${escapeHtml(getClassSpells().filter((spell) => state.spells.level1.includes(spell.id)).map((spell) => spell.name).join(', ') || '—')}</p><p><strong>Черты характера:</strong> ${escapeHtml((state.choices['background:traits'] || []).join(' / ') || '—')}</p><p><strong>Идеал:</strong> ${escapeHtml(state.choices['background:ideal']?.[0] || '—')}</p><p><strong>Привязанность:</strong> ${escapeHtml(state.choices['background:bond']?.[0] || '—')}</p><p><strong>Слабость:</strong> ${escapeHtml(state.choices['background:flaw']?.[0] || '—')}</p></div>`;
+    const summaryExpertise = [...new Set([...(state.choices['class:expertise'] || []), ...getExpertiseConfiguration().fixed])];
+    root.innerHTML = `<div class="final-identity"><span>Персонаж 1 уровня</span><h3>${escapeHtml(state.name || 'Безымянный герой')}</h3><p>${escapeHtml([[species?.name, variant?.name].filter(Boolean).join(' — '), characterClass?.name, background?.name].filter(Boolean).join(' · ') || 'Выбор не завершён')}</p></div><div class="final-stats">${abilityKeys.map((key) => `<div><span>${labels[key]}</span><strong>${totalScore(key)}</strong><small>${formatModifier(modifier(totalScore(key)))}</small></div>`).join('')}</div>${resourceSection}<div class="final-details">
+      ${featCheckBonuses().map(bonus => `<p>${escapeHtml(checkBonusDescription(bonus))}
+        <button type="button" class="button button-secondary button-small" data-feat-check
+          aria-label="${escapeHtml(bonus.name)} — бросить 1д4">Бросить 1д4</button>
+        <output aria-live="polite"></output></p>`).join('')}
+      ${speciesBenefit()?.selected ? `<p><strong>${escapeHtml(speciesBenefit().title)}</strong> ${escapeHtml(speciesBenefit().selected.name)}</p>` : ''}
+      ${selectedOriginFeatEntries().map(renderOriginFeatSummary).join('')}
+      ${selectedOriginFeatEntries().filter(entry => entry.feat.type !== 'origin').map(entry => featChoiceLabels(entry).map(label => `<p><strong>${escapeHtml(entry.feat.name)}</strong> ${escapeHtml(label)}</p>`).join('')).join('')}
+      ${state.class === 'wizard' ? `<p><strong>Подготовлены из книги</strong> ${escapeHtml((state.spells.sources.class?.prepared || []).map(id => spellCatalog.get(id)?.name).join(', '))}</p>` : ''}
+      ${getSpellSources().flatMap(source => source.fixed || []).filter(spell => spell.level === '2').map(spell => `<p><strong>От черты, 2-й уровень</strong> ${escapeHtml(spell.name)}</p>`).join('')}
+      ${speciesChoiceLabels().map(([name, value]) => `<p><strong>${escapeHtml(name)}</strong> ${escapeHtml(value)}</p>`).join('')}
+      <p><strong>Рост и вес:</strong> ${state.physique.heightInches ? `${Math.floor(state.physique.heightInches/12)}′ ${state.physique.heightInches%12}″ · ${state.physique.weightPounds} фун.` : '—'}</p><p><strong>Мировоззрение:</strong> ${escapeHtml(ALIGNMENTS[state.alignment] || '—')}</p><p><strong>Языки:</strong> ${escapeHtml([...new Set(languages)].join(', '))}</p><p><strong>Навыки:</strong> ${escapeHtml(skills.map(skillDisplayName).join(', ') || '—')}</p><p><strong>Компетентность:</strong> ${escapeHtml(summaryExpertise.map(skillDisplayName).join(', ') || '—')}</p><p><strong>Инструменты</strong> ${escapeHtml([...new Set(['class', 'background', 'species', 'feat'].flatMap(source => state.choices[source + ':tools'] || []))].join(', ') || '—')}</p><p><strong>Выборы класса:</strong> ${escapeHtml(getClassFeatureGroups().flatMap((group) => (state.choices[`classFeature:${group.id}`] || []).map((id) => group.options.find((option) => option.id === id)?.name || id)).join(', ') || '—')}</p><p><strong>Заговоры:</strong> ${escapeHtml(getClassSpells().filter((spell) => state.spells.cantrips.includes(spell.id)).map((spell) => spell.name).join(', ') || '—')}</p><p><strong>Заклинания 1 уровня:</strong> ${escapeHtml(getClassSpells().filter((spell) => state.spells.level1.includes(spell.id)).map((spell) => spell.name).join(', ') || '—')}</p><p><strong>Черты характера:</strong> ${escapeHtml((state.choices['background:traits'] || []).join(' / ') || '—')}</p><p><strong>Идеал:</strong> ${escapeHtml(state.choices['background:ideal']?.[0] || '—')}</p><p><strong>Привязанность:</strong> ${escapeHtml(state.choices['background:bond']?.[0] || '—')}</p><p><strong>Слабость:</strong> ${escapeHtml(state.choices['background:flaw']?.[0] || '—')}</p></div>`;
+    root.querySelectorAll('[data-feat-check]').forEach(button => button.addEventListener('click', () => {
+      button.nextElementSibling.textContent = ' +' + (1 + Math.floor(Math.random() * 4));
+    }));
     bindSummaryResourceControls();
   }
 
   function showStep(index, direction = 0) {
+    const previousStep = state.step;
     state.step = normalizeVisibleStepIndex(index, direction);
 
     $$('.wizard-step').forEach((section) => {
@@ -7066,10 +7204,15 @@ const creatorOptions = {
     if (steps[state.step] === 'summary') { renderSummary(); }
 
     saveState();
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    if (state.step !== previousStep) {
+      const heading = document.querySelector('.wizard-step.is-active h2');
+      if (heading) { heading.tabIndex = -1; heading.focus({ preventScroll: true }); }
+    }
+    window.scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
   }
 
   loadState();
+  normalizeOriginFeats();
 
   const nameInput = $('#character-name');
   if (nameInput) {
@@ -7103,6 +7246,8 @@ const creatorOptions = {
   $$('.species-card').forEach((card) => {
     card.addEventListener('click', () => {
       state.species = card.dataset.speciesId;
+      delete state.choices['species:benefit'];
+      clearOriginFeatSourceChoices('species');
       state.choices['species:skill'] = [];
       state.choices['species:originFeat'] = [];
       state.choices['species:customLineageFeature'] = [];
@@ -7118,7 +7263,7 @@ const creatorOptions = {
       state.choices['species:koboldLegacy'] = [];
       state.choices['species:elfTranceProficiencyType'] = [];
       state.choices['species:tools'] = [];
-      state.choices['feat:skills'] = [];
+      normalizeFeatTraining();
       state.speciesVariant = null;
       state.physique = structuredClone(defaultState.physique);
       renderSpeciesDetails();
@@ -7155,7 +7300,11 @@ const creatorOptions = {
       delete state.choices['class:subclass'];
       state.subclass = null;
       Object.keys(state.choices).filter((key) => key.startsWith('classFeature:') && key !== 'classFeature:faith').forEach((key) => delete state.choices[key]);
-      state.spells = { cantrips: [], level1: [], sources: {} };
+      ensureSpellSourceState();
+      for (const id of Object.keys(state.spells.sources)) {
+        if (id === 'class' || id.startsWith('class-feature-') || id.startsWith('style-')) delete state.spells.sources[id];
+      }
+      syncLegacySpellBuckets();
       state.equipment.initializedFor = '';
       renderClassDetails();
       updatePreview();
@@ -7176,8 +7325,10 @@ const creatorOptions = {
       state.background = card.dataset.backgroundId;
       state.backgroundCharacteristics = structuredClone(defaultState.backgroundCharacteristics || {});
       state.choices['background:skills'] = [];
-      Object.keys(state.choices).filter((id) => (id.startsWith('background:') && id !== 'background:originFeat') || id.startsWith('feat:')).forEach((id) => delete state.choices[id]);
+      Object.keys(state.choices).filter(id => id.startsWith('background:')).forEach(id => delete state.choices[id]);
+      clearOriginFeatSourceChoices('background');
       state.choices['background:originFeat'] = [];
+      normalizeFeatTraining();
       state.equipment.initializedFor = '';
       renderBackgroundDetails();
       updatePreview();
@@ -7250,7 +7401,11 @@ const creatorOptions = {
       return;
     }
 
-    if (steps[state.step] === 'species' && speciesCantripChoice() && !(state.choices['species:cantrip'] || [])[0]) {
+    if (steps[state.step] === 'species' && speciesBenefit() && !speciesBenefit().selected) {
+      alert('Выберите один вариант особенности «' + speciesBenefit().title + '».');
+      return;
+    }
+    if (steps[state.step] === 'species' && !speciesCantripComplete()) {
       alert('Выберите заговор, полученный от вида.');
       return;
     }
@@ -7312,6 +7467,11 @@ const creatorOptions = {
     }
 
     if (steps[state.step] === 'origin-feats' && !originFeatsComplete()) {
+      const pending = additionalFeatChoices().find(choice => !completeChoice(choice));
+      if (pending) {
+        alert('Завершите выбор «' + pending.title + '» для черты «' + pending.source + '».');
+        return;
+      }
       const incompleteScion = selectedOriginFeatEntries().find((entry) =>
         entry.id === 'scion-of-the-outer-planes'
         && (
@@ -7346,7 +7506,7 @@ const creatorOptions = {
     }
 
     if (steps[state.step] === 'expertise' && !expertiseComplete()) {
-      alert('Выберите 2 навыка с компетентностью из тех, которыми владеет плут.');
+      alert('Выберите требуемое количество навыков с компетентностью.');
       return;
     }
 
@@ -7363,23 +7523,24 @@ const creatorOptions = {
       return;
     }
 
-    if (steps[state.step] === 'background') {
-      const incomplete = Array.from(document.querySelectorAll('#background-rule-choices .pending-choice-card:not(.is-optional)')).some((card) => {
-        const values = (card.querySelector('.choice-head-actions > strong')?.textContent || '0/0').split('/').map(Number);
-        return values[0] !== values[1];
-      });
-      if (incomplete) {
-        alert('Завершите все обязательные выборы предыстории.');
-        return;
-      }
+    if (steps[state.step] === 'background' && !backgroundStepComplete()) {
+      alert('Завершите все обязательные выборы предыстории.');
+      return;
     }
 
+    if (steps[state.step] === 'equipment' && state.equipment.goldCopper < 0) {
+      renderEquipment();
+      return;
+    }
     if (steps[state.step] === 'abilities' && (usedPointBuy() !== 27 || usedBackgroundBonus() !== 3)) { alert('Распределите все 27 очков Point Buy и все 3 очка бонуса предыстории.'); return; }
-    if (steps[state.step] === 'spells' && isSpellcasterAtLevelOne()) { const incomplete=getSpellSources().find((source)=>{const selected=state.spells.sources?.[source.id]||{cantrip:[],level1:[]};return selected.cantrip.length!==source.limits.cantrip||selected.level1.length!==source.limits.level1}); if(incomplete){const selected=state.spells.sources?.[incomplete.id]||{cantrip:[],level1:[]};alert(`Заполните источник «${incomplete.title}»: заговоры ${selected.cantrip.length}/${incomplete.limits.cantrip}, заклинания 1 уровня ${selected.level1.length}/${incomplete.limits.level1}.`);return;} }
+    if (steps[state.step] === 'spells' && !spellStepComplete()) {
+      renderSpells('Проверьте количество выбранных заклинаний каждого источника.' +
+        (state.class === 'wizard' ? ' Подготовьте четыре заклинания из книги.' : ''));
+      return;
+    }
     if (steps[state.step] === 'alignment' && !state.alignment) { alert('Выберите мировоззрение.'); return; }
     showStep(adjacentVisibleStepIndex(state.step, 1), 1);
   });
-
 
   $$('[data-base-action]').forEach((button) => button.addEventListener('click', () => changeBase(button.dataset.stat, button.dataset.baseAction === 'increase' ? 1 : -1)));
   $$('[data-bonus-action]').forEach((button) => button.addEventListener('click', () => changeBonus(button.dataset.stat, button.dataset.bonusAction === 'increase' ? 1 : -1)));
@@ -7542,6 +7703,12 @@ const creatorOptions = {
   }
 
   function getSpeciesSpeed(species) {
+    const bonus = selectedOriginFeats().reduce((sum, feat) =>
+      sum + (feat.id === 'transmuted-anatomy' ? 5 : feat.id === 'speedy' ? 10 : 0), 0);
+    return String(Number(baseSpeciesSpeed(species)) + bonus);
+  }
+
+  function baseSpeciesSpeed(species) {
     const selectedVariant = findVariant(species);
     if (isCoreElfSpecies(species) && selectedVariant?.id === 'wood-elf') return '35';
     if (isWoodHalfElfVariant(species, selectedVariant)) {
@@ -7566,7 +7733,7 @@ const creatorOptions = {
     if (!source || typeof source !== 'object') return `${getSpeciesSpeed(species)} фт.`;
     const parts = [];
     const walking = source.walk ?? source.walking ?? source.speed ?? species?.speed;
-    if (walking) parts.push(`${extractNumber(walking, 30)} фт.`);
+    if (walking) parts.push(`${getSpeciesSpeed(species)} фт.`);
     if (source.swimming) parts.push(`плавание ${extractNumber(source.swimming, 0)} фт.`);
     if (source.flying) parts.push(`полёт ${extractNumber(source.flying, 0)} фт.`);
     return parts.join(' · ') || `${getSpeciesSpeed(species)} фт.`;
@@ -7575,6 +7742,7 @@ const creatorOptions = {
 
 
   function buildRoll20Payload() {
+    normalizeOriginFeats();
     const exporter = window.CharacterCreatorRoll20;
     if (!exporter?.buildPayload) {
       throw new Error('Модуль экспорта Roll20 не загрузился.');
@@ -7592,8 +7760,14 @@ const creatorOptions = {
       totalScore,
       getHitDieSize,
       getSpeciesSpeed,
+      featChoiceLabels,
+      featCheckBonuses,
+      getFeatResources,
       selectedOriginFeats,
       selectedOriginFeatEntries,
+      featSkillUpgrades,
+      getExpertiseConfiguration,
+      speciesChoiceLabels,
       getEffectiveAbilities,
       normalizeEquipmentName,
       equipmentShopItems,
@@ -8914,6 +9088,10 @@ const creatorOptions = {
   .points-summary{display:flex;flex-wrap:wrap;gap:1rem;margin-bottom:1rem}.points-summary strong{padding:.7rem 1rem;border:1px solid var(--card-border);border-radius:.5rem;background:var(--background);color:var(--wizard-gold-light)}
   .ability-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}.ability-card{display:grid;justify-items:center;gap:.42rem;padding:1.15rem;border:1px solid var(--card-border);border-radius:.6rem;background:color-mix(in srgb,var(--card-bg) 86%,var(--background))}.ability-card>span{color:var(--wizard-gold);font-weight:900;letter-spacing:.14em}.ability-card>small{opacity:.58}.ability-control{display:grid;grid-template-columns:38px 62px 38px;align-items:center;gap:.35rem}.ability-control button{height:36px;border:1px solid var(--card-border);border-radius:.4rem;background:var(--background);color:var(--text);font-size:1.2rem;cursor:pointer}.ability-control output{text-align:center;font-size:1.45rem;font-weight:800}.background-control output{font-size:1.15rem;color:var(--wizard-gold-light)}.ability-total{margin-top:.35rem;display:grid;grid-template-columns:auto auto;align-items:center;gap:.15rem .65rem;padding-top:.65rem;border-top:1px solid var(--card-border);width:100%}.ability-total span{opacity:.65}.ability-total strong{font-size:1.65rem;color:var(--wizard-gold-light)}.ability-total output{grid-column:2;font-size:1rem;color:var(--wizard-gold-light)}.ability-warning{margin-top:1rem;color:#ef9b83}
   .alignment-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}.alignment-card{min-height:130px;display:grid;align-content:center;gap:.5rem;padding:1rem;border:1px solid var(--card-border);border-radius:.65rem;background:color-mix(in srgb,var(--card-bg) 86%,var(--background));color:var(--text);text-align:left;cursor:pointer}.alignment-card strong{font-family:Georgia,serif;color:var(--wizard-gold-light);font-size:1.05rem}.alignment-card small{opacity:.72;line-height:1.45}.alignment-card:hover,.alignment-card.is-selected{border-color:var(--wizard-gold);box-shadow:0 0 0 2px color-mix(in srgb,var(--wizard-gold) 30%,transparent)}
+  .feat-summary { border-bottom: 1px solid var(--card-border); padding: .7rem 0; }
+  .feat-summary summary { cursor: pointer; font-weight: 700; color: var(--wizard-gold-light); }
+  .feat-summary p { line-height: 1.5; }
+  [data-feat-check] + output { margin-left: .4rem; color: var(--wizard-gold-light); font-weight: 700; }
   .final-sheet{border:1px solid var(--card-border);border-radius:.7rem;overflow:hidden}.final-identity{padding:1.35rem;background:color-mix(in srgb,var(--wizard-gold) 10%,var(--card-bg))}.final-identity span{color:var(--wizard-gold);text-transform:uppercase;letter-spacing:.12em;font-size:.7rem}.final-identity h3{font-family:Georgia,serif;font-size:2rem;margin:.35rem 0}.final-stats{display:grid;grid-template-columns:repeat(6,1fr);border-top:1px solid var(--card-border);border-bottom:1px solid var(--card-border)}.final-stats div{display:grid;justify-items:center;padding:.8rem;border-right:1px solid var(--card-border)}.final-stats div:last-child{border-right:0}.final-stats span{color:var(--wizard-gold);font-size:.72rem}.final-stats strong{font-size:1.35rem}.final-stats small{opacity:.65}.final-resource-section{padding:1.1rem 1.2rem;border-bottom:1px solid var(--card-border);background:color-mix(in srgb,var(--wizard-gold) 4%,var(--card-bg))}.final-resource-heading{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-bottom:.8rem}.final-resource-heading span{color:var(--wizard-gold);font-size:.68rem;font-weight:900;letter-spacing:.1em;text-transform:uppercase}.final-resource-heading h4{margin:.2rem 0 0;font-family:Georgia,serif;font-size:1.2rem}.final-resource-heading>div:last-child{display:flex;flex-wrap:wrap;gap:.45rem}.final-resource-heading button,.resource-counter button{padding:.5rem .65rem;border:1px solid color-mix(in srgb,var(--wizard-gold) 42%,var(--card-border));border-radius:.45rem;background:var(--background);color:var(--wizard-gold-light);font:inherit;font-weight:800;cursor:pointer}.final-resource-grid{display:grid;gap:.55rem}.final-resource-grid article{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem;border:1px solid var(--card-border);border-radius:.58rem;background:var(--background)}.final-resource-grid article>div:first-child{display:grid;gap:.18rem}.final-resource-grid small{opacity:.62}.resource-counter{display:flex;align-items:center;gap:.55rem;white-space:nowrap}.resource-counter button{min-width:34px}.resource-counter button:disabled{cursor:not-allowed;opacity:.35}.final-details{padding:1.2rem}.final-actions{display:flex;gap:.8rem;margin-top:1rem}
 
 

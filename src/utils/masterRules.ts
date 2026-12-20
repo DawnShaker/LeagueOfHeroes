@@ -49,6 +49,7 @@ export const ruleCategories = [
   { id: 'factions', title: 'Фракции', icon: '⚑', description: 'Организации, репутация и взаимодействия' },
   { id: 'conflicts', title: 'Конфликты за столом', icon: '◎', description: 'Споры игроков и конфликты персонажей' },
   { id: 'adventures', title: 'Проведение игр', icon: '⌘', description: 'Ловушки, бастионы, порталы и подготовка' },
+  { id: 'optional', title: 'Опциональные правила', icon: '✦', description: 'Дополнительные механики для отдельных сцен и приключений' },
   { id: 'other', title: 'Другие правила', icon: '…', description: 'Дополнения к справочнику мастера' }
 ] as const;
 

@@ -1,0 +1,70 @@
+// Keys use catalog IDs. Level-two spells here are individual feat grants,
+// never additions to the level-one class spell lists.
+export const featMagic = {
+  'spellfire-spark': { fixed: 'sacred-flame' },
+  'arcane-artist': { fixed: 'minor-illusion' },
+  'arcane-eloquence': { fixed: 'vicious-mockery' },
+  'arcane-infiltrator': { fixed: 'friends' },
+  'arcane-omens': { fixed: 'guidance' },
+  'arcane-overload': { fixed: 'fire-bolt' },
+  'arcane-safeguard': { fixed: 'resistance' },
+  'arcane-undertaker': { cantrips: ['cleric', 'wizard'], school: 'некромантия' },
+  'familiar-friend': { fixed: 'find-familiar' },
+  'сartomancer': { fixed: 'prestidigitation' },
+  'telekinetic': { fixed: 'mage-hand' },
+  'telepathic': { fixed: 'detect-thoughts' },
+  'gift-of-metallic-dragon': { fixed: 'сure-wounds' },
+  'treacherous-allure': { fixed: 'charm-person' },
+  'cloying-mists': { fixed: 'fog-cloud' },
+  'cold-caster': { fixed: 'ray-of-frost', alternate: 'wizard' },
+  'light-bringer': { fixed: 'light', alternate: 'cleric' },
+  'shadow-touched': { fixed: 'invisibility', schools: ['иллюзия', 'некромантия'] },
+  'fey-touched': { fixed: 'misty-step', schools: ['прорицание', 'очарование'] },
+  'vampire-touched': { fixed: 'spider-climb', schools: ['очарование', 'иллюзия'] },
+  'divinely-favored': { fixed: 'augury', cantrips: ['cleric'], alignment: true },
+  'ritual Caster': { rituals: 2 }
+};
+
+export const moonSpells = {
+  'Нуитари': ['dissonant-whispers', 'false-life', 'hex', 'ray-of-sickness'],
+  'Лунитари': ['color-spray', 'disguise-self', 'feather-fall', 'longstrider'],
+  'Солинари': ['comprehend-languages', 'detect-evil-and-good', 'protection-from-evil-and-good', 'shield']
+};
+
+// Variant names stay stable when the wizard migrates legacy variant IDs.
+export const innateSpells: Record<string, string[]> = {
+  aasimar: ['light'],
+  hexblood: ['disguise-self', 'hex'],
+  gith: ['mage-hand'],
+  'gnome/Forest Gnome': ['minor-illusion', 'speak-with-animals'],
+  'gnome/Rock Gnome': ['mending', 'prestidigitation'],
+  'genasi/Air Genasi': ['shocking-grasp'],
+  'genasi/Earth Genasi': ['blade-ward'],
+  'genasi/Fire Genasi': ['produce-flame'],
+  'genasi/Water Genasi': ['acid-splash'],
+  'halfling/Lotusden': ['druidcraft'],
+  'halfelf/Drow': ['dancing-lights'],
+  'halfelf/Khoravar': ['friends'],
+  tiefling: ['thaumaturgy'],
+  'tiefling/Asmodeus Tiefling': ['prestidigitation'],
+  'tiefling/Baalzebul Tiefling': ['prestidigitation'],
+  'tiefling/Glasya Tiefling': ['minor-illusion'],
+  'tiefling/Dispater Tiefling': ['prestidigitation'],
+  'tiefling/Zariel Tiefling': ['prestidigitation'],
+  'tiefling/Levistus Tiefling': ['ray-of-frost'],
+  'tiefling/Mammon Tiefling': ['mage-hand'],
+  'tiefling/Mephistopheles Tiefling': ['mage-hand'],
+  'tiefling/Fierna Tiefling': ['friends'],
+  "tiefling/Devil's Tongue": ['vicious-mockery'],
+  'tiefling/Abyssal Tiefling': ['poison-spray'],
+  'tiefling/Chthonic Tiefling': ['chill-touch'],
+  'tiefling/Infernal Tiefling': ['fire-bolt'],
+  triton: ['fog-cloud'],
+  firbolg: ['detect-magic', 'disguise-self'],
+  fairy: ['druidcraft'],
+  'elf/Pallid': ['light'],
+  'elf/Drow': ['dancing-lights'],
+  'elf/High Elf': ['prestidigitation'],
+  'elf/Wood Elf': ['druidcraft'],
+  'yuan-ti': ['poison-spray', 'animal-friendship']
+};

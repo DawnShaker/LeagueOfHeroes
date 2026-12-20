@@ -2,7 +2,10 @@
 import { magicItems } from '../../data/magicItems';
 import { getPublishedMaterial } from '../../data/materials';
 import { renderMaterialMetadata } from '../../utils/materialPresentation';
-import { craftingTools, rarityLabels, tableLabels, renderMagicItemDetails } from '../../utils/magicItemPresentation';
+import { craftingTools, rarityLabels, tableLabels, renderMagicItemDescription, renderMagicItemReference } from '../../utils/magicItemPresentation';
+import CreatureDisclosure from '../creatures/CreatureDisclosure.astro';
+import { bestiaryCreatures } from '../../data/creatures/bestiary';
+import { resolveFeatureCreatures } from '../../utils/creature';
 import '../../styles/magicItems.css';
 interface Props { initialItemId?: string }
 const { initialItemId } = Astro.props;
@@ -10,6 +13,7 @@ const { initialItemId } = Astro.props;
 const items = (initialItemId ? magicItems.filter(item => item.id === initialItemId) : magicItems).map(item => ({ ...item, materialMetadataHtml: renderMaterialMetadata(getPublishedMaterial('magic-item', item.id)) }));
 const sortedItems = [...items].sort((a, b) => a.name.localeCompare(b.name, 'ru'));
 const selectedItem = items.find(item => item.id === initialItemId);
+const creatures = resolveFeatureCreatures([...new Set(items.flatMap(item => item.statBlockIds ?? []))], bestiaryCreatures);
 const types = [...new Set(items.map(item => item.type.split(',')[0].trim()))].sort((a, b) => a.localeCompare(b, 'ru'));
 const sources = [...new Set(items.map(item => item.source.book))].sort();
 const tools = [...new Set(items.flatMap(item => item.craftingTools))].sort((a, b) => a - b);
@@ -18,6 +22,9 @@ const columns = [['name', 'Название'], ['type', 'Тип'], ['weight', '�
 ---
 <div id="magic-catalog" class="magic-catalog" data-view={selectedItem ? 'detail' : 'list'} data-initial-item={initialItemId || ''} data-lazy-catalog={selectedItem ? 'true' : undefined}>
   <div id="items-data" data-items={JSON.stringify(items)} hidden></div>
+  {!selectedItem && creatures.map(creature => <template data-creature-template={creature.id}>
+    <CreatureDisclosure creature={creature} prefix="magic-item-catalog" />
+  </template>)}
   <header class="catalog-heading">
     <h1>Магические предметы</h1>
     <p class="catalog-help"><a href="/general-rules#consumable-components">Расходуемые компоненты заклинаний</a><span aria-hidden="true"> · </span><a href="/rules/equipment#containers">Контейнеры на персонаже</a></p>
@@ -69,7 +76,15 @@ const columns = [['name', 'Название'], ['type', 'Тип'], ['weight', '�
         <button id="copy-item-link" type="button">Скопировать ссылку</button>
       </div>
       <p id="copy-link-status" class="catalog-action-status" role="status" aria-live="polite"></p>
-      <div id="item-details-body">{selectedItem ? <Fragment set:html={renderMagicItemDetails(selectedItem)} /> : <div class="item-placeholder"><h2>Выберите предмет</h2><p>Откройте запись в списке, чтобы прочитать свойства, требования настройки и сведения об изготовлении.</p></div>}</div>
+      <div id="item-details-body">
+        {selectedItem ? <>
+          <Fragment set:html={renderMagicItemDescription(selectedItem)} />
+          {creatures.length > 0 && <section aria-label="Статблоки предмета">
+            {creatures.map(creature => <CreatureDisclosure creature={creature} prefix="magic-item" />)}
+          </section>}
+          <Fragment set:html={renderMagicItemReference(selectedItem)} />
+        </> : <div class="item-placeholder"><h2>Выберите предмет</h2><p>Откройте запись в списке, чтобы прочитать свойства, требования настройки и сведения об изготовлении.</p></div>}
+      </div>
     </section>
   </div>
   {!selectedItem && <dialog id="filter-popup" class="magic-filter-dialog" aria-labelledby="filter-title">

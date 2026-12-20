@@ -54,6 +54,7 @@ export function buildFeatOptions(featsData: any[]) {
     .filter((item: any) => item.type === 'origin')
     .map((item: any) => ({
       id: item.id,
+      type: item.type,
       name: item.name,
       nameEn: item.nameEn,
       sourceBook: item.sourceBook,
@@ -130,7 +131,7 @@ export function buildRoll20RowsByName(
     }
 
     const match = String(attribute.name ?? '').match(
-      /^repeating_spell-(cantrip|1)_([^_]+)_(.+)$/
+      /^repeating_spell-(cantrip|1|2)_([^_]+)_(.+)$/
     );
 
     if (!match) continue;
@@ -172,7 +173,7 @@ export function buildRoll20RowsByName(
     const name = normalizeSpellName(row.fields.spellname);
     if (!name) continue;
 
-    const level = row.section === 'cantrip' ? 'cantrip' : '1';
+    const level = row.section;
     const key = `${level}:${name}`;
 
     if (!rowsByName.has(key)) rowsByName.set(key, row);
@@ -188,7 +189,8 @@ export function buildClassSpellOptions({
   normalizeSpellLevel,
   normalizeSpellName,
   spellBelongsToClass,
-  roll20RowsByName
+  roll20RowsByName,
+  levels = ['cantrip', '1']
 }: any) {
   return Object.fromEntries(
     classOptions.map((characterClass: any) => {
@@ -198,7 +200,7 @@ export function buildClassSpellOptions({
       );
       const items = spells
         .filter((spell: any) =>
-          ['cantrip', '1'].includes(normalizeSpellLevel(spell.level))
+          levels.includes(normalizeSpellLevel(spell.level))
         )
         .filter((spell: any) =>
           spellBelongsToClass(spell, characterClass)

@@ -5,6 +5,11 @@
     <p>Персонаж создан.</p>
   </div>
 
+  <details class="sheet-preview">
+    <summary>Лист персонажа, бонусы и счётчики применений</summary>
+    <div id="final-sheet" class="final-sheet"></div>
+  </details>
+
   <div class="character-next-steps">
     <h3>Что делать дальше</h3>
     <div class="next-steps-guide">
@@ -73,6 +78,17 @@
 </section>
 
 <style>
+  .sheet-preview { margin-bottom: 1rem; }
+  .sheet-preview summary {
+    cursor: pointer;
+    color: var(--wizard-gold-light);
+    font-weight: 700;
+    padding: .9rem 1rem;
+    border: 1px solid var(--card-border);
+    border-radius: .7rem;
+  }
+  .sheet-preview[open] summary { margin-bottom: .6rem; }
+  .final-sheet { overflow-wrap: anywhere; }
   .character-next-steps {
     padding: 1.25rem;
     border: 1px solid var(--card-border);
