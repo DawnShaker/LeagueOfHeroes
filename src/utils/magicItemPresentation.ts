@@ -1,5 +1,5 @@
 import type { magicItems } from '../data/magicItems';
-import {itemRarityLabels, itemRarityStage, type ItemRarity} from '../../supabase/functions/_shared/itemStageRules';
+import {itemRarityLabels, itemRarityStage, type ItemRarity} from '../../supabase/functions/_shared/itemStageRules.ts';
 
 export type CatalogItem = (typeof magicItems)[number] & { materialMetadataHtml: string };
 const catalogRarities = {
@@ -21,6 +21,13 @@ export const craftingTools: Record<number, string> = {
 export function escapeHtml(value: string): string {
   return value.replace(/[&<>"']/g, character => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[character]!));
 }
+function renderAttunementRequirement(value: string): string {
+  // Only restore internal item links. The label and all other markup stay escaped.
+  return escapeHtml(value).replace(
+    /&lt;a href=&quot;(\/magic-items\/[a-z0-9+-]+)&quot;&gt;(.+?)&lt;\/a&gt;/gi,
+    '<a href="$1">$2</a>',
+  );
+}
 export function renderMagicItemDescription(item: CatalogItem): string {
   const rarityClass = item.rarity.toLowerCase().replaceAll(' ', '-');
   const minimumStage = itemRarityStage[catalogRarities[item.rarity]];
@@ -29,7 +36,7 @@ export function renderMagicItemDescription(item: CatalogItem): string {
     <h2 id="selected-item-title" tabindex="-1">${escapeHtml(item.name)}</h2>
     <p class="item-name-en" lang="en">${escapeHtml(item.nameEn)}</p>
     <div class="item-badges"><span class="rarity ${rarityClass}">${rarityLabels[item.rarity]}</span><span>${escapeHtml(item.type)}</span></div>
-    <p class="attunement-status">${item.attunement ? `Требует настройки${item.attunementRequirement ? ` ${escapeHtml(item.attunementRequirement)}` : ''}` : 'Не требует настройки'}</p>
+    <p class="attunement-status">${item.attunement ? `Требует настройки${item.attunementRequirement ? ` ${renderAttunementRequirement(item.attunementRequirement)}` : ''}` : 'Не требует настройки'}</p>
     <p><a href="/general-rules#stage-magic-items">Доступен с ${minimumStage}-го этапа</a></p>
   </header>
   <div class="item-description">${item.description}</div>`;
@@ -40,7 +47,7 @@ export function renderMagicItemReference(item: CatalogItem): string {
   return `${item.developerComment ? `<aside class="developer-comment"><h3>Комментарий разработчика</h3>${item.developerComment}</aside>` : ''}
   <details class="item-reference"><summary>Изготовление и справочные сведения</summary><div class="item-reference-body">
     ${tables.length ? `<p><strong>Таблица:</strong> ${tables.join(', ')}</p>` : ''}
-    <p><strong>Вес:</strong> ${escapeHtml(item.weight)}</p>
+    <p><strong>Вес:</strong> ${escapeHtml(item.weight)}${item.weightNote ? '<br>' + escapeHtml(item.weightNote).replaceAll('\n', '<br>') : ''}</p>
     ${item.baseAnalog ? `<p><strong>Базовый аналог:</strong> ${item.baseAnalog}</p>` : ''}
     ${tools.length ? `<p><strong>Инструменты для изготовления:</strong> ${tools.map(escapeHtml).join('; ')}</p>` : ''}
   </div></details>

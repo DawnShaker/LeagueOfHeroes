@@ -230,7 +230,7 @@ export const sorcerer: Class = {
       profBonus: '+4',
       features: ['Метамагия'],
       sorceryPoints: 10,
-      cantrips: 5,
+      cantrips: 6,
       preparedSpells: 15,
       spellSlots: {
         1: 4,

@@ -7851,6 +7851,9 @@ const creatorOptions = {
     const enabledChoices = (scope) => [...scope.querySelectorAll('input[type="checkbox"], input[type="radio"]')]
       .filter((input) => !input.disabled);
     const cellChoices = cell ? enabledChoices(cell) : [];
+    // У «Своего происхождения» источники разнесены по двум таблицам.
+    // Клик по описанию черты не должен выбирать единственную галочку в строке.
+    if (row.closest('.origin-feats-table') && cellChoices.length !== 1) return;
     const choices = cellChoices.length === 1 ? cellChoices : enabledChoices(row);
 
     // Если в строке несколько источников выбора, клик по названию неоднозначен.

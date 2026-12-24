@@ -84,8 +84,8 @@
       : null;
 
     const subclassName =
-      subclassRecord?.nameEn
-      || subclassRecord?.name
+      subclassRecord?.name
+      || subclassRecord?.nameEn
       || state.subclassName
       || selectedSubclassId
       || '';
@@ -989,6 +989,7 @@
     upsert('hair', String(profile.hair || '').trim());
     upsert('character_appearance', String(profile.appearance || '').trim());
     upsert('character_backstory', String(profile.backstory || '').trim());
+    upsert('additional_feature_and_traits', String(profile.additionalFeatures || '').trim());
     upsert('allies_and_organizations', alliesAndOrganizations);
 
     upsert('background', backgroundName);
@@ -1704,7 +1705,6 @@
     upsert('bonds', state.choices['background:bond']?.[0] || state.bonds || '');
     upsert('flaws', state.choices['background:flaw']?.[0] || state.flaws || '');
     upsert('other_other', [
-      String(state.profile?.additionalFeatures || '').trim(),
       featName ? `Черта происхождения: ${featName}` : '',
       background?.lore ? `История предыстории:\n${htmlToRoll20Text(background.lore)}` : '',
       speciesTraits.length ? `Особенности вида:\n${speciesTraits.join('\n')}` : '',
@@ -1913,6 +1913,8 @@
         // Карточка заклинания полностью описывает его бросок. Связь с
         // repeating_attack добавляла заклинание в общий список атак.
         if (field === 'rollcontent' || field === 'spellattackid') return;
+        // В шаблоне отметка ритуала пустая. Заполняем её по каталогу ниже.
+        if (field === 'spellritual') return;
         copiedFields.add(field);
         let current = sourceAttribute.current ?? '';
         if (field === 'spellprepared') {
@@ -2003,6 +2005,7 @@
         spelllevel: section,
         spellschool: spell.school || '',
         spellcastingtime: spell.castingTime || '',
+        spellritual: spell.ritual || /ритуал/i.test(spell.castingTime) ? '{{ritual=1}}' : '0',
         spellrange: spell.range || '',
         spellduration: spell.duration || '',
         spelldescription: spellText.description,
