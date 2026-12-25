@@ -447,14 +447,15 @@
           "sourcePage": 249
         },
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "ИМПРОВИЗИРОВАННЫЙ УРОН"
             }
           ],
           "id": "p249-10",
-          "sourcePage": 249
+          "sourcePage": 249,
+          "level": 4
         },
         {
           "kind": "table",
@@ -497,120 +498,9 @@
           "alt": "Иллюстрация к разделу «Сражение».",
           "width": 1055,
           "height": 782,
-          "smallSrc": "/images/books/dmg-2014-ru/page-249-1da8b7db69-640.webp",
-          "smallWidth": 640,
           "id": "p249-12",
-          "sourcePage": 249
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "30"
-            }
-          ],
-          "id": "p249-13",
-          "sourcePage": 249
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "25"
-            }
-          ],
-          "id": "p249-14",
-          "sourcePage": 249
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Громадный 20"
-            }
-          ],
-          "id": "p249-15",
-          "sourcePage": 249
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "15"
-            }
-          ],
-          "id": "p249-16",
-          "sourcePage": 249
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Большой"
-            }
-          ],
-          "id": "p249-17",
-          "sourcePage": 249
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "10"
-            }
-          ],
-          "id": "p249-18",
-          "sourcePage": 249
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Крохотный"
-            }
-          ],
-          "id": "p249-19",
-          "sourcePage": 249
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Средний"
-            }
-          ],
-          "id": "p249-20",
-          "sourcePage": 249
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "5"
-            }
-          ],
-          "id": "p249-21",
-          "sourcePage": 249
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Маленький"
-            }
-          ],
-          "id": "p249-22",
-          "sourcePage": 249
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Огромный"
-            }
-          ],
-          "id": "p249-23",
-          "sourcePage": 249
+          "sourcePage": 249,
+          "caption": "Размеры существ в футах. Шкала от 5 до 30 футов. Крохотный, Маленький, Средний, Большой, Огромный и Громадный."
         }
       ]
     }

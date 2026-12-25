@@ -220,14 +220,15 @@
           "sourcePage": 243
         },
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "ТЕМП ПЕРЕМЕЩЕНИЯ ПО КАРТЕ"
             }
           ],
           "id": "p243-15",
-          "sourcePage": 243
+          "sourcePage": 243,
+          "level": 4
         },
         {
           "kind": "table",
@@ -361,8 +362,6 @@
           "alt": "Иллюстрация к разделу «Исследование».",
           "width": 1127,
           "height": 1016,
-          "smallSrc": "/images/books/dmg-2014-ru/page-244-47d538b120-640.webp",
-          "smallWidth": 640,
           "id": "p244-1",
           "sourcePage": 244
         },

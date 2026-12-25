@@ -23,14 +23,15 @@
           "sourcePage": 113
         },
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "НАВИГАЦИЯ В ДИКОЙ МЕСТНОСТИ"
             }
           ],
           "id": "p113-2",
-          "sourcePage": 113
+          "sourcePage": 113,
+          "level": 4
         },
         {
           "kind": "table",
@@ -120,14 +121,15 @@
           "sourcePage": 113
         },
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "ОТНОШЕНИЯ МЕЖДУ РАСАМИ"
             }
           ],
           "id": "p113-9",
-          "sourcePage": 113
+          "sourcePage": 113,
+          "level": 4
         },
         {
           "kind": "table",
@@ -169,14 +171,15 @@
           "sourcePage": 113
         },
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "СТАТУС ПРАВИТЕЛЯ"
             }
           ],
           "id": "p113-11",
-          "sourcePage": 113
+          "sourcePage": 113,
+          "level": 4
         },
         {
           "kind": "table",
@@ -238,14 +241,15 @@
           "sourcePage": 113
         },
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "ДОСТОПРИМЕЧАТЕЛЬНОСТИ"
             }
           ],
           "id": "p113-13",
-          "sourcePage": 113
+          "sourcePage": 113,
+          "level": 4
         },
         {
           "kind": "table",
@@ -339,81 +343,100 @@
           "sourcePage": 113
         },
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "СЛАВИТСЯ..."
             }
           ],
           "id": "p113-15",
-          "sourcePage": 113
+          "sourcePage": 113,
+          "level": 4
         },
         {
           "kind": "table",
           "headers": [
-            "к20",
-            "Особенность",
             "к20",
             "Особенность"
           ],
           "rows": [
             [
               "1",
-              "Изысканной кухней",
+              "Изысканной кухней"
+            ],
+            [
+              "2",
+              "Грубыми жителями"
+            ],
+            [
+              "3",
+              "Жадными торговцами"
+            ],
+            [
+              "4",
+              "Художниками и писателями"
+            ],
+            [
+              "5",
+              "Великим героем/ спасителем"
+            ],
+            [
+              "6",
+              "Цветами"
+            ],
+            [
+              "7",
+              "Толпами нищих"
+            ],
+            [
+              "8",
+              "Стойкими воителями"
+            ],
+            [
+              "9",
+              "Тёмной магией"
+            ],
+            [
+              "10",
+              "Декадентством"
+            ],
+            [
               "11",
               "Набожностью"
             ],
             [
-              "2",
-              "Грубыми жителями",
               "12",
               "Азартными играми"
             ],
             [
-              "3",
-              "Жадными торговцами",
               "13",
               "Безбожием"
             ],
             [
-              "4",
-              "Художниками и писателями",
               "14",
               "Образованием"
             ],
             [
-              "5",
-              "Великим героем/ спасителем",
               "15",
               "Винами"
             ],
             [
-              "6",
-              "Цветами",
               "16",
               "Высокой модой"
             ],
             [
-              "7",
-              "Толпами нищих",
               "17",
               "Политическими интригами"
             ],
             [
-              "8",
-              "Стойкими воителями",
               "18",
               "Влиятельными гильдиями"
             ],
             [
-              "9",
-              "Тёмной магией",
               "19",
               "Крепкими напитками"
             ],
             [
-              "10",
-              "Декадентством",
               "20",
               "Патриотизмом"
             ]
@@ -422,14 +445,15 @@
           "sourcePage": 113
         },
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "ТЕКУЩЕЕ НЕСЧАСТЬЕ"
             }
           ],
           "id": "p113-17",
-          "sourcePage": 113
+          "sourcePage": 113,
+          "level": 4
         },
         {
           "kind": "table",
@@ -525,8 +549,6 @@
           "alt": "Иллюстрация к разделу «Поселения».",
           "width": 1092,
           "height": 457,
-          "smallSrc": "/images/books/dmg-2014-ru/page-114-c9b4c50890-640.webp",
-          "smallWidth": 640,
           "id": "p114-1",
           "sourcePage": 114
         },
@@ -568,14 +590,15 @@
           "sourcePage": 114
         },
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "ТИП ЗДАНИЯ"
             }
           ],
           "id": "p114-5",
-          "sourcePage": 114
+          "sourcePage": 114,
+          "level": 4
         },
         {
           "kind": "table",
@@ -609,14 +632,15 @@
           "sourcePage": 114
         },
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "ЖИЛИЩЕ"
             }
           ],
           "id": "p114-7",
-          "sourcePage": 114
+          "sourcePage": 114,
+          "level": 4
         },
         {
           "kind": "table",
@@ -662,14 +686,15 @@
           "sourcePage": 114
         },
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "РЕЛИГИОЗНОЕ ЗДАНИЕ"
             }
           ],
           "id": "p114-9",
-          "sourcePage": 114
+          "sourcePage": 114,
+          "level": 4
         },
         {
           "kind": "table",
@@ -707,14 +732,15 @@
           "sourcePage": 114
         },
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "ТАВЕРНА"
             }
           ],
           "id": "p114-11",
-          "sourcePage": 114
+          "sourcePage": 114,
+          "level": 4
         },
         {
           "kind": "table",
@@ -764,14 +790,15 @@
           "sourcePage": 114
         },
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "НАЗВАНИЕ ТАВЕРНЫ"
             }
           ],
           "id": "p114-13",
-          "sourcePage": 114
+          "sourcePage": 114,
+          "level": 4
         },
         {
           "kind": "table",
@@ -886,14 +913,15 @@
           "sourcePage": 114
         },
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "СКЛАД"
             }
           ],
           "id": "p114-15",
-          "sourcePage": 114
+          "sourcePage": 114,
+          "level": 4
         },
         {
           "kind": "table",

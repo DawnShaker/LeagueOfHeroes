@@ -61,14 +61,15 @@
           "sourcePage": 286
         },
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "СИЛА МАГИЧЕСКОГО ПРЕДМЕТА В ЗАВИСИМОСТИ ОТ РЕДКОСТИ"
             }
           ],
           "id": "p286-5",
-          "sourcePage": 286
+          "sourcePage": 286,
+          "level": 4
         },
         {
           "kind": "table",
@@ -185,30 +186,10 @@
           "level": 3,
           "spans": [
             {
-              "text": "С"
-            },
-            {
-              "text": "ОЗДАНИЕ НОВЫХ"
-            },
-            {
-              "text": ""
+              "text": "СОЗДАНИЕ НОВЫХ ОПЦИЙ ПЕРСОНАЖА"
             }
           ],
           "id": "p286-12",
-          "sourcePage": 286
-        },
-        {
-          "kind": "heading",
-          "level": 3,
-          "spans": [
-            {
-              "text": "ОПЦИЙ ПЕРСОНАЖА"
-            },
-            {
-              "text": ""
-            }
-          ],
-          "id": "p286-13",
           "sourcePage": 286
         },
         {
@@ -447,8 +428,6 @@
           "alt": "Иллюстрация к разделу «Создание новых опций персонажа».",
           "width": 692,
           "height": 1200,
-          "smallSrc": "/images/books/dmg-2014-ru/page-287-ccac6e3656-640.webp",
-          "smallWidth": 640,
           "id": "p287-1",
           "sourcePage": 287
         },

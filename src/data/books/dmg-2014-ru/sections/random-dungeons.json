@@ -115,14 +115,15 @@
           "sourcePage": 291
         },
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "НАЧАЛЬНАЯ ОБЛАСТЬ"
             }
           ],
           "id": "p291-9",
-          "sourcePage": 291
+          "sourcePage": 291,
+          "level": 4
         },
         {
           "kind": "table",
@@ -213,14 +214,15 @@
           "sourcePage": 291
         },
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "КОРИДОР"
             }
           ],
           "id": "p291-14",
-          "sourcePage": 291
+          "sourcePage": 291,
+          "level": 4
         },
         {
           "kind": "table",
@@ -288,14 +290,15 @@
           "sourcePage": 291
         },
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "ШИРИНА КОРИДОРА"
             }
           ],
           "id": "p291-17",
-          "sourcePage": 291
+          "sourcePage": 291,
+          "level": 4
         },
         {
           "kind": "table",

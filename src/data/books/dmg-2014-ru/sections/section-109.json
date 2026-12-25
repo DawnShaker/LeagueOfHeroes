@@ -29,30 +29,10 @@
           "level": 3,
           "spans": [
             {
-              "text": "С"
-            },
-            {
-              "text": "ОСТАВЛЕНИЕ "
-            },
-            {
-              "text": ""
+              "text": "СОСТАВЛЕНИЕ КАРТЫ ДИКОЙ МЕСТНОСТИ"
             }
           ],
           "id": "p109-2",
-          "sourcePage": 109
-        },
-        {
-          "kind": "heading",
-          "level": 3,
-          "spans": [
-            {
-              "text": "КАРТЫ ДИКОЙ МЕСТНОСТИ"
-            },
-            {
-              "text": ""
-            }
-          ],
-          "id": "p109-3",
           "sourcePage": 109
         },
         {
@@ -251,14 +231,15 @@
           "sourcePage": 109
         },
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "МОНУМЕНТЫ"
             }
           ],
           "id": "p109-20",
-          "sourcePage": 109
+          "sourcePage": 109,
+          "level": 4
         },
         {
           "kind": "table",
@@ -379,8 +360,6 @@
           "alt": "Иллюстрация к разделу «Составление карты дикой местности».",
           "width": 679,
           "height": 1400,
-          "smallSrc": "/images/books/dmg-2014-ru/page-110-a5b79f1f49-640.webp",
-          "smallWidth": 640,
           "id": "p110-1",
           "sourcePage": 110
         },
@@ -439,14 +418,15 @@
           "sourcePage": 110
         },
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "СТРАННЫЕ МЕСТА"
             }
           ],
           "id": "p110-6",
-          "sourcePage": 110
+          "sourcePage": 110,
+          "level": 4
         },
         {
           "kind": "table",
@@ -528,30 +508,10 @@
           "level": 3,
           "spans": [
             {
-              "text": "В"
-            },
-            {
-              "text": "ЫЖИВАНИЕ "
-            },
-            {
-              "text": ""
+              "text": "ВЫЖИВАНИЕ В ДИКОЙ МЕСТНОСТИ"
             }
           ],
           "id": "p110-8",
-          "sourcePage": 110
-        },
-        {
-          "kind": "heading",
-          "level": 3,
-          "spans": [
-            {
-              "text": "В ДИКОЙ МЕСТНОСТИ"
-            },
-            {
-              "text": ""
-            }
-          ],
-          "id": "p110-9",
           "sourcePage": 110
         },
         {
@@ -592,14 +552,15 @@
           "sourcePage": 110
         },
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "ПОГОДА"
             }
           ],
           "id": "p110-13",
-          "sourcePage": 110
+          "sourcePage": 110,
+          "level": 4
         },
         {
           "kind": "table",
@@ -1101,8 +1062,6 @@
           "alt": "Иллюстрация к разделу «Составление карты дикой местности».",
           "width": 1076,
           "height": 866,
-          "smallSrc": "/images/books/dmg-2014-ru/page-112-3b388006b7-640.webp",
-          "smallWidth": 640,
           "id": "p112-1",
           "sourcePage": 112
         },
@@ -1144,14 +1103,15 @@
           "sourcePage": 112
         },
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "СЛ СБОРА ЕДЫ"
             }
           ],
           "id": "p112-5",
-          "sourcePage": 112
+          "sourcePage": 112,
+          "level": 4
         },
         {
           "kind": "table",
@@ -1221,14 +1181,15 @@
           "sourcePage": 112
         },
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "ТРЕБОВАНИЯ К ЕДЕ И ВОДЕ"
             }
           ],
           "id": "p112-10",
-          "sourcePage": 112
+          "sourcePage": 112,
+          "level": 4
         },
         {
           "kind": "table",

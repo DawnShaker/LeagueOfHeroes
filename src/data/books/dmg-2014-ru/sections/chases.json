@@ -326,8 +326,6 @@
           "alt": "Иллюстрация к разделу «Погони».",
           "width": 716,
           "height": 1400,
-          "smallSrc": "/images/books/dmg-2014-ru/page-254-36aed1a275-640.webp",
-          "smallWidth": 640,
           "id": "p254-1",
           "sourcePage": 254
         },
@@ -399,14 +397,15 @@
           "sourcePage": 254
         },
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "ОБСТОЯТЕЛЬСТВА ПОБЕГА"
             }
           ],
           "id": "p254-8",
-          "sourcePage": 254
+          "sourcePage": 254,
+          "level": 4
         },
         {
           "kind": "table",

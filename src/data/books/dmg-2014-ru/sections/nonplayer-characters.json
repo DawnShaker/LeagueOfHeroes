@@ -79,36 +79,10 @@
           "level": 3,
           "spans": [
             {
-              "text": "С"
-            },
-            {
-              "text": "ОЗДАНИЕ "
-            },
-            {
-              "text": ""
+              "text": "СОЗДАНИЕ ПЕРСОНАЖЕЙ МАСТЕРА"
             }
           ],
           "id": "p90-5",
-          "sourcePage": 90
-        },
-        {
-          "kind": "heading",
-          "level": 3,
-          "spans": [
-            {
-              "text": "ПЕРСОНАЖЕЙ "
-            },
-            {
-              "text": "М"
-            },
-            {
-              "text": "АСТЕРА"
-            },
-            {
-              "text": ""
-            }
-          ],
-          "id": "p90-6",
           "sourcePage": 90
         },
         {
@@ -288,14 +262,15 @@
           "sourcePage": 90
         },
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "ВНЕШНОСТЬ ПМ"
             }
           ],
           "id": "p90-17",
-          "sourcePage": 90
+          "sourcePage": 90,
+          "level": 4
         },
         {
           "kind": "table",
@@ -416,14 +391,15 @@
           "sourcePage": 90
         },
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "ХАРАКТЕРИСТИКИ ПМ"
             }
           ],
           "id": "p90-21",
-          "sourcePage": 90
+          "sourcePage": 90,
+          "level": 4
         },
         {
           "kind": "table",
@@ -528,14 +504,15 @@
           "sourcePage": 91
         },
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "ДАРОВАНИЕ ПМ"
             }
           ],
           "id": "p91-3",
-          "sourcePage": 91
+          "sourcePage": 91,
+          "level": 4
         },
         {
           "kind": "table",
@@ -656,14 +633,15 @@
           "sourcePage": 91
         },
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "МАНЕРЫ ПМ"
             }
           ],
           "id": "p91-7",
-          "sourcePage": 91
+          "sourcePage": 91,
+          "level": 4
         },
         {
           "kind": "table",
@@ -784,14 +762,15 @@
           "sourcePage": 91
         },
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "ОСОБЕННОСТИ ВЗАИМОДЕЙСТВИЯ ПМ"
             }
           ],
           "id": "p91-11",
-          "sourcePage": 91
+          "sourcePage": 91,
+          "level": 4
         },
         {
           "kind": "table",
@@ -823,18 +802,7 @@
             [
               "6",
               "Дружелюбен"
-            ]
-          ],
-          "id": "p91-12",
-          "sourcePage": 91
-        },
-        {
-          "kind": "table",
-          "headers": [
-            "к12",
-            "Особенность"
-          ],
-          "rows": [
+            ],
             [
               "7",
               "Честен"
@@ -860,7 +828,7 @@
               "Подозрителен"
             ]
           ],
-          "id": "p91-13",
+          "id": "p91-12",
           "sourcePage": 91
         },
         {
@@ -928,14 +896,15 @@
           "sourcePage": 91
         },
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "ИДЕАЛЫ ПМ"
             }
           ],
           "id": "p91-19",
-          "sourcePage": 91
+          "sourcePage": 91,
+          "level": 4
         },
         {
           "kind": "table",
@@ -1074,8 +1043,6 @@
           "alt": "Иллюстрация к разделу «Глава 4. Создание персонажей Мастера».",
           "width": 658,
           "height": 1400,
-          "smallSrc": "/images/books/dmg-2014-ru/page-92-ceb3fb9482-640.webp",
-          "smallWidth": 640,
           "id": "p92-1",
           "sourcePage": 92
         },
@@ -1124,14 +1091,15 @@
           "sourcePage": 92
         },
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "ПРИВЯЗАННОСТИ ПМ"
             }
           ],
           "id": "p92-5",
-          "sourcePage": 92
+          "sourcePage": 92,
+          "level": 4
         },
         {
           "kind": "table",
@@ -1229,14 +1197,15 @@
           "sourcePage": 92
         },
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "СЛАБОСТИ И ТАЙНЫ ПМ"
             }
           ],
           "id": "p92-10",
-          "sourcePage": 92
+          "sourcePage": 92,
+          "level": 4
         },
         {
           "kind": "table",

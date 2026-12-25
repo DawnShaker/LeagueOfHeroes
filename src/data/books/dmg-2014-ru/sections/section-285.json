@@ -21,14 +21,15 @@
           "sourcePage": 285
         },
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "УРОН ЗАКЛИНАНИЙ"
             }
           ],
           "id": "p285-2",
-          "sourcePage": 285
+          "sourcePage": 285,
+          "level": 4
         },
         {
           "kind": "table",
@@ -124,30 +125,10 @@
           "level": 3,
           "spans": [
             {
-              "text": "С"
-            },
-            {
-              "text": "ОЗДАНИЕ "
-            },
-            {
-              "text": ""
+              "text": "СОЗДАНИЕ МАГИЧЕСКОГО ПРЕДМЕТА"
             }
           ],
           "id": "p285-6",
-          "sourcePage": 285
-        },
-        {
-          "kind": "heading",
-          "level": 3,
-          "spans": [
-            {
-              "text": "МАГИЧЕСКОГО ПРЕДМЕТА"
-            },
-            {
-              "text": ""
-            }
-          ],
-          "id": "p285-7",
           "sourcePage": 285
         },
         {

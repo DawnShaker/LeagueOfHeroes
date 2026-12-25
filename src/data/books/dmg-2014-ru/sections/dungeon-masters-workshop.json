@@ -130,30 +130,10 @@
           "level": 3,
           "spans": [
             {
-              "text": "Д"
-            },
-            {
-              "text": "ОПОЛНИТЕЛЬНЫЕ "
-            },
-            {
-              "text": ""
+              "text": "ДОПОЛНИТЕЛЬНЫЕ ВАРИАНТЫ ПРАВИЛ"
             }
           ],
           "id": "p264-8",
-          "sourcePage": 264
-        },
-        {
-          "kind": "heading",
-          "level": 4,
-          "spans": [
-            {
-              "text": "ВАРИАНТЫ ПРАВИЛ"
-            },
-            {
-              "text": ""
-            }
-          ],
-          "id": "p264-9",
           "sourcePage": 264
         },
         {
@@ -214,14 +194,15 @@
           "sourcePage": 264
         },
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "КОСТЬ МАСТЕРСТВА"
             }
           ],
           "id": "p264-15",
-          "sourcePage": 264
+          "sourcePage": 264,
+          "level": 4
         },
         {
           "kind": "table",
@@ -325,14 +306,15 @@
           "sourcePage": 264
         },
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "ВЛАДЕНИЕ ХАРАКТЕРИСТИКОЙ В ЗАВИСИМОСТИ ОТ КЛАССА"
             }
           ],
           "id": "p264-22",
-          "sourcePage": 264
+          "sourcePage": 264,
+          "level": 4
         },
         {
           "kind": "table",

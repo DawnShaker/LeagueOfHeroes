@@ -253,8 +253,6 @@
           "alt": "Иллюстрация к разделу «Виды фэнтези».",
           "width": 746,
           "height": 1400,
-          "smallSrc": "/images/books/dmg-2014-ru/page-40-0939ba5860-640.webp",
-          "smallWidth": 640,
           "id": "p40-1",
           "sourcePage": 40
         },
@@ -578,8 +576,6 @@
           "alt": "Иллюстрация к разделу «Виды фэнтези».",
           "width": 861,
           "height": 579,
-          "smallSrc": "/images/books/dmg-2014-ru/page-41-0145108b7a-640.webp",
-          "smallWidth": 640,
           "id": "p41-16",
           "sourcePage": 41
         },
@@ -770,14 +766,15 @@
           "sourcePage": 42
         },
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "НАЗВАНИЯ ОРУЖИЯ ДЛЯ УСЯ"
             }
           ],
           "id": "p42-12",
-          "sourcePage": 42
+          "sourcePage": 42,
+          "level": 4
         },
         {
           "kind": "table",
@@ -897,8 +894,6 @@
           "alt": "Иллюстрация: Виды фэнтези",
           "width": 1808,
           "height": 2400,
-          "smallSrc": "/images/books/dmg-2014-ru/page-43-28e3752616-640.webp",
-          "smallWidth": 640,
           "zoom": true,
           "text": "",
           "textLabel": "Текст иллюстрации",

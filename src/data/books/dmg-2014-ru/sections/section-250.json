@@ -12,7 +12,8 @@
       "number": 250,
       "blocks": [
         {
-          "kind": "paragraph",
+          "kind": "heading",
+          "level": 4,
           "spans": [
             {
               "text": "РАЗМЕР СУЩЕСТВ НА КЛЕТКАХ И ГЕКСАХ"
@@ -22,24 +23,44 @@
           "sourcePage": 250
         },
         {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Маленький или Крохотный"
-            }
-          ],
-          "id": "p250-2",
-          "sourcePage": 250
+          "kind": "image",
+          "src": "/images/books/dmg-2014-ru/page-250-fe9ae6bfc6.webp",
+          "alt": "Иллюстрация к разделу «Размер существ на клетках и гексах».",
+          "width": 249,
+          "height": 241,
+          "id": "p250-13",
+          "sourcePage": 250,
+          "caption": "Крохотный, Маленький или Средний"
         },
         {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Большой средний"
-            }
-          ],
-          "id": "p250-3",
-          "sourcePage": 250
+          "kind": "image",
+          "src": "/images/books/dmg-2014-ru/page-250-2e514abe66.webp",
+          "alt": "Иллюстрация к разделу «Размер существ на клетках и гексах».",
+          "width": 241,
+          "height": 239,
+          "id": "p250-14",
+          "sourcePage": 250,
+          "caption": "Большой"
+        },
+        {
+          "kind": "image",
+          "src": "/images/books/dmg-2014-ru/page-250-d89aa37b57.webp",
+          "alt": "Иллюстрация к разделу «Размер существ на клетках и гексах».",
+          "width": 270,
+          "height": 270,
+          "id": "p250-17",
+          "sourcePage": 250,
+          "caption": "Огромный"
+        },
+        {
+          "kind": "image",
+          "src": "/images/books/dmg-2014-ru/page-250-4a56fb085e.webp",
+          "alt": "Иллюстрация к разделу «Размер существ на клетках и гексах».",
+          "width": 226,
+          "height": 226,
+          "id": "p250-18",
+          "sourcePage": 250,
+          "caption": "Громадный"
         },
         {
           "kind": "paragraph",
@@ -52,14 +73,15 @@
           "sourcePage": 250
         },
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "ОПАСНОСТЬ УРОНА В ЗАВИСИМОСТИ ОТ УРОВНЯ"
             }
           ],
           "id": "p250-5",
-          "sourcePage": 250
+          "sourcePage": 250,
+          "level": 4
         },
         {
           "kind": "table",
@@ -166,70 +188,15 @@
           "sourcePage": 250
         },
         {
-          "kind": "image",
-          "src": "/images/books/dmg-2014-ru/page-250-fe9ae6bfc6.webp",
-          "alt": "Иллюстрация к разделу «Размер существ на клетках и гексах».",
-          "width": 249,
-          "height": 241,
-          "id": "p250-13",
-          "sourcePage": 250
-        },
-        {
-          "kind": "image",
-          "src": "/images/books/dmg-2014-ru/page-250-2e514abe66.webp",
-          "alt": "Иллюстрация к разделу «Размер существ на клетках и гексах».",
-          "width": 241,
-          "height": 239,
-          "id": "p250-14",
-          "sourcePage": 250
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Огромный"
-            }
-          ],
-          "id": "p250-15",
-          "sourcePage": 250
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Громадный"
-            }
-          ],
-          "id": "p250-16",
-          "sourcePage": 250
-        },
-        {
-          "kind": "image",
-          "src": "/images/books/dmg-2014-ru/page-250-d89aa37b57.webp",
-          "alt": "Иллюстрация к разделу «Размер существ на клетках и гексах».",
-          "width": 270,
-          "height": 270,
-          "id": "p250-17",
-          "sourcePage": 250
-        },
-        {
-          "kind": "image",
-          "src": "/images/books/dmg-2014-ru/page-250-4a56fb085e.webp",
-          "alt": "Иллюстрация к разделу «Размер существ на клетках и гексах».",
-          "width": 226,
-          "height": 226,
-          "id": "p250-18",
-          "sourcePage": 250
-        },
-        {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "ЦЕЛИ В ОБЛАСТИ ВОЗДЕЙСТВИЯ"
             }
           ],
           "id": "p250-19",
-          "sourcePage": 250
+          "sourcePage": 250,
+          "level": 4
         },
         {
           "kind": "table",

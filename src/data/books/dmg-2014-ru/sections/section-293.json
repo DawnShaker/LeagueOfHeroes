@@ -19,8 +19,6 @@
           "alt": "Иллюстрация к разделу «Объединение областей».",
           "width": 1097,
           "height": 739,
-          "smallSrc": "/images/books/dmg-2014-ru/page-293-a55f400aaa-640.webp",
-          "smallWidth": 640,
           "id": "p293-1",
           "sourcePage": 293
         },
@@ -156,14 +154,15 @@
           "sourcePage": 293
         },
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "ПОДЗЕМЕЛЬЕ: СМЕРТЕЛЬНАЯ ЛОВУШКА"
             }
           ],
           "id": "p293-13",
-          "sourcePage": 293
+          "sourcePage": 293,
+          "level": 4
         },
         {
           "kind": "table",
@@ -206,14 +205,15 @@
       "number": 294,
       "blocks": [
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "ПОДЗЕМЕЛЬЕ: ЛОГОВО"
             }
           ],
           "id": "p294-1",
-          "sourcePage": 294
+          "sourcePage": 294,
+          "level": 4
         },
         {
           "kind": "table",
@@ -299,14 +299,15 @@
           "sourcePage": 294
         },
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "ПОДЗЕМЕЛЬЕ: ЛАБИРИНТ"
             }
           ],
           "id": "p294-3",
-          "sourcePage": 294
+          "sourcePage": 294,
+          "level": 4
         },
         {
           "kind": "table",
@@ -356,14 +357,15 @@
           "sourcePage": 294
         },
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "ПОДЗЕМЕЛЬЯ: ШАХТА"
             }
           ],
           "id": "p294-5",
-          "sourcePage": 294
+          "sourcePage": 294,
+          "level": 4
         },
         {
           "kind": "table",
@@ -425,14 +427,15 @@
           "sourcePage": 294
         },
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "ПОДЗЕМЕЛЬЕ: ПЛАНАРНЫЕ ВРАТА"
             }
           ],
           "id": "p294-7",
-          "sourcePage": 294
+          "sourcePage": 294,
+          "level": 4
         },
         {
           "kind": "table",
@@ -559,8 +562,6 @@
           "alt": "Иллюстрация к разделу «Объединение областей».",
           "width": 810,
           "height": 435,
-          "smallSrc": "/images/books/dmg-2014-ru/page-294-f0f1e1d995-640.webp",
-          "smallWidth": 640,
           "id": "p294-9",
           "sourcePage": 294
         }
@@ -575,20 +576,19 @@
           "alt": "Иллюстрация к разделу «Объединение областей».",
           "width": 1096,
           "height": 356,
-          "smallSrc": "/images/books/dmg-2014-ru/page-295-5b3c357ba6-640.webp",
-          "smallWidth": 640,
           "id": "p295-1",
           "sourcePage": 295
         },
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "ПОДЗЕМЕЛЬЕ: КРЕПОСТЬ"
             }
           ],
           "id": "p295-2",
-          "sourcePage": 295
+          "sourcePage": 295,
+          "level": 4
         },
         {
           "kind": "table",
@@ -718,14 +718,15 @@
           "sourcePage": 295
         },
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "ПОДЗЕМЕЛЬЕ: ХРАМ ИЛИ СВЯТЫНЯ"
             }
           ],
           "id": "p295-4",
-          "sourcePage": 295
+          "sourcePage": 295,
+          "level": 4
         },
         {
           "kind": "table",

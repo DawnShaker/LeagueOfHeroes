@@ -19,8 +19,6 @@
           "alt": "Иллюстрация к разделу «Классовые опции злодея».",
           "width": 696,
           "height": 1400,
-          "smallSrc": "/images/books/dmg-2014-ru/page-97-059bf4e146-640.webp",
-          "smallWidth": 640,
           "id": "p97-1",
           "sourcePage": 97
         },
@@ -52,14 +50,15 @@
           "sourcePage": 97
         },
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "УЯЗВИМОСТЬ ЗЛОДЕЯ"
             }
           ],
           "id": "p97-4",
-          "sourcePage": 97
+          "sourcePage": 97,
+          "level": 4
         },
         {
           "kind": "table",
@@ -188,14 +187,15 @@
           "sourcePage": 97
         },
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "ЗАКЛИНАНИЯ ДОМЕНА СМЕРТИ"
             }
           ],
           "id": "p97-11",
-          "sourcePage": 97
+          "sourcePage": 97,
+          "level": 4
         },
         {
           "kind": "table",
@@ -500,14 +500,15 @@
           "sourcePage": 98
         },
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "ЗАКЛИНАНИЯ КЛЯТВОПРЕСТУПНИКА"
             }
           ],
           "id": "p98-15",
-          "sourcePage": 98
+          "sourcePage": 98,
+          "level": 4
         },
         {
           "kind": "table",
@@ -707,10 +708,21 @@
           "sourcePage": 98
         },
         {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "ИСКУПЛЕНИЕ КЛЯТВОПРЕСТУПНИКА"
+            }
+          ],
+          "id": "p98-33",
+          "sourcePage": 98
+        },
+        {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "ИСКУПЛЕНИЕ КЛЯТВОПРЕСТУПНИКА Если вы позволяете игроку выбрать опцию Клятвопреступник, вы можете позже позволить паладину искупить свою вину и снова стать настоящим паладином."
+              "text": "Если вы позволяете игроку выбрать опцию Клятвопреступник, вы можете позже позволить паладину искупить свою вину и снова стать настоящим паладином."
             }
           ],
           "id": "p98-30",
@@ -747,8 +759,6 @@
           "alt": "Иллюстрация: Классовые опции злодея",
           "width": 1808,
           "height": 2400,
-          "smallSrc": "/images/books/dmg-2014-ru/page-99-3af542828f-640.webp",
-          "smallWidth": 640,
           "zoom": true,
           "text": "",
           "textLabel": "Текст иллюстрации",

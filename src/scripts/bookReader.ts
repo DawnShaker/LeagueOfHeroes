@@ -63,6 +63,11 @@ function initializeReader(reader: HTMLElement) {
   } catch { /* Ignore an old or malformed saved position. */ }
 
   if (content && sectionId) {
+    // A saved paragraph may have been merged into a restored table or list.
+    const oldAnchor = /^#p(\d+)-\d+$/.exec(location.hash);
+    if (oldAnchor && !document.getElementById(oldAnchor[0].slice(1))) {
+      document.getElementById(`page-${oldAnchor[1]}`)?.scrollIntoView();
+    }
     const anchors = Array.from(content.querySelectorAll<HTMLElement>('[data-reading-anchor]'));
     let scheduled = false;
     let savedAnchor = '';
