@@ -95,30 +95,33 @@
 .book-content tbody th { font-weight: 400; }
 .book-content th { white-space: normal; }
 .book-content caption { padding: .7em; font-weight: 700; }
-[data-book-id="dmg-2014-ru"] .book-table-scroll {
+:is([data-book-id="dmg-2014-ru"], [data-book-id="phb-2014-ru"]) .book-table-scroll {
   container-type: inline-size;
 }
-[data-book-id="dmg-2014-ru"] .book-content table {
+:is([data-book-id="dmg-2014-ru"], [data-book-id="phb-2014-ru"]) .book-content table {
   font-variant-numeric: lining-nums tabular-nums;
   border-collapse: separate;
   border-spacing: 0;
 }
-[data-book-id="dmg-2014-ru"] .book-content caption {
+:is([data-book-id="dmg-2014-ru"], [data-book-id="phb-2014-ru"]) .book-content caption {
   position: sticky;
   inset-inline-start: 0;
   max-inline-size: 100cqi;
   box-sizing: border-box;
 }
-[data-book-id="dmg-2014-ru"] [data-roll-table] th:first-child {
-  white-space: nowrap;
-  position: sticky;
-  inset-inline-start: 0;
-  background: var(--book-paper);
-}
-[data-book-id="dmg-2014-ru"] [data-roll-table] thead tr,
-[data-book-id="dmg-2014-ru"] [data-roll-table] thead th:first-child,
-[data-book-id="dmg-2014-ru"] [data-roll-table] tbody tr:nth-child(even) th:first-child {
-  background: inherit;
+[data-book-id="dmg-2014-ru"] [data-roll-table],
+[data-book-id="phb-2014-ru"] :is([data-roll-table], [data-level-table]) {
+  & th:first-child {
+    white-space: nowrap;
+    position: sticky;
+    inset-inline-start: 0;
+    background: var(--book-paper);
+  }
+  & thead tr,
+  & thead th:first-child,
+  & tbody tr:nth-child(even) th:first-child {
+    background: inherit;
+  }
 }
 :root.dark .book-content thead { background: #253c46; }
 :root.dark .book-content tbody tr:nth-child(even) { background: #20313f; }

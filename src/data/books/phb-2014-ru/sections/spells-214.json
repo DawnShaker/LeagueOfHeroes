@@ -1115,303 +1115,103 @@
           "sourcePage": 216
         },
         {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "ОСАДКИ"
-            }
+          "kind": "table",
+          "headers": [
+            "Сила",
+            "Состояние"
           ],
+          "rows": [
+            [
+              "1",
+              "Чистое небо"
+            ],
+            [
+              "2",
+              "Небольшая облачность"
+            ],
+            [
+              "3",
+              "Пасмурно или густой туман"
+            ],
+            [
+              "4",
+              "Дождь, град или снег"
+            ],
+            [
+              "5",
+              "Проливной дождь, сильный град или метель"
+            ]
+          ],
+          "caption": "Осадки",
           "id": "p216-11",
           "sourcePage": 216
         },
         {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Состояние Сила"
-            }
+          "kind": "table",
+          "headers": [
+            "Сила",
+            "Состояние"
           ],
+          "rows": [
+            [
+              "1",
+              "Невыносимая жара"
+            ],
+            [
+              "2",
+              "Жара"
+            ],
+            [
+              "3",
+              "Тепло"
+            ],
+            [
+              "4",
+              "Прохлада"
+            ],
+            [
+              "5",
+              "Холод"
+            ],
+            [
+              "6",
+              "Арктическая стужа"
+            ]
+          ],
+          "caption": "Температура",
           "id": "p216-12",
           "sourcePage": 216
         },
         {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "1"
-            }
+          "kind": "table",
+          "headers": [
+            "Сила",
+            "Состояние"
           ],
+          "rows": [
+            [
+              "1",
+              "Штиль"
+            ],
+            [
+              "2",
+              "Умеренный ветер"
+            ],
+            [
+              "3",
+              "Сильный ветер"
+            ],
+            [
+              "4",
+              "Буря"
+            ],
+            [
+              "5",
+              "Шторм"
+            ]
+          ],
+          "caption": "Ветер",
           "id": "p216-13",
-          "sourcePage": 216
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Чистое небо 2"
-            }
-          ],
-          "id": "p216-14",
-          "sourcePage": 216
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Небольшая облачность 3"
-            }
-          ],
-          "id": "p216-15",
-          "sourcePage": 216
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Пасмурно или густой туман 4"
-            }
-          ],
-          "id": "p216-16",
-          "sourcePage": 216
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Дождь, град или снег 5"
-            }
-          ],
-          "id": "p216-17",
-          "sourcePage": 216
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Проливной дождь, сильный град или метель"
-            }
-          ],
-          "id": "p216-18",
-          "sourcePage": 216
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "ТЕМПЕРАТУРА"
-            }
-          ],
-          "id": "p216-19",
-          "sourcePage": 216
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "ВЕТЕР"
-            }
-          ],
-          "id": "p216-20",
-          "sourcePage": 216
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Сила"
-            }
-          ],
-          "id": "p216-21",
-          "sourcePage": 216
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Состояние"
-            }
-          ],
-          "id": "p216-22",
-          "sourcePage": 216
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Сила"
-            }
-          ],
-          "id": "p216-23",
-          "sourcePage": 216
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Состояние 1"
-            }
-          ],
-          "id": "p216-24",
-          "sourcePage": 216
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Невыносимая жара"
-            }
-          ],
-          "id": "p216-25",
-          "sourcePage": 216
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "1"
-            }
-          ],
-          "id": "p216-26",
-          "sourcePage": 216
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Штиль 2"
-            }
-          ],
-          "id": "p216-27",
-          "sourcePage": 216
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Жара"
-            }
-          ],
-          "id": "p216-28",
-          "sourcePage": 216
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "2"
-            }
-          ],
-          "id": "p216-29",
-          "sourcePage": 216
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Умеренный ветер 3"
-            }
-          ],
-          "id": "p216-30",
-          "sourcePage": 216
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Тепло"
-            }
-          ],
-          "id": "p216-31",
-          "sourcePage": 216
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "3"
-            }
-          ],
-          "id": "p216-32",
-          "sourcePage": 216
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Сильный ветер 4"
-            }
-          ],
-          "id": "p216-33",
-          "sourcePage": 216
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Прохлада"
-            }
-          ],
-          "id": "p216-34",
-          "sourcePage": 216
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "4"
-            }
-          ],
-          "id": "p216-35",
-          "sourcePage": 216
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Буря 5"
-            }
-          ],
-          "id": "p216-36",
-          "sourcePage": 216
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Холод"
-            }
-          ],
-          "id": "p216-37",
-          "sourcePage": 216
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "5"
-            }
-          ],
-          "id": "p216-38",
-          "sourcePage": 216
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Шторм 6"
-            }
-          ],
-          "id": "p216-39",
-          "sourcePage": 216
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Арктическая стужа"
-            }
-          ],
-          "id": "p216-40",
           "sourcePage": 216
         },
         {

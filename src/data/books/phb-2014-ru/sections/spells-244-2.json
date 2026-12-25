@@ -363,323 +363,69 @@
           "sourcePage": 250
         },
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "ПАРАМЕТРЫ ОЖИВЛЁННОГО ПРЕДМЕТА"
             }
           ],
           "id": "p250-32",
-          "sourcePage": 250
+          "sourcePage": 250,
+          "level": 4
         },
         {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Размер"
-            }
+          "kind": "table",
+          "headers": [
+            "Размер",
+            "Хиты",
+            "КД",
+            "Атака",
+            "Сил",
+            "Лов"
+          ],
+          "rows": [
+            [
+              "Крошечный",
+              "20",
+              "18",
+              "+8 к атаке, урон 1к4 + 4",
+              "4",
+              "18"
+            ],
+            [
+              "Маленький",
+              "25",
+              "16",
+              "+6 к атаке, урон 1к8 + 2",
+              "6",
+              "14"
+            ],
+            [
+              "Средний",
+              "40",
+              "13",
+              "+5 к атаке, урон 2к6 + 1",
+              "10",
+              "12"
+            ],
+            [
+              "Большой",
+              "50",
+              "10",
+              "+6 к атаке, урон 2к10 + 2",
+              "14",
+              "10"
+            ],
+            [
+              "Огромный",
+              "80",
+              "10",
+              "+8 к атаке, урон 2к12 + 4",
+              "18",
+              "6"
+            ]
           ],
           "id": "p250-33",
-          "sourcePage": 250
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Хиты"
-            }
-          ],
-          "id": "p250-34",
-          "sourcePage": 250
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "КД"
-            }
-          ],
-          "id": "p250-35",
-          "sourcePage": 250
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Атака"
-            }
-          ],
-          "id": "p250-36",
-          "sourcePage": 250
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Сил"
-            }
-          ],
-          "id": "p250-37",
-          "sourcePage": 250
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Лов +8 к атаке, Крошечный"
-            }
-          ],
-          "id": "p250-38",
-          "sourcePage": 250
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "20"
-            }
-          ],
-          "id": "p250-39",
-          "sourcePage": 250
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "18"
-            }
-          ],
-          "id": "p250-40",
-          "sourcePage": 250
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "урон 1к4 + 4"
-            }
-          ],
-          "id": "p250-41",
-          "sourcePage": 250
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "4"
-            }
-          ],
-          "id": "p250-42",
-          "sourcePage": 250
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "18 +6 к атаке, Маленький"
-            }
-          ],
-          "id": "p250-43",
-          "sourcePage": 250
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "25"
-            }
-          ],
-          "id": "p250-44",
-          "sourcePage": 250
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "16"
-            }
-          ],
-          "id": "p250-45",
-          "sourcePage": 250
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "урон 1к8 + 2"
-            }
-          ],
-          "id": "p250-46",
-          "sourcePage": 250
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "6"
-            }
-          ],
-          "id": "p250-47",
-          "sourcePage": 250
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "14 +5 к атаке, Средний"
-            }
-          ],
-          "id": "p250-48",
-          "sourcePage": 250
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "40"
-            }
-          ],
-          "id": "p250-49",
-          "sourcePage": 250
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "13"
-            }
-          ],
-          "id": "p250-50",
-          "sourcePage": 250
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "урон 2к6 + 1"
-            }
-          ],
-          "id": "p250-51",
-          "sourcePage": 250
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "10"
-            }
-          ],
-          "id": "p250-52",
-          "sourcePage": 250
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "12 +6 к атаке, Большой"
-            }
-          ],
-          "id": "p250-53",
-          "sourcePage": 250
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "50"
-            }
-          ],
-          "id": "p250-54",
-          "sourcePage": 250
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "10"
-            }
-          ],
-          "id": "p250-55",
-          "sourcePage": 250
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "урон 2к10 + 2"
-            }
-          ],
-          "id": "p250-56",
-          "sourcePage": 250
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "14"
-            }
-          ],
-          "id": "p250-57",
-          "sourcePage": 250
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "10 +8 к атаке, Огромный"
-            }
-          ],
-          "id": "p250-58",
-          "sourcePage": 250
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "80"
-            }
-          ],
-          "id": "p250-59",
-          "sourcePage": 250
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "10"
-            }
-          ],
-          "id": "p250-60",
-          "sourcePage": 250
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "урон 2к12 + 4"
-            }
-          ],
-          "id": "p250-61",
-          "sourcePage": 250
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "18"
-            }
-          ],
-          "id": "p250-62",
-          "sourcePage": 250
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "6"
-            }
-          ],
-          "id": "p250-63",
           "sourcePage": 250
         },
         {

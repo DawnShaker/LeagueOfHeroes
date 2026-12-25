@@ -44,10 +44,33 @@
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Класс Доспеха 11 Хиты 1 (1к4 − 1) Скорость 5 фт., летая 60 фт."
+              "text": "Класс Доспеха 11"
             }
           ],
+          "style": "attribute",
           "id": "p311-3",
+          "sourcePage": 311
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Хиты 1 (1к4 − 1)"
+            }
+          ],
+          "style": "attribute",
+          "id": "p311-31",
+          "sourcePage": 311
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Скорость 5 фт., летая 60 фт."
+            }
+          ],
+          "style": "attribute",
+          "id": "p311-32",
           "sourcePage": 311
         },
         {
@@ -96,10 +119,44 @@
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Навыки Внимательность +3, Скрытность +3 Чувства тёмное зрение 120 фт., пассивная Внимательность 13 Языки — Опасность 0 (10 опыта)"
+              "text": "Навыки Внимательность +3, Скрытность +3"
             }
           ],
+          "style": "attribute",
           "id": "p311-5",
+          "sourcePage": 311
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Чувства тёмное зрение 120 фт., пассивная Внимательность 13"
+            }
+          ],
+          "style": "attribute",
+          "id": "p311-33",
+          "sourcePage": 311
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Языки —"
+            }
+          ],
+          "style": "attribute",
+          "id": "p311-34",
+          "sourcePage": 311
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Опасность 0 (10 опыта)"
+            }
+          ],
+          "style": "attribute",
+          "id": "p311-35",
           "sourcePage": 311
         },
         {
@@ -200,10 +257,33 @@
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Класс Доспеха 15 (кожаный доспех) Хиты 2 (1к4) Скорость 10 фт., летая 40 фт."
+              "text": "Класс Доспеха 15 (кожаный доспех)"
             }
           ],
+          "style": "attribute",
           "id": "p311-12",
+          "sourcePage": 311
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Хиты 2 (1к4)"
+            }
+          ],
+          "style": "attribute",
+          "id": "p311-36",
+          "sourcePage": 311
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Скорость 10 фт., летая 40 фт."
+            }
+          ],
+          "style": "attribute",
+          "id": "p311-37",
           "sourcePage": 311
         },
         {
@@ -252,10 +332,44 @@
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Навыки Внимательность +3, Скрытность +8 (проверка совершается с помехой, если спрайт летит) Чувства пассивная Внимательность 13 Языки Общий, Сильванский, Эльфийский Опасность 1/4 (50 опыта)"
+              "text": "Навыки Внимательность +3, Скрытность +8 (проверка совершается с помехой, если спрайт летит)"
             }
           ],
+          "style": "attribute",
           "id": "p311-14",
+          "sourcePage": 311
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Чувства пассивная Внимательность 13"
+            }
+          ],
+          "style": "attribute",
+          "id": "p311-38",
+          "sourcePage": 311
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Языки Общий, Сильванский, Эльфийский"
+            }
+          ],
+          "style": "attribute",
+          "id": "p311-39",
+          "sourcePage": 311
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Опасность 1/4 (50 опыта)"
+            }
+          ],
+          "style": "attribute",
+          "id": "p311-40",
           "sourcePage": 311
         },
         {
@@ -341,21 +455,12 @@
         {
           "kind": "image",
           "src": "/images/books/phb-2014-ru/page-311-b0c70d42bb.webp",
-          "alt": "Иллюстрация к разделу «Приложение Г. Параметры существ · часть 2».",
+          "alt": "Скелет",
           "width": 625,
           "height": 803,
           "id": "p311-19",
-          "sourcePage": 311
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Скелет"
-            }
-          ],
-          "id": "p311-20",
-          "sourcePage": 311
+          "sourcePage": 311,
+          "caption": "Скелет"
         },
         {
           "kind": "heading",
@@ -389,10 +494,33 @@
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Класс Доспеха 12 Хиты 37 (5к10 + 10) Скорость 40 фт."
+              "text": "Класс Доспеха 12"
             }
           ],
+          "style": "attribute",
           "id": "p311-23",
+          "sourcePage": 311
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Хиты 37 (5к10 + 10)"
+            }
+          ],
+          "style": "attribute",
+          "id": "p311-41",
+          "sourcePage": 311
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Скорость 40 фт."
+            }
+          ],
+          "style": "attribute",
+          "id": "p311-42",
           "sourcePage": 311
         },
         {
@@ -441,10 +569,44 @@
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Навыки Внимательность +3, Скрытность +6 Чувства пассивная Внимательность 13 Языки — Опасность 1 (200 опыта)"
+              "text": "Навыки Внимательность +3, Скрытность +6"
             }
           ],
+          "style": "attribute",
           "id": "p311-25",
+          "sourcePage": 311
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Чувства пассивная Внимательность 13"
+            }
+          ],
+          "style": "attribute",
+          "id": "p311-43",
+          "sourcePage": 311
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Языки —"
+            }
+          ],
+          "style": "attribute",
+          "id": "p311-44",
+          "sourcePage": 311
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Опасность 1 (200 опыта)"
+            }
+          ],
+          "style": "attribute",
+          "id": "p311-45",
           "sourcePage": 311
         },
         {
@@ -571,17 +733,33 @@
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Класс Доспеха 12 Хиты 13 (2к10 + 2) Скорость"
-            },
-            {
-              "text": " ",
-              "italic": true
-            },
-            {
-              "text": "30 фт., плавая 30 фт."
+              "text": "Класс Доспеха 12"
             }
           ],
+          "style": "attribute",
           "id": "p312-3",
+          "sourcePage": 312
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Хиты 13 (2к10 + 2)"
+            }
+          ],
+          "style": "attribute",
+          "id": "p312-34",
+          "sourcePage": 312
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Скорость 30 фт., плавая 30 фт."
+            }
+          ],
+          "style": "attribute",
+          "id": "p312-35",
           "sourcePage": 312
         },
         {
@@ -630,10 +808,22 @@
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Чувства слепое зрение 10 фт., пассивная Внимательность 10 Языки — Опасность"
+              "text": "Чувства слепое зрение 10 фт., пассивная Внимательность 10"
             }
           ],
+          "style": "attribute",
           "id": "p312-5",
+          "sourcePage": 312
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Языки — Опасность"
+            }
+          ],
+          "style": "attribute",
+          "id": "p312-36",
           "sourcePage": 312
         },
         {
@@ -727,10 +917,33 @@
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Класс Доспеха 11 (природный доспех) Хиты 19 (3к8 + 6) Скорость 40 фт., лазая 30 фт."
+              "text": "Класс Доспеха 11 (природный доспех)"
             }
           ],
+          "style": "attribute",
           "id": "p312-11",
+          "sourcePage": 312
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Хиты 19 (3к8 + 6)"
+            }
+          ],
+          "style": "attribute",
+          "id": "p312-37",
+          "sourcePage": 312
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Скорость 40 фт., лазая 30 фт."
+            }
+          ],
+          "style": "attribute",
+          "id": "p312-38",
           "sourcePage": 312
         },
         {
@@ -779,10 +992,44 @@
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Навыки Внимательность +3 Чувства пассивная Внимательность 13 Языки — Опасность 1/2 (100 опыта)"
+              "text": "Навыки Внимательность +3"
             }
           ],
+          "style": "attribute",
           "id": "p312-13",
+          "sourcePage": 312
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Чувства пассивная Внимательность 13"
+            }
+          ],
+          "style": "attribute",
+          "id": "p312-39",
+          "sourcePage": 312
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Языки —"
+            }
+          ],
+          "style": "attribute",
+          "id": "p312-40",
+          "sourcePage": 312
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Опасность 1/2 (100 опыта)"
+            }
+          ],
+          "style": "attribute",
+          "id": "p312-41",
           "sourcePage": 312
         },
         {
@@ -911,10 +1158,33 @@
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Класс Доспеха 13 Хиты 2 (1к4) Скорость 30 фт., плавая 30 фт."
+              "text": "Класс Доспеха 13"
             }
           ],
+          "style": "attribute",
           "id": "p312-21",
+          "sourcePage": 312
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Хиты 2 (1к4)"
+            }
+          ],
+          "style": "attribute",
+          "id": "p312-42",
+          "sourcePage": 312
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Скорость 30 фт., плавая 30 фт."
+            }
+          ],
+          "style": "attribute",
+          "id": "p312-43",
           "sourcePage": 312
         },
         {
@@ -963,10 +1233,33 @@
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Чувства слепое зрение 10 фт., пассивная Внимательность 10 Языки — Опасность 1/8 (25 опыта)"
+              "text": "Чувства слепое зрение 10 фт., пассивная Внимательность 10"
             }
           ],
+          "style": "attribute",
           "id": "p312-23",
+          "sourcePage": 312
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Языки —"
+            }
+          ],
+          "style": "attribute",
+          "id": "p312-44",
+          "sourcePage": 312
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Опасность 1/8 (25 опыта)"
+            }
+          ],
+          "style": "attribute",
+          "id": "p312-45",
           "sourcePage": 312
         },
         {
@@ -1048,10 +1341,33 @@
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Класс Доспеха 13 Хиты 1 (1к4 − 1) Скорость 10 фт., летая 60 фт."
+              "text": "Класс Доспеха 13"
             }
           ],
+          "style": "attribute",
           "id": "p312-28",
+          "sourcePage": 312
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Хиты 1 (1к4 − 1)"
+            }
+          ],
+          "style": "attribute",
+          "id": "p312-46",
+          "sourcePage": 312
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Скорость 10 фт., летая 60 фт."
+            }
+          ],
+          "style": "attribute",
+          "id": "p312-47",
           "sourcePage": 312
         },
         {
@@ -1100,10 +1416,44 @@
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Навыки Внимательность +4 Чувства пассивная Внимательность 14 Языки — Опасность 0 (10 опыта)"
+              "text": "Навыки Внимательность +4"
             }
           ],
+          "style": "attribute",
           "id": "p312-30",
+          "sourcePage": 312
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Чувства пассивная Внимательность 14"
+            }
+          ],
+          "style": "attribute",
+          "id": "p312-48",
+          "sourcePage": 312
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Языки —"
+            }
+          ],
+          "style": "attribute",
+          "id": "p312-49",
+          "sourcePage": 312
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Опасность 0 (10 опыта)"
+            }
+          ],
+          "style": "attribute",
+          "id": "p312-50",
           "sourcePage": 312
         },
         {

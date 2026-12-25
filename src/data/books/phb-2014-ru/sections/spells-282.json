@@ -757,323 +757,66 @@
           "sourcePage": 283
         },
         {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Похожее "
-            }
+          "kind": "table",
+          "headers": [
+            "Ознакомленность",
+            "Неудача",
+            "Похожее место",
+            "Мимо цели",
+            "Точно в цель"
+          ],
+          "rows": [
+            [
+              "Постоянный круг",
+              "—",
+              "—",
+              "—",
+              "01–100"
+            ],
+            [
+              "Связанный предмет",
+              "—",
+              "—",
+              "—",
+              "01–100"
+            ],
+            [
+              "Очень знакомое",
+              "01–05",
+              "06–13",
+              "14–24",
+              "25–100"
+            ],
+            [
+              "Изредка видимое",
+              "01–33",
+              "34–43",
+              "44–53",
+              "54–100"
+            ],
+            [
+              "Виденное один раз",
+              "01–43",
+              "44–53",
+              "54–73",
+              "74–100"
+            ],
+            [
+              "Описанное",
+              "01–43",
+              "44–53",
+              "54–73",
+              "74–100"
+            ],
+            [
+              "Ложно описанное",
+              "01–50",
+              "51–100",
+              "—",
+              "—"
+            ]
           ],
           "id": "p283-20",
-          "sourcePage": 283
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Мимо"
-            }
-          ],
-          "id": "p283-21",
-          "sourcePage": 283
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Точно в Неудача"
-            }
-          ],
-          "id": "p283-22",
-          "sourcePage": 283
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "место"
-            }
-          ],
-          "id": "p283-23",
-          "sourcePage": 283
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "цели"
-            }
-          ],
-          "id": "p283-24",
-          "sourcePage": 283
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "цель Ознакомленность Постоянный круг"
-            }
-          ],
-          "id": "p283-25",
-          "sourcePage": 283
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "—"
-            }
-          ],
-          "id": "p283-26",
-          "sourcePage": 283
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "—"
-            }
-          ],
-          "id": "p283-27",
-          "sourcePage": 283
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "—"
-            }
-          ],
-          "id": "p283-28",
-          "sourcePage": 283
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "01–100 Связанный предмет —"
-            }
-          ],
-          "id": "p283-29",
-          "sourcePage": 283
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "—"
-            }
-          ],
-          "id": "p283-30",
-          "sourcePage": 283
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "—"
-            }
-          ],
-          "id": "p283-31",
-          "sourcePage": 283
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "01–100 Очень знакомое"
-            }
-          ],
-          "id": "p283-32",
-          "sourcePage": 283
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "01–05"
-            }
-          ],
-          "id": "p283-33",
-          "sourcePage": 283
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "06–13"
-            }
-          ],
-          "id": "p283-34",
-          "sourcePage": 283
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "14–24"
-            }
-          ],
-          "id": "p283-35",
-          "sourcePage": 283
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "25–100 Изредка видимое"
-            }
-          ],
-          "id": "p283-36",
-          "sourcePage": 283
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "01–33"
-            }
-          ],
-          "id": "p283-37",
-          "sourcePage": 283
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "34–43"
-            }
-          ],
-          "id": "p283-38",
-          "sourcePage": 283
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "44–53"
-            }
-          ],
-          "id": "p283-39",
-          "sourcePage": 283
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "54–100 Виденное один раз 01–43"
-            }
-          ],
-          "id": "p283-40",
-          "sourcePage": 283
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "44–53"
-            }
-          ],
-          "id": "p283-41",
-          "sourcePage": 283
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "54–73"
-            }
-          ],
-          "id": "p283-42",
-          "sourcePage": 283
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "74–100 Описанное"
-            }
-          ],
-          "id": "p283-43",
-          "sourcePage": 283
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "01–43"
-            }
-          ],
-          "id": "p283-44",
-          "sourcePage": 283
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "44–53"
-            }
-          ],
-          "id": "p283-45",
-          "sourcePage": 283
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "54–73"
-            }
-          ],
-          "id": "p283-46",
-          "sourcePage": 283
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "74–100 Ложно описанное"
-            }
-          ],
-          "id": "p283-47",
-          "sourcePage": 283
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "01–50"
-            }
-          ],
-          "id": "p283-48",
-          "sourcePage": 283
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "51–100"
-            }
-          ],
-          "id": "p283-49",
-          "sourcePage": 283
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "—"
-            }
-          ],
-          "id": "p283-50",
-          "sourcePage": 283
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "—"
-            }
-          ],
-          "id": "p283-51",
           "sourcePage": 283
         },
         {

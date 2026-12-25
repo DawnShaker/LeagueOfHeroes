@@ -17,15 +17,6 @@
       "number": 254,
       "blocks": [
         {
-          "kind": "image",
-          "src": "/images/books/phb-2014-ru/page-254-438210fdab.webp",
-          "alt": "Иллюстрация к разделу «Заклинания · П · часть 1».",
-          "width": 542,
-          "height": 1400,
-          "id": "p254-1",
-          "sourcePage": 254
-        },
-        {
           "kind": "paragraph",
           "spans": [
             {
@@ -45,6 +36,15 @@
           ],
           "style": "attribute",
           "id": "p254-3",
+          "sourcePage": 254
+        },
+        {
+          "kind": "image",
+          "src": "/images/books/phb-2014-ru/page-254-438210fdab.webp",
+          "alt": "Иллюстрация к разделу «Заклинания · П · часть 1».",
+          "width": 542,
+          "height": 1400,
+          "id": "p254-1",
           "sourcePage": 254
         },
         {
@@ -338,8 +338,6 @@
           "alt": "Иллюстрация к разделу «Заклинания · П · часть 1».",
           "width": 994,
           "height": 1400,
-          "smallSrc": "/images/books/phb-2014-ru/page-255-55db8e0711-640.webp",
-          "smallWidth": 640,
           "id": "p255-1",
           "sourcePage": 255
         }
@@ -1992,8 +1990,6 @@
           "alt": "Иллюстрация к разделу «Заклинания · П · часть 1».",
           "width": 994,
           "height": 1400,
-          "smallSrc": "/images/books/phb-2014-ru/page-259-5edb8c559e-640.webp",
-          "smallWidth": 640,
           "id": "p259-1",
           "sourcePage": 259
         }

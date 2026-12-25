@@ -55,7 +55,7 @@
           "kind": "paragraph",
           "spans": [
             {
-              "text": "П ЕРСОНАЖИ ХАРАКТЕРИЗУЮТСЯ НЕ только расой и классом. Они — личности, с собственной историей, связями и возможностями, выходящими за определения классов и рас. Эта глава описывает детали, отличающие персонажей друг от друга, включая такие основы, как имя и физическое описание, правила предысторий и языков, личностные особенности и мировоззрение."
+              "text": "Персонажи характеризуются не только расой и классом. Они — личности, с собственной историей, связями и возможностями, выходящими за определения классов и рас. Эта глава описывает детали, отличающие персонажей друг от друга, включая такие основы, как имя и физическое описание, правила предысторий и языков, личностные особенности и мировоззрение."
             }
           ],
           "id": "p122-3",
@@ -143,10 +143,21 @@
           "sourcePage": 122
         },
         {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "ТИКА И АРТЕМИС: КОНТРАСТНЫЕ ПЕРСОНАЖИ"
+            }
+          ],
+          "id": "p122-24",
+          "sourcePage": 122
+        },
+        {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "ТИКА И АРТЕМИС: КОНТРАСТНЫЕ ПЕРСОНАЖИ Информация из этой главы делает персонажей непохожими друг на друга. Давайте рассмотрим двух людей воинов."
+              "text": "Информация из этой главы делает персонажей непохожими друг на друга. Давайте рассмотрим двух людей воинов."
             }
           ],
           "id": "p122-10",
@@ -220,14 +231,15 @@
           "sourcePage": 122
         },
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "СЛУЧАЙНЫЙ РОСТ И ВЕС"
             }
           ],
           "id": "p122-17",
-          "sourcePage": 122
+          "sourcePage": 122,
+          "level": 4
         },
         {
           "kind": "table",
@@ -235,8 +247,8 @@
             "Раса",
             "Базовый рост",
             "Мод. роста",
-            "вес",
-            "веса"
+            "Базовый вес",
+            "Мод. веса"
           ],
           "rows": [
             [
@@ -254,8 +266,8 @@
               "× (2к6) фнт."
             ],
             [
-              "Дварф,",
-              "холмовой 3'8''",
+              "Дварф, холмовой",
+              "3'8''",
               "+2к4",
               "115 фнт.",
               "× (2к6) фнт."
@@ -322,27 +334,6 @@
               "+2к8",
               "110 фнт.",
               "× (2к4) фнт."
-            ],
-            [
-              "Например,",
-              "у Тики, как у",
-              "человека,",
-              "рост",
-              "4 фута 8"
-            ],
-            [
-              "дюймов плюс",
-              "2к10 дюймов.",
-              "Её",
-              "игрок",
-              "бросает 2к10"
-            ],
-            [
-              "и получает",
-              "результат 12.",
-              "В итоге",
-              "у Тики",
-              "рост 5 фу-"
             ]
           ],
           "id": "p122-18",
@@ -351,6 +342,9 @@
         {
           "kind": "paragraph",
           "spans": [
+            {
+              "text": "Например, у Тики, как у человека, рост 4 фута 8 дюймов плюс 2к10 дюймов. Её игрок бросает 2к10 "
+            },
             {
               "text": "и получает результат 12. В итоге у Тики рост 5 футов 8 дюймов, то есть 173 сантиметра. Затем игрок берёт тот же результат броска (12) и умножает его на 2к4 фунта. В результате броска 2к4 игрок получает 3, поэтому Тика прибавляет 36 фунтов (12 × 3) к своему базовому весу 110 фунтов, получая окончательный вес 146 фунтов, то есть 66 килограмм."
             }
@@ -418,10 +412,21 @@
       "number": 123,
       "blocks": [
         {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "ТИКА И АРТЕМИС: ПОДРОБНОСТИ ПЕРСОНАЖЕЙ"
+            }
+          ],
+          "id": "p123-72",
+          "sourcePage": 123
+        },
+        {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "ТИКА И АРТЕМИС: ПОДРОБНОСТИ ПЕРСОНАЖЕЙ Посмотрите, как даже имена отличают Тику Вейлан и Артемиса Энтрери, отражая их личности. Тика — молодая девушка, решившая доказать, что она уже не ребёнок, и её имя весьма простое. Артемис прибыл из экзотической страны, и имя у него загадочное."
+              "text": "Посмотрите, как даже имена отличают Тику Вейлан и Артемиса Энтрери, отражая их личности. Тика — молодая девушка, решившая доказать, что она уже не ребёнок, и её имя весьма простое. Артемис прибыл из экзотической страны, и имя у него загадочное."
             }
           ],
           "id": "p123-1",
@@ -515,276 +520,6 @@
             }
           ],
           "id": "p123-10",
-          "sourcePage": 123
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "ДВАРФСКАЯ ПИСЬМЕННОСТЬ: ПРИМЕР АЛФАВИТА"
-            }
-          ],
-          "id": "p123-11",
-          "sourcePage": 123
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "D"
-            }
-          ],
-          "id": "p123-12",
-          "sourcePage": 123
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "E"
-            }
-          ],
-          "id": "p123-13",
-          "sourcePage": 123
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "F"
-            }
-          ],
-          "id": "p123-14",
-          "sourcePage": 123
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "G"
-            }
-          ],
-          "id": "p123-15",
-          "sourcePage": 123
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "A"
-            }
-          ],
-          "id": "p123-16",
-          "sourcePage": 123
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "B"
-            }
-          ],
-          "id": "p123-17",
-          "sourcePage": 123
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "C"
-            }
-          ],
-          "id": "p123-18",
-          "sourcePage": 123
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "A"
-            }
-          ],
-          "id": "p123-19",
-          "sourcePage": 123
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "B"
-            }
-          ],
-          "id": "p123-20",
-          "sourcePage": 123
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "c"
-            }
-          ],
-          "id": "p123-21",
-          "sourcePage": 123
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "d"
-            }
-          ],
-          "id": "p123-22",
-          "sourcePage": 123
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "e"
-            }
-          ],
-          "id": "p123-23",
-          "sourcePage": 123
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "f g"
-            }
-          ],
-          "id": "p123-24",
-          "sourcePage": 123
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Q"
-            }
-          ],
-          "id": "p123-25",
-          "sourcePage": 123
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "R"
-            }
-          ],
-          "id": "p123-26",
-          "sourcePage": 123
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "S"
-            }
-          ],
-          "id": "p123-27",
-          "sourcePage": 123
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "T"
-            }
-          ],
-          "id": "p123-28",
-          "sourcePage": 123
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "N"
-            }
-          ],
-          "id": "p123-29",
-          "sourcePage": 123
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "O"
-            }
-          ],
-          "id": "p123-30",
-          "sourcePage": 123
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "P"
-            }
-          ],
-          "id": "p123-31",
-          "sourcePage": 123
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "n"
-            }
-          ],
-          "id": "p123-32",
-          "sourcePage": 123
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "o"
-            }
-          ],
-          "id": "p123-33",
-          "sourcePage": 123
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "p"
-            }
-          ],
-          "id": "p123-34",
-          "sourcePage": 123
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "q"
-            }
-          ],
-          "id": "p123-35",
-          "sourcePage": 123
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "r"
-            }
-          ],
-          "id": "p123-36",
-          "sourcePage": 123
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "s t"
-            }
-          ],
-          "id": "p123-37",
           "sourcePage": 123
         },
         {
@@ -902,243 +637,14 @@
           "sourcePage": 123
         },
         {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "H"
-            }
-          ],
-          "id": "p123-48",
-          "sourcePage": 123
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "I"
-            }
-          ],
-          "id": "p123-49",
-          "sourcePage": 123
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "J"
-            }
-          ],
-          "id": "p123-50",
-          "sourcePage": 123
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "K"
-            }
-          ],
-          "id": "p123-51",
-          "sourcePage": 123
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "l"
-            }
-          ],
-          "id": "p123-52",
-          "sourcePage": 123
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "M"
-            }
-          ],
-          "id": "p123-53",
-          "sourcePage": 123
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "h"
-            }
-          ],
-          "id": "p123-54",
-          "sourcePage": 123
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "i"
-            }
-          ],
-          "id": "p123-55",
-          "sourcePage": 123
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "j"
-            }
-          ],
-          "id": "p123-56",
-          "sourcePage": 123
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "k"
-            }
-          ],
-          "id": "p123-57",
-          "sourcePage": 123
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "l"
-            }
-          ],
-          "id": "p123-58",
-          "sourcePage": 123
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "m"
-            }
-          ],
-          "id": "p123-59",
-          "sourcePage": 123
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "U"
-            }
-          ],
-          "id": "p123-60",
-          "sourcePage": 123
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "V"
-            }
-          ],
-          "id": "p123-61",
-          "sourcePage": 123
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "W"
-            }
-          ],
-          "id": "p123-62",
-          "sourcePage": 123
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "X"
-            }
-          ],
-          "id": "p123-63",
-          "sourcePage": 123
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "y"
-            }
-          ],
-          "id": "p123-64",
-          "sourcePage": 123
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Z"
-            }
-          ],
-          "id": "p123-65",
-          "sourcePage": 123
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "u"
-            }
-          ],
-          "id": "p123-66",
-          "sourcePage": 123
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "v"
-            }
-          ],
-          "id": "p123-67",
-          "sourcePage": 123
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "w"
-            }
-          ],
-          "id": "p123-68",
-          "sourcePage": 123
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "x"
-            }
-          ],
-          "id": "p123-69",
-          "sourcePage": 123
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "y"
-            }
-          ],
-          "id": "p123-70",
-          "sourcePage": 123
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "z"
-            }
-          ],
-          "id": "p123-71",
+          "kind": "image",
+          "src": "/images/books/phb-2014-ru/page-123-3985c43590.webp",
+          "width": 1515,
+          "height": 507,
+          "alt": "Образцы знаков в порядке латинских букв от A до Z",
+          "caption": "Дварфская письменность. Пример алфавита.",
+          "zoom": true,
+          "id": "p123-11",
           "sourcePage": 123
         }
       ]
@@ -1157,14 +663,15 @@
           "sourcePage": 124
         },
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "ОБЫЧНЫЕ ЯЗЫКИ"
             }
           ],
           "id": "p124-2",
-          "sourcePage": 124
+          "sourcePage": 124,
+          "level": 4
         },
         {
           "kind": "table",
@@ -1219,14 +726,15 @@
           "sourcePage": 124
         },
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "ЭКЗОТИЧЕСКИЕ ЯЗЫКИ"
             }
           ],
           "id": "p124-4",
-          "sourcePage": 124
+          "sourcePage": 124,
+          "level": 4
         },
         {
           "kind": "table",
@@ -1318,240 +826,21 @@
           "sourcePage": 124
         },
         {
-          "kind": "paragraph",
+          "kind": "heading",
+          "level": 4,
           "spans": [
             {
-              "text": "ЭЛЬФИЙСКАЯ ПИСЬМЕННОСТЬ: ПРИМЕР АЛФАВИТА"
+              "text": "ТИКА И АРТЕМИС: МИРОВОЗЗРЕНИЕ"
             }
           ],
-          "id": "p124-9",
+          "id": "p124-69",
           "sourcePage": 124
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "B"
-            }
-          ],
-          "id": "p124-10",
-          "sourcePage": 124
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "C"
-            }
-          ],
-          "id": "p124-11",
-          "sourcePage": 124
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "E"
-            }
-          ],
-          "id": "p124-12",
-          "sourcePage": 124
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "F A"
-            }
-          ],
-          "id": "p124-13",
-          "sourcePage": 124
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "D"
-            }
-          ],
-          "id": "p124-14",
-          "sourcePage": 124
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "A"
-            }
-          ],
-          "id": "p124-15",
-          "sourcePage": 124
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "B"
-            }
-          ],
-          "id": "p124-16",
-          "sourcePage": 124
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "c"
-            }
-          ],
-          "id": "p124-17",
-          "sourcePage": 124
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "d"
-            }
-          ],
-          "id": "p124-18",
-          "sourcePage": 124
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "e"
-            }
-          ],
-          "id": "p124-19",
-          "sourcePage": 124
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "f"
-            }
-          ],
-          "id": "p124-20",
-          "sourcePage": 124
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "O"
-            }
-          ],
-          "id": "p124-21",
-          "sourcePage": 124
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "P"
-            }
-          ],
-          "id": "p124-22",
-          "sourcePage": 124
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "R"
-            }
-          ],
-          "id": "p124-23",
-          "sourcePage": 124
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "S N"
-            }
-          ],
-          "id": "p124-24",
-          "sourcePage": 124
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Q"
-            }
-          ],
-          "id": "p124-25",
-          "sourcePage": 124
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "n"
-            }
-          ],
-          "id": "p124-26",
-          "sourcePage": 124
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "o"
-            }
-          ],
-          "id": "p124-27",
-          "sourcePage": 124
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "p"
-            }
-          ],
-          "id": "p124-28",
-          "sourcePage": 124
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "q"
-            }
-          ],
-          "id": "p124-29",
-          "sourcePage": 124
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "r"
-            }
-          ],
-          "id": "p124-30",
-          "sourcePage": 124
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "s"
-            }
-          ],
-          "id": "p124-31",
-          "sourcePage": 124
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "ТИКА И АРТЕМИС: МИРОВОЗЗРЕНИЕ У Тики Вейлан нейтрально-доброе мировоззрение, у неё доброе сердце, и она всегда помогает нуждающимся, если может. Артемис же законно-злой, он ни в грош не ставит ценность жизни, во всяком случае, с точки зрения своей профессии убийцы."
+              "text": "У Тики Вейлан нейтрально-доброе мировоззрение, у неё доброе сердце, и она всегда помогает нуждающимся, если может. Артемис же законно-злой, он ни в грош не ставит ценность жизни, во всяком случае, с точки зрения своей профессии убийцы."
             }
           ],
           "id": "p124-32",
@@ -1652,283 +941,14 @@
           "sourcePage": 124
         },
         {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "G"
-            }
-          ],
-          "id": "p124-41",
-          "sourcePage": 124
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "H"
-            }
-          ],
-          "id": "p124-42",
-          "sourcePage": 124
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "I"
-            }
-          ],
-          "id": "p124-43",
-          "sourcePage": 124
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "J"
-            }
-          ],
-          "id": "p124-44",
-          "sourcePage": 124
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "K"
-            }
-          ],
-          "id": "p124-45",
-          "sourcePage": 124
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "l"
-            }
-          ],
-          "id": "p124-46",
-          "sourcePage": 124
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "M"
-            }
-          ],
-          "id": "p124-47",
-          "sourcePage": 124
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "g"
-            }
-          ],
-          "id": "p124-48",
-          "sourcePage": 124
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "h"
-            }
-          ],
-          "id": "p124-49",
-          "sourcePage": 124
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "i"
-            }
-          ],
-          "id": "p124-50",
-          "sourcePage": 124
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "j"
-            }
-          ],
-          "id": "p124-51",
-          "sourcePage": 124
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "k"
-            }
-          ],
-          "id": "p124-52",
-          "sourcePage": 124
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "l"
-            }
-          ],
-          "id": "p124-53",
-          "sourcePage": 124
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "m"
-            }
-          ],
-          "id": "p124-54",
-          "sourcePage": 124
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "T"
-            }
-          ],
-          "id": "p124-55",
-          "sourcePage": 124
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "U"
-            }
-          ],
-          "id": "p124-56",
-          "sourcePage": 124
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "V"
-            }
-          ],
-          "id": "p124-57",
-          "sourcePage": 124
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "W"
-            }
-          ],
-          "id": "p124-58",
-          "sourcePage": 124
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "X"
-            }
-          ],
-          "id": "p124-59",
-          "sourcePage": 124
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "y"
-            }
-          ],
-          "id": "p124-60",
-          "sourcePage": 124
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Z"
-            }
-          ],
-          "id": "p124-61",
-          "sourcePage": 124
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "t"
-            }
-          ],
-          "id": "p124-62",
-          "sourcePage": 124
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "u"
-            }
-          ],
-          "id": "p124-63",
-          "sourcePage": 124
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "v"
-            }
-          ],
-          "id": "p124-64",
-          "sourcePage": 124
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "w"
-            }
-          ],
-          "id": "p124-65",
-          "sourcePage": 124
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "x"
-            }
-          ],
-          "id": "p124-66",
-          "sourcePage": 124
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "y"
-            }
-          ],
-          "id": "p124-67",
-          "sourcePage": 124
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "z"
-            }
-          ],
-          "id": "p124-68",
+          "kind": "image",
+          "src": "/images/books/phb-2014-ru/page-124-678cc054e8.webp",
+          "width": 1515,
+          "height": 507,
+          "alt": "Образцы знаков в порядке латинских букв от A до Z",
+          "caption": "Эльфийская письменность. Пример алфавита.",
+          "zoom": true,
+          "id": "p124-9",
           "sourcePage": 124
         }
       ]
@@ -1937,10 +957,21 @@
       "number": 125,
       "blocks": [
         {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "ТИКА И АРТЕМИС: ПЕРСОНАЛИЗАЦИЯ"
+            }
+          ],
+          "id": "p125-69",
+          "sourcePage": 125
+        },
+        {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "ТИКА И АРТЕМИС: ПЕРСОНАЛИЗАЦИЯ У Тики и Артемиса имеются существенные отличия. Тика Вейлан не любит хвастунов и боится высоты из-за неудачного падения во время её карьеры в качестве вора. Артемис Энтрери всегда готов к худшему и двигается быстро и уверенно."
+              "text": "У Тики и Артемиса имеются существенные отличия. Тика Вейлан не любит хвастунов и боится высоты из-за неудачного падения во время её карьеры в качестве вора. Артемис Энтрери всегда готов к худшему и двигается быстро и уверенно."
             }
           ],
           "id": "p125-1",
@@ -1994,276 +1025,6 @@
             }
           ],
           "id": "p125-6",
-          "sourcePage": 125
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "ДРАКОНЬЯ ПИСЬМЕННОСТЬ: ПРИМЕР АЛФАВИТА"
-            }
-          ],
-          "id": "p125-7",
-          "sourcePage": 125
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "C"
-            }
-          ],
-          "id": "p125-8",
-          "sourcePage": 125
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "D"
-            }
-          ],
-          "id": "p125-9",
-          "sourcePage": 125
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "E"
-            }
-          ],
-          "id": "p125-10",
-          "sourcePage": 125
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "F"
-            }
-          ],
-          "id": "p125-11",
-          "sourcePage": 125
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "G"
-            }
-          ],
-          "id": "p125-12",
-          "sourcePage": 125
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "A"
-            }
-          ],
-          "id": "p125-13",
-          "sourcePage": 125
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "B"
-            }
-          ],
-          "id": "p125-14",
-          "sourcePage": 125
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "A"
-            }
-          ],
-          "id": "p125-15",
-          "sourcePage": 125
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "B"
-            }
-          ],
-          "id": "p125-16",
-          "sourcePage": 125
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "c"
-            }
-          ],
-          "id": "p125-17",
-          "sourcePage": 125
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "d"
-            }
-          ],
-          "id": "p125-18",
-          "sourcePage": 125
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "e"
-            }
-          ],
-          "id": "p125-19",
-          "sourcePage": 125
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "f g"
-            }
-          ],
-          "id": "p125-20",
-          "sourcePage": 125
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "P"
-            }
-          ],
-          "id": "p125-21",
-          "sourcePage": 125
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Q"
-            }
-          ],
-          "id": "p125-22",
-          "sourcePage": 125
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "R"
-            }
-          ],
-          "id": "p125-23",
-          "sourcePage": 125
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "S"
-            }
-          ],
-          "id": "p125-24",
-          "sourcePage": 125
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "T"
-            }
-          ],
-          "id": "p125-25",
-          "sourcePage": 125
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "N"
-            }
-          ],
-          "id": "p125-26",
-          "sourcePage": 125
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "O"
-            }
-          ],
-          "id": "p125-27",
-          "sourcePage": 125
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "n"
-            }
-          ],
-          "id": "p125-28",
-          "sourcePage": 125
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "o"
-            }
-          ],
-          "id": "p125-29",
-          "sourcePage": 125
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "p"
-            }
-          ],
-          "id": "p125-30",
-          "sourcePage": 125
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "q"
-            }
-          ],
-          "id": "p125-31",
-          "sourcePage": 125
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "r"
-            }
-          ],
-          "id": "p125-32",
-          "sourcePage": 125
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "s t"
-            }
-          ],
-          "id": "p125-33",
           "sourcePage": 125
         },
         {
@@ -2405,243 +1166,14 @@
           "sourcePage": 125
         },
         {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "H"
-            }
-          ],
-          "id": "p125-45",
-          "sourcePage": 125
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "I"
-            }
-          ],
-          "id": "p125-46",
-          "sourcePage": 125
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "J"
-            }
-          ],
-          "id": "p125-47",
-          "sourcePage": 125
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "K"
-            }
-          ],
-          "id": "p125-48",
-          "sourcePage": 125
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "l"
-            }
-          ],
-          "id": "p125-49",
-          "sourcePage": 125
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "M"
-            }
-          ],
-          "id": "p125-50",
-          "sourcePage": 125
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "h"
-            }
-          ],
-          "id": "p125-51",
-          "sourcePage": 125
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "i"
-            }
-          ],
-          "id": "p125-52",
-          "sourcePage": 125
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "j"
-            }
-          ],
-          "id": "p125-53",
-          "sourcePage": 125
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "k"
-            }
-          ],
-          "id": "p125-54",
-          "sourcePage": 125
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "l"
-            }
-          ],
-          "id": "p125-55",
-          "sourcePage": 125
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "m"
-            }
-          ],
-          "id": "p125-56",
-          "sourcePage": 125
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "U"
-            }
-          ],
-          "id": "p125-57",
-          "sourcePage": 125
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "V"
-            }
-          ],
-          "id": "p125-58",
-          "sourcePage": 125
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "W"
-            }
-          ],
-          "id": "p125-59",
-          "sourcePage": 125
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "X"
-            }
-          ],
-          "id": "p125-60",
-          "sourcePage": 125
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "y"
-            }
-          ],
-          "id": "p125-61",
-          "sourcePage": 125
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Z"
-            }
-          ],
-          "id": "p125-62",
-          "sourcePage": 125
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "u"
-            }
-          ],
-          "id": "p125-63",
-          "sourcePage": 125
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "v"
-            }
-          ],
-          "id": "p125-64",
-          "sourcePage": 125
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "w"
-            }
-          ],
-          "id": "p125-65",
-          "sourcePage": 125
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "x"
-            }
-          ],
-          "id": "p125-66",
-          "sourcePage": 125
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "y"
-            }
-          ],
-          "id": "p125-67",
-          "sourcePage": 125
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "z"
-            }
-          ],
-          "id": "p125-68",
+          "kind": "image",
+          "src": "/images/books/phb-2014-ru/page-125-f9567d3692.webp",
+          "width": 1515,
+          "height": 507,
+          "alt": "Образцы знаков в порядке латинских букв от A до Z",
+          "caption": "Драконья письменность. Пример алфавита.",
+          "zoom": true,
+          "id": "p125-7",
           "sourcePage": 125
         }
       ]
@@ -2798,14 +1330,15 @@
           "sourcePage": 126
         },
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "ТИКА И АРТЕМИС: ПРЕДЫСТОРИИ"
             }
           ],
           "id": "p126-13",
-          "sourcePage": 126
+          "sourcePage": 126,
+          "level": 4
         },
         {
           "kind": "paragraph",
@@ -2938,8 +1471,6 @@
           "alt": "Иллюстрация: Глава 4. Личность и предыстория",
           "width": 1698,
           "height": 2400,
-          "smallSrc": "/images/books/phb-2014-ru/page-127-c657bd9bb9-640.webp",
-          "smallWidth": 640,
           "zoom": true,
           "text": "",
           "textLabel": "Текст иллюстрации",

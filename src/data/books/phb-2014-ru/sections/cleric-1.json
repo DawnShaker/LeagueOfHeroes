@@ -22,8 +22,6 @@
           "alt": "Иллюстрация к разделу «Жрец · часть 1».",
           "width": 1064,
           "height": 1400,
-          "smallSrc": "/images/books/phb-2014-ru/page-57-fa261ea075-640.webp",
-          "smallWidth": 640,
           "id": "p57-1",
           "sourcePage": 57
         },
@@ -179,8 +177,6 @@
           "alt": "Иллюстрация к разделу «Жрец · часть 1».",
           "width": 893,
           "height": 817,
-          "smallSrc": "/images/books/phb-2014-ru/page-58-cc772aeb8b-640.webp",
-          "smallWidth": 640,
           "id": "p58-1",
           "sourcePage": 58
         },
@@ -201,15 +197,15 @@
             "Бонус мастерства",
             "Умения",
             "Известные заговоры",
-            "1",
-            "2",
-            "3",
-            "4",
-            "5",
-            "6",
-            "7",
-            "8",
-            "9"
+            "1 ур.",
+            "2 ур.",
+            "3 ур.",
+            "4 ур.",
+            "5 ур.",
+            "6 ур.",
+            "7 ур.",
+            "8 ур.",
+            "9 ур."
           ],
           "rows": [
             [
@@ -513,7 +509,7 @@
               "1"
             ]
           ],
-          "caption": "Ячейки заклинаний на уровень заклинаний",
+          "caption": "Развитие класса и ячейки заклинаний по уровням",
           "id": "p58-3",
           "sourcePage": 58
         },
@@ -649,10 +645,33 @@
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Кость Хитов: 1к8 за каждый уровень жреца Хиты на 1 уровне: 8 + модификатор Телосложения Хиты на следующих уровнях: 1к8 (или 5) + модификатор Телосложения за каждый уровень жреца после первого"
+              "text": "Кость Хитов: 1к8 за каждый уровень жреца"
             }
           ],
+          "style": "attribute",
           "id": "p58-14",
+          "sourcePage": 58
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Хиты на 1 уровне: 8 + модификатор Телосложения"
+            }
+          ],
+          "style": "attribute",
+          "id": "p58-24",
+          "sourcePage": 58
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Хиты на следующих уровнях: 1к8 (или 5) + модификатор Телосложения за каждый уровень жреца после первого"
+            }
+          ],
+          "style": "attribute",
+          "id": "p58-25",
           "sourcePage": 58
         },
         {
@@ -676,9 +695,10 @@
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Доспехи: Лёгкие доспехи, средние доспехи, щиты Оружие: Простое оружие Инструменты: Нет"
+              "text": "Доспехи: Лёгкие доспехи, средние доспехи, щиты"
             }
           ],
+          "style": "attribute",
           "id": "p58-16",
           "sourcePage": 58
         },
@@ -686,10 +706,44 @@
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Спасброски: Мудрость, Харизма Навыки: Выберите два навыка из следующих:"
+              "text": "Оружие: Простое оружие"
             }
           ],
+          "style": "attribute",
+          "id": "p58-26",
+          "sourcePage": 58
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Инструменты: Нет"
+            }
+          ],
+          "style": "attribute",
+          "id": "p58-27",
+          "sourcePage": 58
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Спасброски: Мудрость, Харизма"
+            }
+          ],
+          "style": "attribute",
           "id": "p58-17",
+          "sourcePage": 58
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Навыки: Выберите два навыка из следующих:"
+            }
+          ],
+          "style": "attribute",
+          "id": "p58-28",
           "sourcePage": 58
         },
         {
@@ -1277,14 +1331,15 @@
           "sourcePage": 60
         },
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "УНИЧТОЖЕНИЕ НЕЖИТИ"
             }
           ],
           "id": "p60-8",
-          "sourcePage": 60
+          "sourcePage": 60,
+          "level": 4
         },
         {
           "kind": "table",
@@ -1449,14 +1504,15 @@
           "sourcePage": 60
         },
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "ЗАКЛИНАНИЯ ДОМЕНА БУРИ"
             }
           ],
           "id": "p60-21",
-          "sourcePage": 60
+          "sourcePage": 60,
+          "level": 4
         },
         {
           "kind": "table",
@@ -1716,14 +1772,15 @@
           "sourcePage": 61
         },
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "ЗАКЛИНАНИЯ ДОМЕНА ВОЙНЫ"
             }
           ],
           "id": "p61-7",
-          "sourcePage": 61
+          "sourcePage": 61,
+          "level": 4
         },
         {
           "kind": "table",
@@ -1977,14 +2034,15 @@
           "sourcePage": 61
         },
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "ЗАКЛИНАНИЯ ДОМЕНА ЖИЗНИ"
             }
           ],
           "id": "p61-24",
-          "sourcePage": 61
+          "sourcePage": 61,
+          "level": 4
         },
         {
           "kind": "table",
@@ -2158,8 +2216,6 @@
           "alt": "Иллюстрация к разделу «Жрец · часть 1».",
           "width": 668,
           "height": 1093,
-          "smallSrc": "/images/books/phb-2014-ru/page-62-8147d55b24-640.webp",
-          "smallWidth": 640,
           "id": "p62-1",
           "sourcePage": 62
         },
@@ -2255,14 +2311,15 @@
           "sourcePage": 62
         },
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "ЗАКЛИНАНИЯ ДОМЕНА ЗНАНИЙ"
             }
           ],
           "id": "p62-9",
-          "sourcePage": 62
+          "sourcePage": 62,
+          "level": 4
         },
         {
           "kind": "table",

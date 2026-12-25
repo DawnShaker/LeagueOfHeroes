@@ -19,8 +19,6 @@
           "alt": "Иллюстрация к разделу «Тифлинг».",
           "width": 1024,
           "height": 1334,
-          "smallSrc": "/images/books/phb-2014-ru/page-43-0ec8a210ee-640.webp",
-          "smallWidth": 640,
           "id": "p43-1",
           "sourcePage": 43
         },
@@ -30,8 +28,6 @@
           "alt": "Иллюстрация к разделу «Тифлинг».",
           "width": 1205,
           "height": 1098,
-          "smallSrc": "/images/books/phb-2014-ru/page-43-3031131070-640.webp",
-          "smallWidth": 640,
           "id": "p43-2",
           "sourcePage": 43
         },
@@ -197,8 +193,6 @@
           "alt": "Иллюстрация к разделу «Тифлинг».",
           "width": 1024,
           "height": 1334,
-          "smallSrc": "/images/books/phb-2014-ru/page-44-0ec8a210ee-640.webp",
-          "smallWidth": 640,
           "id": "p44-1",
           "sourcePage": 44
         },
@@ -208,8 +202,6 @@
           "alt": "Иллюстрация к разделу «Тифлинг».",
           "width": 1203,
           "height": 742,
-          "smallSrc": "/images/books/phb-2014-ru/page-44-31175906ab-640.webp",
-          "smallWidth": 640,
           "id": "p44-2",
           "sourcePage": 44
         },
@@ -330,14 +322,15 @@
           "sourcePage": 44
         },
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "ВЗАИМНОЕ НЕДОВЕРИЕ"
             }
           ],
           "id": "p44-12",
-          "sourcePage": 44
+          "sourcePage": 44,
+          "level": 4
         },
         {
           "kind": "paragraph",
@@ -475,8 +468,6 @@
           "alt": "Иллюстрация: Тифлинг",
           "width": 1698,
           "height": 2400,
-          "smallSrc": "/images/books/phb-2014-ru/page-45-a52bccdcbd-640.webp",
-          "smallWidth": 640,
           "zoom": true,
           "text": "",
           "textLabel": "Текст иллюстрации",

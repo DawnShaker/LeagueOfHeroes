@@ -14,14 +14,15 @@
       "number": 161,
       "blocks": [
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "БЕЗДЕЛУШКИ"
             }
           ],
           "id": "p161-1",
-          "sourcePage": 161
+          "sourcePage": 161,
+          "level": 4
         },
         {
           "kind": "table",
@@ -251,8 +252,6 @@
           "alt": "Иллюстрация к разделу «Таблица: Безделушки».",
           "width": 1203,
           "height": 644,
-          "smallSrc": "/images/books/phb-2014-ru/page-161-824f6f4f88-640.webp",
-          "smallWidth": 640,
           "id": "p161-4",
           "sourcePage": 161
         }
@@ -489,8 +488,6 @@
           "alt": "Иллюстрация к разделу «Таблица: Безделушки».",
           "width": 1203,
           "height": 647,
-          "smallSrc": "/images/books/phb-2014-ru/page-162-3221217529-640.webp",
-          "smallWidth": 640,
           "id": "p162-3",
           "sourcePage": 162
         }
@@ -505,8 +502,6 @@
           "alt": "Иллюстрация: Таблица: Безделушки",
           "width": 1698,
           "height": 2400,
-          "smallSrc": "/images/books/phb-2014-ru/page-163-97ffb10770-640.webp",
-          "smallWidth": 640,
           "zoom": true,
           "text": "",
           "textLabel": "Текст иллюстрации",

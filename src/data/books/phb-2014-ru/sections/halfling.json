@@ -19,8 +19,6 @@
           "alt": "Иллюстрация к разделу «Полурослик».",
           "width": 1205,
           "height": 1270,
-          "smallSrc": "/images/books/phb-2014-ru/page-27-cd5bb24a79-640.webp",
-          "smallWidth": 640,
           "id": "p27-1",
           "sourcePage": 27
         },
@@ -129,8 +127,6 @@
           "alt": "Иллюстрация к разделу «Полурослик».",
           "width": 1203,
           "height": 883,
-          "smallSrc": "/images/books/phb-2014-ru/page-28-5b5948fae4-640.webp",
-          "smallWidth": 640,
           "id": "p28-1",
           "sourcePage": 28
         },
@@ -236,14 +232,15 @@
           "sourcePage": 28
         },
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "ПРИВЕТЛИВЫЕ И ПОЛОЖИТЕЛЬНЫЕ"
             }
           ],
           "id": "p28-10",
-          "sourcePage": 28
+          "sourcePage": 28,
+          "level": 4
         },
         {
           "kind": "paragraph",
@@ -641,8 +638,6 @@
           "alt": "Иллюстрация к разделу «Полурослик».",
           "width": 1205,
           "height": 950,
-          "smallSrc": "/images/books/phb-2014-ru/page-29-fea966954e-640.webp",
-          "smallWidth": 640,
           "id": "p29-20",
           "sourcePage": 29
         },

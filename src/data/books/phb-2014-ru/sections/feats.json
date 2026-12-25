@@ -16,28 +16,29 @@
       "number": 166,
       "blocks": [
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "МУЛЬТИКЛАССОВЫЙ ЗАКЛИНАТЕЛЬ: ЯЧЕЙКИ ЗАКЛИНАНИЙ РАЗНОГО УРОВНЯ"
             }
           ],
           "id": "p166-1",
-          "sourcePage": 166
+          "sourcePage": 166,
+          "level": 4
         },
         {
           "kind": "table",
           "headers": [
             "Уровень",
-            "1",
-            "2",
-            "3",
-            "4",
-            "5",
-            "6",
-            "7",
-            "8",
-            "9"
+            "1 ур.",
+            "2 ур.",
+            "3 ур.",
+            "4 ур.",
+            "5 ур.",
+            "6 ур.",
+            "7 ур.",
+            "8 ур.",
+            "9 ур."
           ],
           "rows": [
             [
@@ -282,7 +283,8 @@
             ]
           ],
           "id": "p166-2",
-          "sourcePage": 166
+          "sourcePage": 166,
+          "caption": "Ячейки заклинаний по уровням"
         },
         {
           "kind": "heading",
@@ -637,8 +639,6 @@
           "alt": "Иллюстрация к разделу «Черты».",
           "width": 726,
           "height": 644,
-          "smallSrc": "/images/books/phb-2014-ru/page-167-1174d2e6b7-640.webp",
-          "smallWidth": 640,
           "id": "p167-1",
           "sourcePage": 167
         },
@@ -1306,8 +1306,6 @@
           "alt": "Иллюстрация к разделу «Черты».",
           "width": 1240,
           "height": 1133,
-          "smallSrc": "/images/books/phb-2014-ru/page-169-379304b9fe-640.webp",
-          "smallWidth": 640,
           "id": "p169-1",
           "sourcePage": 169
         },
