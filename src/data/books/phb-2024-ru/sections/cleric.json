@@ -25,8 +25,6 @@
           "alt": "Иллюстрация к разделу «Жрец».",
           "width": 993,
           "height": 1400,
-          "smallSrc": "/images/books/phb-2024-ru/page-100-8359f29516-640.webp",
-          "smallWidth": 640,
           "id": "p100-1",
           "sourcePage": 100
         },
@@ -56,20 +54,10 @@
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Художник: Художник: Michael Broussard"
+              "text": "Художник: Michael Broussard"
             }
           ],
           "id": "p100-4",
-          "sourcePage": 100
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Michael Broussard Оригинал"
-            }
-          ],
-          "id": "p100-5",
           "sourcePage": 100
         }
       ]
@@ -92,10 +80,14 @@
         {
           "kind": "table",
           "headers": [
-            "Основная характеристика",
-            "Мудрость"
+            "Параметр",
+            "Значение"
           ],
           "rows": [
+            [
+              "Основная характеристика",
+              "Мудрость"
+            ],
             [
               "Кость хитов",
               "к8 за каждый уровень жреца"
@@ -436,40 +428,23 @@
         {
           "kind": "table",
           "headers": [
-            "Ур.",
+            "Уровень",
             "БМ",
             "Умения класса",
             "БК",
             "Заговоры",
             "Подг. Закл.",
-            "Ячейки заклинаний на уровень заклинаний",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
+            "1 ур.",
+            "2 ур.",
+            "3 ур.",
+            "4 ур.",
+            "5 ур.",
+            "6 ур.",
+            "7 ур.",
+            "8 ур.",
+            "9 ур."
           ],
           "rows": [
-            [
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "1",
-              "2",
-              "3",
-              "4",
-              "5",
-              "6",
-              "7",
-              "8",
-              "9"
-            ],
             [
               "1",
               "+2",
@@ -762,7 +737,7 @@
             [
               "18",
               "+6",
-              "",
+              "-",
               "4",
               "5",
               "20",
@@ -812,7 +787,8 @@
             ]
           ],
           "id": "p102-2",
-          "sourcePage": 102
+          "sourcePage": 102,
+          "caption": "Умения и ячейки заклинаний по уровням"
         },
         {
           "kind": "heading",
@@ -1695,37 +1671,8 @@
           "width": 596,
           "height": 563,
           "id": "p104-5",
-          "sourcePage": 104
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Священник молится о заклинаниях на день"
-            }
-          ],
-          "id": "p104-6",
-          "sourcePage": 104
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Художник: Художник: Irina Nordsol"
-            }
-          ],
-          "id": "p104-7",
-          "sourcePage": 104
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Irina Nordsol Оригинал"
-            }
-          ],
-          "id": "p104-8",
-          "sourcePage": 104
+          "sourcePage": 104,
+          "caption": "Священник молится о заклинаниях на день Художник: Irina Nordsol"
         },
         {
           "kind": "heading",
@@ -2106,27 +2053,8 @@
           "width": 596,
           "height": 1287,
           "id": "p105-3",
-          "sourcePage": 105
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Подкласс Домен Жизни Художник: Художник: Tomas Duchek"
-            }
-          ],
-          "id": "p105-4",
-          "sourcePage": 105
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Оригинал"
-            }
-          ],
-          "id": "p105-5",
-          "sourcePage": 105
+          "sourcePage": 105,
+          "caption": "Подкласс Домен Жизни Художник: Tomas Duchek"
         },
         {
           "kind": "heading",
@@ -2323,27 +2251,8 @@
           "width": 494,
           "height": 1400,
           "id": "p106-1",
-          "sourcePage": 106
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Подкласс Домен Света Художник: Художник: Jodie Muir"
-            }
-          ],
-          "id": "p106-2",
-          "sourcePage": 106
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Jodie Muir Оригинал"
-            }
-          ],
-          "id": "p106-3",
-          "sourcePage": 106
+          "sourcePage": 106,
+          "caption": "Подкласс Домен Света Художник: Jodie Muir"
         },
         {
           "kind": "heading",
@@ -2833,27 +2742,8 @@
           "width": 542,
           "height": 1303,
           "id": "p107-21",
-          "sourcePage": 107
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Подкласс Домен Обмана Художник: Художник: Polar Engine"
-            }
-          ],
-          "id": "p107-22",
-          "sourcePage": 107
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Polar Engine Оригинал"
-            }
-          ],
-          "id": "p107-23",
-          "sourcePage": 107
+          "sourcePage": 107,
+          "caption": "Подкласс Домен Обмана Художник: Polar Engine"
         }
       ]
     },
@@ -2867,27 +2757,8 @@
           "width": 542,
           "height": 1400,
           "id": "p108-1",
-          "sourcePage": 108
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Подкласс Домен Войны Художник: Художник: Polar Engine"
-            }
-          ],
-          "id": "p108-2",
-          "sourcePage": 108
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Polar Engine Оригинал"
-            }
-          ],
-          "id": "p108-3",
-          "sourcePage": 108
+          "sourcePage": 108,
+          "caption": "Подкласс Домен Войны Художник: Polar Engine"
         },
         {
           "kind": "heading",

@@ -1,0 +1,2590 @@
+{
+  "id": "pages-238-243",
+  "title": "Peryton — Pit Fiend",
+  "description": "Перитон, Фазовый паук, Пронзатель, Пират, Адмирал пиратов, Капитан пиратов, Исчадие преисподней",
+  "sourcePages": [
+    241,
+    242,
+    243,
+    244,
+    245,
+    246
+  ],
+  "group": "Существа от A до Z",
+  "bookId": "mm-2025-en",
+  "pages": [
+    {
+      "number": 241,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Peryton"
+            }
+          ],
+          "id": "p241-1",
+          "sourcePage": 241
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Winged Heart Hunter",
+              "italic": true
+            }
+          ],
+          "id": "p241-2",
+          "sourcePage": 241
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Habitat: ",
+              "bold": true
+            },
+            {
+              "text": "Hill, Mountain"
+            }
+          ],
+          "id": "p241-3",
+          "sourcePage": 241
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Treasure: ",
+              "bold": true
+            },
+            {
+              "text": "Armaments"
+            }
+          ],
+          "id": "p241-4",
+          "sourcePage": 241
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Perytons are monstrous predators that hunt people—particularly humans and elves—in favor of all other prey. With the bodies of mighty avian scavengers and fanged, stag-like heads, perytons use ambush tactics to dive-bomb travelers. Strangely, the shadows they cast resemble humanoid silhouettes. This supernatural oddity lends credence to stories that perytons are cursed humans or elves, or that they arise from carrion birds that feed on the corpses of villains."
+            }
+          ],
+          "id": "p241-5",
+          "sourcePage": 241
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Perytons tear out the hearts of those they slay, carrying the organs back to grisly lairs. This gives rise to numerous superstitions surrounding perytons. Roll on or choose a result from the Peryton Superstitions table to inspire why a peryton steals hearts."
+            }
+          ],
+          "id": "p241-6",
+          "sourcePage": 241
+        },
+        {
+          "kind": "table",
+          "caption": "Peryton Superstitions",
+          "headers": [
+            "1d4",
+            "If a Peryton Collects Enough Hearts..."
+          ],
+          "rows": [
+            [
+              "1",
+              "The hearts grant an evil wish."
+            ],
+            [
+              "2",
+              "It reverts to its original form."
+            ],
+            [
+              "3",
+              "A new peryton hatches from each heart."
+            ],
+            [
+              "4",
+              "A portal opens to the Lower Planes."
+            ]
+          ],
+          "id": "p241-7",
+          "sourcePage": 241
+        },
+        {
+          "kind": "image",
+          "alt": "Peryton",
+          "src": "/images/books/mm-2025-en/art/241-1.webp",
+          "width": 1360,
+          "height": 781,
+          "zoom": true,
+          "caption": "A peryton's humanoid-shaped shadow suggests the monster's supernatural origin — Alejandro Pacheco",
+          "id": "p241-8",
+          "sourcePage": 241
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Peryton"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Medium Monstrosity, Chaotic Evil",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "13   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+3 (13)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "33 (6d8 + 6)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "20 ft., Fly 60 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "16",
+                  "+3",
+                  "+3"
+                ],
+                [
+                  "DEX",
+                  "12",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "CON",
+                  "13",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "INT",
+                  "9",
+                  "-1",
+                  "-1"
+                ],
+                [
+                  "WIS",
+                  "12",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "CHA",
+                  "10",
+                  "+0",
+                  "+0"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Perception +5, Stealth +3"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Passive Perception 15"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "understands Common and Elvish but can't speak"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "2 (XP 450 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Flyby. ",
+                  "bold": true
+                },
+                {
+                  "text": "The peryton doesn't provoke an Opportunity Attack when it flies out of an enemy's reach."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The peryton makes one Gore attack and one Talons attack."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Gore. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 7 (1d8 + 3) Piercing damage. If the peryton moved 30+ feet straight toward the target immediately before the hit, the target takes an extra 9 (2d8) Piercing damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Talons. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 8 (2d4 + 3) Piercing damage. If the attack reduces a Humanoid target to 0 Hit Points, the peryton kills the target by removing its heart."
+                }
+              ]
+            }
+          ],
+          "id": "p241-9",
+          "sourcePage": 241
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Перитон",
+              "link": "/bestiary/?q=Peryton%20XMM#bestiary-peryton-xmm"
+            }
+          ],
+          "id": "p241-10",
+          "sourcePage": 241
+        }
+      ]
+    },
+    {
+      "number": 242,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Phase Spider"
+            }
+          ],
+          "id": "p242-1",
+          "sourcePage": 242
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Plane-Shifting Arachnid Ambusher",
+              "italic": true
+            }
+          ],
+          "id": "p242-2",
+          "sourcePage": 242
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Habitat: ",
+              "bold": true
+            },
+            {
+              "text": "Desert, Forest, Grassland, Hill, Planar (Ethereal Plane), Underdark, Urban"
+            }
+          ],
+          "id": "p242-3",
+          "sourcePage": 242
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Treasure: ",
+              "bold": true
+            },
+            {
+              "text": "Any"
+            }
+          ],
+          "id": "p242-4",
+          "sourcePage": 242
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Phase spiders appear out of nowhere to attack, then vanish just as swiftly. These horse-size, magical arachnids are endemic to the Ethereal Plane. From vaporous lairs, they peer through the Border Ethereal into the Material Plane. When they detect prey, phase spiders draw close and then shift or \"phase\" to the Material Plane to attack. They shift between planes of existence and attack from unexpected directions until they overcome their prey or are forced to retreat."
+            }
+          ],
+          "id": "p242-5",
+          "sourcePage": 242
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Phase spiders are more intelligent than mundane spiders, but most are cowards. They usually flee if they're outnumbered by creatures capable of seeing them on the Ethereal Plane or pursuing them there. They make exceptions for ghosts and similar spirits, which phase spiders gain sustenance from and pursue as favored prey."
+            }
+          ],
+          "id": "p242-6",
+          "sourcePage": 242
+        },
+        {
+          "kind": "image",
+          "alt": "Phase Spider",
+          "src": "/images/books/mm-2025-en/art/242-1.webp",
+          "width": 876,
+          "height": 1360,
+          "zoom": true,
+          "caption": "Phase Spider — Sean Murray",
+          "id": "p242-7",
+          "sourcePage": 242
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Phase Spider"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Large Monstrosity, Unaligned",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "14   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+3 (13)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "45 (7d10 + 7)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "30 ft., Climb 30 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "15",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "DEX",
+                  "16",
+                  "+3",
+                  "+3"
+                ],
+                [
+                  "CON",
+                  "12",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "INT",
+                  "6",
+                  "-2",
+                  "-2"
+                ],
+                [
+                  "WIS",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "CHA",
+                  "6",
+                  "-2",
+                  "-2"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Stealth +7"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Darkvision 60 ft., Passive Perception 10"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "—"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "3 (XP 700 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Ethereal Sight. ",
+                  "bold": true
+                },
+                {
+                  "text": "The spider can see 60 feet into the Ethereal Plane while on the Material Plane and vice versa."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Spider Climb. ",
+                  "bold": true
+                },
+                {
+                  "text": "The spider can climb difficult surfaces, including along ceilings, without needing to make an ability check."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Web Walker. ",
+                  "bold": true
+                },
+                {
+                  "text": "The spider ignores movement restrictions caused by webs, and the spider knows the location of any other creature in contact with the same web."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The spider makes two Bite attacks."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Bite. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 8 (1d10 + 3) Piercing damage plus 9 (2d8) Poison damage. If this damage reduces the target to 0 Hit Points, the target becomes Stable, and it has the Poisoned condition for 1 hour. While Poisoned, the target also has the Paralyzed condition."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Bonus Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Ethereal Jaunt. ",
+                  "bold": true
+                },
+                {
+                  "text": "The spider teleports from the Material Plane to the Ethereal Plane or vice versa."
+                }
+              ]
+            }
+          ],
+          "id": "p242-8",
+          "sourcePage": 242
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Фазовый паук",
+              "link": "/bestiary/?q=Phase%20Spider%20XMM#bestiary-phase-spider-xmm"
+            }
+          ],
+          "id": "p242-9",
+          "sourcePage": 242
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Some sages say you unknowingly occupy the same ethereally coterminous point as a phase spider an average of four times each year.",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "— Marcus Wands, Doubtful Authority"
+                }
+              ],
+              "style": "reference"
+            }
+          ],
+          "id": "p242-10",
+          "sourcePage": 242
+        }
+      ]
+    },
+    {
+      "number": 243,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Piercer"
+            }
+          ],
+          "id": "p243-1",
+          "sourcePage": 243
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Aberrant Counterfeit Stalactite",
+              "italic": true
+            }
+          ],
+          "id": "p243-2",
+          "sourcePage": 243
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Habitat: ",
+              "bold": true
+            },
+            {
+              "text": "Underdark"
+            }
+          ],
+          "id": "p243-3",
+          "sourcePage": 243
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Treasure: ",
+              "bold": true
+            },
+            {
+              "text": "Individual"
+            }
+          ],
+          "id": "p243-4",
+          "sourcePage": 243
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Piercers resemble stalactites, but each has a toothy maw and a single eye. They hang from cavern ceilings along routes frequented by denizens of the Underdark. Piercers might lurk for months at a time, waiting for any creature of their approximate size to pass underneath. When potential meals move below, piercers release their grip and plummet, intent on impaling prey in a single strike. If they're successful, piercers consume their meals and then slowly climb to a new ambush position. If they miss or fail to slay their targets, piercers attempt to squirm away, but they're easily dispatched by creatures aware of their presence."
+            }
+          ],
+          "id": "p243-5",
+          "sourcePage": 243
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Piercers are the larval form of ropers. Young piercers seek to move as far from ropers as they can to avoid ropers' undiscerning hunger. Many piercers migrate vast distances through the Underdark, often to caverns or buried ruins near the surface."
+            }
+          ],
+          "id": "p243-6",
+          "sourcePage": 243
+        },
+        {
+          "kind": "image",
+          "alt": "Piercer",
+          "src": "/images/books/mm-2025-en/art/243-1.webp",
+          "width": 495,
+          "height": 1360,
+          "zoom": true,
+          "caption": "Piercer — Olivier Bernard",
+          "id": "p243-7",
+          "sourcePage": 243
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Piercer"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Medium Aberration, Unaligned",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "15   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+3 (13)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "22 (3d8 + 9)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "5 ft., Climb 15 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "13",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "DEX",
+                  "13",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "CON",
+                  "16",
+                  "+3",
+                  "+3"
+                ],
+                [
+                  "INT",
+                  "1",
+                  "-5",
+                  "-5"
+                ],
+                [
+                  "WIS",
+                  "7",
+                  "-2",
+                  "-2"
+                ],
+                [
+                  "CHA",
+                  "3",
+                  "-4",
+                  "-4"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Stealth +5"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Blindsight 30 ft., Darkvision 60 ft., Passive Perception 8"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "—"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "1/2 (XP 100 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Spider Climb. ",
+                  "bold": true
+                },
+                {
+                  "text": "The piercer can climb difficult surfaces, including along ceilings, without needing to make an ability check."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Bite. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +3, reach 5 ft. Hit: 5 (1d8 + 1) Piercing damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Drop. ",
+                  "bold": true
+                },
+                {
+                  "text": "The piercer falls. Dexterity Saving Throw: DC 11, one creature directly underneath the piercer. Failure: 10 (3d6) Piercing damage. Success or Failure: The piercer reduces any damage it takes from the fall by 20."
+                }
+              ]
+            }
+          ],
+          "id": "p243-8",
+          "sourcePage": 243
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Пронзатель",
+              "link": "/bestiary/?q=Piercer%20XMM#bestiary-piercer-xmm"
+            }
+          ],
+          "id": "p243-9",
+          "sourcePage": 243
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Rule 8: Never trust a stalactite",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "— X the Mystic's Rules of Dungeon Survival"
+                }
+              ],
+              "style": "reference"
+            }
+          ],
+          "id": "p243-10",
+          "sourcePage": 243
+        }
+      ]
+    },
+    {
+      "number": 244,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Pirates"
+            }
+          ],
+          "id": "p244-1",
+          "sourcePage": 244
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Freebooters and Fortune Hunters",
+              "italic": true
+            }
+          ],
+          "id": "p244-2",
+          "sourcePage": 244
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Habitat: ",
+              "bold": true
+            },
+            {
+              "text": "Any"
+            }
+          ],
+          "id": "p244-3",
+          "sourcePage": 244
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Treasure: ",
+              "bold": true
+            },
+            {
+              "text": "Individual, Implements"
+            }
+          ],
+          "id": "p244-4",
+          "sourcePage": 244
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "The term \"pirate\" encompasses a broad range of seafarers, including vicious sea rovers, dogged privateers, cursed treasure hunters, and others who seek riches and fame on the seas."
+            }
+          ],
+          "id": "p244-5",
+          "sourcePage": 244
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Pirates might be allies, foes, wild cards, or some combination thereof. While they are the bane of merchants and coastal communities, they know secrets of the sea and how to avoid aquatic threats. More unusual pirates set their sights beyond the waves, using airships, spelljamming vessels, plane-shifting craft, or stranger vehicles to explore and raid incredible realms."
+            }
+          ],
+          "id": "p244-6",
+          "sourcePage": 244
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Pirate"
+            }
+          ],
+          "id": "p244-7",
+          "sourcePage": 244
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Along with being competent warriors, pirates are accomplished seafarers who know how to sail and maintain a ship. While some loyally follow their captains' orders, others place greed, superstition, or self-preservation over duty."
+            }
+          ],
+          "id": "p244-8",
+          "sourcePage": 244
+        },
+        {
+          "kind": "image",
+          "alt": "Pirates",
+          "src": "/images/books/mm-2025-en/art/244-1.webp",
+          "width": 1360,
+          "height": 757,
+          "zoom": true,
+          "caption": "Pirates — Alexandre Honoré",
+          "id": "p244-9",
+          "sourcePage": 244
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Pirate"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Small or Medium Humanoid, Neutral",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "14   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+5 (15)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "33 (6d8 + 6)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "30 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "DEX",
+                  "16",
+                  "+3",
+                  "+5"
+                ],
+                [
+                  "CON",
+                  "12",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "INT",
+                  "8",
+                  "-1",
+                  "-1"
+                ],
+                [
+                  "WIS",
+                  "12",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "CHA",
+                  "14",
+                  "+2",
+                  "+4"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Gear ",
+                  "bold": true
+                },
+                {
+                  "text": "dagger × 6, leather armor"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Passive Perception 11"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Common plus one other language"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "1 (XP 200 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The pirate makes two Dagger attacks. It can replace one attack with a use of Enthralling Panache."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Dagger. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee or Ranged Attack Roll: +5, reach 5 ft. or range 20/60 ft. Hit: 5 (1d4 + 3) Piercing damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Enthralling Panache. ",
+                  "bold": true
+                },
+                {
+                  "text": "Wisdom Saving Throw: DC 12, one creature the pirate can see within 30 feet. Failure: The target has the Charmed condition until the start of the pirate's next turn."
+                }
+              ]
+            }
+          ],
+          "id": "p244-10",
+          "sourcePage": 244
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Пират",
+              "link": "/bestiary/?q=Pirate%20XMM#bestiary-pirate-xmm"
+            }
+          ],
+          "id": "p244-11",
+          "sourcePage": 244
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Pirate Captain"
+            }
+          ],
+          "id": "p244-12",
+          "sourcePage": 244
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Pirate captains command crews of pirates, dictating their destinations and targets. Captains cultivate fearsome and theatrical reputations, painting themselves as larger-than-life characters to terrorize their foes, ensure the obedience of their crews, and attract followers to their banner. Many have colorful nicknames inspired by signature traits and deeds."
+            }
+          ],
+          "id": "p244-13",
+          "sourcePage": 244
+        }
+      ]
+    },
+    {
+      "number": 245,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Pirate Flags"
+            }
+          ],
+          "id": "p245-1",
+          "sourcePage": 245
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "To terrify opponents and spread their reputations, pirate crews fly distinctive flags. Roll twice on or choose results from the Pirate Flags table to inspire what flag a pirate crew sails under."
+            }
+          ],
+          "id": "p245-2",
+          "sourcePage": 245
+        },
+        {
+          "kind": "table",
+          "caption": "Pirate Flags",
+          "headers": [
+            "1d8",
+            "The Flag Shows A...",
+            "With..."
+          ],
+          "rows": [
+            [
+              "1",
+              "Buccaneer",
+              "A captain's hat"
+            ],
+            [
+              "2",
+              "Dragon",
+              "Crossbones"
+            ],
+            [
+              "3",
+              "Fiend",
+              "Crossed blades"
+            ],
+            [
+              "4",
+              "Goat",
+              "An eye patch"
+            ],
+            [
+              "5",
+              "Kraken",
+              "Lightning bolts"
+            ],
+            [
+              "6",
+              "Merfolk",
+              "A mug of ale"
+            ],
+            [
+              "7",
+              "Skull",
+              "A tattoo"
+            ],
+            [
+              "8",
+              "Whale",
+              "A treasure chest"
+            ]
+          ],
+          "id": "p245-3",
+          "sourcePage": 245
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Pirate Captain"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Small or Medium Humanoid, Neutral",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "17   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+7 (17)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "84 (13d8 + 26)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "30 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "10",
+                  "+0",
+                  "+3"
+                ],
+                [
+                  "DEX",
+                  "18",
+                  "+4",
+                  "+7"
+                ],
+                [
+                  "CON",
+                  "14",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "INT",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "WIS",
+                  "14",
+                  "+2",
+                  "+5"
+                ],
+                [
+                  "CHA",
+                  "17",
+                  "+3",
+                  "+6"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Acrobatics +7, Perception +5"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Gear ",
+                  "bold": true
+                },
+                {
+                  "text": "pistol, rapier"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Passive Perception 15"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Common plus one other language"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "6 (XP 2300 · PB +3)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The pirate makes three attacks, using Rapier or Pistol in any combination."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Rapier. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +7, reach 5 ft. Hit: 13 (2d8 + 4) Piercing damage, and the pirate has Advantage on the next attack roll it makes before the end of this turn."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Pistol. ",
+                  "bold": true
+                },
+                {
+                  "text": "Ranged Attack Roll: +7, range 30/90 ft. Hit: 15 (2d10 + 4) Piercing damage."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Bonus Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Captain's Charm. ",
+                  "bold": true
+                },
+                {
+                  "text": "Wisdom Saving Throw: DC 14, one creature the pirate can see within 30 feet. Failure: The target has the Charmed condition until the start of the pirate's next turn."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Reactions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Riposte. ",
+                  "bold": true
+                },
+                {
+                  "text": "Trigger: The pirate is hit by a melee attack roll while holding a weapon. Response: The pirate adds 3 to its AC against that attack, possibly causing it to miss. On a miss, the pirate makes one Rapier attack against the triggering creature if within range."
+                }
+              ]
+            }
+          ],
+          "id": "p245-4",
+          "sourcePage": 245
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Капитан пиратов",
+              "link": "/bestiary/?q=Pirate%20Captain%20XMM#bestiary-pirate-captain-xmm"
+            }
+          ],
+          "id": "p245-5",
+          "sourcePage": 245
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Pirate Admiral"
+            }
+          ],
+          "id": "p245-6",
+          "sourcePage": 245
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Pirate admirals command whole pirate fleets. They undertake audacious ventures, such as challenging the navies of coastal nations, hunting legendary sea creatures, or carving out their own pirate kingdoms. Pirate admirals might launch their fleets from hidden fortresses where they hoard their treasure—or keep maps to where they've hidden their riches. Some pirate admirals ally with the followers of oceanic deities, underwater dwellers, and sea monsters, as well as their fellow scalawags."
+            }
+          ],
+          "id": "p245-7",
+          "sourcePage": 245
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Pirate Admiral"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Small or Medium Humanoid, Neutral",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "20   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+10 (20)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "182 (28d8 + 56)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "30 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "14",
+                  "+2",
+                  "+6"
+                ],
+                [
+                  "DEX",
+                  "22",
+                  "+6",
+                  "+10"
+                ],
+                [
+                  "CON",
+                  "14",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "INT",
+                  "12",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "WIS",
+                  "14",
+                  "+2",
+                  "+6"
+                ],
+                [
+                  "CHA",
+                  "19",
+                  "+4",
+                  "+8"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Acrobatics +10, Athletics +6, Perception +6"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Gear ",
+                  "bold": true
+                },
+                {
+                  "text": "pistol, scimitar"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Passive Perception 16"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Common plus one other language"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "12 (XP 8400 · PB +4)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The pirate makes three attacks, using Scimitar or Pistol in any combination."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Scimitar. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +10, reach 5 ft. Hit: 16 (3d6 + 6) Slashing damage plus 7 (2d6) Poison damage, and the target suffers one of the following effects of the pirate's choice:"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Awestruck The target has the Charmed condition until the start of the pirate's next turn."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Poison The target has the Poisoned condition until the start of the pirate's next turn."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Pistol. ",
+                  "bold": true
+                },
+                {
+                  "text": "Ranged Attack Roll: +10, range 30/90 ft. Hit: 28 (4d10 + 6) Piercing damage."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Bonus Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Rally (1/Day). ",
+                  "bold": true
+                },
+                {
+                  "text": "The pirate chooses up to three other creatures it can see within 30 feet. Until the start of the pirate's next turn, the targets have Advantage on attack rolls and saving throws."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Reactions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Defensive Stance. ",
+                  "bold": true
+                },
+                {
+                  "text": "Trigger: The pirate is hit by a melee attack roll while holding a weapon. Response: The pirate adds 4 to its AC against melee attack rolls (including the triggering attack) until the start of its next turn, possibly causing the attacks to miss."
+                }
+              ]
+            }
+          ],
+          "id": "p245-8",
+          "sourcePage": 245
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Адмирал пиратов",
+              "link": "/bestiary/?q=Pirate%20Admiral%20XMM#bestiary-pirate-admiral-xmm"
+            }
+          ],
+          "id": "p245-9",
+          "sourcePage": 245
+        }
+      ]
+    },
+    {
+      "number": 246,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Pit Fiend"
+            }
+          ],
+          "id": "p246-1",
+          "sourcePage": 246
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Devil of Domination",
+              "italic": true
+            }
+          ],
+          "id": "p246-2",
+          "sourcePage": 246
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Habitat: ",
+              "bold": true
+            },
+            {
+              "text": "Planar (Nine Hells)"
+            }
+          ],
+          "id": "p246-3",
+          "sourcePage": 246
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Treasure: ",
+              "bold": true
+            },
+            {
+              "text": "Relics"
+            }
+          ],
+          "id": "p246-4",
+          "sourcePage": 246
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Masterminds of the Nine Hells and generals of infernal legions, pit fiends seek conquests across the planes of existence. More than warmongers, these diabolical tyrants concoct intricate plots that play out among fiendish battlefields, infernal politics, and mortal conspiracies."
+            }
+          ],
+          "id": "p246-5",
+          "sourcePage": 246
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Pit fiends are the nobility of the Nine Hells, and many rule Lower Planar fiefdoms, doomed mortal worlds, and other infernal redoubts. Most serve archdevils of the Nine Hells as they pursue their own ambitions. Ranks of lesser devils obey pit fiends, but these cunning tyrants remain on guard against betrayal from their servants."
+            }
+          ],
+          "id": "p246-6",
+          "sourcePage": 246
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Smoldering with the evil of the Nine Hells, pit fiends strike fear in creatures with their mere presence. Despite their size and incredible physical and magical might, pit fiends are as likely to try to corrupt foes as they are to destroy them outright. Pit fiends' arrogance can lead them to underestimate mortal foes—a failing that can lead to their downfall."
+            }
+          ],
+          "id": "p246-7",
+          "sourcePage": 246
+        },
+        {
+          "kind": "image",
+          "alt": "Pit Fiend",
+          "src": "/images/books/mm-2025-en/art/246-1.webp",
+          "width": 901,
+          "height": 1142,
+          "zoom": true,
+          "caption": "Pit Fiend — Eric Belisle",
+          "id": "p246-8",
+          "sourcePage": 246
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Pit Fiend"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Large Fiend (Devil), Lawful Evil",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "21   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+14 (24)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "337 (27d10 + 189)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "30 ft., Fly 60 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "26",
+                  "+8",
+                  "+8"
+                ],
+                [
+                  "DEX",
+                  "14",
+                  "+2",
+                  "+8"
+                ],
+                [
+                  "CON",
+                  "24",
+                  "+7",
+                  "+7"
+                ],
+                [
+                  "INT",
+                  "22",
+                  "+6",
+                  "+6"
+                ],
+                [
+                  "WIS",
+                  "18",
+                  "+4",
+                  "+10"
+                ],
+                [
+                  "CHA",
+                  "24",
+                  "+7",
+                  "+7"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Perception +10, Persuasion +19"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Resistances ",
+                  "bold": true
+                },
+                {
+                  "text": "Cold"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Immunities ",
+                  "bold": true
+                },
+                {
+                  "text": "Fire, Poison; Poisoned"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Truesight 120 ft., Passive Perception 20"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Infernal; telepathy 120 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "20 (XP 25000 · PB +6)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Diabolical Restoration. ",
+                  "bold": true
+                },
+                {
+                  "text": "If the pit fiend dies outside the Nine Hells, its body disappears in sulfurous smoke, and it gains a new body instantly, reviving with all its Hit Points somewhere in the Nine Hells."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Fear Aura. ",
+                  "bold": true
+                },
+                {
+                  "text": "The pit fiend emanates an aura in a 20-foot Emanation while it doesn't have the Incapacitated condition. Wisdom Saving Throw: DC 21, any enemy that starts its turn in the aura. Failure: The target has the Frightened condition until the start of its next turn. Success: The target is immune to this pit fiend's aura for 24 hours."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Legendary Resistance (4/Day). ",
+                  "bold": true
+                },
+                {
+                  "text": "If the pit fiend fails a saving throw, it can choose to succeed instead."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Magic Resistance. ",
+                  "bold": true
+                },
+                {
+                  "text": "The pit fiend has Advantage on saving throws against spells and other magical effects."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The pit fiend makes one Bite attack, two Devilish Claw attacks, and one Fiery Mace attack."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Bite. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +14, reach 10 ft. Hit: 18 (3d6 + 8) Piercing damage. If the target is a creature, it must make the following saving throw. Constitution Saving Throw: DC 21. Failure: The target has the Poisoned condition. While Poisoned, the target can't regain Hit Points and takes 21 (6d6) Poison damage at the start of each of its turns, and it repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Devilish Claw. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +14, reach 10 ft. Hit: 26 (4d8 + 8) Necrotic damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Fiery Mace. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +14, reach 10 ft. Hit: 22 (4d6 + 8) Force damage plus 21 (6d6) Fire damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Hellfire Spellcasting (Recharge 4–6). ",
+                  "bold": true
+                },
+                {
+                  "text": "The pit fiend casts Fireball (level 5 version) twice, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 21). It can replace one Fireball with Hold Monster (level 7 version) or Wall of Fire."
+                }
+              ]
+            }
+          ],
+          "id": "p246-9",
+          "sourcePage": 246
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Исчадие преисподней",
+              "link": "/bestiary/?q=Pit%20Fiend%20XMM#bestiary-pit-fiend-xmm"
+            }
+          ],
+          "id": "p246-10",
+          "sourcePage": 246
+        }
+      ]
+    }
+  ]
+}

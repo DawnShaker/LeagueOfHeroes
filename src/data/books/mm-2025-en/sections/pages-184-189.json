@@ -1,0 +1,2418 @@
+{
+  "id": "pages-184-189",
+  "title": "Knights — Kuo-toa",
+  "description": "Рыцарь, Странствующий рыцарь, Кобольд-воин, Крылатый кобольд, Кракен, Куо-тоа",
+  "sourcePages": [
+    187,
+    188,
+    189,
+    190,
+    191,
+    192
+  ],
+  "group": "Существа от A до Z",
+  "bookId": "mm-2025-en",
+  "pages": [
+    {
+      "number": 187,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Knights"
+            }
+          ],
+          "id": "p187-1",
+          "sourcePage": 187
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Battle Masters and Heroic Wanderers",
+              "italic": true
+            }
+          ],
+          "id": "p187-2",
+          "sourcePage": 187
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Habitat: ",
+              "bold": true
+            },
+            {
+              "text": "Any"
+            }
+          ],
+          "id": "p187-3",
+          "sourcePage": 187
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Treasure: ",
+              "bold": true
+            },
+            {
+              "text": "Armaments, Individual"
+            }
+          ],
+          "id": "p187-4",
+          "sourcePage": 187
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Knights are skilled warriors trained for war and tested in battle. Many serve the rulers of a realm, a religion, or an order devoted to a cause."
+            }
+          ],
+          "id": "p187-5",
+          "sourcePage": 187
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Knight"
+            }
+          ],
+          "id": "p187-6",
+          "sourcePage": 187
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Knights frequently lead troops in combat or work in units that dominate the battlefield. They're often attended by squires, who might be less skilled soldiers or commoners."
+            }
+          ],
+          "id": "p187-7",
+          "sourcePage": 187
+        },
+        {
+          "kind": "image",
+          "alt": "Knights",
+          "src": "/images/books/mm-2025-en/art/187-1.webp",
+          "width": 896,
+          "height": 1144,
+          "zoom": true,
+          "caption": "Knights — Brian Valenzuela",
+          "id": "p187-8",
+          "sourcePage": 187
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Knight"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Small or Medium Humanoid, Neutral",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "18   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+0 (10)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "52 (8d8 + 16)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "30 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "16",
+                  "+3",
+                  "+3"
+                ],
+                [
+                  "DEX",
+                  "11",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "CON",
+                  "14",
+                  "+2",
+                  "+4"
+                ],
+                [
+                  "INT",
+                  "11",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "WIS",
+                  "11",
+                  "+0",
+                  "+2"
+                ],
+                [
+                  "CHA",
+                  "15",
+                  "+2",
+                  "+2"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Immunities ",
+                  "bold": true
+                },
+                {
+                  "text": "Frightened"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Gear ",
+                  "bold": true
+                },
+                {
+                  "text": "greatsword, heavy crossbow, plate armor"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Passive Perception 10"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Common plus one other language"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "3 (XP 700 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The knight makes two attacks, using Greatsword or Heavy Crossbow in any combination."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Greatsword. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 10 (2d6 + 3) Slashing damage plus 4 (1d8) Radiant damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Heavy Crossbow. ",
+                  "bold": true
+                },
+                {
+                  "text": "Ranged Attack Roll: +2, range 100/400 ft. Hit: 11 (2d10) Piercing damage plus 4 (1d8) Radiant damage."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Reactions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Parry. ",
+                  "bold": true
+                },
+                {
+                  "text": "Trigger: The knight is hit by a melee attack roll while holding a weapon. Response: The knight adds 2 to its AC against that attack, possibly causing it to miss."
+                }
+              ]
+            }
+          ],
+          "id": "p187-9",
+          "sourcePage": 187
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Рыцарь",
+              "link": "/bestiary/?q=Knight%20XMM#bestiary-knight-xmm"
+            }
+          ],
+          "id": "p187-10",
+          "sourcePage": 187
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Questing Knight"
+            }
+          ],
+          "id": "p187-11",
+          "sourcePage": 187
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Questing knights travel in pursuit of a cause, such as slaying a villain, defeating a monster, recovering an Artifact, or restoring their lost honor."
+            }
+          ],
+          "id": "p187-12",
+          "sourcePage": 187
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Questing Knight"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Small or Medium Humanoid, Neutral",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "18   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+7 (17)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "202 (27d8 + 81)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "30 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "20",
+                  "+5",
+                  "+9"
+                ],
+                [
+                  "DEX",
+                  "16",
+                  "+3",
+                  "+3"
+                ],
+                [
+                  "CON",
+                  "16",
+                  "+3",
+                  "+7"
+                ],
+                [
+                  "INT",
+                  "11",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "WIS",
+                  "12",
+                  "+1",
+                  "+5"
+                ],
+                [
+                  "CHA",
+                  "18",
+                  "+4",
+                  "+8"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Athletics +9, Perception +5, Persuasion +8"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Immunities ",
+                  "bold": true
+                },
+                {
+                  "text": "Charmed, Frightened"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Gear ",
+                  "bold": true
+                },
+                {
+                  "text": "greatsword, longbow, plate armor"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Passive Perception 15"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Common plus one other language"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "12 (XP 8400 · PB +4)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Aura of Bravery. ",
+                  "bold": true
+                },
+                {
+                  "text": "Creatures of the knight's choice in a 30-foot Emanation originating from it have Immunity to the Charmed and Frightened conditions while there."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The knight makes three attacks, using Greatsword or Longbow in any combination."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Greatsword. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +9, reach 5 ft. Hit: 12 (2d6 + 5) Slashing damage plus 22 (5d8) Radiant damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Longbow. ",
+                  "bold": true
+                },
+                {
+                  "text": "Ranged Attack Roll: +7, range 150/600 ft. Hit: 12 (2d8 + 3) Piercing damage plus 22 (5d8) Radiant damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Spellcasting. ",
+                  "bold": true
+                },
+                {
+                  "text": "The knight casts one of the following spells, using Charisma as the spellcasting ability (spell save DC 16):"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "1/Day Each: ",
+                  "bold": true
+                },
+                {
+                  "text": "Daylight, Dispel Evil and Good, Greater Restoration, Phantom Steed"
+                }
+              ],
+              "style": "attribute"
+            }
+          ],
+          "id": "p187-13",
+          "sourcePage": 187
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Странствующий рыцарь",
+              "link": "/bestiary/?q=Questing%20Knight%20XMM#bestiary-questing-knight-xmm"
+            }
+          ],
+          "id": "p187-14",
+          "sourcePage": 187
+        }
+      ]
+    },
+    {
+      "number": 188,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Kobolds"
+            }
+          ],
+          "id": "p188-1",
+          "sourcePage": 188
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Tricksters and Servants to Chromatic Dragons",
+              "italic": true
+            }
+          ],
+          "id": "p188-2",
+          "sourcePage": 188
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Habitat: ",
+              "bold": true
+            },
+            {
+              "text": "Arctic, Coastal, Desert, Forest, Hill, Mountain, Swamp, Underdark, Urban"
+            }
+          ],
+          "id": "p188-3",
+          "sourcePage": 188
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Treasure: ",
+              "bold": true
+            },
+            {
+              "text": "Armaments"
+            }
+          ],
+          "id": "p188-4",
+          "sourcePage": 188
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Cowardly cousins to chromatic dragons, kobolds serve draconic overlords as warriors and servants. These scrappy menaces mimic the behaviors of their dragon masters. Though their small stature and recklessness make kobolds poor imitators of dragons, what they lack in ferocity they make up for in zeal and ingenuity. They are especially adept at creating traps and setting ambushes."
+            }
+          ],
+          "id": "p188-5",
+          "sourcePage": 188
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Kobolds' scales resemble those of chromatic dragons that live near their warrens. Rarely, kobolds possess features evocative of metallic dragons or other dragon-like creatures."
+            }
+          ],
+          "id": "p188-6",
+          "sourcePage": 188
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Kobold Warrior"
+            }
+          ],
+          "id": "p188-7",
+          "sourcePage": 188
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Kobold warriors use hit-and-run tactics to raid their enemies and defend their homes. To avoid danger, they frequently employ haphazard traps."
+            }
+          ],
+          "id": "p188-8",
+          "sourcePage": 188
+        },
+        {
+          "kind": "image",
+          "alt": "Kobolds",
+          "src": "/images/books/mm-2025-en/art/188-1.webp",
+          "width": 752,
+          "height": 1217,
+          "zoom": true,
+          "caption": "Kobolds — Viktor Titov",
+          "id": "p188-9",
+          "sourcePage": 188
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Kobold Warrior"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Small Dragon, Neutral",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "14   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+2 (12)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "7 (3d6 - 3)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "30 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "7",
+                  "-2",
+                  "-2"
+                ],
+                [
+                  "DEX",
+                  "15",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "CON",
+                  "9",
+                  "-1",
+                  "-1"
+                ],
+                [
+                  "INT",
+                  "8",
+                  "-1",
+                  "-1"
+                ],
+                [
+                  "WIS",
+                  "7",
+                  "-2",
+                  "-2"
+                ],
+                [
+                  "CHA",
+                  "8",
+                  "-1",
+                  "-1"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Gear ",
+                  "bold": true
+                },
+                {
+                  "text": "dagger × 3"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Darkvision 60 ft., Passive Perception 8"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Common, Draconic"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "1/8 (XP 25 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Pack Tactics. ",
+                  "bold": true
+                },
+                {
+                  "text": "The kobold has Advantage on an attack roll against a creature if at least one of the kobold's allies is within 5 feet of the creature and the ally doesn't have the Incapacitated condition."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Sunlight Sensitivity. ",
+                  "bold": true
+                },
+                {
+                  "text": "While in sunlight, the kobold has Disadvantage on ability checks and attack rolls."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Dagger. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee or Ranged Attack Roll: +4, reach 5 ft. or range 20/60 ft. Hit: 4 (1d4 + 2) Piercing damage."
+                }
+              ]
+            }
+          ],
+          "id": "p188-10",
+          "sourcePage": 188
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Кобольд-воин",
+              "link": "/bestiary/?q=Kobold%20Warrior%20XMM#bestiary-kobold-warrior-xmm"
+            }
+          ],
+          "id": "p188-11",
+          "sourcePage": 188
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Winged Kobold"
+            }
+          ],
+          "id": "p188-12",
+          "sourcePage": 188
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Some kobolds are born with wings. Called urds by others of their kind, these kobolds are thought to be blessed by a dragon or Tiamat, the Dragon Queen. Despite their favored status, winged kobolds are as cowardly as their brethren and use their flight mostly to keep out of reach of their foes."
+            }
+          ],
+          "id": "p188-13",
+          "sourcePage": 188
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Winged Kobold"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Small Dragon, Neutral",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "15   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+3 (13)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "10 (4d6 - 4)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "30 ft., Fly 30 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "7",
+                  "-2",
+                  "-2"
+                ],
+                [
+                  "DEX",
+                  "16",
+                  "+3",
+                  "+3"
+                ],
+                [
+                  "CON",
+                  "9",
+                  "-1",
+                  "-1"
+                ],
+                [
+                  "INT",
+                  "8",
+                  "-1",
+                  "-1"
+                ],
+                [
+                  "WIS",
+                  "7",
+                  "-2",
+                  "-2"
+                ],
+                [
+                  "CHA",
+                  "8",
+                  "-1",
+                  "-1"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Darkvision 60 ft., Passive Perception 8"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Common, Draconic"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "1/4 (XP 50 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Pack Tactics. ",
+                  "bold": true
+                },
+                {
+                  "text": "The kobold has Advantage on an attack roll against a creature if at least one of the kobold's allies is within 5 feet of the creature and the ally doesn't have the Incapacitated condition."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Sunlight Sensitivity. ",
+                  "bold": true
+                },
+                {
+                  "text": "While in sunlight, the kobold has Disadvantage on ability checks and attack rolls."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Dragon-Tooth Blade. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 6 (1d6 + 3) Piercing damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Chromatic Spittle. ",
+                  "bold": true
+                },
+                {
+                  "text": "Ranged Attack Roll: +5, range 30 ft. Hit: 6 (1d6 + 3) damage of a type chosen by the kobold: Acid, Cold, Fire, Lightning, or Poison."
+                }
+              ]
+            }
+          ],
+          "id": "p188-14",
+          "sourcePage": 188
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Крылатый кобольд",
+              "link": "/bestiary/?q=Winged%20Kobold%20XMM#bestiary-winged-kobold-xmm"
+            }
+          ],
+          "id": "p188-15",
+          "sourcePage": 188
+        }
+      ]
+    },
+    {
+      "number": 189,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Kraken"
+            }
+          ],
+          "id": "p189-1",
+          "sourcePage": 189
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Leviathan of Legend",
+              "italic": true
+            }
+          ],
+          "id": "p189-2",
+          "sourcePage": 189
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Habitat: ",
+              "bold": true
+            },
+            {
+              "text": "Underwater"
+            }
+          ],
+          "id": "p189-3",
+          "sourcePage": 189
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Treasure: ",
+              "bold": true
+            },
+            {
+              "text": "Any"
+            }
+          ],
+          "id": "p189-4",
+          "sourcePage": 189
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Ancient weapons of the gods, krakens slumber in the deepest oceanic abysses, awaiting their time to rise and dominate the world. These massive, many-tentacled horrors combine overwhelming physical might with formidable cunning. Their powerful limbs shatter ships and topple spires, and they use their control over storms to rain down lightning on their foes."
+            }
+          ],
+          "id": "p189-5",
+          "sourcePage": 189
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Krakens usually have little interest in mortal affairs. These terrors were created by the gods to wage war in ages long forgotten. Since that era, most krakens have vanished beneath the waves to slumber until the gods call on them again. Some krakens serve divine masters still, protecting deep sea treasures or entire oceans. Others have forsaken their divine creators and pursue their own agendas, manipulating forces beneath the sea and beyond."
+            }
+          ],
+          "id": "p189-6",
+          "sourcePage": 189
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Krakens rarely appear on the surface, but when they do, they herald times of change and doom. When roused to action, these titans directly attack coastal cities or whole armadas. Kraken onslaughts persist until their wrath is sated, their divine patrons are appeased, or their egos are placated by valuable offerings. Roll on or choose a result from the Kraken Attacks table to inspire what ruin a kraken might unleash."
+            }
+          ],
+          "id": "p189-7",
+          "sourcePage": 189
+        },
+        {
+          "kind": "table",
+          "caption": "Kraken Attacks",
+          "headers": [
+            "1d8",
+            "The Enraged Kraken..."
+          ],
+          "rows": [
+            [
+              "1",
+              "Abducts the vessel of a leader or another important community member."
+            ],
+            [
+              "2",
+              "Attacks a community from below using flooded ruins, hidden aquifers, or sewers."
+            ],
+            [
+              "3",
+              "Breaks a lighthouse or seaside tower, carrying it and the occupants to a secret island."
+            ],
+            [
+              "4",
+              "Calls down lightning on any ship that enters its aquatic territory."
+            ],
+            [
+              "5",
+              "Carries ships to an inescapable sargassum."
+            ],
+            [
+              "6",
+              "Dams a river or cuts off a city's sea access."
+            ],
+            [
+              "7",
+              "Devours all sea life near a fishing community, threatening it with ruin."
+            ],
+            [
+              "8",
+              "Masterminds an invasion from the sea by merfolk, sahuagin, or storm giants."
+            ]
+          ],
+          "id": "p189-8",
+          "sourcePage": 189
+        },
+        {
+          "kind": "image",
+          "alt": "Kraken",
+          "src": "/images/books/mm-2025-en/art/189-1.webp",
+          "width": 1360,
+          "height": 853,
+          "zoom": true,
+          "caption": "Kraken — Richard Luong",
+          "id": "p189-9",
+          "sourcePage": 189
+        }
+      ]
+    },
+    {
+      "number": 190,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Kraken Lairs"
+            }
+          ],
+          "id": "p190-1",
+          "sourcePage": 190
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Kraken lairs tend to be sunken temples, eldritch ritual sites, or primeval places of divine power. They might lie deep beneath bodies of fresh or salt water, and they often connect to labyrinths of flooded subterranean tunnels or networks of magical portals."
+            }
+          ],
+          "id": "p190-2",
+          "sourcePage": 190
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "The region containing a kraken's lair is twisted by its presence, creating the following effects:"
+            }
+          ],
+          "id": "p190-3",
+          "sourcePage": 190
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Ocean Tyrant. ",
+              "bold": true
+            },
+            {
+              "text": "The kraken exerts its dominance over animals in its domain. All Beasts within 1 mile of the lair have the Charmed condition while in that area."
+            }
+          ],
+          "id": "p190-4",
+          "sourcePage": 190
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Sea and Storms. ",
+              "bold": true
+            },
+            {
+              "text": "While in its lair, the kraken can cast Control Weather, requiring no spell components and using Intelligence as the spellcasting ability."
+            }
+          ],
+          "id": "p190-5",
+          "sourcePage": 190
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "If the kraken dies or moves its lair elsewhere, these effects end immediately."
+            }
+          ],
+          "id": "p190-6",
+          "sourcePage": 190
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Kraken"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Gargantuan Monstrosity (Titan), Chaotic Evil",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "18   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+14 (24)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "481 (26d20 + 208)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "30 ft., Swim 120 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "30",
+                  "+10",
+                  "+17"
+                ],
+                [
+                  "DEX",
+                  "11",
+                  "+0",
+                  "+7"
+                ],
+                [
+                  "CON",
+                  "26",
+                  "+8",
+                  "+15"
+                ],
+                [
+                  "INT",
+                  "22",
+                  "+6",
+                  "+6"
+                ],
+                [
+                  "WIS",
+                  "18",
+                  "+4",
+                  "+11"
+                ],
+                [
+                  "CHA",
+                  "20",
+                  "+5",
+                  "+5"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "History +13, Perception +11"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Immunities ",
+                  "bold": true
+                },
+                {
+                  "text": "Cold, Lightning; Frightened, Grappled, Paralyzed, Restrained"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Truesight 120 ft., Passive Perception 21"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "understands Abyssal, Celestial, Infernal, and Primordial but can't speak; telepathy 120 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "23 (XP 50000, or 62000 in Lair · PB +7)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Amphibious. ",
+                  "bold": true
+                },
+                {
+                  "text": "The kraken can breathe air and water."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Legendary Resistance (4/Day, or 5/Day in Lair). ",
+                  "bold": true
+                },
+                {
+                  "text": "If the kraken fails a saving throw, it can choose to succeed instead."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Siege Monster. ",
+                  "bold": true
+                },
+                {
+                  "text": "The kraken deals double damage to objects and structures."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The kraken makes two Tentacle attacks and uses Fling, Lightning Strike, or Swallow."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Tentacle. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +17, reach 30 ft. Hit: 24 (4d6 + 10) Bludgeoning damage. The target has the Grappled condition (escape DC 20) from one of ten tentacles, and it has the Restrained condition until the grapple ends."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Fling. ",
+                  "bold": true
+                },
+                {
+                  "text": "The kraken throws a Large or smaller creature Grappled by it to a space it can see within 60 feet of itself that isn't in the air. Dexterity Saving Throw: DC 25, the creature thrown and each creature in the destination space. Failure: 18 (4d8) Bludgeoning damage, and the target has the Prone condition. Success: Half damage only."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Lightning Strike. ",
+                  "bold": true
+                },
+                {
+                  "text": "Dexterity Saving Throw: DC 23, one creature the kraken can see within 120 feet. Failure: 33 (6d10) Lightning damage. Success: Half damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Swallow. ",
+                  "bold": true
+                },
+                {
+                  "text": "Dexterity Saving Throw: DC 25, one creature Grappled by the kraken (it can have up to four creatures swallowed at a time). Failure: 23 (3d8 + 10) Piercing damage. If the target is Large or smaller, it is swallowed and no longer Grappled. A swallowed creature has the Restrained condition, has Total Cover against attacks and other effects outside the kraken, and takes 24 (7d6) Acid damage at the start of each of its turns."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "If the kraken takes 50 damage or more on a single turn from a creature inside it, the kraken must succeed on a DC 25 Constitution saving throw at the end of that turn or regurgitate all swallowed creatures, each of which falls in a space within 10 feet of the kraken with the Prone condition. If the kraken dies, any swallowed creature no longer has the Restrained condition and can escape from the corpse using 15 feet of movement, exiting Prone."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Legendary Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Legendary Action Uses: ",
+                  "bold": true
+                },
+                {
+                  "text": "3 (4 in Lair). Immediately after another creature’s turn, the monster can expend a use to take one of the following actions. The monster regains all expended uses at the start of each of its turns."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Storm Bolt. ",
+                  "bold": true
+                },
+                {
+                  "text": "The kraken uses Lightning Strike."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Toxic Ink. ",
+                  "bold": true
+                },
+                {
+                  "text": "Constitution Saving Throw: DC 23, each creature in a 15-foot Emanation originating from the kraken while it is underwater. Failure: The target has the Blinded and Poisoned conditions until the end of the kraken's next turn. The kraken then moves up to its Speed. Success or Failure: The kraken can't take this action again until the start of its next turn."
+                }
+              ]
+            }
+          ],
+          "id": "p190-7",
+          "sourcePage": 190
+        },
+        {
+          "kind": "paragraph",
+          "id": "p190-8",
+          "sourcePage": 190,
+          "spans": [
+            {
+              "text": "Эррата 5.5e",
+              "link": "https://www.dndbeyond.com/sources/dnd/sae/monster-manual",
+              "bold": true
+            },
+            {
+              "text": " · Кракен. Кракен может бросить схваченное существо Большого или меньшего размера."
+            }
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Кракен",
+              "link": "/bestiary/?q=Kraken%20XMM#bestiary-kraken-xmm"
+            }
+          ],
+          "id": "p190-9",
+          "sourcePage": 190
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "A kraken dreams of casting its tentacles into the heavens and strangling that which birthed it, and when its dream exceeds its reach, it settles for the occasional passing ship.",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "— Malfeore Serrang · Night of the Kraken Cult"
+                }
+              ],
+              "style": "reference"
+            }
+          ],
+          "id": "p190-10",
+          "sourcePage": 190
+        }
+      ]
+    },
+    {
+      "number": 191,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Kuo-toa"
+            }
+          ],
+          "id": "p191-1",
+          "sourcePage": 191
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Fishlike Fanatics of the Deep",
+              "italic": true
+            }
+          ],
+          "id": "p191-2",
+          "sourcePage": 191
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Habitat: ",
+              "bold": true
+            },
+            {
+              "text": "Coastal, Underdark"
+            }
+          ],
+          "id": "p191-3",
+          "sourcePage": 191
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Treasure: ",
+              "bold": true
+            },
+            {
+              "text": "Relics"
+            }
+          ],
+          "id": "p191-4",
+          "sourcePage": 191
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Kuo-toa have slimy, humanoid bodies and the heads of goggle-eyed deep-sea fish. They claim they once dominated whole worlds, their empires spanning land and sea under the blessings of piscine gods. The kuo-toa can't say what disaster brought their glorious civilization to an end, but elves, humans, mind flayers, and the kuo-toan gods bear the brunt of their blame. From the lands and seas of the surface, the kuo-toa retreated into cavernous trenches and Underdark seas. In these hidden realms, kuo-toa brood over all they've lost and forgotten, nursing plots to avenge themselves for slights that might never have occurred."
+            }
+          ],
+          "id": "p191-5",
+          "sourcePage": 191
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Kuo-toa hate the civilizations of the surface and the Underdark, believing themselves to be victims of age-old slights and ongoing conspiracies. Kuo-toa undertake contrived plots to propel themselves to dominance, often kidnapping people to learn their secrets or making dubious sacrifices to bizarre gods. To facilitate such plots, kuo-toa try to capture creatures alive using nets or strange weapons. Drow, dwarves, and gnomes dwelling in the Underdark, as well as surface communities near submerged subterranean passages, are frequent targets for kuo-toa raids and other plots."
+            }
+          ],
+          "id": "p191-6",
+          "sourcePage": 191
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Kuo-toa frequently serve depraved masterminds such as aboleths and krakens. Such kuo-toa believe these powerful creatures are avatars of kuo-toan deities or gods in their own right. Kuo-toa might temporarily ally with other evil creatures, but these alliances shift as kuo-toa leaders interpret omens from their unpredictable deities."
+            }
+          ],
+          "id": "p191-7",
+          "sourcePage": 191
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Kuo-toa loot ruins and raid communities near their dwellings in the Underdark. Their shields are coated in sticky slime, which they use to disarm their foes, and they employ slimy nets to entrap victims. They usually strive to take their enemies alive and drag captives to their hidden lairs."
+            }
+          ],
+          "id": "p191-8",
+          "sourcePage": 191
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Most kuo-toa follow the orders of their more powerful leaders out of a combination of faith and fear. In rare cases, a kuo-toa might abandon its community to live as a hermit or wanderer. Such kuo-toa might know much about the Underdark, but they live in fear of the strange gods they forsook."
+            }
+          ],
+          "id": "p191-9",
+          "sourcePage": 191
+        },
+        {
+          "kind": "image",
+          "alt": "Kuo-toa",
+          "src": "/images/books/mm-2025-en/art/191-1.webp",
+          "width": 1360,
+          "height": 867,
+          "zoom": true,
+          "caption": "An adventurer stumbles on a kuo-toa archpriest and servants of its strange gods — Eric Belisle",
+          "id": "p191-10",
+          "sourcePage": 191
+        }
+      ]
+    },
+    {
+      "number": 192,
+      "blocks": [
+        {
+          "kind": "image",
+          "alt": "Kuo-toa",
+          "src": "/images/books/mm-2025-en/art/192-1.webp",
+          "width": 902,
+          "height": 1192,
+          "zoom": true,
+          "caption": "Kuo-toa — Eric Belisle",
+          "id": "p192-1",
+          "sourcePage": 192
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Kuo-toa"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Medium Aberration, Neutral Evil",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "13   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+0 (10)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "18 (4d8)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "30 ft., Swim 30 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "13",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "DEX",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "CON",
+                  "11",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "INT",
+                  "11",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "WIS",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "CHA",
+                  "8",
+                  "-1",
+                  "-1"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Perception +4"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Gear ",
+                  "bold": true
+                },
+                {
+                  "text": "spear"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Darkvision 120 ft., Truesight 30 ft., Passive Perception 14"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Undercommon"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "1/4 (XP 50 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Amphibious. ",
+                  "bold": true
+                },
+                {
+                  "text": "The kuo-toa can breathe air and water."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Sunlight Sensitivity. ",
+                  "bold": true
+                },
+                {
+                  "text": "While in sunlight, the kuo-toa has Disadvantage on ability checks and attack rolls."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Spear. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee or Ranged Attack Roll: +3, reach 5 ft. or range 20/60 ft. Hit: 5 (1d8 + 1) Piercing damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Sticky Net (1/Day). ",
+                  "bold": true
+                },
+                {
+                  "text": "Dexterity Saving Throw: DC 10, one Large or smaller creature the kuo-toa can see within 15 feet. Failure: The target has the Restrained condition until the net is destroyed (AC 10; HP 5; Immunity to Bludgeoning, Poison, and Psychic damage). A creature can take an action to make a DC 10 Strength (Athletics) check to free itself or another creature in a net within 5 feet, destroying the net on a success."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Reactions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Sticky Shield. ",
+                  "bold": true
+                },
+                {
+                  "text": "Trigger: A creature misses the kuo-toa with a melee attack roll using a weapon. Response:Strength Saving Throw: DC 11, the triggering creature. Failure: The attack's weapon sticks to the kuo-toa's shield. If the target doesn't let go of the weapon, the target has the Grappled condition while the weapon is stuck (escape DC 11). While stuck, the weapon can't be used. The target can take an action to make a DC 11 Strength (Athletics) check, freeing the weapon on a success."
+                }
+              ]
+            }
+          ],
+          "id": "p192-2",
+          "sourcePage": 192
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Куо-тоа",
+              "link": "/bestiary/?q=Kuo-toa%20XMM#bestiary-kuo-toa-xmm"
+            }
+          ],
+          "id": "p192-3",
+          "sourcePage": 192
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Kuo-toa Whip"
+            }
+          ],
+          "id": "p192-4",
+          "sourcePage": 192
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "The servants of kuo-toa archpriests, kuo-toa whips—so named for their role in enforcing order among other kuo-toa—lead war bands in carrying out the commands of their superiors. In return for their zeal, these kuo-toa are granted minor magical abilities and pincer-like weapons for subduing foes. In battle, whips drive on other kuo-toa with threats of violence and burbling chants."
+            }
+          ],
+          "id": "p192-5",
+          "sourcePage": 192
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Kuo-toa Monitor"
+            }
+          ],
+          "id": "p192-6",
+          "sourcePage": 192
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Kuo-toa monitors control the day-to-day life of weaker kuo-toa, directing their work and worship. They also train beasts or monsters in the kuo-toa's service—such as chuuls or giant crabs—and command them in battle. Archpriests bless monitors with the power to control their underlings and to subdue foes with electricity channeled through their bizarre whips."
+            }
+          ],
+          "id": "p192-7",
+          "sourcePage": 192
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Kuo-toa Archpriest"
+            }
+          ],
+          "id": "p192-8",
+          "sourcePage": 192
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Kuo-toa archpriests lead kuo-toa communities by interpreting omens and messages from their strange gods. They wear grotesque ceremonial regalia honoring their deities. Archpriests channel their faith into spells to support their followers."
+            }
+          ],
+          "id": "p192-9",
+          "sourcePage": 192
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "When the Corpse Moon rises and the Chum-Tide washes in, up rise the Gogglers from their pits beneath the waves. Burbling and noisome they come, fishing night's shores as we do dawn's waves.",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "— Tak Merakin, Harbor Master of the Styes"
+                }
+              ],
+              "style": "reference"
+            }
+          ],
+          "id": "p192-10",
+          "sourcePage": 192
+        }
+      ]
+    }
+  ]
+}

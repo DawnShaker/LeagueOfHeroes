@@ -652,40 +652,9 @@
           "alt": "Иллюстрация к разделу «Заклинания 8 уровня».",
           "width": 1191,
           "height": 690,
-          "smallSrc": "/images/books/phb-2024-ru/page-321-190692ed5c-640.webp",
-          "smallWidth": 640,
           "id": "p321-1",
-          "sourcePage": 321
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Латунный дракон накладывает заклинание Власть над погодой, чтобы спасти поселение от разрушительного шторма."
-            }
-          ],
-          "id": "p321-2",
-          "sourcePage": 321
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Художник: Художник: Alexandre Honoré"
-            }
-          ],
-          "id": "p321-3",
-          "sourcePage": 321
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Alexandre Honoré Оригинал"
-            }
-          ],
-          "id": "p321-4",
-          "sourcePage": 321
+          "sourcePage": 321,
+          "caption": "Латунный дракон накладывает заклинание Власть над погодой, чтобы спасти поселение от разрушительного шторма. Художник: Alexandre Honoré"
         },
         {
           "kind": "heading",
@@ -848,8 +817,7 @@
           "level": 4,
           "spans": [
             {
-              "text": "Температура Ветер",
-              "bold": true
+              "text": "Температура"
             }
           ],
           "id": "p321-15",
@@ -888,6 +856,18 @@
             ]
           ],
           "id": "p321-16",
+          "sourcePage": 321
+        },
+        {
+          "kind": "heading",
+          "level": 4,
+          "spans": [
+            {
+              "text": "Ветер",
+              "bold": true
+            }
+          ],
+          "id": "p321-27",
           "sourcePage": 321
         },
         {

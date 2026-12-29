@@ -64,6 +64,7 @@ const rewardStudySteps = [
         <a id="master-skills" href={mode === 'test_master' ? '/test/cabinet/master/skills/?from=test' : '/test/cabinet/master/skills/'}>Навыки и разборы сцен →</a>
         <button id="mw-open-tools" class="mw-tools-link" type="button"><span aria-hidden="true">⚒</span> Калькуляторы и генераторы <span aria-hidden="true">↗</span></button>
         <a href="/test/cabinet/master/diseases/" data-mw-master-only hidden>Справочник болезней ↗</a>
+        <a href="/test/cabinet/master/substances/" data-mw-master-only hidden>Вещества и наркотики ↗</a>
         <a href="/tools/encounter-builder/" target="_blank" rel="noopener">Конструктор столкновений ↗</a>
         <a href="/tools/game-stats/" target="_blank" rel="noopener">Статистика игр ↗</a>
       </div>
@@ -163,7 +164,7 @@ const rewardStudySteps = [
         <p class="mw-tools-note">Тарифы взяты из исходных правил. При изменении статей проверьте их перед расчётом: цены и лимиты можно указать вручную.</p>
         <div class="mw-tool-grid">
           <article class="mw-tool-card">
-            <span class="mw-tool-number">01 / Награды</span><h4>Бюджет наград</h4><p>Использует готовый денежный пул. Перевод опыта в золото не задан в наброске.</p>
+            <span class="mw-tool-number">01 / Награды</span><h4>Бюджет наград</h4><p>Введите готовый пул в зм. Для этого разделите зачтённый опыт приключения пополам.</p>
             <form id="mw-reward-form" class="mw-tool-form">
               <label>Рассчитанный пул, зм<input name="pool" type="number" min="0" max="1000000000000" step="any" value="1500" required /></label>
               <label>Уже распределено, зм<input name="allocated" type="number" min="0" max="1000000000000" step="any" value="0" required /></label>
@@ -174,12 +175,13 @@ const rewardStudySteps = [
             <output id="mw-reward-result" class="mw-tool-result" aria-live="polite"></output>
           </article>
           <article class="mw-tool-card">
-            <span class="mw-tool-number">02 / Предметы</span><h4>Стоимость добычи в пуле</h4><p>Магический предмет — по таблице учёта. Обычный предмет — половина базовой цены.</p>
+            <span class="mw-tool-number">02 / Добыча</span><h4>Стоимость добычи в пуле</h4><p>Магический предмет учитывается по таблице, обычный предмет или стандартное животное из каталога — за половину цены.</p>
             <form id="mw-item-form" class="mw-tool-form">
-              <label>Тип предмета<select id="mw-item-kind" name="kind"><option value="magic">Магический предмет</option><option value="mundane">Обычный предмет / материал</option><option value="bought">Куплен за деньги персонажей</option></select></label>
+              <label>Вид добычи<select id="mw-item-kind" name="kind"><option value="magic">Магический предмет</option><option value="mundane">Обычный предмет или материал</option><option value="animal">Животное из каталога в награду</option><option value="pet">Особое существо с задания</option><option value="bought">Куплено за деньги персонажей</option></select></label>
               <label>Редкость<select id="mw-item-rarity">{magicItemPoolPrices.map(([name], index) => <option value={index}>{name}</option>)}</select></label>
               <label id="mw-item-price-label">Цена учёта за штуку, зм<input id="mw-item-price" name="price" type="number" min="0" max="1000000000000" step="any" value="50" required /></label>
               <label id="mw-pet-xp-label" hidden><span id="mw-pet-xp-name">Опыт одного существа</span><input id="mw-pet-xp" name="petXp" type="number" min="0" max="155000" step="1" required disabled aria-labelledby="mw-pet-xp-name" aria-describedby="mw-pet-xp-help" /><small id="mw-pet-xp-help">Полное значение из статблока до поправок за исход встречи. Например, для ПО 2 введите 450.</small></label>
+              <label>Количество<input name="quantity" type="number" min="1" max="1000000" value="1" required /></label>
               <button class="mw-button" type="submit">Рассчитать стоимость</button>
             </form>
             <output id="mw-item-result" class="mw-tool-result" aria-live="polite"></output>

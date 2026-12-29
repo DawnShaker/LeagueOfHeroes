@@ -1,0 +1,2657 @@
+{
+  "id": "pages-124-129",
+  "title": "Frost Giant — Gelatinous Cube",
+  "description": "Ледяной великан, Гриб — газовая спора, Гриб-визгун, Фиолетовый гриб, Фиолетовый гриб — некрогигант, Галеб дур, Горгулья, Желатиновый куб",
+  "sourcePages": [
+    127,
+    128,
+    129,
+    130,
+    131,
+    132
+  ],
+  "group": "Существа от A до Z",
+  "bookId": "mm-2025-en",
+  "pages": [
+    {
+      "number": 127,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Frost Giant"
+            }
+          ],
+          "id": "p127-1",
+          "sourcePage": 127
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Giant of the Ice and Snow",
+              "italic": true
+            }
+          ],
+          "id": "p127-2",
+          "sourcePage": 127
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Habitat: ",
+              "bold": true
+            },
+            {
+              "text": "Arctic, Mountain"
+            }
+          ],
+          "id": "p127-3",
+          "sourcePage": 127
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Treasure: ",
+              "bold": true
+            },
+            {
+              "text": "Armaments"
+            }
+          ],
+          "id": "p127-4",
+          "sourcePage": 127
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "From glacial mountain heights and vast tundras rise the homes of frost giants. These giants have skin and hair of icy hues. Their natural immunity to cold allows them to flourish in places inhospitable to most other creatures. They use this resilience to aid them when hunting and in combat, bolstering their allies with chilling war cries."
+            }
+          ],
+          "id": "p127-5",
+          "sourcePage": 127
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Frost giants often travel far to find food and goods. This leads many to become raiders and earn violent reputations. Others live more peaceably by hunting titanic game or creating sanctuaries from the cold (frequently featuring hot springs or snowy contests). Frost giants sometimes forge partnerships with icy Fey or fire giants dwelling underground, serving as guardians to their realms in exchange for treasure, weapons, and crafts."
+            }
+          ],
+          "id": "p127-6",
+          "sourcePage": 127
+        },
+        {
+          "kind": "image",
+          "alt": "Frost Giant",
+          "src": "/images/books/mm-2025-en/art/127-1.webp",
+          "width": 1360,
+          "height": 795,
+          "zoom": true,
+          "caption": "Frost Giant — Robson Michel",
+          "id": "p127-7",
+          "sourcePage": 127
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Frost Giant"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Huge Giant, Neutral Evil",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "15   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+2 (12)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "149 (13d12 + 65)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "40 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "23",
+                  "+6",
+                  "+6"
+                ],
+                [
+                  "DEX",
+                  "9",
+                  "-1",
+                  "-1"
+                ],
+                [
+                  "CON",
+                  "21",
+                  "+5",
+                  "+8"
+                ],
+                [
+                  "INT",
+                  "9",
+                  "-1",
+                  "-1"
+                ],
+                [
+                  "WIS",
+                  "10",
+                  "+0",
+                  "+3"
+                ],
+                [
+                  "CHA",
+                  "12",
+                  "+1",
+                  "+4"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Athletics +9, Perception +3"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Immunities ",
+                  "bold": true
+                },
+                {
+                  "text": "Cold"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Passive Perception 13"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Giant"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "8 (XP 3900 · PB +3)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The giant makes two attacks, using Frost Axe or Great Bow in any combination."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Frost Axe. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +9, reach 10 ft. Hit: 19 (2d12 + 6) Slashing damage plus 9 (2d8) Cold damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Great Bow. ",
+                  "bold": true
+                },
+                {
+                  "text": "Ranged Attack Roll: +9, range 150/600 ft. Hit: 17 (2d10 + 6) Piercing damage plus 7 (2d6) Cold damage, and the target's Speed decreases by 10 feet until the end of its next turn."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Bonus Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "War Cry (Recharge 5–6). ",
+                  "bold": true
+                },
+                {
+                  "text": "The giant or one creature of its choice that can see or hear it gains 16 (2d10 + 5) Temporary Hit Points and has Advantage on attack rolls until the start of the giant's next turn."
+                }
+              ]
+            }
+          ],
+          "id": "p127-8",
+          "sourcePage": 127
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Ледяной великан",
+              "link": "/bestiary/?q=Frost%20Giant%20XMM#bestiary-frost-giant-xmm"
+            }
+          ],
+          "id": "p127-9",
+          "sourcePage": 127
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "The small folk have barely anything worth looting, so they shouldn't much mind when we take it from them.",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "— Jarl Grugnur, Frost Giant"
+                }
+              ],
+              "style": "reference"
+            }
+          ],
+          "id": "p127-10",
+          "sourcePage": 127
+        }
+      ]
+    },
+    {
+      "number": 128,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Fungi"
+            }
+          ],
+          "id": "p128-1",
+          "sourcePage": 128
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Deadly Spores and Predatory Polyps",
+              "italic": true
+            }
+          ],
+          "id": "p128-2",
+          "sourcePage": 128
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Habitat: ",
+              "bold": true
+            },
+            {
+              "text": "Underdark"
+            }
+          ],
+          "id": "p128-3",
+          "sourcePage": 128
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Treasure: ",
+              "bold": true
+            },
+            {
+              "text": "None"
+            }
+          ],
+          "id": "p128-4",
+          "sourcePage": 128
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "The dank, sunless Underdark is a fertile breeding ground for weird and dangerous fungi."
+            }
+          ],
+          "id": "p128-5",
+          "sourcePage": 128
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Gas Spore Fungus"
+            }
+          ],
+          "id": "p128-6",
+          "sourcePage": 128
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Gas spores are floating, orbicular fungi with rhizome growths and protuberances that resemble the stalks and eyes of beholders. If destroyed, a gas spore explodes in a poisonous burst that can infect creatures and slay them in hours. Infected corpses spawn more gas spores that grow to full size in a matter of days."
+            }
+          ],
+          "id": "p128-7",
+          "sourcePage": 128
+        },
+        {
+          "kind": "image",
+          "alt": "Fungi",
+          "src": "/images/books/mm-2025-en/art/128-1.webp",
+          "width": 650,
+          "height": 1360,
+          "zoom": true,
+          "caption": "A gas spore and clusters of shriekers and violet fungi grow in the Underdark — Helge C. Balzer",
+          "id": "p128-8",
+          "sourcePage": 128
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Gas Spore Fungus"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Large Plant, Unaligned",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "8   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "-5 (5)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "13 (9d10 - 36)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "5 ft., Fly 10 ft. (hover)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "5",
+                  "-3",
+                  "-3"
+                ],
+                [
+                  "DEX",
+                  "1",
+                  "-5",
+                  "-5"
+                ],
+                [
+                  "CON",
+                  "3",
+                  "-4",
+                  "-4"
+                ],
+                [
+                  "INT",
+                  "1",
+                  "-5",
+                  "-5"
+                ],
+                [
+                  "WIS",
+                  "1",
+                  "-5",
+                  "-5"
+                ],
+                [
+                  "CHA",
+                  "1",
+                  "-5",
+                  "-5"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Immunities ",
+                  "bold": true
+                },
+                {
+                  "text": "Poison; Blinded, Charmed, Deafened, Frightened, Paralyzed, Poisoned, Prone"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Blindsight 30 ft., Passive Perception 5"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "—"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "1/2 (XP 100 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Death Burst. ",
+                  "bold": true
+                },
+                {
+                  "text": "The gas spore bursts when it dies. Constitution Saving Throw: DC 10, each creature in a 20-foot Emanation originating from the gas spore. Failure: The target takes 10 (3d6) Poison damage and has the Poisoned condition for 1d12 hours. Unless the Poisoned condition is removed, the target dies at the end of that time and sprouts 2d4 Tiny Gas Spore Fungi (each with 1 Hit Point). After 2d6 days, they become Large and have 13 Hit Points."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Tendril. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +0, reach 5 ft. Hit: 3 (1d6) Poison damage, and the target has the Poisoned condition until the end of its next turn."
+                }
+              ]
+            }
+          ],
+          "id": "p128-9",
+          "sourcePage": 128
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Гриб — газовая спора",
+              "link": "/bestiary/?q=Gas%20Spore%20Fungus%20XMM#bestiary-gas-spore-fungus-xmm"
+            }
+          ],
+          "id": "p128-10",
+          "sourcePage": 128
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Shrieker Fungus"
+            }
+          ],
+          "id": "p128-11",
+          "sourcePage": 128
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "If exposed to light or otherwise disturbed, mushroom-like shriekers emit a high-pitched noise that gives them their name. This wailing might alert other creatures or attract predators."
+            }
+          ],
+          "id": "p128-12",
+          "sourcePage": 128
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Shrieker Fungus"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Medium Plant, Unaligned",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "5   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "-5 (5)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "13 (3d8)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "5 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "1",
+                  "-5",
+                  "-5"
+                ],
+                [
+                  "DEX",
+                  "1",
+                  "-5",
+                  "-5"
+                ],
+                [
+                  "CON",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "INT",
+                  "1",
+                  "-5",
+                  "-5"
+                ],
+                [
+                  "WIS",
+                  "3",
+                  "-4",
+                  "-4"
+                ],
+                [
+                  "CHA",
+                  "1",
+                  "-5",
+                  "-5"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Immunities ",
+                  "bold": true
+                },
+                {
+                  "text": "Blinded, Charmed, Deafened, Frightened"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Blindsight 30 ft., Passive Perception 6"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "—"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "0 (XP 0 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Reactions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Shriek. ",
+                  "bold": true
+                },
+                {
+                  "text": "Trigger: A creature or a source of Bright Light moves within 30 feet of the shrieker. Response: The shrieker emits a shriek audible within 300 feet of itself for 1 minute or until the shrieker dies."
+                }
+              ]
+            }
+          ],
+          "id": "p128-13",
+          "sourcePage": 128
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Гриб-визгун",
+              "link": "/bestiary/?q=Shrieker%20Fungus%20XMM#bestiary-shrieker-fungus-xmm"
+            }
+          ],
+          "id": "p128-14",
+          "sourcePage": 128
+        }
+      ]
+    },
+    {
+      "number": 129,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Violet Fungus"
+            }
+          ],
+          "id": "p129-1",
+          "sourcePage": 129
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Slow but mobile, violet fungi rot any flesh they touch with their lashing tendrils."
+            }
+          ],
+          "id": "p129-2",
+          "sourcePage": 129
+        },
+        {
+          "kind": "image",
+          "alt": "Fungi",
+          "src": "/images/books/mm-2025-en/art/129-1.webp",
+          "width": 896,
+          "height": 1316,
+          "zoom": true,
+          "caption": "Violet Fungus Necrohulk — Viktor Titov",
+          "id": "p129-3",
+          "sourcePage": 129
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Violet Fungus"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Medium Plant, Unaligned",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "5   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "-5 (5)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "18 (4d8)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "5 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "3",
+                  "-4",
+                  "-4"
+                ],
+                [
+                  "DEX",
+                  "1",
+                  "-5",
+                  "-5"
+                ],
+                [
+                  "CON",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "INT",
+                  "1",
+                  "-5",
+                  "-5"
+                ],
+                [
+                  "WIS",
+                  "3",
+                  "-4",
+                  "-4"
+                ],
+                [
+                  "CHA",
+                  "1",
+                  "-5",
+                  "-5"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Immunities ",
+                  "bold": true
+                },
+                {
+                  "text": "Blinded, Charmed, Deafened, Frightened"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Blindsight 30 ft., Passive Perception 6"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "—"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "1/4 (XP 50 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The fungus makes two Rotting Touch attacks."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Rotting Touch. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +2, reach 10 ft. Hit: 4 (1d8) Necrotic damage."
+                }
+              ]
+            }
+          ],
+          "id": "p129-4",
+          "sourcePage": 129
+        },
+        {
+          "kind": "paragraph",
+          "id": "p129-5",
+          "sourcePage": 129,
+          "spans": [
+            {
+              "text": "Эррата 5.5e",
+              "link": "https://www.dndbeyond.com/sources/dnd/sae/monster-manual",
+              "bold": true
+            },
+            {
+              "text": " · Фиолетовый гриб. Инициатива −5 (5)."
+            }
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Фиолетовый гриб",
+              "link": "/bestiary/?q=Violet%20Fungus%20XMM#bestiary-violet-fungus-xmm"
+            }
+          ],
+          "id": "p129-6",
+          "sourcePage": 129
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Violet Fungus Necrohulk"
+            }
+          ],
+          "id": "p129-7",
+          "sourcePage": 129
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "A violet fungus necrohulk forms when a violet fungus colony infests and animates an ample heap of decay. This necrohulk attacks prey and spreads fungal spores for the colony."
+            }
+          ],
+          "id": "p129-8",
+          "sourcePage": 129
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Violet Fungus Necrohulk"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Large Plant, Neutral Evil",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "17   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+4 (14)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "123 (13d10 + 52)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "40 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "19",
+                  "+4",
+                  "+4"
+                ],
+                [
+                  "DEX",
+                  "12",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "CON",
+                  "18",
+                  "+4",
+                  "+4"
+                ],
+                [
+                  "INT",
+                  "7",
+                  "-2",
+                  "-2"
+                ],
+                [
+                  "WIS",
+                  "14",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "CHA",
+                  "10",
+                  "+0",
+                  "+0"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Immunities ",
+                  "bold": true
+                },
+                {
+                  "text": "Necrotic, Poison; Blinded, Charmed, Deafened, Frightened, Poisoned"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Blindsight 60 ft., Passive Perception 12"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "—"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "7 (XP 2900 · PB +3)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The necrohulk makes two Rotting Slam attacks."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Rotting Slam. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +7, reach 10 ft. Hit: 9 (1d10 + 4) Bludgeoning damage plus 7 (2d6) Necrotic damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Spore Bomb (Recharge 5–6). ",
+                  "bold": true
+                },
+                {
+                  "text": "Constitution Saving Throw: DC 15, each creature in a 20-foot-radius Sphere centered on a point the necrohulk can see within 60 feet. Failure: 28 (8d6) Necrotic damage, and the target has the Poisoned condition until the start of the necrohulk's next turn. While Poisoned, the target can't regain Hit Points. Success: Half damage only."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Bonus Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Absorb Body. ",
+                  "bold": true
+                },
+                {
+                  "text": "Strength Saving Throw: DC 15, one Medium or Small creature the necrohulk can see within 5 feet. Failure: The target is pulled into the necrohulk's space and becomes grafted to its body. The necrohulk can have only one target grafted at a time."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "While grafted, the target has the Restrained condition and Disadvantage on Constitution saving throws. When the necrohulk moves, the grafted target moves with it. If the target dies while grafted, its body is destroyed, and the necrohulk regains 10 Hit Points."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "The grafted target or a creature within 5 feet of the necrohulk can take an action to make a DC 15 Strength (Athletics) check. On a successful check, the target is no longer grafted and moves to an unoccupied space within 5 feet of the necrohulk."
+                }
+              ]
+            }
+          ],
+          "id": "p129-9",
+          "sourcePage": 129
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Фиолетовый гриб — некрогигант",
+              "link": "/bestiary/?q=Violet%20Fungus%20Necrohulk%20XMM#bestiary-violet-fungus-necrohulk-xmm"
+            }
+          ],
+          "id": "p129-10",
+          "sourcePage": 129
+        }
+      ]
+    },
+    {
+      "number": 130,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Galeb Duhr"
+            }
+          ],
+          "id": "p130-1",
+          "sourcePage": 130
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Eyes and Ears of the Earth",
+              "italic": true
+            }
+          ],
+          "id": "p130-2",
+          "sourcePage": 130
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Habitat: ",
+              "bold": true
+            },
+            {
+              "text": "Hill, Mountain"
+            }
+          ],
+          "id": "p130-3",
+          "sourcePage": 130
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Treasure: ",
+              "bold": true
+            },
+            {
+              "text": "Any"
+            }
+          ],
+          "id": "p130-4",
+          "sourcePage": 130
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Beings of living rock, galeb duhr seek harmony with the earth and give voice to the vibrations of stone. Their rocky bodies have limbs and facial features accented by gems, ores, and other minerals found in the surrounding earth."
+            }
+          ],
+          "id": "p130-5",
+          "sourcePage": 130
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Galeb duhr are effectively immortal, with lifespans similar in length to mountains. They don't experience time or perceive danger as shorter-lived species do. Galeb duhr avoid danger by hiding from other creatures. When they do reveal themselves, they speak and act ponderously, but they often know much of the surrounding land and secrets within the earth. When motivated to action, galeb duhr slam into foes and animate nearby boulders to do the same."
+            }
+          ],
+          "id": "p130-6",
+          "sourcePage": 130
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Some mountain dwellers view galeb duhr as aloof allies and might entrust these long-lived beings with secrets or treasures for future generations. Others speak of galeb duhr songs, barely audible harmonizations by groups of galeb duhr that are said to influence earthquakes and volcanic eruptions."
+            }
+          ],
+          "id": "p130-7",
+          "sourcePage": 130
+        },
+        {
+          "kind": "image",
+          "alt": "Galeb Duhr",
+          "src": "/images/books/mm-2025-en/art/130-1.webp",
+          "width": 1360,
+          "height": 781,
+          "zoom": true,
+          "caption": "Galeb Duhr — Luca Bancone",
+          "id": "p130-8",
+          "sourcePage": 130
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Galeb Duhr"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Medium Elemental, Neutral",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "16   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+2 (12)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "123 (13d8 + 65)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "15 ft. (30 ft. when rolling, 60 ft. rolling downhill)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "20",
+                  "+5",
+                  "+5"
+                ],
+                [
+                  "DEX",
+                  "14",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "CON",
+                  "20",
+                  "+5",
+                  "+5"
+                ],
+                [
+                  "INT",
+                  "11",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "WIS",
+                  "12",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "CHA",
+                  "11",
+                  "+0",
+                  "+0"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Immunities ",
+                  "bold": true
+                },
+                {
+                  "text": "Poison; Charmed, Exhaustion, Frightened, Paralyzed, Petrified, Poisoned"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Darkvision 60 ft., Tremorsense 60 ft., Passive Perception 11"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Primordial (Terran)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "6 (XP 2300 · PB +3)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Avalanche Slam. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +8, reach 5 ft. Hit: 12 (2d6 + 5) Bludgeoning damage. If the target is a Large or smaller creature and the galeb duhr moved 20+ feet straight toward it immediately before the hit, the target takes an extra 7 (2d6) Bludgeoning damage and has the Prone condition."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Animate Boulders (1/Day). ",
+                  "bold": true
+                },
+                {
+                  "text": "The galeb duhr magically animates one or two boulders it can see within 60 feet of itself. Each boulder uses the Galeb Duhr stat block, except it has Intelligence and Charisma scores of 1 and lacks this action. The boulder takes its turn immediately after the galeb duhr on the same Initiative count, and it obeys the galeb duhr. A boulder remains animate for 1 minute or until it or the galeb duhr dies."
+                }
+              ]
+            }
+          ],
+          "id": "p130-9",
+          "sourcePage": 130
+        },
+        {
+          "kind": "paragraph",
+          "id": "p130-10",
+          "sourcePage": 130,
+          "spans": [
+            {
+              "text": "Эррата 5.5e",
+              "link": "https://www.dndbeyond.com/sources/dnd/sae/monster-manual",
+              "bold": true
+            },
+            {
+              "text": " · Галеб дур. Инициатива +2 (12)."
+            }
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Галеб дур",
+              "link": "/bestiary/?q=Galeb%20Duhr%20XMM#bestiary-galeb-duhr-xmm"
+            }
+          ],
+          "id": "p130-11",
+          "sourcePage": 130
+        }
+      ]
+    },
+    {
+      "number": 131,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Gargoyle"
+            }
+          ],
+          "id": "p131-1",
+          "sourcePage": 131
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Sculpted Sentinel Hidden in Plain Sight",
+              "italic": true
+            }
+          ],
+          "id": "p131-2",
+          "sourcePage": 131
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Habitat: ",
+              "bold": true
+            },
+            {
+              "text": "Underdark, Urban"
+            }
+          ],
+          "id": "p131-3",
+          "sourcePage": 131
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Treasure: ",
+              "bold": true
+            },
+            {
+              "text": "Any"
+            }
+          ],
+          "id": "p131-4",
+          "sourcePage": 131
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Gargoyles are sculptures inhabited by elemental spirits. Wings and magic allow their heavy stone bodies to fly, and they often perch where they can blend in amid ornate architecture, rock formations, or mundane statues. Gargoyles usually serve the magic-users who conjured them into their bodies, but if left to their own devices, they might play cruel pranks and steal treasures to hoard in lofty lairs."
+            }
+          ],
+          "id": "p131-5",
+          "sourcePage": 131
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Gargoyles have a variety of appearances. Roll on or choose a result from the Gargoyle Sculptures table to inspire how a gargoyle looks."
+            }
+          ],
+          "id": "p131-6",
+          "sourcePage": 131
+        },
+        {
+          "kind": "table",
+          "caption": "Gargoyle Sculptures",
+          "headers": [
+            "1d6",
+            "The Gargoyle Is Sculpted to Appear..."
+          ],
+          "rows": [
+            [
+              "1",
+              "Cherubic with perpetually smiling features."
+            ],
+            [
+              "2",
+              "Crudely hewed or naturally formed."
+            ],
+            [
+              "3",
+              "Damaged or marred by mismatched pieces."
+            ],
+            [
+              "4",
+              "Dragon-like with polished stone scales."
+            ],
+            [
+              "5",
+              "Gothically fiendish with horns and a tail."
+            ],
+            [
+              "6",
+              "Useful, like an ornate podium or a pillar."
+            ]
+          ],
+          "id": "p131-7",
+          "sourcePage": 131
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Gargoyle Ambushes"
+            }
+          ],
+          "id": "p131-8",
+          "sourcePage": 131
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Gargoyles seek to ambush foes or creatures that trespass on their territories. With no biological needs and supernatural patience, these monsters might wait unmoving for months, revealing themselves only when conditions are perfect to attack. They tend to lurk where statuary seems commonplace or where terrain obscures the shape and color of their bodies. Roll on or choose a result from the Gargoyle Camouflage table to inspire where a gargoyle sets up an ambush."
+            }
+          ],
+          "id": "p131-9",
+          "sourcePage": 131
+        },
+        {
+          "kind": "table",
+          "caption": "Gargoyle Camouflage",
+          "headers": [
+            "1d8",
+            "The Gargoyle Conceals Itself Amid..."
+          ],
+          "rows": [
+            [
+              "1",
+              "Burls and bark on a giant tree."
+            ],
+            [
+              "2",
+              "Monuments in a graveyard or memorial."
+            ],
+            [
+              "3",
+              "Outcroppings on a cliff or rock formation"
+            ],
+            [
+              "4",
+              "The petrified victims of a basilisk or medusa."
+            ],
+            [
+              "5",
+              "Reliefs on a sculpted gate or wall."
+            ],
+            [
+              "6",
+              "Rubble in a ruin or junkyard."
+            ],
+            [
+              "7",
+              "Stalactites or icicles on a cavern ceiling."
+            ],
+            [
+              "8",
+              "Statuary on a castle, mansion, or temple."
+            ]
+          ],
+          "id": "p131-10",
+          "sourcePage": 131
+        },
+        {
+          "kind": "image",
+          "alt": "Gargoyle",
+          "src": "/images/books/mm-2025-en/art/131-1.webp",
+          "width": 895,
+          "height": 1267,
+          "zoom": true,
+          "caption": "Gargoyle — Kent Davis",
+          "id": "p131-11",
+          "sourcePage": 131
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Gargoyle"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Medium Elemental, Chaotic Evil",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "15   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+2 (12)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "67 (9d8 + 27)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "30 ft., Fly 60 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "15",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "DEX",
+                  "11",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "CON",
+                  "16",
+                  "+3",
+                  "+3"
+                ],
+                [
+                  "INT",
+                  "6",
+                  "-2",
+                  "-2"
+                ],
+                [
+                  "WIS",
+                  "11",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "CHA",
+                  "7",
+                  "-2",
+                  "-2"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Stealth +4"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Immunities ",
+                  "bold": true
+                },
+                {
+                  "text": "Poison; Exhaustion, Petrified, Poisoned"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Darkvision 60 ft., Passive Perception 10"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Primordial (Terran)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "2 (XP 450 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Flyby. ",
+                  "bold": true
+                },
+                {
+                  "text": "The gargoyle doesn't provoke an Opportunity Attack when it flies out of an enemy's reach."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The gargoyle makes two Claw attacks."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Claw. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 7 (2d4 + 2) Slashing damage."
+                }
+              ]
+            }
+          ],
+          "id": "p131-12",
+          "sourcePage": 131
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Горгулья",
+              "link": "/bestiary/?q=Gargoyle%20XMM#bestiary-gargoyle-xmm"
+            }
+          ],
+          "id": "p131-13",
+          "sourcePage": 131
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Where evil passes in the Elemental Plane of Earth, it stains the rock and spoils the soil. Malice vanishes amid other elements, but in the dismal dark, the wicked shape it into nightmares.",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "— Tiv, Scholar of the Elemental Planes"
+                }
+              ],
+              "style": "reference"
+            }
+          ],
+          "id": "p131-14",
+          "sourcePage": 131
+        }
+      ]
+    },
+    {
+      "number": 132,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Gelatinous Cube"
+            }
+          ],
+          "id": "p132-1",
+          "sourcePage": 132
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Dungeon-Scouring Block of Ooze",
+              "italic": true
+            }
+          ],
+          "id": "p132-2",
+          "sourcePage": 132
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Habitat: ",
+              "bold": true
+            },
+            {
+              "text": "Underdark"
+            }
+          ],
+          "id": "p132-3",
+          "sourcePage": 132
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Treasure: ",
+              "bold": true
+            },
+            {
+              "text": "Any"
+            }
+          ],
+          "id": "p132-4",
+          "sourcePage": 132
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Quivering masses of acidic goo, gelatinous cubes wobble through narrow caverns and dungeons, engulfing anything in their paths. These Oozes are naturally transparent, making them difficult to see while they're stationary. Creatures and objects that become stuck within these slimes are gradually dissolved. Undigested detritus sometimes floats within a gelatinous cube, hinting at its past meals. Roll on or choose a result from the Gelatinous Cube Debris table to inspire a gelatinous cube's contents."
+            }
+          ],
+          "id": "p132-5",
+          "sourcePage": 132
+        },
+        {
+          "kind": "table",
+          "caption": "Gelatinous Cube Debris",
+          "headers": [
+            "1d6",
+            "Floating in the Gelatinous Cube Is A..."
+          ],
+          "rows": [
+            [
+              "1",
+              "Chest or recently trapped mimic."
+            ],
+            [
+              "2",
+              "Collection of bubbles or rocks resembling eyes."
+            ],
+            [
+              "3",
+              "Key to a nearby door or coffer."
+            ],
+            [
+              "4",
+              "Remarkable weapon in need of repair."
+            ],
+            [
+              "5",
+              "Skeleton belonging to a famous adventurer."
+            ],
+            [
+              "6",
+              "Tablet bearing a mysterious message."
+            ]
+          ],
+          "id": "p132-6",
+          "sourcePage": 132
+        },
+        {
+          "kind": "image",
+          "alt": "Gelatinous Cube",
+          "src": "/images/books/mm-2025-en/art/132-1.webp",
+          "width": 896,
+          "height": 1093,
+          "zoom": true,
+          "caption": "Gelatinous Cube",
+          "id": "p132-7",
+          "sourcePage": 132
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Gelatinous Cube"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Large Ooze, Unaligned",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "6   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "-4 (6)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "63 (6d10 + 30)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "15 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "14",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "DEX",
+                  "3",
+                  "-4",
+                  "-4"
+                ],
+                [
+                  "CON",
+                  "20",
+                  "+5",
+                  "+5"
+                ],
+                [
+                  "INT",
+                  "1",
+                  "-5",
+                  "-5"
+                ],
+                [
+                  "WIS",
+                  "6",
+                  "-2",
+                  "-2"
+                ],
+                [
+                  "CHA",
+                  "1",
+                  "-5",
+                  "-5"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Immunities ",
+                  "bold": true
+                },
+                {
+                  "text": "Acid; Blinded, Charmed, Deafened, Exhaustion, Frightened, Prone"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Blindsight 60 ft., Passive Perception 8"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "—"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "2 (XP 450 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Ooze Cube. ",
+                  "bold": true
+                },
+                {
+                  "text": "The cube fills its entire space and is transparent. Other creatures can enter that space, but a creature that does so is subjected to the cube's Engulf and has Disadvantage on the saving throw."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Creatures inside the cube have Total Cover, and the cube can hold one Large creature or up to four Medium or Small creatures inside itself at a time."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "As an action, a creature within 5 feet of the cube can pull a creature or an object out of the cube by succeeding on a DC 12 Strength (Athletics) check, and the puller takes 10 (3d6) Acid damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Transparent. ",
+                  "bold": true
+                },
+                {
+                  "text": "Even when the cube is in plain sight, a creature must succeed on a DC 15 Wisdom (Perception) check to notice the cube if the creature hasn't witnessed the cube move or otherwise act."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Pseudopod. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 12 (3d6 + 2) Acid damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Engulf. ",
+                  "bold": true
+                },
+                {
+                  "text": "The cube moves up to its Speed without provoking Opportunity Attacks. The cube can move through the spaces of Large or smaller creatures if it has room inside itself to contain them (see the Ooze Cube trait). Dexterity Saving Throw: DC 12, each creature whose space the cube enters for the first time during this move. Failure: 10 (3d6) Acid damage, and the target is engulfed. An engulfed target is suffocating, can't cast spells with a Verbal component, has the Restrained condition, and takes 10 (3d6) Acid damage at the start of each of the cube's turns. When the cube moves, the engulfed target moves with it. An engulfed target can try to escape by taking an action to make a DC 12 Strength (Athletics) check. On a successful check, the target escapes and enters the nearest unoccupied space. Success: Half damage, and the target moves to an unoccupied space within 5 feet of the cube. If there is no unoccupied space, the target fails the save instead."
+                }
+              ]
+            }
+          ],
+          "id": "p132-8",
+          "sourcePage": 132
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Желатиновый куб",
+              "link": "/bestiary/?q=Gelatinous%20Cube%20XMM#bestiary-gelatinous-cube-xmm"
+            }
+          ],
+          "id": "p132-9",
+          "sourcePage": 132
+        }
+      ]
+    }
+  ]
+}

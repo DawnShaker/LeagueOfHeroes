@@ -1,0 +1,4285 @@
+{
+  "id": "pages-348-352",
+  "title": "Allosaurus — Crocodile",
+  "description": "",
+  "sourcePages": [
+    351,
+    352,
+    353,
+    354,
+    355
+  ],
+  "group": "Приложение A · Животные",
+  "bookId": "mm-2025-en",
+  "pages": [
+    {
+      "number": 351,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Appendix A. Animals"
+            }
+          ],
+          "id": "p351-1",
+          "sourcePage": 351
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "This appendix provides stat blocks for animals of the Beast type—along with many of their gigantic or mythologized kin—in alphabetical order. Most represent versions of animals that exist (or existed) in the real world. You can find descriptions of these creatures in dictionaries or other educational sources, or you might create new roles for them in your D&D worlds."
+            }
+          ],
+          "id": "p351-2",
+          "sourcePage": 351
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Use these stat blocks to represent the creatures they're named for or other similar creatures. For example, the "
+            },
+            {
+              "text": "Panther",
+              "link": "/books/mm-2025-en/pages-363-367/#page-369"
+            },
+            {
+              "text": " stat block can also represent a mountain lion, while the "
+            },
+            {
+              "text": "Giant Goat",
+              "link": "/books/mm-2025-en/pages-353-357/#page-360"
+            },
+            {
+              "text": " stat block might represent a buffalo. Any of these stat blocks might also serve as fantastical animals with distinctive names and cosmetic details unique to your D&D adventures."
+            }
+          ],
+          "id": "p351-3",
+          "sourcePage": 351
+        },
+        {
+          "kind": "image",
+          "alt": "Ankylosaurus",
+          "src": "/images/books/mm-2025-en/art/351-1.webp",
+          "width": 802,
+          "height": 646,
+          "zoom": true,
+          "caption": "Ankylosaurus — Alejandro Pacheco",
+          "id": "p351-4",
+          "sourcePage": 351
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Allosaurus"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Large Beast (Dinosaur), Unaligned",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "13   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+1 (11)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "51 (6d10 + 18)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "60 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "19",
+                  "+4",
+                  "+4"
+                ],
+                [
+                  "DEX",
+                  "13",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "CON",
+                  "17",
+                  "+3",
+                  "+3"
+                ],
+                [
+                  "INT",
+                  "2",
+                  "-4",
+                  "-4"
+                ],
+                [
+                  "WIS",
+                  "12",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "CHA",
+                  "5",
+                  "-3",
+                  "-3"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Perception +5"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Passive Perception 15"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "—"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "2 (XP 450 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Bite. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +6, reach 5 ft. Hit: 15 (2d10 + 4) Piercing damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Claws. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +6, reach 5 ft. Hit: 8 (1d8 + 4) Slashing damage. If the target is a Large or smaller creature and the allosaurus moved 30+ feet straight toward it immediately before the hit, the target has the Prone condition, and the allosaurus can make one Bite attack against it."
+                }
+              ]
+            }
+          ],
+          "id": "p351-5",
+          "sourcePage": 351
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Аллозавр",
+              "link": "/bestiary/?q=Allosaurus%20XMM#bestiary-allosaurus-xmm"
+            }
+          ],
+          "id": "p351-6",
+          "sourcePage": 351
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Ankylosaurus"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Huge Beast (Dinosaur), Unaligned",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "15   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+0 (10)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "68 (8d12 + 16)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "30 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "19",
+                  "+4",
+                  "+6"
+                ],
+                [
+                  "DEX",
+                  "11",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "CON",
+                  "15",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "INT",
+                  "2",
+                  "-4",
+                  "-4"
+                ],
+                [
+                  "WIS",
+                  "12",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "CHA",
+                  "5",
+                  "-3",
+                  "-3"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Passive Perception 11"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "—"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "3 (XP 700 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The ankylosaurus makes two Tail attacks."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Tail. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +6, reach 10 ft. Hit: 9 (1d10 + 4) Bludgeoning damage. If the target is a Huge or smaller creature, it has the Prone condition."
+                }
+              ]
+            }
+          ],
+          "id": "p351-7",
+          "sourcePage": 351
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Анкилозавр",
+              "link": "/bestiary/?q=Ankylosaurus%20XMM#bestiary-ankylosaurus-xmm"
+            }
+          ],
+          "id": "p351-8",
+          "sourcePage": 351
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Ape"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Medium Beast, Unaligned",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "12   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+2 (12)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "19 (3d8 + 6)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "30 ft., Climb 30 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "16",
+                  "+3",
+                  "+3"
+                ],
+                [
+                  "DEX",
+                  "14",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "CON",
+                  "14",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "INT",
+                  "6",
+                  "-2",
+                  "-2"
+                ],
+                [
+                  "WIS",
+                  "12",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "CHA",
+                  "7",
+                  "-2",
+                  "-2"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Athletics +5, Perception +3"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Passive Perception 13"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "—"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "1/2 (XP 100 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The ape makes two Fist attacks."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Fist. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 5 (1d4 + 3) Bludgeoning damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Rock (Recharge 6). ",
+                  "bold": true
+                },
+                {
+                  "text": "Ranged Attack Roll: +5, range 25/50 ft. Hit: 10 (2d6 + 3) Bludgeoning damage."
+                }
+              ]
+            }
+          ],
+          "id": "p351-9",
+          "sourcePage": 351
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Обезьяна",
+              "link": "/bestiary/?q=Ape%20XMM#bestiary-ape-xmm"
+            }
+          ],
+          "id": "p351-10",
+          "sourcePage": 351
+        }
+      ]
+    },
+    {
+      "number": 352,
+      "blocks": [
+        {
+          "kind": "image",
+          "alt": "Archelon",
+          "src": "/images/books/mm-2025-en/art/352-1.webp",
+          "width": 897,
+          "height": 522,
+          "zoom": true,
+          "caption": "Archelon — April Prime",
+          "id": "p352-1",
+          "sourcePage": 352
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Archelon"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Huge Beast (Dinosaur), Unaligned",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "17   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+3 (13)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "90 (12d12 + 12)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "20 ft., Swim 80 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "18",
+                  "+4",
+                  "+4"
+                ],
+                [
+                  "DEX",
+                  "16",
+                  "+3",
+                  "+3"
+                ],
+                [
+                  "CON",
+                  "13",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "INT",
+                  "4",
+                  "-3",
+                  "-3"
+                ],
+                [
+                  "WIS",
+                  "14",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "CHA",
+                  "6",
+                  "-2",
+                  "-2"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Stealth +5"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Passive Perception 12"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "—"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "4 (XP 1100 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Amphibious. ",
+                  "bold": true
+                },
+                {
+                  "text": "The archelon can breathe air and water."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The archelon makes two Bite attacks."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Bite. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +6, reach 5 ft. Hit: 14 (3d6 + 4) Piercing damage."
+                }
+              ]
+            }
+          ],
+          "id": "p352-2",
+          "sourcePage": 352
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Архелон",
+              "link": "/bestiary/?q=Archelon%20XMM#bestiary-archelon-xmm"
+            }
+          ],
+          "id": "p352-3",
+          "sourcePage": 352
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Baboon"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Small Beast, Unaligned",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "12   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+2 (12)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "3 (1d6)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "30 ft., Climb 30 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "8",
+                  "-1",
+                  "-1"
+                ],
+                [
+                  "DEX",
+                  "14",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "CON",
+                  "11",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "INT",
+                  "4",
+                  "-3",
+                  "-3"
+                ],
+                [
+                  "WIS",
+                  "12",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "CHA",
+                  "6",
+                  "-2",
+                  "-2"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Passive Perception 11"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "—"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "0 (XP 10 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Pack Tactics. ",
+                  "bold": true
+                },
+                {
+                  "text": "The baboon has Advantage on an attack roll against a creature if at least one of the baboon's allies is within 5 feet of the creature and the ally doesn't have the Incapacitated condition."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Bite. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +1, reach 5 ft. Hit: 1 (1d4 - 1) Piercing damage."
+                }
+              ]
+            }
+          ],
+          "id": "p352-4",
+          "sourcePage": 352
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Бабуин",
+              "link": "/bestiary/?q=Baboon%20XMM#bestiary-baboon-xmm"
+            }
+          ],
+          "id": "p352-5",
+          "sourcePage": 352
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Badger"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Tiny Beast, Unaligned",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "11   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+0 (10)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "5 (1d4 + 3)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "20 ft., Burrow 5 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "DEX",
+                  "11",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "CON",
+                  "16",
+                  "+3",
+                  "+3"
+                ],
+                [
+                  "INT",
+                  "2",
+                  "-4",
+                  "-4"
+                ],
+                [
+                  "WIS",
+                  "12",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "CHA",
+                  "5",
+                  "-3",
+                  "-3"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Perception +3"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Resistances ",
+                  "bold": true
+                },
+                {
+                  "text": "Poison"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Darkvision 30 ft., Passive Perception 13"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "—"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "0 (XP 10 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Bite. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +2, reach 5 ft. Hit: 1 Piercing damage."
+                }
+              ]
+            }
+          ],
+          "id": "p352-6",
+          "sourcePage": 352
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Барсук",
+              "link": "/bestiary/?q=Badger%20XMM#bestiary-badger-xmm"
+            }
+          ],
+          "id": "p352-7",
+          "sourcePage": 352
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Bat"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Tiny Beast, Unaligned",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "12   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+2 (12)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "1 (1d4 - 1)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "5 ft., Fly 30 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "2",
+                  "-4",
+                  "-4"
+                ],
+                [
+                  "DEX",
+                  "15",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "CON",
+                  "8",
+                  "-1",
+                  "-1"
+                ],
+                [
+                  "INT",
+                  "2",
+                  "-4",
+                  "-4"
+                ],
+                [
+                  "WIS",
+                  "12",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "CHA",
+                  "4",
+                  "-3",
+                  "-3"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Blindsight 60 ft., Passive Perception 11"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "—"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "0 (XP 10 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Bite. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +4 to hit, reach 5 ft. Hit: 1 Piercing damage."
+                }
+              ]
+            }
+          ],
+          "id": "p352-8",
+          "sourcePage": 352
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Летучая мышь",
+              "link": "/bestiary/?q=Bat%20XMM#bestiary-bat-xmm"
+            }
+          ],
+          "id": "p352-9",
+          "sourcePage": 352
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Black Bear"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Medium Beast, Unaligned",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "11   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+1 (11)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "19 (3d8 + 6)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "30 ft., Climb 30 ft., Swim 30 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "15",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "DEX",
+                  "12",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "CON",
+                  "14",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "INT",
+                  "2",
+                  "-4",
+                  "-4"
+                ],
+                [
+                  "WIS",
+                  "12",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "CHA",
+                  "7",
+                  "-2",
+                  "-2"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Perception +5"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Darkvision 60 ft., Passive Perception 15"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "—"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "1/2 (XP 100 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The bear makes two Rend attacks."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Rend. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 5 (1d6 + 2) Slashing damage."
+                }
+              ]
+            }
+          ],
+          "id": "p352-10",
+          "sourcePage": 352
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Чёрный медведь",
+              "link": "/bestiary/?q=Black%20Bear%20XMM#bestiary-black-bear-xmm"
+            }
+          ],
+          "id": "p352-11",
+          "sourcePage": 352
+        }
+      ]
+    },
+    {
+      "number": 353,
+      "blocks": [
+        {
+          "kind": "image",
+          "alt": "Mammoth",
+          "src": "/images/books/mm-2025-en/art/353-1.webp",
+          "width": 874,
+          "height": 1361,
+          "zoom": true,
+          "caption": "A druid calls on animals of the hills and mountains to aid her cause — Katerina Ladon",
+          "id": "p353-1",
+          "sourcePage": 353
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Blood Hawk"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Small Beast, Unaligned",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "12   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+2 (12)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "7 (2d6)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "10 ft., Fly 60 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "6",
+                  "-2",
+                  "-2"
+                ],
+                [
+                  "DEX",
+                  "14",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "CON",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "INT",
+                  "3",
+                  "-4",
+                  "-4"
+                ],
+                [
+                  "WIS",
+                  "14",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "CHA",
+                  "5",
+                  "-3",
+                  "-3"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Perception +6"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Passive Perception 16"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "—"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "1/8 (XP 25 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Pack Tactics. ",
+                  "bold": true
+                },
+                {
+                  "text": "The hawk has Advantage on an attack roll against a creature if at least one of the hawk's allies is within 5 feet of the creature and the ally doesn't have the Incapacitated condition."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Beak. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 4 (1d4 + 2) Piercing damage, or 6 (1d8 + 2) Piercing damage if the target is Bloodied."
+                }
+              ]
+            }
+          ],
+          "id": "p353-2",
+          "sourcePage": 353
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Кровавый ястреб",
+              "link": "/bestiary/?q=Blood%20Hawk%20XMM#bestiary-blood-hawk-xmm"
+            }
+          ],
+          "id": "p353-3",
+          "sourcePage": 353
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Boar"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Medium Beast, Unaligned",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "11   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+0 (10)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "13 (2d8 + 4)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "40 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "13",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "DEX",
+                  "11",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "CON",
+                  "14",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "INT",
+                  "2",
+                  "-4",
+                  "-4"
+                ],
+                [
+                  "WIS",
+                  "9",
+                  "-1",
+                  "-1"
+                ],
+                [
+                  "CHA",
+                  "5",
+                  "-3",
+                  "-3"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Passive Perception 9"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "—"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "1/4 (XP 50 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Bloodied Fury. ",
+                  "bold": true
+                },
+                {
+                  "text": "While Bloodied, the boar has Advantage on attack rolls."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Gore. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +3, reach 5 ft. Hit: 4 (1d6 + 1) Piercing damage. If the target is a Medium or smaller creature and the boar moved 20+ feet straight toward it immediately before the hit, the target takes an extra 3 (1d6) Piercing damage and has the Prone condition."
+                }
+              ]
+            }
+          ],
+          "id": "p353-4",
+          "sourcePage": 353
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Кабан",
+              "link": "/bestiary/?q=Boar%20XMM#bestiary-boar-xmm"
+            }
+          ],
+          "id": "p353-5",
+          "sourcePage": 353
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Brown Bear"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Large Beast, Unaligned",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "11   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+1 (11)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "22 (3d10 + 6)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "40 ft., Climb 30 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "17",
+                  "+3",
+                  "+3"
+                ],
+                [
+                  "DEX",
+                  "12",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "CON",
+                  "15",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "INT",
+                  "2",
+                  "-4",
+                  "-4"
+                ],
+                [
+                  "WIS",
+                  "13",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "CHA",
+                  "7",
+                  "-2",
+                  "-2"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Perception +3"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Darkvision 60 ft., Passive Perception 13"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "—"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "1 (XP 200 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The bear makes one Bite attack and one Claw attack."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Bite. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 7 (1d8 + 3) Piercing damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Claw. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 5 (1d4 + 3) Slashing damage. If the target is a Large or smaller creature, it has the Prone condition."
+                }
+              ]
+            }
+          ],
+          "id": "p353-6",
+          "sourcePage": 353
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Бурый медведь",
+              "link": "/bestiary/?q=Brown%20Bear%20XMM#bestiary-brown-bear-xmm"
+            }
+          ],
+          "id": "p353-7",
+          "sourcePage": 353
+        }
+      ]
+    },
+    {
+      "number": 354,
+      "blocks": [
+        {
+          "kind": "image",
+          "alt": "Camel",
+          "src": "/images/books/mm-2025-en/art/354-1.webp",
+          "width": 750,
+          "height": 719,
+          "zoom": true,
+          "caption": "Camel — Polar Engine",
+          "id": "p354-1",
+          "sourcePage": 354
+        },
+        {
+          "kind": "image",
+          "alt": "Constrictor Snake",
+          "src": "/images/books/mm-2025-en/art/354-2.webp",
+          "width": 843,
+          "height": 595,
+          "zoom": true,
+          "caption": "Constrictor Snake — Alejandro Pacheco",
+          "id": "p354-2",
+          "sourcePage": 354
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Camel"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Large Beast, Unaligned",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "10   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "-1 (9)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "17 (2d10 + 6)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "50 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "15",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "DEX",
+                  "8",
+                  "-1",
+                  "-1"
+                ],
+                [
+                  "CON",
+                  "17",
+                  "+3",
+                  "+5"
+                ],
+                [
+                  "INT",
+                  "2",
+                  "-4",
+                  "-4"
+                ],
+                [
+                  "WIS",
+                  "11",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "CHA",
+                  "5",
+                  "-3",
+                  "-3"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Darkvision 60 ft., Passive Perception 10"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "—"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "1/8 (XP 25 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Bite. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 4 (1d4 + 2) Bludgeoning damage."
+                }
+              ]
+            }
+          ],
+          "id": "p354-3",
+          "sourcePage": 354
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Верблюд",
+              "link": "/bestiary/?q=Camel%20XMM#bestiary-camel-xmm"
+            }
+          ],
+          "id": "p354-4",
+          "sourcePage": 354
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Cat"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Tiny Beast, Unaligned",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "12   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+2 (12)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "2 (1d4)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "40 ft., Climb 40 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "3",
+                  "-4",
+                  "-4"
+                ],
+                [
+                  "DEX",
+                  "15",
+                  "+2",
+                  "+4"
+                ],
+                [
+                  "CON",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "INT",
+                  "3",
+                  "-4",
+                  "-4"
+                ],
+                [
+                  "WIS",
+                  "12",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "CHA",
+                  "7",
+                  "-2",
+                  "-2"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Perception +3, Stealth +4"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Darkvision 60 ft., Passive Perception 13"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "—"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "0 (XP 10 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Jumper. ",
+                  "bold": true
+                },
+                {
+                  "text": "The cat's jump distance is determined using its Dexterity rather than its Strength."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Scratch. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 1 Slashing damage."
+                }
+              ]
+            }
+          ],
+          "id": "p354-5",
+          "sourcePage": 354
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Кошка",
+              "link": "/bestiary/?q=Cat%20XMM#bestiary-cat-xmm"
+            }
+          ],
+          "id": "p354-6",
+          "sourcePage": 354
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Constrictor Snake"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Large Beast, Unaligned",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "13   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+2 (12)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "13 (2d10 + 2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "30 ft., Swim 30 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "15",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "DEX",
+                  "14",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "CON",
+                  "12",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "INT",
+                  "1",
+                  "-5",
+                  "-5"
+                ],
+                [
+                  "WIS",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "CHA",
+                  "3",
+                  "-4",
+                  "-4"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Perception +2, Stealth +4"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Blindsight 10 ft., Passive Perception 12"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "—"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "1/4 (XP 50 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Bite. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 6 (1d8 + 2) Piercing damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Constrict. ",
+                  "bold": true
+                },
+                {
+                  "text": "Strength Saving Throw: DC 12, one Medium or smaller creature the snake can see within 5 feet. Failure: 7 (3d4) Bludgeoning damage, and the target has the Grappled condition (escape DC 12)."
+                }
+              ]
+            }
+          ],
+          "id": "p354-7",
+          "sourcePage": 354
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Удав",
+              "link": "/bestiary/?q=Constrictor%20Snake%20XMM#bestiary-constrictor-snake-xmm"
+            }
+          ],
+          "id": "p354-8",
+          "sourcePage": 354
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Crab"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Tiny Beast, Unaligned",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "11   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+0 (10)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "3 (1d4 + 1)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "20 ft., Swim 20 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "6",
+                  "-2",
+                  "-2"
+                ],
+                [
+                  "DEX",
+                  "11",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "CON",
+                  "12",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "INT",
+                  "1",
+                  "-5",
+                  "-5"
+                ],
+                [
+                  "WIS",
+                  "8",
+                  "-1",
+                  "-1"
+                ],
+                [
+                  "CHA",
+                  "2",
+                  "-4",
+                  "-4"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Stealth +2"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Blindsight 30 ft., Passive Perception 9"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "—"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "0 (XP 10 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Amphibious. ",
+                  "bold": true
+                },
+                {
+                  "text": "The crab can breathe air and water."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Claw. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +2, reach 5 ft. Hit: 1 Bludgeoning damage."
+                }
+              ]
+            }
+          ],
+          "id": "p354-9",
+          "sourcePage": 354
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Краб",
+              "link": "/bestiary/?q=Crab%20XMM#bestiary-crab-xmm"
+            }
+          ],
+          "id": "p354-10",
+          "sourcePage": 354
+        }
+      ]
+    },
+    {
+      "number": 355,
+      "blocks": [
+        {
+          "kind": "image",
+          "alt": "Dire Wolf",
+          "src": "/images/books/mm-2025-en/art/355-1.webp",
+          "width": 860,
+          "height": 645,
+          "zoom": true,
+          "caption": "Dire Wolf — Borja Pindado",
+          "id": "p355-1",
+          "sourcePage": 355
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Crocodile"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Large Beast, Unaligned",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "12   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+0 (10)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "13 (2d10 + 2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "20 ft., Swim 30 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "15",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "DEX",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "CON",
+                  "13",
+                  "+1",
+                  "+3"
+                ],
+                [
+                  "INT",
+                  "2",
+                  "-4",
+                  "-4"
+                ],
+                [
+                  "WIS",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "CHA",
+                  "5",
+                  "-3",
+                  "-3"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Stealth +2"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Passive Perception 10"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "—"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "1/2 (XP 100 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Hold Breath. ",
+                  "bold": true
+                },
+                {
+                  "text": "The crocodile can hold its breath for 1 hour."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Bite. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 6 (1d8 + 2) Piercing damage. If the target is a Medium or smaller creature, it has the Grappled condition (escape DC 12). While Grappled, the target has the Restrained condition."
+                }
+              ]
+            }
+          ],
+          "id": "p355-2",
+          "sourcePage": 355
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Крокодил",
+              "link": "/bestiary/?q=Crocodile%20XMM#bestiary-crocodile-xmm"
+            }
+          ],
+          "id": "p355-3",
+          "sourcePage": 355
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Deer"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Medium Beast, Unaligned",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "13   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+3 (13)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "4 (1d8)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "50 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "11",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "DEX",
+                  "16",
+                  "+3",
+                  "+3"
+                ],
+                [
+                  "CON",
+                  "11",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "INT",
+                  "2",
+                  "-4",
+                  "-4"
+                ],
+                [
+                  "WIS",
+                  "14",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "CHA",
+                  "5",
+                  "-3",
+                  "-3"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Perception +4"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Darkvision 60 ft., Passive Perception 14"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "—"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "0 (XP 10 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Agile. ",
+                  "bold": true
+                },
+                {
+                  "text": "The deer doesn't provoke an Opportunity Attack when it moves out of an enemy's reach."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Ram. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +2, reach 5 ft. Hit: 2 (1d4) Bludgeoning damage."
+                }
+              ]
+            }
+          ],
+          "id": "p355-4",
+          "sourcePage": 355
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Олень",
+              "link": "/bestiary/?q=Deer%20XMM#bestiary-deer-xmm"
+            }
+          ],
+          "id": "p355-5",
+          "sourcePage": 355
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Dire Wolf"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Large Beast, Unaligned",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "14   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+2 (12)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "22 (3d10 + 6)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "50 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "17",
+                  "+3",
+                  "+3"
+                ],
+                [
+                  "DEX",
+                  "15",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "CON",
+                  "15",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "INT",
+                  "3",
+                  "-4",
+                  "-4"
+                ],
+                [
+                  "WIS",
+                  "12",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "CHA",
+                  "7",
+                  "-2",
+                  "-2"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Perception +5, Stealth +4"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Darkvision 60 ft., Passive Perception 15"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "—"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "1 (XP 200 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Pack Tactics. ",
+                  "bold": true
+                },
+                {
+                  "text": "The wolf has Advantage on an attack roll against a creature if at least one of the wolf's allies is within 5 feet of the creature and the ally doesn't have the Incapacitated condition."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Bite. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 8 (1d10 + 3) Piercing damage. If the target is a Large or smaller creature, it has the Prone condition."
+                }
+              ]
+            }
+          ],
+          "id": "p355-6",
+          "sourcePage": 355
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Лютый волк",
+              "link": "/bestiary/?q=Dire%20Wolf%20XMM#bestiary-dire-wolf-xmm"
+            }
+          ],
+          "id": "p355-7",
+          "sourcePage": 355
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Draft Horse"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Large Beast, Unaligned",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "10   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+0 (10)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "15 (2d10 + 4)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "40 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "18",
+                  "+4",
+                  "+4"
+                ],
+                [
+                  "DEX",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "CON",
+                  "15",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "INT",
+                  "2",
+                  "-4",
+                  "-4"
+                ],
+                [
+                  "WIS",
+                  "11",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "CHA",
+                  "7",
+                  "-2",
+                  "-2"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Passive Perception 10"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "—"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "1/4 (XP 50 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Hooves. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +6, reach 5 ft. Hit: 6 (1d4 + 4) Bludgeoning damage."
+                }
+              ]
+            }
+          ],
+          "id": "p355-8",
+          "sourcePage": 355
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Тягловая лошадь",
+              "link": "/bestiary/?q=Draft%20Horse%20XMM#bestiary-draft-horse-xmm"
+            }
+          ],
+          "id": "p355-9",
+          "sourcePage": 355
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Our gods’ proscriptions are clear. I won’t order my warriors to fetch the head of the crocodile Thousand Teeth—no matter how many it devours. You adventurers, on the other hand ...",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "— Queen Othokent, lizardfolk sovereign"
+                }
+              ],
+              "style": "reference"
+            }
+          ],
+          "id": "p355-10",
+          "sourcePage": 355
+        }
+      ]
+    }
+  ]
+}

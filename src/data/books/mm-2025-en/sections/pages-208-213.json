@@ -1,0 +1,2778 @@
+{
+  "id": "pages-208-213",
+  "title": "Mephits — Mind Flayers",
+  "description": "Дымовой мефит, Паровой мефит, Застрельщик морского народа, Повелитель волн морского народа, Мерроу, Меззолот, Мимик",
+  "sourcePages": [
+    211,
+    212,
+    213,
+    214,
+    215,
+    216
+  ],
+  "group": "Существа от A до Z",
+  "bookId": "mm-2025-en",
+  "pages": [
+    {
+      "number": 211,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Smoke Mephit"
+            }
+          ],
+          "id": "p211-1",
+          "sourcePage": 211
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Smoke mephits are elusive beings formed of fiery cinders and hot air. They love misleading creatures and then mocking them for their gullibility."
+            }
+          ],
+          "id": "p211-2",
+          "sourcePage": 211
+        },
+        {
+          "kind": "image",
+          "alt": "Mephits",
+          "src": "/images/books/mm-2025-en/art/211-1.webp",
+          "width": 650,
+          "height": 1167,
+          "zoom": true,
+          "caption": "Mephits — Andrew Mar",
+          "id": "p211-3",
+          "sourcePage": 211
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Smoke Mephit"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Small Elemental, Neutral Evil",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "12   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+2 (12)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "13 (3d6 + 3)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "30 ft., Fly 30 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "6",
+                  "-2",
+                  "-2"
+                ],
+                [
+                  "DEX",
+                  "14",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "CON",
+                  "12",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "INT",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "WIS",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "CHA",
+                  "11",
+                  "+0",
+                  "+0"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Perception +2, Stealth +4"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Immunities ",
+                  "bold": true
+                },
+                {
+                  "text": "Fire, Poison; Exhaustion, Poisoned"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Darkvision 60 ft., Passive Perception 12"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Primordial (Auran, Ignan)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "1/4 (XP 50 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Death Burst. ",
+                  "bold": true
+                },
+                {
+                  "text": "The mephit explodes when it dies. Constitution Saving Throw: DC 11, each creature in a 5-foot Emanation originating from the mephit. Failure: The target has the Poisoned condition until the end of its next turn."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Claw. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 4 (1d4 + 2) Slashing damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Cinder Breath (Recharge 6). ",
+                  "bold": true
+                },
+                {
+                  "text": "Dexterity Saving Throw: DC 11, one creature the mephit can see within 15 feet. Failure: The target has the Blinded condition until the end of the mephit's next turn."
+                }
+              ]
+            }
+          ],
+          "id": "p211-4",
+          "sourcePage": 211
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Дымовой мефит",
+              "link": "/bestiary/?q=Smoke%20Mephit%20XMM#bestiary-smoke-mephit-xmm"
+            }
+          ],
+          "id": "p211-5",
+          "sourcePage": 211
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Steam Mephit"
+            }
+          ],
+          "id": "p211-6",
+          "sourcePage": 211
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "These arrogant mephits are made of heat and vaporous water. They often trick creatures into doing them favors, then renege on promised rewards."
+            }
+          ],
+          "id": "p211-7",
+          "sourcePage": 211
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Steam Mephit"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Small Elemental, Neutral Evil",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "10   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+0 (10)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "17 (5d6)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "30 ft., Fly 30 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "5",
+                  "-3",
+                  "-3"
+                ],
+                [
+                  "DEX",
+                  "11",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "CON",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "INT",
+                  "11",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "WIS",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "CHA",
+                  "12",
+                  "+1",
+                  "+1"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Stealth +2"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Immunities ",
+                  "bold": true
+                },
+                {
+                  "text": "Fire, Poison; Exhaustion, Poisoned"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Darkvision 60 ft., Passive Perception 10"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Primordial (Aquan, Ignan)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "1/4 (XP 50 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Blurred Form. ",
+                  "bold": true
+                },
+                {
+                  "text": "Attack rolls against the mephit are made with Disadvantage unless the mephit has the Incapacitated condition."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Death Burst. ",
+                  "bold": true
+                },
+                {
+                  "text": "The mephit explodes when it dies. Dexterity Saving Throw: DC 10, each creature in a 5-foot Emanation originating from the mephit. Failure: 5 (2d4) Fire damage. Success: Half damage."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Claw. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +2, reach 5 ft. Hit: 2 (1d4) Slashing damage plus 2 (1d4) Fire damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Steam Breath (Recharge 6). ",
+                  "bold": true
+                },
+                {
+                  "text": "Constitution Saving Throw: DC 10, each creature in a 15-foot Cone. Failure: 5 (2d4) Fire damage, and the target's Speed decreases by 10 feet until the end of the mephit's next turn. Success: Half damage only. Success or Failure: Being underwater doesn't grant Resistance to this Fire damage."
+                }
+              ]
+            }
+          ],
+          "id": "p211-8",
+          "sourcePage": 211
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Паровой мефит",
+              "link": "/bestiary/?q=Steam%20Mephit%20XMM#bestiary-steam-mephit-xmm"
+            }
+          ],
+          "id": "p211-9",
+          "sourcePage": 211
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "I am Seamusxanthuszenus, Slayer of Fiends, Merchant Most Excellent, Purveyor of Death!",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "— Seamusxanthuszenus, smoke mephit with a typically inflated impression of itself"
+                }
+              ],
+              "style": "reference"
+            }
+          ],
+          "id": "p211-10",
+          "sourcePage": 211
+        }
+      ]
+    },
+    {
+      "number": 212,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Merfolk"
+            }
+          ],
+          "id": "p212-1",
+          "sourcePage": 212
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Protectors and Explorers of the Seas",
+              "italic": true
+            }
+          ],
+          "id": "p212-2",
+          "sourcePage": 212
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Habitat: ",
+              "bold": true
+            },
+            {
+              "text": "Coastal, Underwater"
+            }
+          ],
+          "id": "p212-3",
+          "sourcePage": 212
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Treasure: ",
+              "bold": true
+            },
+            {
+              "text": "Individual"
+            }
+          ],
+          "id": "p212-4",
+          "sourcePage": 212
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Beneath the waves dwell merfolk, mysterious creatures that merge the features of humans and sea creatures. Some are curious about land dwellers, while others view them with suspicion."
+            }
+          ],
+          "id": "p212-5",
+          "sourcePage": 212
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Merfolk Skirmisher"
+            }
+          ],
+          "id": "p212-6",
+          "sourcePage": 212
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Merfolk skirmishers defend their homes from aquatic monsters and invaders from the surface."
+            }
+          ],
+          "id": "p212-7",
+          "sourcePage": 212
+        },
+        {
+          "kind": "image",
+          "alt": "Merfolk",
+          "src": "/images/books/mm-2025-en/art/212-1.webp",
+          "width": 875,
+          "height": 1360,
+          "zoom": true,
+          "caption": "Merfolk — Andrea Piparo",
+          "id": "p212-8",
+          "sourcePage": 212
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Merfolk Skirmisher"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Medium Elemental, Neutral",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "11   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+1 (11)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "11 (2d8 + 2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "10 ft., Swim 40 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "DEX",
+                  "13",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "CON",
+                  "12",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "INT",
+                  "11",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "WIS",
+                  "14",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "CHA",
+                  "12",
+                  "+1",
+                  "+1"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Passive Perception 12"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Common, Primordial (Aquan)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "1/8 (XP 25 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Amphibious. ",
+                  "bold": true
+                },
+                {
+                  "text": "The merfolk can breathe air and water."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Ocean Spear. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee or Ranged Attack Roll: +2, reach 5 ft. or range 20/60 ft. Hit: 3 (1d6) Piercing damage plus 2 (1d4) Cold damage. If the target is a creature, its Speed decreases by 10 feet until the end of its next turn. Hit or Miss: The spear magically returns to the merfolk's hand immediately after a ranged attack."
+                }
+              ]
+            }
+          ],
+          "id": "p212-9",
+          "sourcePage": 212
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Застрельщик морского народа",
+              "link": "/bestiary/?q=Merfolk%20Skirmisher%20XMM#bestiary-merfolk-skirmisher-xmm"
+            }
+          ],
+          "id": "p212-10",
+          "sourcePage": 212
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Merfolk Wavebender"
+            }
+          ],
+          "id": "p212-11",
+          "sourcePage": 212
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "These merfolk mages use magic to manipulate water, storms, and sea creatures to aid them."
+            }
+          ],
+          "id": "p212-12",
+          "sourcePage": 212
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Merfolk Wavebender"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Medium Elemental, Neutral",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "14   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+4 (14)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "97 (15d8 + 30)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "10 ft., Swim 40 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "DEX",
+                  "18",
+                  "+4",
+                  "+7"
+                ],
+                [
+                  "CON",
+                  "14",
+                  "+2",
+                  "+5"
+                ],
+                [
+                  "INT",
+                  "13",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "WIS",
+                  "19",
+                  "+4",
+                  "+7"
+                ],
+                [
+                  "CHA",
+                  "15",
+                  "+2",
+                  "+5"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Perception +7"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Resistances ",
+                  "bold": true
+                },
+                {
+                  "text": "Cold"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Passive Perception 17"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Common, Primordial (Aquan)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "6 (XP 2300 · PB +3)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Amphibious. ",
+                  "bold": true
+                },
+                {
+                  "text": "The merfolk can breathe air and water."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The merfolk makes two Aquatic Burst attacks."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Aquatic Burst. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee or Ranged Attack Roll: +7, reach 5 ft. or range 60 ft. Hit: 20 (3d10 + 4) Cold damage. If the target is a Large or smaller creature, it has the Prone condition."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Spellcasting. ",
+                  "bold": true
+                },
+                {
+                  "text": "The merfolk casts one of the following spells, requiring no Material components and using Wisdom as the spellcasting ability (spell save DC 15):"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "At Will: ",
+                  "bold": true
+                },
+                {
+                  "text": "Elementalism, Light"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "1/Day Each: ",
+                  "bold": true
+                },
+                {
+                  "text": "Control Water, Create or Destroy Water"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Reactions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Watery Rebuke. ",
+                  "bold": true
+                },
+                {
+                  "text": "Trigger: An enemy the merfolk can see enters a space within 5 feet of the merfolk. Response:Strength Saving Throw: DC 15, the triggering enemy. Failure: 14 (4d6) Cold damage. If the target is Large or smaller, it is pushed up to 30 feet straight away from the merfolk by conjured water."
+                }
+              ]
+            }
+          ],
+          "id": "p212-13",
+          "sourcePage": 212
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Повелитель волн морского народа",
+              "link": "/bestiary/?q=Merfolk%20Wavebender%20XMM#bestiary-merfolk-wavebender-xmm"
+            }
+          ],
+          "id": "p212-14",
+          "sourcePage": 212
+        }
+      ]
+    },
+    {
+      "number": 213,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Merrow"
+            }
+          ],
+          "id": "p213-1",
+          "sourcePage": 213
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Ogreish Undersea Abductor",
+              "italic": true
+            }
+          ],
+          "id": "p213-2",
+          "sourcePage": 213
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Habitat: ",
+              "bold": true
+            },
+            {
+              "text": "Coastal, Underwater"
+            }
+          ],
+          "id": "p213-3",
+          "sourcePage": 213
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Treasure: ",
+              "bold": true
+            },
+            {
+              "text": "Any"
+            }
+          ],
+          "id": "p213-4",
+          "sourcePage": 213
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Vicious aquatic hunters, merrow combine the features of ogres with those of primeval, predatory fish. They lurk in coastal waters, hoping to snare unsuspecting prey by bursting from the water and grabbing their quarry or by skewering victims with deadly harpoons. These hunters then drag land dwellers back to dismal undersea lairs. Merrow often keep prisoners in their larders as future meals."
+            }
+          ],
+          "id": "p213-5",
+          "sourcePage": 213
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Merrow raid coastal settlements and merfolk communities to steal weapons and treasure. This leads to conflicts between merfolk and merrow, but it also provokes misunderstandings with surface dwellers who blame merfolk for merrow attacks."
+            }
+          ],
+          "id": "p213-6",
+          "sourcePage": 213
+        },
+        {
+          "kind": "image",
+          "alt": "Merrow",
+          "src": "/images/books/mm-2025-en/art/213-1.webp",
+          "width": 496,
+          "height": 1360,
+          "zoom": true,
+          "caption": "Merrow — David Auden nash",
+          "id": "p213-7",
+          "sourcePage": 213
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Merrow"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Large Monstrosity, Chaotic Evil",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "13   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+2 (12)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "45 (6d10 + 12)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "10 ft., Swim 40 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "18",
+                  "+4",
+                  "+4"
+                ],
+                [
+                  "DEX",
+                  "15",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "CON",
+                  "15",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "INT",
+                  "8",
+                  "-1",
+                  "-1"
+                ],
+                [
+                  "WIS",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "CHA",
+                  "9",
+                  "-1",
+                  "-1"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Darkvision 60 ft., Passive Perception 10"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Abyssal, Primordial (Aquan)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "2 (XP 450 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Amphibious. ",
+                  "bold": true
+                },
+                {
+                  "text": "The merrow can breathe air and water."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The merrow makes two attacks, using Bite, Claw, or Harpoon in any combination."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Bite. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +6, reach 5 ft. Hit: 6 (1d4 + 4) Piercing damage, and the target has the Poisoned condition until the end of the merrow's next turn."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Claw. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +6, reach 5 ft. Hit: 9 (2d4 + 4) Slashing damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Harpoon. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee or Ranged Attack Roll: +6, reach 5 ft. or range 20/60 ft. Hit: 11 (2d6 + 4) Piercing damage. If the target is a Large or smaller creature, the merrow pulls the target up to 15 feet straight toward itself."
+                }
+              ]
+            }
+          ],
+          "id": "p213-8",
+          "sourcePage": 213
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Мерроу",
+              "link": "/bestiary/?q=Merrow%20XMM#bestiary-merrow-xmm"
+            }
+          ],
+          "id": "p213-9",
+          "sourcePage": 213
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Sages trace merrows' origins to aquatic ogres, depraved merfolk, and worse. Such broad theories reveal little about these monsters but overmuch of the dread lurking beyond our certain shores.",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "— Leomund"
+                }
+              ],
+              "style": "reference"
+            }
+          ],
+          "id": "p213-10",
+          "sourcePage": 213
+        }
+      ]
+    },
+    {
+      "number": 214,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Mezzoloth"
+            }
+          ],
+          "id": "p214-1",
+          "sourcePage": 214
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Yugoloth of Tenacity and Want",
+              "italic": true
+            }
+          ],
+          "id": "p214-2",
+          "sourcePage": 214
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Habitat: ",
+              "bold": true
+            },
+            {
+              "text": "Planar (Gehenna)"
+            }
+          ],
+          "id": "p214-3",
+          "sourcePage": 214
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Treasure: ",
+              "bold": true
+            },
+            {
+              "text": "Armaments"
+            }
+          ],
+          "id": "p214-4",
+          "sourcePage": 214
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Mezzoloths are insectile yugoloths that seek power and souls in the service of fiendish lords. These greedy, violent yugoloths are more direct than most of their scheming brethren, but what they lack in guile they make up for in persistence and numbers."
+            }
+          ],
+          "id": "p214-5",
+          "sourcePage": 214
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Mezzoloths typically form mercenary bands with others of their kind. These forces serve more powerful yugoloths, other fiends, sinister mages, or anyone who provides them with tempting rewards. Mezzoloths obediently adhere to the bargains they strike, potentially serving their patrons for centuries, but once those terms expire, yesterday's client could become today's target. Roll on or choose a result from the Mezzoloth Payments table to inspire a mezzoloth's price for its services."
+            }
+          ],
+          "id": "p214-6",
+          "sourcePage": 214
+        },
+        {
+          "kind": "table",
+          "caption": "Mezzoloth Payments",
+          "headers": [
+            "1d6",
+            "The Mezzoloth Agrees to Serve For..."
+          ],
+          "rows": [
+            [
+              "1",
+              "Access to a planar portal."
+            ],
+            [
+              "2",
+              "Information valued by its true master."
+            ],
+            [
+              "3",
+              "A lair where it can bring others of its kind."
+            ],
+            [
+              "4",
+              "Magic weapons or armor."
+            ],
+            [
+              "5",
+              "The right to loot holy sites in places it conquers."
+            ],
+            [
+              "6",
+              "Souls, whether as larvae or captured spirits."
+            ]
+          ],
+          "id": "p214-7",
+          "sourcePage": 214
+        },
+        {
+          "kind": "image",
+          "alt": "Mezzoloth",
+          "src": "/images/books/mm-2025-en/art/214-1.webp",
+          "width": 865,
+          "height": 1093,
+          "zoom": true,
+          "caption": "Mezzoloth — Lars Grant-West",
+          "id": "p214-8",
+          "sourcePage": 214
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Mezzoloth"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Medium Fiend (Yugoloth), Neutral Evil",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "18   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+3 (13)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "75 (10d8 + 30)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "40 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "18",
+                  "+4",
+                  "+4"
+                ],
+                [
+                  "DEX",
+                  "11",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "CON",
+                  "16",
+                  "+3",
+                  "+3"
+                ],
+                [
+                  "INT",
+                  "7",
+                  "-2",
+                  "-2"
+                ],
+                [
+                  "WIS",
+                  "14",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "CHA",
+                  "10",
+                  "+0",
+                  "+0"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Perception +5"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Resistances ",
+                  "bold": true
+                },
+                {
+                  "text": "Cold, Fire, Lightning"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Immunities ",
+                  "bold": true
+                },
+                {
+                  "text": "Acid, Poison; Poisoned"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Blindsight 60 ft., Darkvision 60 ft., Passive Perception 15"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Abyssal, Infernal; telepathy 60 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "5 (XP 1800 · PB +3)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Fiendish Restoration. ",
+                  "bold": true
+                },
+                {
+                  "text": "If the mezzoloth dies outside Gehenna, its body dissolves into ichor, and it gains a new body instantly, reviving with all its Hit Points somewhere in Gehenna."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Magic Resistance. ",
+                  "bold": true
+                },
+                {
+                  "text": "The mezzoloth has Advantage on saving throws against spells and other magical effects."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The mezzoloth makes two attacks, using Claws or Mercurial Trident in any combination."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Claws. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +7, reach 5 ft. Hit: 9 (2d4 + 4) Slashing damage. If the target is a Large or smaller creature, it has the Grappled condition (escape DC 14) from two of four claws, and it has the Restrained condition until the grapple ends."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Mercurial Trident. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee or Ranged Attack Roll: +7, reach 5 ft. or range 20/60 ft. Hit: 8 (1d8 + 4) Piercing damage plus 10 (3d6) Force damage. Hit or Miss: The trident magically returns to the mezzoloth's claw immediately after a ranged attack."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Spellcasting. ",
+                  "bold": true
+                },
+                {
+                  "text": "The mezzoloth casts one of the following spells, requiring no Material components and using Wisdom as the spellcasting ability (spell save DC 13):"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "1/Day Each: ",
+                  "bold": true
+                },
+                {
+                  "text": "Cloudkill, Darkness, Dispel Magic"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Bonus Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Teleport (Recharge 5–6). ",
+                  "bold": true
+                },
+                {
+                  "text": "The mezzoloth teleports up to 60 feet to an unoccupied space it can see. It can teleport one creature it is grappling to an unoccupied space within 5 feet of its destination space."
+                }
+              ]
+            }
+          ],
+          "id": "p214-9",
+          "sourcePage": 214
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Меззолот",
+              "link": "/bestiary/?q=Mezzoloth%20XMM#bestiary-mezzoloth-xmm"
+            }
+          ],
+          "id": "p214-10",
+          "sourcePage": 214
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "If a mezzoloth’s after ya, just pay it off with whatever’s in your pack. While it’s rooting around looking for a good deal, you hightail it, Chief!",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "reference",
+              "spans": [
+                {
+                  "text": "— Morte"
+                }
+              ]
+            }
+          ],
+          "id": "p214-11",
+          "sourcePage": 214
+        }
+      ]
+    },
+    {
+      "number": 215,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Mimic"
+            }
+          ],
+          "id": "p215-1",
+          "sourcePage": 215
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Shape-Shifter Disguised as an Unassuming Object",
+              "italic": true
+            }
+          ],
+          "id": "p215-2",
+          "sourcePage": 215
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Habitat: ",
+              "bold": true
+            },
+            {
+              "text": "Underdark, Urban"
+            }
+          ],
+          "id": "p215-3",
+          "sourcePage": 215
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Treasure: ",
+              "bold": true
+            },
+            {
+              "text": "Any"
+            }
+          ],
+          "id": "p215-4",
+          "sourcePage": 215
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "In their natural forms, mimics are little more than roaming stomachs, their blobby bodies covered with alien eyes and teeth. They can alter their color, texture, and dimensions to duplicate inanimate objects of their approximate size. Mimics use their disguises as both camouflage and bait. Once victims draw close, mimics strike, lashing out with their sticky pseudopods and toothy mouths. After consuming victims, mimics usually relocate, change form, and await their next meal."
+            }
+          ],
+          "id": "p215-5",
+          "sourcePage": 215
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Use the following list to inspire mimics' shapes:"
+            }
+          ],
+          "id": "p215-6",
+          "sourcePage": 215
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Altar"
+              }
+            ],
+            [
+              {
+                "text": "Bell"
+              }
+            ],
+            [
+              {
+                "text": "Boulder"
+              }
+            ],
+            [
+              {
+                "text": "Cauldron"
+              }
+            ],
+            [
+              {
+                "text": "Chair"
+              }
+            ],
+            [
+              {
+                "text": "Chandelier"
+              }
+            ],
+            [
+              {
+                "text": "Chest"
+              }
+            ],
+            [
+              {
+                "text": "Cot"
+              }
+            ],
+            [
+              {
+                "text": "Door"
+              }
+            ],
+            [
+              {
+                "text": "Floor mat"
+              }
+            ],
+            [
+              {
+                "text": "Giant gemstone"
+              }
+            ],
+            [
+              {
+                "text": "Gravestone"
+              }
+            ],
+            [
+              {
+                "text": "Heap of leaves"
+              }
+            ],
+            [
+              {
+                "text": "Keg"
+              }
+            ],
+            [
+              {
+                "text": "Ladder"
+              }
+            ],
+            [
+              {
+                "text": "Lectern"
+              }
+            ],
+            [
+              {
+                "text": "Mannequin"
+              }
+            ],
+            [
+              {
+                "text": "Mirror"
+              }
+            ],
+            [
+              {
+                "text": "Obelisk"
+              }
+            ],
+            [
+              {
+                "text": "Oversize cake"
+              }
+            ],
+            [
+              {
+                "text": "Panel of levers"
+              }
+            ],
+            [
+              {
+                "text": "Pile of bones"
+              }
+            ],
+            [
+              {
+                "text": "Potted plant"
+              }
+            ],
+            [
+              {
+                "text": "Row of books"
+              }
+            ],
+            [
+              {
+                "text": "Sarcophagus"
+              }
+            ],
+            [
+              {
+                "text": "Sculpture"
+              }
+            ],
+            [
+              {
+                "text": "Ship's wheel"
+              }
+            ],
+            [
+              {
+                "text": "Sign"
+              }
+            ],
+            [
+              {
+                "text": "Stalagmite"
+              }
+            ],
+            [
+              {
+                "text": "Stump"
+              }
+            ],
+            [
+              {
+                "text": "Table"
+              }
+            ],
+            [
+              {
+                "text": "Tapestry"
+              }
+            ],
+            [
+              {
+                "text": "Taxidermy"
+              }
+            ],
+            [
+              {
+                "text": "Throne"
+              }
+            ],
+            [
+              {
+                "text": "Topiary"
+              }
+            ],
+            [
+              {
+                "text": "Weapon rack"
+              }
+            ]
+          ],
+          "id": "p215-7",
+          "sourcePage": 215
+        },
+        {
+          "kind": "image",
+          "alt": "Mimic",
+          "src": "/images/books/mm-2025-en/art/215-1.webp",
+          "width": 896,
+          "height": 1143,
+          "zoom": true,
+          "caption": "Mimic — Mark Zug",
+          "id": "p215-8",
+          "sourcePage": 215
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Mimic"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Medium Monstrosity, Neutral",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "12   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+3 (13)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "58 (9d8 + 18)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "20 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "17",
+                  "+3",
+                  "+3"
+                ],
+                [
+                  "DEX",
+                  "12",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "CON",
+                  "15",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "INT",
+                  "5",
+                  "-3",
+                  "-3"
+                ],
+                [
+                  "WIS",
+                  "13",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "CHA",
+                  "8",
+                  "-1",
+                  "-1"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Stealth +5"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Immunities ",
+                  "bold": true
+                },
+                {
+                  "text": "Acid; Prone"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Darkvision 60 ft., Passive Perception 11"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "—"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "2 (XP 450 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Adhesive (Object Form Only). ",
+                  "bold": true
+                },
+                {
+                  "text": "The mimic adheres to anything that touches it. A Huge or smaller creature adhered to the mimic has the Grappled condition (escape DC 13). Ability checks made to escape this grapple have Disadvantage."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Bite. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +5 (with Advantage if the target is Grappled by the mimic), reach 5 ft. Hit: 7 (1d8 + 3) Piercing damage—or 12 (2d8 + 3) Piercing damage if the target is Grappled by the mimic—plus 4 (1d8) Acid damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Pseudopod. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 7 (1d8 + 3) Bludgeoning damage plus 4 (1d8) Acid damage. If the target is a Large or smaller creature, it has the Grappled condition (escape DC 13). Ability checks made to escape this grapple have Disadvantage."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Bonus Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Shape-Shift. ",
+                  "bold": true
+                },
+                {
+                  "text": "The mimic shape-shifts to resemble a Medium or Small object while retaining its game statistics, or it returns to its true blob form. Any equipment it is wearing or carrying isn't transformed."
+                }
+              ]
+            }
+          ],
+          "id": "p215-9",
+          "sourcePage": 215
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Мимик",
+              "link": "/bestiary/?q=Mimic%20XMM#bestiary-mimic-xmm"
+            }
+          ],
+          "id": "p215-10",
+          "sourcePage": 215
+        }
+      ]
+    },
+    {
+      "number": 216,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Mind Flayers"
+            }
+          ],
+          "id": "p216-1",
+          "sourcePage": 216
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Brain-Eating Underdark Tyrants",
+              "italic": true
+            }
+          ],
+          "id": "p216-2",
+          "sourcePage": 216
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Habitat: ",
+              "bold": true
+            },
+            {
+              "text": "Underdark"
+            }
+          ],
+          "id": "p216-3",
+          "sourcePage": 216
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Treasure: ",
+              "bold": true
+            },
+            {
+              "text": "Arcana"
+            }
+          ],
+          "id": "p216-4",
+          "sourcePage": 216
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Scattered survivors of a world-ruining, multiversal empire, mind flayers lurk in secret conclaves hidden deep within Material Plane worlds. Within their alien sanctuaries, these wicked masterminds—also known as illithids—reshape the Underdark and its inhabitants to serve their unfathomable whims. Mind flayers are feared for their psionic powers, which allow them to stun and control other creatures, and for their horrific method of feeding: using their four slimy tentacles to extract the brains of their victims."
+            }
+          ],
+          "id": "p216-5",
+          "sourcePage": 216
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Mind flayers are infamous plotters and manipulators, concocting plans that reach beyond their subterranean realms. Aside from using their psionic powers to control others, mind flayers often experiment with their own bizarre life cycles, implanting other creatures with illithid young to create unnatural servants. Creatures such as grimlocks and intellect devourers result from mind flayers' biological tampering, while other Underdark-dwelling monsters—including kuo-toa, quaggoths, and troglodytes—often serve illithid masters. Githyanki and githzerai have a long adversarial history with mind flayers and bear the scars of illithid manipulation."
+            }
+          ],
+          "id": "p216-6",
+          "sourcePage": 216
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Mind Flayer Colonies"
+            }
+          ],
+          "id": "p216-7",
+          "sourcePage": 216
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Mind flayers work as lone schemers, in mysterious cabals, or as part of worlds-spanning illithid conspiracies. In groups, mind flayers work toward bizarre agendas organized by an elder brain—a massive, brain-like being with incredible psionic powers. Without such a leader, groups of mind flayers fall to self-destructive squabbling. Roll on or choose a result from the Mind Flayer Machinations table to inspire an illithid conclave's plots."
+            }
+          ],
+          "id": "p216-8",
+          "sourcePage": 216
+        },
+        {
+          "kind": "table",
+          "caption": "Mind Flayer Machinations",
+          "headers": [
+            "1d6",
+            "The Mind Flayer Colony Seeks To..."
+          ],
+          "rows": [
+            [
+              "1",
+              "Blot out the sun so their Underdark-dwelling servants can invade the surface."
+            ],
+            [
+              "2",
+              "Create a new monstrous fusion between mind flayers and a legendary monster."
+            ],
+            [
+              "3",
+              "Forge a psionic network uniting illithid colonies."
+            ],
+            [
+              "4",
+              "Replace world leaders with intellect devourers."
+            ],
+            [
+              "5",
+              "Restore a vessel to travel through Wildspace."
+            ],
+            [
+              "6",
+              "Sacrifice the mental energy of a planet's populace to take control of a githyanki bastion."
+            ]
+          ],
+          "id": "p216-9",
+          "sourcePage": 216
+        },
+        {
+          "kind": "image",
+          "alt": "Mind Flayers",
+          "src": "/images/books/mm-2025-en/art/216-1.webp",
+          "width": 496,
+          "height": 1360,
+          "zoom": true,
+          "caption": "Mind Flayers — Michael Broussard",
+          "id": "p216-10",
+          "sourcePage": 216
+        }
+      ]
+    }
+  ]
+}

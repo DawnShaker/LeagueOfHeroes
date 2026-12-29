@@ -749,14 +749,6 @@
           ],
           "rows": [
             [
-              "Простое рукопашное оружие",
-              "",
-              "",
-              "",
-              "",
-              ""
-            ],
-            [
               "Дубинка [Club]",
               "1к4 дробящий",
               "Лёгкое",
@@ -835,15 +827,23 @@
               "Изнурение",
               "3 фнт.",
               "1 зм"
-            ],
-            [
-              "Простое дальнобойное оружие",
-              "",
-              "",
-              "",
-              "",
-              ""
-            ],
+            ]
+          ],
+          "id": "p207-2",
+          "sourcePage": 207,
+          "caption": "Простое рукопашное оружие"
+        },
+        {
+          "kind": "table",
+          "headers": [
+            "Название",
+            "Урон",
+            "Свойства",
+            "Приём",
+            "Вес",
+            "Цена"
+          ],
+          "rows": [
             [
               "Дротик [Dart]",
               "1к4 колющий",
@@ -875,15 +875,23 @@
               "Замедление",
               "—",
               "1 см"
-            ],
-            [
-              "Воинское рукопашное оружие",
-              "",
-              "",
-              "",
-              "",
-              ""
-            ],
+            ]
+          ],
+          "id": "p207-3",
+          "sourcePage": 207,
+          "caption": "Простое дальнобойное оружие"
+        },
+        {
+          "kind": "table",
+          "headers": [
+            "Название",
+            "Урон",
+            "Свойства",
+            "Приём",
+            "Вес",
+            "Цена"
+          ],
+          "rows": [
             [
               "Боевой топор [Battleaxe]",
               "1к8 рубящий",
@@ -1027,15 +1035,23 @@
               "Замедление",
               "3 фнт.",
               "2 зм"
-            ],
-            [
-              "Воинское дальнобойное оружие",
-              "",
-              "",
-              "",
-              "",
-              ""
-            ],
+            ]
+          ],
+          "id": "p207-4",
+          "sourcePage": 207,
+          "caption": "Воинское рукопашное оружие"
+        },
+        {
+          "kind": "table",
+          "headers": [
+            "Название",
+            "Урон",
+            "Свойства",
+            "Приём",
+            "Вес",
+            "Цена"
+          ],
+          "rows": [
             [
               "Духовая трубка [Blowgun]",
               "1 колющий",
@@ -1085,8 +1101,9 @@
               "250 зм"
             ]
           ],
-          "id": "p207-2",
-          "sourcePage": 207
+          "id": "p207-5",
+          "sourcePage": 207,
+          "caption": "Воинское дальнобойное оружие"
         }
       ]
     },
@@ -1096,84 +1113,24 @@
         {
           "kind": "image",
           "src": "/images/books/phb-2024-ru/page-208-6c2b157e5b.webp",
-          "alt": "Иллюстрация к разделу «Монеты и оружие».",
+          "alt": "Простое рукопашное оружие.",
           "width": 1101,
           "height": 931,
-          "smallSrc": "/images/books/phb-2024-ru/page-208-6c2b157e5b-640.webp",
-          "smallWidth": 640,
           "id": "p208-1",
-          "sourcePage": 208
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Художники: Художники: Polar Engine, John Grello, Michael Broussard"
-            }
-          ],
-          "id": "p208-2",
-          "sourcePage": 208
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Polar Engine, John Grello, Michael Broussard"
-            }
-          ],
-          "id": "p208-3",
-          "sourcePage": 208
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Простое рукопашное оружие."
-            }
-          ],
-          "id": "p208-4",
-          "sourcePage": 208
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Оригинал"
-            }
-          ],
-          "id": "p208-5",
-          "sourcePage": 208
+          "sourcePage": 208,
+          "caption": "Простое рукопашное оружие. Художники: Polar Engine, John Grello, Michael Broussard",
+          "zoom": true
         },
         {
           "kind": "image",
           "src": "/images/books/phb-2024-ru/page-208-877146b0be.webp",
-          "alt": "Иллюстрация к разделу «Монеты и оружие».",
+          "alt": "Простое дальнобойное оружие.",
           "width": 1135,
           "height": 573,
-          "smallSrc": "/images/books/phb-2024-ru/page-208-877146b0be-640.webp",
-          "smallWidth": 640,
           "id": "p208-6",
-          "sourcePage": 208
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Простое дальнобойное оружие."
-            }
-          ],
-          "id": "p208-7",
-          "sourcePage": 208
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Оригинал"
-            }
-          ],
-          "id": "p208-8",
-          "sourcePage": 208
+          "sourcePage": 208,
+          "caption": "Простое дальнобойное оружие. Художники: Polar Engine, John Grello, Michael Broussard",
+          "zoom": true
         }
       ]
     },
@@ -1183,64 +1140,24 @@
         {
           "kind": "image",
           "src": "/images/books/phb-2024-ru/page-209-da91961fc1.webp",
-          "alt": "Иллюстрация к разделу «Монеты и оружие».",
+          "alt": "Воинское рукопашное оружие.",
           "width": 1082,
           "height": 1003,
-          "smallSrc": "/images/books/phb-2024-ru/page-209-da91961fc1-640.webp",
-          "smallWidth": 640,
           "id": "p209-1",
-          "sourcePage": 209
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Воинское рукопашное оружие."
-            }
-          ],
-          "id": "p209-2",
-          "sourcePage": 209
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Оригинал"
-            }
-          ],
-          "id": "p209-3",
-          "sourcePage": 209
+          "sourcePage": 209,
+          "caption": "Воинское рукопашное оружие. Художники: Polar Engine, John Grello, Michael Broussard",
+          "zoom": true
         },
         {
           "kind": "image",
           "src": "/images/books/phb-2024-ru/page-209-8cb5f75d0b.webp",
-          "alt": "Иллюстрация к разделу «Монеты и оружие».",
+          "alt": "Воинское дальнобойное оружие.",
           "width": 1082,
           "height": 609,
-          "smallSrc": "/images/books/phb-2024-ru/page-209-8cb5f75d0b-640.webp",
-          "smallWidth": 640,
           "id": "p209-4",
-          "sourcePage": 209
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Воинское дальнобойное оружие."
-            }
-          ],
-          "id": "p209-5",
-          "sourcePage": 209
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Оригинал"
-            }
-          ],
-          "id": "p209-6",
-          "sourcePage": 209
+          "sourcePage": 209,
+          "caption": "Воинское дальнобойное оружие. Художники: Polar Engine, John Grello, Michael Broussard",
+          "zoom": true
         }
       ]
     },
@@ -1248,117 +1165,37 @@
       "number": 210,
       "blocks": [
         {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Художники: Художники: Polar Engine"
-            }
-          ],
-          "id": "p210-1",
-          "sourcePage": 210
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Polar Engine"
-            }
-          ],
-          "id": "p210-2",
-          "sourcePage": 210
-        },
-        {
           "kind": "image",
           "src": "/images/books/phb-2024-ru/page-210-3f7ee70724.webp",
-          "alt": "Иллюстрация к разделу «Монеты и оружие».",
+          "alt": "Лёгкие доспехи и щиты.",
           "width": 1060,
           "height": 330,
-          "smallSrc": "/images/books/phb-2024-ru/page-210-3f7ee70724-640.webp",
-          "smallWidth": 640,
           "id": "p210-3",
-          "sourcePage": 210
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Лёгкие доспехи и щиты."
-            }
-          ],
-          "id": "p210-4",
-          "sourcePage": 210
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Оригинал"
-            }
-          ],
-          "id": "p210-5",
-          "sourcePage": 210
+          "sourcePage": 210,
+          "caption": "Лёгкие доспехи и щиты. Художник: Polar Engine",
+          "zoom": true
         },
         {
           "kind": "image",
           "src": "/images/books/phb-2024-ru/page-210-72347c0072.webp",
-          "alt": "Иллюстрация к разделу «Монеты и оружие».",
+          "alt": "Средние доспехи.",
           "width": 1060,
           "height": 424,
-          "smallSrc": "/images/books/phb-2024-ru/page-210-72347c0072-640.webp",
-          "smallWidth": 640,
           "id": "p210-6",
-          "sourcePage": 210
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Средние доспехи."
-            }
-          ],
-          "id": "p210-7",
-          "sourcePage": 210
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Оригинал"
-            }
-          ],
-          "id": "p210-8",
-          "sourcePage": 210
+          "sourcePage": 210,
+          "caption": "Средние доспехи. Художник: Polar Engine",
+          "zoom": true
         },
         {
           "kind": "image",
           "src": "/images/books/phb-2024-ru/page-210-5b44661aa4.webp",
-          "alt": "Иллюстрация к разделу «Монеты и оружие».",
+          "alt": "Тяжёлые доспехи.",
           "width": 1060,
           "height": 672,
-          "smallSrc": "/images/books/phb-2024-ru/page-210-5b44661aa4-640.webp",
-          "smallWidth": 640,
           "id": "p210-9",
-          "sourcePage": 210
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Тяжёлые доспехи."
-            }
-          ],
-          "id": "p210-10",
-          "sourcePage": 210
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Оригинал"
-            }
-          ],
-          "id": "p210-11",
-          "sourcePage": 210
+          "sourcePage": 210,
+          "caption": "Тяжёлые доспехи. Художник: Polar Engine",
+          "zoom": true
         }
       ]
     }

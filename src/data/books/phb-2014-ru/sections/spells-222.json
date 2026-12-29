@@ -1045,15 +1045,6 @@
       "number": 224,
       "blocks": [
         {
-          "kind": "image",
-          "src": "/images/books/phb-2014-ru/page-224-fc63161d0b.webp",
-          "alt": "Иллюстрация к разделу «Заклинания · Д».",
-          "width": 560,
-          "height": 1400,
-          "id": "p224-1",
-          "sourcePage": 224
-        },
-        {
           "kind": "paragraph",
           "spans": [
             {
@@ -1061,6 +1052,15 @@
             }
           ],
           "id": "p224-2",
+          "sourcePage": 224
+        },
+        {
+          "kind": "image",
+          "src": "/images/books/phb-2014-ru/page-224-fc63161d0b.webp",
+          "alt": "Иллюстрация к разделу «Заклинания · Д».",
+          "width": 560,
+          "height": 1400,
+          "id": "p224-1",
           "sourcePage": 224
         },
         {

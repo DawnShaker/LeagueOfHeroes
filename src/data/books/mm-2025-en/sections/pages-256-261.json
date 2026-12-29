@@ -1,0 +1,2504 @@
+{
+  "id": "pages-256-261",
+  "title": "Red Dragons — Roc",
+  "description": "Древний красный дракон, Ремораз, Молодой ремораз, Ревенант, Кладбищенский ревенант, Преследующий ревенант, Птица рок",
+  "sourcePages": [
+    259,
+    260,
+    261,
+    262,
+    263,
+    264
+  ],
+  "group": "Существа от A до Z",
+  "bookId": "mm-2025-en",
+  "pages": [
+    {
+      "number": 259,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Adult Red Dragon"
+            }
+          ],
+          "id": "p259-1",
+          "sourcePage": 259
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Adult red dragons are tyrants that claim vast domains and might command armies of followers or significant magical resources. Red dragons rarely pay attention to the nations and claims of smaller creatures, and they might consider entire cities part of their realm. Most red dragons are inattentive rulers, though, spending decades focused on their own comforts, hoards, or magical concerns within their lairs. But when their attention returns to their territories, if they find matters not to their liking, whole lands might burn."
+            }
+          ],
+          "id": "p259-2",
+          "sourcePage": 259
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Ancient Red Dragon"
+            }
+          ],
+          "id": "p259-3",
+          "sourcePage": 259
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Ancient red dragons number among the most feared and destructive beings in the multiverse. Few can withstand the wrath of an ancient red dragon that turns its mind toward devastation. These dragons' greed matches their ruinous potential, and they collect vast hoards studded with storied treasures and magic items. Their lairs frequently tap into volcanic depths and might pierce other planes of existence, bringing servants from the Elemental Plane of Fire or the Lower Planes into their service."
+            }
+          ],
+          "id": "p259-4",
+          "sourcePage": 259
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Red Dragon Lairs"
+            }
+          ],
+          "id": "p259-5",
+          "sourcePage": 259
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Red dragons make their lairs in smoldering, unapproachable places such as volcanic mountains, burning wastelands, and ruins they've stolen from other creatures."
+            }
+          ],
+          "id": "p259-6",
+          "sourcePage": 259
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "The region containing an adult or ancient red dragon's lair is warped by its presence, creating the following effects:"
+            }
+          ],
+          "id": "p259-7",
+          "sourcePage": 259
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Burning Heat. ",
+              "bold": true
+            },
+            {
+              "text": "The area within 1 mile of the lair is an area of extreme heat. A burning creature or object takes an additional 1d4 Fire damage at the start of each of its turns."
+            }
+          ],
+          "id": "p259-8",
+          "sourcePage": 259
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Smoldering Haze. ",
+              "bold": true
+            },
+            {
+              "text": "The area within 1 mile of the lair is Lightly Obscured with clouds of ash. Whenever a creature other than the dragon or one of its allies finishes a Long Rest in that area, that creature must succeed on a DC 15 Constitution saving throw or have the Poisoned condition for 1 hour."
+            }
+          ],
+          "id": "p259-9",
+          "sourcePage": 259
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "If the dragon dies or moves its lair elsewhere, these effects end immediately."
+            }
+          ],
+          "id": "p259-10",
+          "sourcePage": 259
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Ancient Red Dragon"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Gargantuan Dragon (Chromatic), Chaotic Evil",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "22   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+14 (24)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "507 (26d20 + 234)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "40 ft., Climb 40 ft., Fly 80 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "30",
+                  "+10",
+                  "+10"
+                ],
+                [
+                  "DEX",
+                  "10",
+                  "+0",
+                  "+7"
+                ],
+                [
+                  "CON",
+                  "29",
+                  "+9",
+                  "+9"
+                ],
+                [
+                  "INT",
+                  "18",
+                  "+4",
+                  "+4"
+                ],
+                [
+                  "WIS",
+                  "15",
+                  "+2",
+                  "+9"
+                ],
+                [
+                  "CHA",
+                  "27",
+                  "+8",
+                  "+8"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Perception +16, Stealth +7"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Immunities ",
+                  "bold": true
+                },
+                {
+                  "text": "Fire"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Blindsight 60 ft., Darkvision 120 ft., Passive Perception 26"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Common, Draconic"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "24 (XP 62000, or 75000 in Lair · PB +7)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Legendary Resistance (4/Day, or 5/Day in Lair). ",
+                  "bold": true
+                },
+                {
+                  "text": "If the dragon fails a saving throw, it can choose to succeed instead."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The dragon makes three Rend attacks. It can replace one attack with a use of Spellcasting to cast Scorching Ray (level 3 version)."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Rend. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +17, reach 15 ft. Hit: 19 (2d8 + 10) Slashing damage plus 10 (3d6) Fire damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Fire Breath (Recharge 5–6). ",
+                  "bold": true
+                },
+                {
+                  "text": "Dexterity Saving Throw: DC 24, each creature in a 90-foot Cone. Failure: 91 (26d6) Fire damage. Success: Half damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Spellcasting. ",
+                  "bold": true
+                },
+                {
+                  "text": "The dragon casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 23, +15 to hit with spell attacks):"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "At Will: ",
+                  "bold": true
+                },
+                {
+                  "text": "Command (level 2 version), Detect Magic, Scorching Ray (level 3 version)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "1/Day Each: ",
+                  "bold": true
+                },
+                {
+                  "text": "Fireball (level 6 version), Scrying"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Legendary Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Legendary Action Uses: ",
+                  "bold": true
+                },
+                {
+                  "text": "3 (4 in Lair). Immediately after another creature’s turn, the monster can expend a use to take one of the following actions. The monster regains all expended uses at the start of each of its turns."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Commanding Presence. ",
+                  "bold": true
+                },
+                {
+                  "text": "The dragon uses Spellcasting to cast Command (level 2 version). The dragon can't take this action again until the start of its next turn."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Fiery Rays. ",
+                  "bold": true
+                },
+                {
+                  "text": "The dragon uses Spellcasting to cast Scorching Ray (level 3 version). The dragon can't take this action again until the start of its next turn."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Pounce. ",
+                  "bold": true
+                },
+                {
+                  "text": "The dragon moves up to half its Speed, and it makes one Rend attack."
+                }
+              ]
+            }
+          ],
+          "id": "p259-11",
+          "sourcePage": 259
+        },
+        {
+          "kind": "paragraph",
+          "id": "p259-12",
+          "sourcePage": 259,
+          "spans": [
+            {
+              "text": "Эррата 5.5e",
+              "link": "https://www.dndbeyond.com/sources/dnd/sae/monster-manual",
+              "bold": true
+            },
+            {
+              "text": " · Древний красный дракон. Fireball и Scrying можно применить по одному разу в день каждое."
+            }
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Древний красный дракон",
+              "link": "/bestiary/?q=Ancient%20Red%20Dragon%20XMM#bestiary-ancient-red-dragon-xmm"
+            }
+          ],
+          "id": "p259-13",
+          "sourcePage": 259
+        }
+      ]
+    },
+    {
+      "number": 260,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Red Dragon"
+            }
+          ],
+          "id": "p260-1",
+          "sourcePage": 260
+        },
+        {
+          "kind": "image",
+          "alt": "Red Dragon",
+          "src": "/images/books/mm-2025-en/art/260-1.webp",
+          "width": 1023,
+          "height": 1360,
+          "zoom": true,
+          "caption": "Even the bravest souls flee the onslaught of an ancient red dragon — Joshua Raphael",
+          "id": "p260-2",
+          "sourcePage": 260
+        }
+      ]
+    },
+    {
+      "number": 261,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Remorhazes"
+            }
+          ],
+          "id": "p261-1",
+          "sourcePage": 261
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Super-Heated Arctic Arthropods",
+              "italic": true
+            }
+          ],
+          "id": "p261-2",
+          "sourcePage": 261
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Habitat: ",
+              "bold": true
+            },
+            {
+              "text": "Arctic"
+            }
+          ],
+          "id": "p261-3",
+          "sourcePage": 261
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Treasure: ",
+              "bold": true
+            },
+            {
+              "text": "None"
+            }
+          ],
+          "id": "p261-4",
+          "sourcePage": 261
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Remorhazes are centipede-like terrors that burrow through snow and ice to ambush smaller creatures that trespass in their frozen territories."
+            }
+          ],
+          "id": "p261-5",
+          "sourcePage": 261
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Young Remorhaz"
+            }
+          ],
+          "id": "p261-6",
+          "sourcePage": 261
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Young remorhazes scorch and consume any creatures they can chase down and overwhelm."
+            }
+          ],
+          "id": "p261-7",
+          "sourcePage": 261
+        },
+        {
+          "kind": "image",
+          "alt": "Remorhazes",
+          "src": "/images/books/mm-2025-en/art/261-1.webp",
+          "width": 895,
+          "height": 1093,
+          "zoom": true,
+          "caption": "Young Remorhaz",
+          "id": "p261-8",
+          "sourcePage": 261
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Young Remorhaz"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Large Monstrosity, Unaligned",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "14   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+1 (11)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "93 (11d10 + 33)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "30 ft., Burrow 20 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "18",
+                  "+4",
+                  "+4"
+                ],
+                [
+                  "DEX",
+                  "13",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "CON",
+                  "17",
+                  "+3",
+                  "+3"
+                ],
+                [
+                  "INT",
+                  "3",
+                  "-4",
+                  "-4"
+                ],
+                [
+                  "WIS",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "CHA",
+                  "4",
+                  "-3",
+                  "-3"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Immunities ",
+                  "bold": true
+                },
+                {
+                  "text": "Cold, Fire"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Darkvision 60 ft., Tremorsense 60 ft., Passive Perception 10"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "—"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "5 (XP 1800 · PB +3)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Heat Aura. ",
+                  "bold": true
+                },
+                {
+                  "text": "At the end of each of the remorhaz's turns, each creature in a 5-foot Emanation originating from the remorhaz takes 11 (2d10) Fire damage."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Bite. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +7, reach 5 ft. Hit: 15 (2d10 + 4) Piercing damage plus 13 (3d8) Fire damage."
+                }
+              ]
+            }
+          ],
+          "id": "p261-9",
+          "sourcePage": 261
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Молодой ремораз",
+              "link": "/bestiary/?q=Young%20Remorhaz%20XMM#bestiary-young-remorhaz-xmm"
+            }
+          ],
+          "id": "p261-10",
+          "sourcePage": 261
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Remorhaz"
+            }
+          ],
+          "id": "p261-11",
+          "sourcePage": 261
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Full-grown remorhazes are single-minded ambush predators. They attempt to bite prey and trap it against their searing bodies, then swallow their meal whole. Remorhazes eat as much as they can, since they might go months without feeding."
+            }
+          ],
+          "id": "p261-12",
+          "sourcePage": 261
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Remorhaz"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Huge Monstrosity, Unaligned",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "17   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+5 (15)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "195 (17d12 + 85)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "40 ft., Burrow 30 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "24",
+                  "+7",
+                  "+7"
+                ],
+                [
+                  "DEX",
+                  "13",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "CON",
+                  "21",
+                  "+5",
+                  "+5"
+                ],
+                [
+                  "INT",
+                  "4",
+                  "-3",
+                  "-3"
+                ],
+                [
+                  "WIS",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "CHA",
+                  "5",
+                  "-3",
+                  "-3"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Immunities ",
+                  "bold": true
+                },
+                {
+                  "text": "Cold, Fire"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Darkvision 60 ft., Tremorsense 60 ft., Passive Perception 10"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "—"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "11 (XP 7200 · PB +4)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Heat Aura. ",
+                  "bold": true
+                },
+                {
+                  "text": "At the end of each of the remorhaz's turns, each creature in a 5-foot Emanation originating from the remorhaz takes 16 (3d10) Fire damage."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Bite. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +11, reach 10 ft. Hit: 18 (2d10 + 7) Piercing damage plus 14 (4d6) Fire damage. If the target is a Large or smaller creature, it has the Grappled condition (escape DC 17), and it has the Restrained condition until the grapple ends."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Bonus Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Swallow. ",
+                  "bold": true
+                },
+                {
+                  "text": "Strength Saving Throw: DC 19, one Large or smaller creature Grappled by the remorhaz (it can have up to two creatures swallowed at a time). Failure: The target is swallowed by the remorhaz, and the Grappled condition ends. A swallowed creature has the Blinded and Restrained conditions, it has Total Cover against attacks and other effects outside the remorhaz, and it takes 10 (3d6) Acid damage plus 10 (3d6) Fire damage at the start of each of the remorhaz's turns."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "If the remorhaz takes 30 damage or more on a single turn from a creature inside it, the remorhaz must succeed on a DC 15 Constitution saving throw at the end of that turn or regurgitate all swallowed creatures, each of which falls in a space within 5 feet of the remorhaz and has the Prone condition. If the remorhaz dies, any swallowed creature no longer has the Restrained condition and can escape from the corpse by using 15 feet of movement, exiting Prone."
+                }
+              ]
+            }
+          ],
+          "id": "p261-13",
+          "sourcePage": 261
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Ремораз",
+              "link": "/bestiary/?q=Remorhaz%20XMM#bestiary-remorhaz-xmm"
+            }
+          ],
+          "id": "p261-14",
+          "sourcePage": 261
+        }
+      ]
+    },
+    {
+      "number": 262,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Revenants"
+            }
+          ],
+          "id": "p262-1",
+          "sourcePage": 262
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Vengeance from beyond the Grave",
+              "italic": true
+            }
+          ],
+          "id": "p262-2",
+          "sourcePage": 262
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Habitat: ",
+              "bold": true
+            },
+            {
+              "text": "Forest, Swamp, Urban"
+            }
+          ],
+          "id": "p262-3",
+          "sourcePage": 262
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Treasure: ",
+              "bold": true
+            },
+            {
+              "text": "Any"
+            }
+          ],
+          "id": "p262-4",
+          "sourcePage": 262
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Wrathful spirits bent on revenge, revenants possess corpses and other materials, using them to seek justice or vent their rage on those who wronged them. Revenants refuse to rest until those they seek to punish are no more. If their bodies are destroyed, revenants claim new forms and continue their ruthless quests."
+            }
+          ],
+          "id": "p262-5",
+          "sourcePage": 262
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Revenant"
+            }
+          ],
+          "id": "p262-6",
+          "sourcePage": 262
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Revenants possess the bodies they had in life, using them to hunt down their killers. If their bodies are destroyed, they take control of new bodies that gradually change to resemble the revenants' original forms."
+            }
+          ],
+          "id": "p262-7",
+          "sourcePage": 262
+        },
+        {
+          "kind": "image",
+          "alt": "Revenants",
+          "src": "/images/books/mm-2025-en/art/262-1.webp",
+          "width": 904,
+          "height": 1292,
+          "zoom": true,
+          "caption": "Revenant Followed by a Graveyard Revenant — Cristi Balanescu",
+          "id": "p262-8",
+          "sourcePage": 262
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Revenant"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Medium Undead, Neutral",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "13   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+2 (12)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "127 (15d8 + 60)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "30 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "18",
+                  "+4",
+                  "+7"
+                ],
+                [
+                  "DEX",
+                  "14",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "CON",
+                  "18",
+                  "+4",
+                  "+7"
+                ],
+                [
+                  "INT",
+                  "13",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "WIS",
+                  "16",
+                  "+3",
+                  "+6"
+                ],
+                [
+                  "CHA",
+                  "18",
+                  "+4",
+                  "+7"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Resistances ",
+                  "bold": true
+                },
+                {
+                  "text": "Necrotic, Psychic"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Immunities ",
+                  "bold": true
+                },
+                {
+                  "text": "Poison; Charmed, Exhaustion, Frightened, Paralyzed, Poisoned, Stunned"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Darkvision 60 ft., Passive Perception 13"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Common plus one other language"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "5 (XP 1800 · PB +3)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Regeneration. ",
+                  "bold": true
+                },
+                {
+                  "text": "The revenant regains 10 Hit Points at the start of each of its turns. If the revenant takes Fire or Radiant damage, this trait doesn't function at the start of its next turn. Its body is destroyed only if it starts its turn with 0 Hit Points and doesn't regenerate."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Undead Restoration. ",
+                  "bold": true
+                },
+                {
+                  "text": "If the revenant dies, it revives 24 hours later in a different body unless Dispel Evil and Good is cast on its corpse. If it revives, it animates a Humanoid corpse elsewhere on the same plane of existence; it now looks different but uses the same stat block and returns with all its Hit Points."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The revenant uses Vengeful Glare and makes two Slam attacks."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Slam. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +7, reach 5 ft. Hit: 11 (2d6 + 4) Necrotic damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Vengeful Glare. ",
+                  "bold": true
+                },
+                {
+                  "text": "Wisdom Saving Throw: DC 15, one creature the revenant can see within 30 feet. Failure: The target has the Frightened condition and repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically. If the Frightened target is cursed by the revenant (see Vow of Revenge), the target also has the Paralyzed condition for the duration."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Bonus Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Vow of Revenge (1/Day). ",
+                  "bold": true
+                },
+                {
+                  "text": "The revenant curses one creature it can see within 30 feet of itself. The revenant knows the distance to and direction of the cursed target, even if it is on a different plane of existence. The curse ends on the target if the revenant uses this Bonus Action on a different creature."
+                }
+              ]
+            }
+          ],
+          "id": "p262-9",
+          "sourcePage": 262
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Ревенант",
+              "link": "/bestiary/?q=Revenant%20XMM#bestiary-revenant-xmm"
+            }
+          ],
+          "id": "p262-10",
+          "sourcePage": 262
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Graveyard Revenant"
+            }
+          ],
+          "id": "p262-11",
+          "sourcePage": 262
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Graveyard revenants possess dozens of bodies that combine to form grotesque masses. They take revenge on those responsible for mass deaths or institutions that callously ruin lives."
+            }
+          ],
+          "id": "p262-12",
+          "sourcePage": 262
+        }
+      ]
+    },
+    {
+      "number": 263,
+      "blocks": [
+        {
+          "kind": "image",
+          "alt": "Revenants",
+          "src": "/images/books/mm-2025-en/art/263-1.webp",
+          "width": 896,
+          "height": 819,
+          "zoom": true,
+          "caption": "Haunting Revenant",
+          "id": "p263-1",
+          "sourcePage": 263
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Graveyard Revenant"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Huge Undead, Neutral",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "14   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+2 (12)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "161 (14d12 + 70)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "40 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "20",
+                  "+5",
+                  "+8"
+                ],
+                [
+                  "DEX",
+                  "14",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "CON",
+                  "20",
+                  "+5",
+                  "+8"
+                ],
+                [
+                  "INT",
+                  "13",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "WIS",
+                  "16",
+                  "+3",
+                  "+6"
+                ],
+                [
+                  "CHA",
+                  "18",
+                  "+4",
+                  "+7"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Resistances ",
+                  "bold": true
+                },
+                {
+                  "text": "Necrotic, Psychic"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Immunities ",
+                  "bold": true
+                },
+                {
+                  "text": "Poison; Charmed, Exhaustion, Frightened, Paralyzed, Petrified, Poisoned, Stunned, Unconscious"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Darkvision 120 ft., Passive Perception 13"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Common plus two other languages"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "7 (XP 2900 · PB +3)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Undead Restoration. ",
+                  "bold": true
+                },
+                {
+                  "text": "If the revenant dies, it revives 24 hours later unless Dispel Evil and Good is cast on its remains. If it revives, it animates another group of corpses elsewhere on the same plane of existence; it now looks different but uses the same stat block and returns with all its Hit Points."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The revenant makes two Suffocate attacks."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Suffocate. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +8, reach 10 ft. Hit: 10 (1d10 + 5) Bludgeoning damage plus 10 (3d6) Necrotic damage. If the target is a Large or smaller creature, it has the Grappled condition (escape DC 15). Until the grapple ends, the target is suffocating. The revenant can have up to two targets Grappled in this way at a time."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Haunting Glare (Recharge 5–6). ",
+                  "bold": true
+                },
+                {
+                  "text": "Wisdom Saving Throw: DC 15, each creature in a 30-foot Emanation originating from the revenant. Failure: The target has the Paralyzed condition and repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically."
+                }
+              ]
+            }
+          ],
+          "id": "p263-2",
+          "sourcePage": 263
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Кладбищенский ревенант",
+              "link": "/bestiary/?q=Graveyard%20Revenant%20XMM#bestiary-graveyard-revenant-xmm"
+            }
+          ],
+          "id": "p263-3",
+          "sourcePage": 263
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Haunting Revenant"
+            }
+          ],
+          "id": "p263-4",
+          "sourcePage": 263
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Haunting revenants possess ruins and forsaken places connected with their deaths—such as abandoned buildings, wrecked ships, or junk heaps. These revenants lurk in plain sight, waiting for their foes to near, then trap their victims within their massive bodies. Those inside a revenant might be battered by animate furnishings or more unsettling manifestations of the revenant's hatred."
+            }
+          ],
+          "id": "p263-5",
+          "sourcePage": 263
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "The places haunting revenants lurk swiftly gain infamous reputations."
+            }
+          ],
+          "id": "p263-6",
+          "sourcePage": 263
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Haunting Revenant"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Gargantuan Undead, Neutral",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "20   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+5 (15)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "203 (14d20 + 56)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "30 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "20",
+                  "+5",
+                  "+5"
+                ],
+                [
+                  "DEX",
+                  "12",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "CON",
+                  "18",
+                  "+4",
+                  "+8"
+                ],
+                [
+                  "INT",
+                  "16",
+                  "+3",
+                  "+3"
+                ],
+                [
+                  "WIS",
+                  "18",
+                  "+4",
+                  "+8"
+                ],
+                [
+                  "CHA",
+                  "20",
+                  "+5",
+                  "+5"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Resistances ",
+                  "bold": true
+                },
+                {
+                  "text": "Necrotic, Psychic"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Immunities ",
+                  "bold": true
+                },
+                {
+                  "text": "Poison; Charmed, Exhaustion, Frightened, Grappled, Paralyzed, Petrified, Poisoned, Prone, Restrained, Unconscious"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Truesight 60 ft., Passive Perception 14"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Common plus two other languages"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "10 (XP 5900 · PB +4)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Haunted Zone. ",
+                  "bold": true
+                },
+                {
+                  "text": "Constitution Saving Throw: DC 17, any creature that casts a spell while inside the revenant's space. Failure: The spell fails and is wasted."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Undead Restoration. ",
+                  "bold": true
+                },
+                {
+                  "text": "If the revenant dies, it revives 24 hours later unless Dispel Evil and Good is cast on its remains. If it revives, it animates another Gargantuan object or structure elsewhere on the same plane of existence; it now looks different but uses the same stat block and returns with all its Hit Points."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The revenant makes two Object Slam attacks and uses Invitation."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Object Slam. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee or Ranged Attack Roll: +9 (with Advantage if the target is inside the revenant's space), reach 10 ft. or range 30/90 ft. Hit: 27 (5d8 + 5) Bludgeoning damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Invitation. ",
+                  "bold": true
+                },
+                {
+                  "text": "Charisma Saving Throw: DC 17, each creature in a 60-foot Cone. Failure: The target is teleported inside the revenant's space and swallowed. A swallowed creature has Total Cover against attacks and other effects outside the revenant."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "While the revenant has Hit Points, a swallowed creature can leave the revenant's space only by using magic that enables planar travel, such as the Plane Shift spell."
+                }
+              ]
+            }
+          ],
+          "id": "p263-7",
+          "sourcePage": 263
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Преследующий ревенант",
+              "link": "/bestiary/?q=Haunting%20Revenant%20XMM#bestiary-haunting-revenant-xmm"
+            }
+          ],
+          "id": "p263-8",
+          "sourcePage": 263
+        }
+      ]
+    },
+    {
+      "number": 264,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Roc"
+            }
+          ],
+          "id": "p264-1",
+          "sourcePage": 264
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Avian of Unbelievable Size",
+              "italic": true
+            }
+          ],
+          "id": "p264-2",
+          "sourcePage": 264
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Habitat: ",
+              "bold": true
+            },
+            {
+              "text": "Arctic, Coastal, Desert, Hill, Mountain"
+            }
+          ],
+          "id": "p264-3",
+          "sourcePage": 264
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Treasure: ",
+              "bold": true
+            },
+            {
+              "text": "Any"
+            }
+          ],
+          "id": "p264-4",
+          "sourcePage": 264
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Birds of prey of fantastic scale, rocs hunt over vast territories and can snatch whole elephants, whales, or wagons in their talons. They then carry their prey back to their remote nests, journeys that can take days and cover hundreds of miles."
+            }
+          ],
+          "id": "p264-5",
+          "sourcePage": 264
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Rocs nest amid remote heights. Their nests are typically littered with treasure and uneaten prey. Roll on or choose an option from the Roc Nest Remnants table to inspire what's in a roc's nest."
+            }
+          ],
+          "id": "p264-6",
+          "sourcePage": 264
+        },
+        {
+          "kind": "table",
+          "caption": "Roc Nest Remnants",
+          "headers": [
+            "1d6",
+            "The Roc's Nest Holds..."
+          ],
+          "rows": [
+            [
+              "1",
+              "The burial litter of a lost hero."
+            ],
+            [
+              "2",
+              "A caravan wagon full of trade goods."
+            ],
+            [
+              "3",
+              "A live elephant."
+            ],
+            [
+              "4",
+              "1d4 eggs larger than adult humans."
+            ],
+            [
+              "5",
+              "Someone marooned in the nest."
+            ],
+            [
+              "6",
+              "A statue of a knight riding a rearing steed."
+            ]
+          ],
+          "id": "p264-7",
+          "sourcePage": 264
+        },
+        {
+          "kind": "image",
+          "alt": "Roc",
+          "src": "/images/books/mm-2025-en/art/264-1.webp",
+          "width": 1360,
+          "height": 810,
+          "zoom": true,
+          "caption": "Roc — Alejandro Pacheco",
+          "id": "p264-8",
+          "sourcePage": 264
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Roc"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Gargantuan Monstrosity, Unaligned",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "15   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+8 (18)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "248 (16d20 + 80)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "20 ft., Fly 120 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "28",
+                  "+9",
+                  "+9"
+                ],
+                [
+                  "DEX",
+                  "10",
+                  "+0",
+                  "+4"
+                ],
+                [
+                  "CON",
+                  "20",
+                  "+5",
+                  "+5"
+                ],
+                [
+                  "INT",
+                  "3",
+                  "-4",
+                  "-4"
+                ],
+                [
+                  "WIS",
+                  "10",
+                  "+0",
+                  "+4"
+                ],
+                [
+                  "CHA",
+                  "9",
+                  "-1",
+                  "-1"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Perception +8"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Passive Perception 18"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "—"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "11 (XP 7200 · PB +4)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The roc makes two Beak attacks. It can replace one attack with a Talons attack."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Beak. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +13, reach 10 ft. Hit: 28 (3d12 + 9) Piercing damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Talons. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +13, reach 5 ft. Hit: 23 (4d6 + 9) Slashing damage. If the target is a Huge or smaller creature, it has the Grappled condition (escape DC 19) from both talons, and it has the Restrained condition until the grapple ends."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Bonus Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Swoop (Recharge 5–6). ",
+                  "bold": true
+                },
+                {
+                  "text": "If the roc has a creature Grappled, the roc flies up to half its Fly Speed without provoking Opportunity Attacks and drops that creature."
+                }
+              ]
+            }
+          ],
+          "id": "p264-9",
+          "sourcePage": 264
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Птица рок",
+              "link": "/bestiary/?q=Roc%20XMM#bestiary-roc-xmm"
+            }
+          ],
+          "id": "p264-10",
+          "sourcePage": 264
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3155 @@
+{
+  "id": "pages-244-249",
+  "title": "Pixies — Pseudodragon",
+  "description": "Пикси, Пикси-чудотворец, Планетар, Полтергейст, Послушник, Верховный жрец, Жрец, Псевдодракон",
+  "sourcePages": [
+    247,
+    248,
+    249,
+    250,
+    251,
+    252
+  ],
+  "group": "Существа от A до Z",
+  "bookId": "mm-2025-en",
+  "pages": [
+    {
+      "number": 247,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Pixies"
+            }
+          ],
+          "id": "p247-1",
+          "sourcePage": 247
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Friends of the Forest",
+              "italic": true
+            }
+          ],
+          "id": "p247-2",
+          "sourcePage": 247
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Habitat: ",
+              "bold": true
+            },
+            {
+              "text": "Forest, Planar (Feywild)"
+            }
+          ],
+          "id": "p247-3",
+          "sourcePage": 247
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Treasure: ",
+              "bold": true
+            },
+            {
+              "text": "Arcana"
+            }
+          ],
+          "id": "p247-4",
+          "sourcePage": 247
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Barely a foot tall, pixies resemble diminutive elves with gossamer wings. They invisibly observe those who enter their wooded homes, revealing themselves to those with friendly intentions. Those who are unfriendly become the targets of pixies' pranks."
+            }
+          ],
+          "id": "p247-5",
+          "sourcePage": 247
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Pixie"
+            }
+          ],
+          "id": "p247-6",
+          "sourcePage": 247
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Pixies spend their days frolicking and exploring and avoid direct conflict when they can."
+            }
+          ],
+          "id": "p247-7",
+          "sourcePage": 247
+        },
+        {
+          "kind": "image",
+          "alt": "Pixies",
+          "src": "/images/books/mm-2025-en/art/247-1.webp",
+          "width": 898,
+          "height": 1167,
+          "zoom": true,
+          "caption": "Pixies — Annie Stegg",
+          "id": "p247-8",
+          "sourcePage": 247
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Pixie"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Tiny Fey, Neutral Good",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "15   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+5 (15)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "9 (6d4 - 6)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "10 ft., Fly 30 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "2",
+                  "-4",
+                  "-4"
+                ],
+                [
+                  "DEX",
+                  "20",
+                  "+5",
+                  "+5"
+                ],
+                [
+                  "CON",
+                  "8",
+                  "-1",
+                  "-1"
+                ],
+                [
+                  "INT",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "WIS",
+                  "14",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "CHA",
+                  "15",
+                  "+2",
+                  "+2"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Perception +4, Stealth +7"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Passive Perception 14"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Sylvan"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "1/4 (XP 50 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Magic Resistance. ",
+                  "bold": true
+                },
+                {
+                  "text": "The pixie has Advantage on saving throws against spells and other magical effects."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Faerie Dust. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee or Ranged Attack Roll: +4, reach 5 ft. or range 60 ft. Hit: 1 Radiant damage, and the target has the Charmed or Poisoned condition (pixie's choice) until the start of the pixie's next turn."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Spellcasting. ",
+                  "bold": true
+                },
+                {
+                  "text": "The pixie casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 12):"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "At Will: ",
+                  "bold": true
+                },
+                {
+                  "text": "Dancing Lights, Druidcraft, Invisibility (self only)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "1/Day Each: ",
+                  "bold": true
+                },
+                {
+                  "text": "Detect Thoughts, Fly, Sleep"
+                }
+              ],
+              "style": "attribute"
+            }
+          ],
+          "id": "p247-9",
+          "sourcePage": 247
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Пикси",
+              "link": "/bestiary/?q=Pixie%20XMM#bestiary-pixie-xmm"
+            }
+          ],
+          "id": "p247-10",
+          "sourcePage": 247
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Pixie Wonderbringer"
+            }
+          ],
+          "id": "p247-11",
+          "sourcePage": 247
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Energetic entertainers, wonderbringers use their magic in defense of the wilderness when they must."
+            }
+          ],
+          "id": "p247-12",
+          "sourcePage": 247
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Pixie Wonderbringer"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Tiny Fey, Neutral Good",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "15   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+5 (15)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "60 (24d4)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "10 ft., Fly 30 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "2",
+                  "-4",
+                  "-4"
+                ],
+                [
+                  "DEX",
+                  "20",
+                  "+5",
+                  "+5"
+                ],
+                [
+                  "CON",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "INT",
+                  "11",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "WIS",
+                  "14",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "CHA",
+                  "18",
+                  "+4",
+                  "+4"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Arcana +3, Perception +5, Stealth +8"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Passive Perception 15"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Common, Elvish, Sylvan"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "5 (XP 1800 · PB +3)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Magic Resistance. ",
+                  "bold": true
+                },
+                {
+                  "text": "The pixie has Advantage on saving throws against spells and other magical effects."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The pixie makes two Faerie Dust attacks."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Faerie Dust. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee or Ranged Attack Roll: +7, reach 5 ft. or range 60 ft. Hit: 15 (2d10 + 4) Radiant damage, and the target has the Charmed or Poisoned condition (pixie's choice) until the start of the pixie's next turn."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Spellcasting. ",
+                  "bold": true
+                },
+                {
+                  "text": "The pixie casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 15):"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "At Will: ",
+                  "bold": true
+                },
+                {
+                  "text": "Dancing Lights, Druidcraft, Invisibility (self only)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "1/Day Each: ",
+                  "bold": true
+                },
+                {
+                  "text": "Detect Thoughts, Fly, Major Image"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Bonus Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Burst of Wonder (Recharge 5–6). ",
+                  "bold": true
+                },
+                {
+                  "text": "The pixie casts Entangle, Polymorph, or Tasha's Hideous Laughter, requiring no Material components and using the same spellcasting ability as Spellcasting."
+                }
+              ]
+            }
+          ],
+          "id": "p247-13",
+          "sourcePage": 247
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Пикси-чудотворец",
+              "link": "/bestiary/?q=Pixie%20Wonderbringer%20XMM#bestiary-pixie-wonderbringer-xmm"
+            }
+          ],
+          "id": "p247-14",
+          "sourcePage": 247
+        }
+      ]
+    },
+    {
+      "number": 248,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Planetar"
+            }
+          ],
+          "id": "p248-1",
+          "sourcePage": 248
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Righteously Wrathful Angelic Warrior",
+              "italic": true
+            }
+          ],
+          "id": "p248-2",
+          "sourcePage": 248
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Habitat: ",
+              "bold": true
+            },
+            {
+              "text": "Planar (Upper Planes)"
+            }
+          ],
+          "id": "p248-3",
+          "sourcePage": 248
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Treasure: ",
+              "bold": true
+            },
+            {
+              "text": "Relics"
+            }
+          ],
+          "id": "p248-4",
+          "sourcePage": 248
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Planetars deliver the punishment of righteous gods. These angels innately know truth from lies, and they use magic and blessed weapons to protect the just and root out wickedness across the Multiverse."
+            }
+          ],
+          "id": "p248-5",
+          "sourcePage": 248
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "These angels act where they can against overwhelming evil, but to avoid the attention of the Lower Planes, they prefer to let mortals attend to affairs on the Material Plane. Planetars often choose mortal champions to oppose threats they're loath to face directly, involving themselves only if necessary. Roll on or choose a result from the Planetar Quests table to inspire what evil a planetar might recruit heroes to thwart."
+            }
+          ],
+          "id": "p248-6",
+          "sourcePage": 248
+        },
+        {
+          "kind": "table",
+          "caption": "Planetar Quests",
+          "headers": [
+            "1d6",
+            "The Planetar Entreats a Mortal Hero To..."
+          ],
+          "rows": [
+            [
+              "1",
+              "Convince a villain to meet with the angel."
+            ],
+            [
+              "2",
+              "Find a loved one a villain believes is dead."
+            ],
+            [
+              "3",
+              "Heal the loved one of an evil ruler."
+            ],
+            [
+              "4",
+              "Inspire the defenders of a besieged holy site."
+            ],
+            [
+              "5",
+              "Recover and destroy an evil Artifact."
+            ],
+            [
+              "6",
+              "Reveal the true name of a devil to banish it."
+            ]
+          ],
+          "id": "p248-7",
+          "sourcePage": 248
+        },
+        {
+          "kind": "image",
+          "alt": "Planetar",
+          "src": "/images/books/mm-2025-en/art/248-1.webp",
+          "width": 902,
+          "height": 1242,
+          "zoom": true,
+          "caption": "Planetar — Carlo Arellano",
+          "id": "p248-8",
+          "sourcePage": 248
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Planetar"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Large Celestial (Angel), Lawful Good",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "19   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+10 (20)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "262 (21d10 + 147)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "40 ft., Fly 120 ft. (hover)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "24",
+                  "+7",
+                  "+12"
+                ],
+                [
+                  "DEX",
+                  "20",
+                  "+5",
+                  "+5"
+                ],
+                [
+                  "CON",
+                  "24",
+                  "+7",
+                  "+12"
+                ],
+                [
+                  "INT",
+                  "19",
+                  "+4",
+                  "+4"
+                ],
+                [
+                  "WIS",
+                  "22",
+                  "+6",
+                  "+11"
+                ],
+                [
+                  "CHA",
+                  "25",
+                  "+7",
+                  "+12"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Perception +11"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Resistances ",
+                  "bold": true
+                },
+                {
+                  "text": "Radiant"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Immunities ",
+                  "bold": true
+                },
+                {
+                  "text": "Charmed, Exhaustion, Frightened"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Truesight 120 ft., Passive Perception 21"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "all; telepathy 120 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "16 (XP 15000 · PB +5)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Divine Awareness. ",
+                  "bold": true
+                },
+                {
+                  "text": "The planetar knows if it hears a lie."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Exalted Restoration. ",
+                  "bold": true
+                },
+                {
+                  "text": "If the planetar dies outside Mount Celestia, its body disappears, and it gains a new body instantly, reviving with all its Hit Points somewhere in Mount Celestia."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Magic Resistance. ",
+                  "bold": true
+                },
+                {
+                  "text": "The planetar has Advantage on saving throws against spells and other magical effects."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The planetar makes three Radiant Sword attacks or uses Holy Burst twice."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Radiant Sword. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +12, reach 10 ft. Hit: 14 (2d6 + 7) Slashing damage plus 18 (4d8) Radiant damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Holy Burst. ",
+                  "bold": true
+                },
+                {
+                  "text": "Dexterity Saving Throw: DC 20, each enemy in a 20-foot-radius Sphere centered on a point the planetar can see within 120 feet. Failure: 24 (7d6) Radiant damage. Success: Half damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Spellcasting. ",
+                  "bold": true
+                },
+                {
+                  "text": "The planetar casts one of the following spells, requiring no Material components and using Charisma as spellcasting ability (spell save DC 20):"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "At Will: ",
+                  "bold": true
+                },
+                {
+                  "text": "Detect Evil and Good"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "1/Day Each: ",
+                  "bold": true
+                },
+                {
+                  "text": "Commune, Control Weather, Dispel Evil and Good, Raise Dead"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Bonus Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Divine Aid (2/Day). ",
+                  "bold": true
+                },
+                {
+                  "text": "The planetar casts Cure Wounds, Invisibility, Lesser Restoration, or Remove Curse, using the same spellcasting ability as Spellcasting."
+                }
+              ]
+            }
+          ],
+          "id": "p248-9",
+          "sourcePage": 248
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Планетар",
+              "link": "/bestiary/?q=Planetar%20XMM#bestiary-planetar-xmm"
+            }
+          ],
+          "id": "p248-10",
+          "sourcePage": 248
+        }
+      ]
+    },
+    {
+      "number": 249,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Poltergeist"
+            }
+          ],
+          "id": "p249-1",
+          "sourcePage": 249
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Malevolent or Mischievous Spirit",
+              "italic": true
+            }
+          ],
+          "id": "p249-2",
+          "sourcePage": 249
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Habitat: ",
+              "bold": true
+            },
+            {
+              "text": "Underdark, Urban"
+            }
+          ],
+          "id": "p249-3",
+          "sourcePage": 249
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Treasure: ",
+              "bold": true
+            },
+            {
+              "text": "Any"
+            }
+          ],
+          "id": "p249-4",
+          "sourcePage": 249
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Poltergeists are spirits that confuse and torment the living. While typically not visible, they sometimes appear as faded images of whoever they were in life. Some poltergeists don't realize they're dead and go through the motions of their past lives. Others are malicious beings or embodiments of fractured psyches that sow discord where they haunt."
+            }
+          ],
+          "id": "p249-5",
+          "sourcePage": 249
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Poltergeists telekinetically move objects in the places they lurk. Roll on or choose a result from the Poltergeist Activities table to inspire how a poltergeist menaces the living."
+            }
+          ],
+          "id": "p249-6",
+          "sourcePage": 249
+        },
+        {
+          "kind": "table",
+          "caption": "Poltergeist Activities",
+          "headers": [
+            "1d8",
+            "To Torment the Living, the Poltergeist..."
+          ],
+          "rows": [
+            [
+              "1",
+              "Keeps returning a discarded item."
+            ],
+            [
+              "2",
+              "Leaves footprints on vertical surfaces."
+            ],
+            [
+              "3",
+              "Makes noises like someone trapped in a wall."
+            ],
+            [
+              "4",
+              "Organizes a pack's contents across the floor."
+            ],
+            [
+              "5",
+              "Playfully puppets a corpse or doll."
+            ],
+            [
+              "6",
+              "Removes bedding while someone sleeps."
+            ],
+            [
+              "7",
+              "Sticks knives or weapons in the ceiling."
+            ],
+            [
+              "8",
+              "Uncannily stacks books, furniture, or utensils."
+            ]
+          ],
+          "id": "p249-7",
+          "sourcePage": 249
+        },
+        {
+          "kind": "image",
+          "alt": "Poltergeist",
+          "src": "/images/books/mm-2025-en/art/249-1.webp",
+          "width": 1360,
+          "height": 615,
+          "zoom": true,
+          "caption": "Poltergeist — Anna Pavleeva",
+          "id": "p249-8",
+          "sourcePage": 249
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Poltergeist"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Small or Medium Undead, Chaotic Neutral",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "12   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+2 (12)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "22 (5d8)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "5 ft., Fly 50 ft. (hover)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "1",
+                  "-5",
+                  "-5"
+                ],
+                [
+                  "DEX",
+                  "14",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "CON",
+                  "11",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "INT",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "WIS",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "CHA",
+                  "14",
+                  "+2",
+                  "+2"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Resistances ",
+                  "bold": true
+                },
+                {
+                  "text": "Acid, Bludgeoning, Cold, Fire, Lightning, Piercing, Slashing, Thunder"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Immunities ",
+                  "bold": true
+                },
+                {
+                  "text": "Necrotic, Poison; Charmed, Exhaustion, Grappled, Paralyzed, Petrified, Poisoned, Prone, Restrained, Unconscious"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Darkvision 60 ft., Passive Perception 10"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Common plus one other language"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "2 (XP 450 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Incorporeal Movement. ",
+                  "bold": true
+                },
+                {
+                  "text": "The poltergeist can move through other creatures and objects as if they were Difficult Terrain. It takes 5 (1d10) Force damage if it ends its turn inside an object."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The poltergeist makes one Object Slam attack and uses Telekinetic Thrust."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Object Slam. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee or Ranged Attack Roll: +4, reach 5 ft. or range 30 ft. Hit: 7 (2d4 + 2) Bludgeoning damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Telekinetic Thrust. ",
+                  "bold": true
+                },
+                {
+                  "text": "Strength Saving Throw: DC 12, one creature the poltergeist can see within 30 feet. Failure: 9 (2d6 + 2) Force damage, and the target is pushed up to 30 feet straight away from the poltergeist."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Bonus Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Vanish. ",
+                  "bold": true
+                },
+                {
+                  "text": "The poltergeist gives itself the Invisible condition or ends that condition on itself."
+                }
+              ]
+            }
+          ],
+          "id": "p249-9",
+          "sourcePage": 249
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Полтергейст",
+              "link": "/bestiary/?q=Poltergeist%20XMM#bestiary-poltergeist-xmm"
+            }
+          ],
+          "id": "p249-10",
+          "sourcePage": 249
+        }
+      ]
+    },
+    {
+      "number": 250,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Priests"
+            }
+          ],
+          "id": "p250-1",
+          "sourcePage": 250
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Arbiters of the Mortal and the Divine",
+              "italic": true
+            }
+          ],
+          "id": "p250-2",
+          "sourcePage": 250
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Habitat: ",
+              "bold": true
+            },
+            {
+              "text": "Any"
+            }
+          ],
+          "id": "p250-3",
+          "sourcePage": 250
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Treasure: ",
+              "bold": true
+            },
+            {
+              "text": "Individual, Relics"
+            }
+          ],
+          "id": "p250-4",
+          "sourcePage": 250
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Priests harness the power of faith to work miracles. These religious adherents are as diverse as the faiths they follow. Some obey gods and their servants, while others live by age-old creeds. Belief guides priests' actions and their magic, which they use to shape the world in line with their ideologies."
+            }
+          ],
+          "id": "p250-5",
+          "sourcePage": 250
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Roll on or choose a result from the Priest Roles table to inspire different sorts of priests."
+            }
+          ],
+          "id": "p250-6",
+          "sourcePage": 250
+        },
+        {
+          "kind": "table",
+          "caption": "Priest Roles",
+          "headers": [
+            "1d10",
+            "The Priest Is..."
+          ],
+          "rows": [
+            [
+              "1",
+              "An ascetic who keeps wicked spirits at bay."
+            ],
+            [
+              "2",
+              "An elder who speaks for the dead."
+            ],
+            [
+              "3",
+              "An exorcist who hunts wicked spirits."
+            ],
+            [
+              "4",
+              "A follower of a god no one has heard of."
+            ],
+            [
+              "5",
+              "A mediator and teacher of traditional ways."
+            ],
+            [
+              "6",
+              "A philosopher devoted to a concept, multiversal view, or plane of existence."
+            ],
+            [
+              "7",
+              "The reincarnation of an ancient faith leader."
+            ],
+            [
+              "8",
+              "A ritualist who uses tinctures and performances to access the divine."
+            ],
+            [
+              "9",
+              "A shaman whose medicines ease many ills."
+            ],
+            [
+              "10",
+              "A zealot who wages war for a divine cause."
+            ]
+          ],
+          "id": "p250-7",
+          "sourcePage": 250
+        },
+        {
+          "kind": "image",
+          "alt": "Priests",
+          "src": "/images/books/mm-2025-en/art/250-1.webp",
+          "width": 1360,
+          "height": 792,
+          "zoom": true,
+          "caption": "Priests — Katerina Ladon",
+          "id": "p250-8",
+          "sourcePage": 250
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Priest Acolyte"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Small or Medium Humanoid (Cleric), Neutral",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "13   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+0 (10)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "11 (2d8 + 2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "30 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "14",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "DEX",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "CON",
+                  "12",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "INT",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "WIS",
+                  "14",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "CHA",
+                  "11",
+                  "+0",
+                  "+0"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Medicine +4, Religion +2"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Gear ",
+                  "bold": true
+                },
+                {
+                  "text": "chain shirt, holy symbol, mace"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Passive Perception 12"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Common"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "1/4 (XP 50 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Mace. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 5 (1d6 + 2) Bludgeoning damage plus 2 (1d4) Radiant damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Radiant Flame. ",
+                  "bold": true
+                },
+                {
+                  "text": "Ranged Attack Roll: +4, range 60 ft. Hit: 7 (2d6) Radiant damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Spellcasting. ",
+                  "bold": true
+                },
+                {
+                  "text": "The priest casts one of the following spells, using Wisdom as the spellcasting ability:"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "At Will: ",
+                  "bold": true
+                },
+                {
+                  "text": "Light, Thaumaturgy"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Bonus Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Divine Aid (1/Day). ",
+                  "bold": true
+                },
+                {
+                  "text": "The priest casts Bless, Healing Word, or Sanctuary, using the same spellcasting ability as Spellcasting."
+                }
+              ]
+            }
+          ],
+          "id": "p250-9",
+          "sourcePage": 250
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Послушник",
+              "link": "/bestiary/?q=Priest%20Acolyte%20XMM#bestiary-priest-acolyte-xmm"
+            }
+          ],
+          "id": "p250-10",
+          "sourcePage": 250
+        }
+      ]
+    },
+    {
+      "number": 251,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Priest Acolyte"
+            }
+          ],
+          "id": "p251-1",
+          "sourcePage": 251
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Priest acolytes have great faith but modest magical skill. Some might be trainees in religious organizations or soldiers in zealous armies, while others are faith leaders in small communities or wanderers on pilgrimages."
+            }
+          ],
+          "id": "p251-2",
+          "sourcePage": 251
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Priest"
+            }
+          ],
+          "id": "p251-3",
+          "sourcePage": 251
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Priests draw on their beliefs to heal the needful and smite their foes. They can channel their faith as spells and empower their weapons with divine might."
+            }
+          ],
+          "id": "p251-4",
+          "sourcePage": 251
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Priest"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Small or Medium Humanoid (Cleric), Neutral",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "13   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+0 (10)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "38 (7d8 + 7)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "30 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "16",
+                  "+3",
+                  "+3"
+                ],
+                [
+                  "DEX",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "CON",
+                  "12",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "INT",
+                  "13",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "WIS",
+                  "16",
+                  "+3",
+                  "+3"
+                ],
+                [
+                  "CHA",
+                  "13",
+                  "+1",
+                  "+1"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Medicine +7, Perception +5, Religion +5"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Gear ",
+                  "bold": true
+                },
+                {
+                  "text": "chain shirt, holy symbol, mace"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Passive Perception 15"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Common plus one other language"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "2 (XP 450 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The priest makes two attacks, using Mace or Radiant Flame in any combination."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Mace. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 6 (1d6 + 3) Bludgeoning damage plus 5 (2d4) Radiant damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Radiant Flame. ",
+                  "bold": true
+                },
+                {
+                  "text": "Ranged Attack Roll: +5, range 60 ft. Hit: 11 (2d10) Radiant damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Spellcasting. ",
+                  "bold": true
+                },
+                {
+                  "text": "The priest casts one of the following spells, using Wisdom as the spellcasting ability:"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "At Will: ",
+                  "bold": true
+                },
+                {
+                  "text": "Light, Thaumaturgy"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "1/Day: ",
+                  "bold": true
+                },
+                {
+                  "text": "Spirit Guardians"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Bonus Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Divine Aid (3/Day). ",
+                  "bold": true
+                },
+                {
+                  "text": "The priest casts Bless, Dispel Magic, Healing Word, or Lesser Restoration, using the same spellcasting ability as Spellcasting."
+                }
+              ]
+            }
+          ],
+          "id": "p251-5",
+          "sourcePage": 251
+        },
+        {
+          "kind": "paragraph",
+          "id": "p251-6",
+          "sourcePage": 251,
+          "spans": [
+            {
+              "text": "Эррата 5.5e",
+              "link": "https://www.dndbeyond.com/sources/dnd/sae/monster-manual",
+              "bold": true
+            },
+            {
+              "text": " · Жрец. Бонус к попаданию Radiant Flame +5."
+            }
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Жрец",
+              "link": "/bestiary/?q=Priest%20XMM#bestiary-priest-xmm"
+            }
+          ],
+          "id": "p251-7",
+          "sourcePage": 251
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Archpriest"
+            }
+          ],
+          "id": "p251-8",
+          "sourcePage": 251
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "By forging connections with divine beings and mastering mystical truths, archpriests become conduits for godly intentions and other supernatural forces. Their magic allows them to work wonders, whether to share the benevolence of their faiths or to vent divine wrath. Some archpriests attract vast followings as they claim to speak for divine forces, while others undertake personal spiritual journeys and seek to transcend mortal concerns."
+            }
+          ],
+          "id": "p251-9",
+          "sourcePage": 251
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Archpriest"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Small or Medium Humanoid (Cleric), Neutral",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "16   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+5 (15)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "240 (32d8 + 96)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "30 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "16",
+                  "+3",
+                  "+7"
+                ],
+                [
+                  "DEX",
+                  "12",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "CON",
+                  "17",
+                  "+3",
+                  "+7"
+                ],
+                [
+                  "INT",
+                  "14",
+                  "+2",
+                  "+6"
+                ],
+                [
+                  "WIS",
+                  "21",
+                  "+5",
+                  "+9"
+                ],
+                [
+                  "CHA",
+                  "14",
+                  "+2",
+                  "+2"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Insight +9, Medicine +9, Perception +9, Religion +10"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Gear ",
+                  "bold": true
+                },
+                {
+                  "text": "chain mail, holy symbol"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Passive Perception 19"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Common plus two other languages"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "12 (XP 8400 · PB +4)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The archpriest makes three Radiant Burst attacks."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Radiant Burst. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee or Ranged Attack Roll: +9, reach 5 ft. or range 60 ft. Hit: 27 (4d10 + 5) Radiant damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Holy Word (Recharge 4–6). ",
+                  "bold": true
+                },
+                {
+                  "text": "Wisdom Saving Throw: DC 17, each enemy in a 20-foot Emanation originating from the archpriest. Failure: 21 (6d6) Radiant damage, and the target has the Stunned condition until the end of the archpriest's next turn. Success: Half damage only."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Spellcasting. ",
+                  "bold": true
+                },
+                {
+                  "text": "The archpriest casts one of the following spells, requiring no Material components and using Wisdom as the spellcasting ability (spell save DC 17):"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "At Will: ",
+                  "bold": true
+                },
+                {
+                  "text": "Light, Thaumaturgy"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "1/Day Each: ",
+                  "bold": true
+                },
+                {
+                  "text": "Flame Strike (level 6 version), Greater Restoration, Raise Dead, Zone of Truth"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Bonus Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Divine Aid (3/Day). ",
+                  "bold": true
+                },
+                {
+                  "text": "The priest casts Bless, Dispel Magic, Healing Word, or Lesser Restoration, using the same spellcasting ability as Spellcasting."
+                }
+              ]
+            }
+          ],
+          "id": "p251-10",
+          "sourcePage": 251
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Верховный жрец",
+              "link": "/bestiary/?q=Archpriest%20XMM#bestiary-archpriest-xmm"
+            }
+          ],
+          "id": "p251-11",
+          "sourcePage": 251
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Shining One, light my hours. Enkindle my soul, and inspire my deeds. Chase the shadows from my path, and let me walk in your brilliance.",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "— Morning prayer to Pelor"
+                }
+              ],
+              "style": "reference"
+            }
+          ],
+          "id": "p251-12",
+          "sourcePage": 251
+        }
+      ]
+    },
+    {
+      "number": 252,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Pseudodragon"
+            }
+          ],
+          "id": "p252-1",
+          "sourcePage": 252
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Fickle, Pint-Sized Dragon",
+              "italic": true
+            }
+          ],
+          "id": "p252-2",
+          "sourcePage": 252
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Habitat: ",
+              "bold": true
+            },
+            {
+              "text": "Coastal, Desert, Forest, Hill, Mountain, Urban"
+            }
+          ],
+          "id": "p252-3",
+          "sourcePage": 252
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Treasure: ",
+              "bold": true
+            },
+            {
+              "text": "Arcana"
+            }
+          ],
+          "id": "p252-4",
+          "sourcePage": 252
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Pseudodragons dwell in scenic wildernesses, preferably where life is easy and prey is small and slow. There they behave like contented wyrms, creating tiny lairs amid ancient trees and rugged cliffs. They fill these lairs with shiny rocks, colorful shells, and unattended treasures that catch their attention, and they guard these hoards fiercely."
+            }
+          ],
+          "id": "p252-5",
+          "sourcePage": 252
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Pseudodragons grow to the size of large house cats, and most have red-brown scales. Some have scales with other hues or patterns—markings distinct from those of their larger draconic cousins."
+            }
+          ],
+          "id": "p252-6",
+          "sourcePage": 252
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Many magic-users attempt to befriend pseudodragons, hoping to enlist them as familiars. The creatures' intellect and resistance to magic make them excellent companions, and they're considered status symbols in some spellcasting circles."
+            }
+          ],
+          "id": "p252-7",
+          "sourcePage": 252
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Many pseudodragons prefer the finer things in life. These diminutive dragons might be inclined to aid those who ply them with treats. Contrariwise, mages who don't properly pamper their pseudo dragon familiars might be abandoned without warning. Roll on or choose an option from the Pseudo dragon Treats table to inspire a pseudodragon's taste in gifts."
+            }
+          ],
+          "id": "p252-8",
+          "sourcePage": 252
+        },
+        {
+          "kind": "table",
+          "caption": "Pseudodragon Treats",
+          "headers": [
+            "1d10",
+            "The Pseudodragon Wants..."
+          ],
+          "rows": [
+            [
+              "1",
+              "Flamboyant accessories it can wear."
+            ],
+            [
+              "2",
+              "Mementos from a lost friend or master."
+            ],
+            [
+              "3",
+              "Outlandish delicacies—like axe beak-egg omelets or mammoth-milk cheese."
+            ],
+            [
+              "4",
+              "The possessions of a sibling, rival, or master."
+            ],
+            [
+              "5",
+              "Shiny gifts, from gems to abalone shells."
+            ],
+            [
+              "6",
+              "Soft bedding and stuffed toys."
+            ],
+            [
+              "7",
+              "A specific cook's signature dessert."
+            ],
+            [
+              "8",
+              "Time-consuming beauty treatments."
+            ],
+            [
+              "9",
+              "To hear a bedtime story or favorite song."
+            ],
+            [
+              "10",
+              "Trophies and important-sounding titles."
+            ]
+          ],
+          "id": "p252-9",
+          "sourcePage": 252
+        },
+        {
+          "kind": "image",
+          "alt": "Pseudodragon",
+          "src": "/images/books/mm-2025-en/art/252-1.webp",
+          "width": 901,
+          "height": 1043,
+          "zoom": true,
+          "caption": "Pseudodragon — Crystal Sully",
+          "id": "p252-10",
+          "sourcePage": 252
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Pseudodragon"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Tiny Dragon, Neutral Good",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "14   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+2 (12)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "10 (3d4 + 3)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "15 ft., Fly 60 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "6",
+                  "-2",
+                  "-2"
+                ],
+                [
+                  "DEX",
+                  "15",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "CON",
+                  "13",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "INT",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "WIS",
+                  "12",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "CHA",
+                  "10",
+                  "+0",
+                  "+0"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Perception +5, Stealth +4"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Blindsight 10 ft., Darkvision 60 ft., Passive Perception 15"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "understands Common and Draconic but can't speak"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "1/4 (XP 50 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Magic Resistance. ",
+                  "bold": true
+                },
+                {
+                  "text": "The pseudodragon has Advantage on saving throws against spells and other magical effects."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The pseudodragon makes two Bite attacks."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Bite. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 4 (1d4 + 2) Piercing damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Sting. ",
+                  "bold": true
+                },
+                {
+                  "text": "Constitution Saving Throw: DC 12, one creature the pseudodragon can see within 5 feet. Failure: 5 (2d4) Poison damage, and the target has the Poisoned condition for 1 hour. While Poisoned, the target also has the Unconscious condition, which ends early if the target takes damage or a creature within 5 feet of it takes an action to wake it."
+                }
+              ]
+            }
+          ],
+          "id": "p252-11",
+          "sourcePage": 252
+        },
+        {
+          "kind": "paragraph",
+          "id": "p252-12",
+          "sourcePage": 252,
+          "spans": [
+            {
+              "text": "Эррата 5.5e",
+              "link": "https://www.dndbeyond.com/sources/dnd/sae/monster-manual",
+              "bold": true
+            },
+            {
+              "text": " · Псевдодракон. Цель без сознания, пока отравлена жалом. Она очнётся раньше, если получит урон или существо в пределах 5 футов потратит действие, чтобы её разбудить."
+            }
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Псевдодракон",
+              "link": "/bestiary/?q=Pseudodragon%20XMM#bestiary-pseudodragon-xmm"
+            }
+          ],
+          "id": "p252-13",
+          "sourcePage": 252
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "If you want to keep a pseudodragon happy, get used to thinking of yourself as its familiar.",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "— Jallarzi, Pseudodragon's Companion"
+                }
+              ],
+              "style": "reference"
+            }
+          ],
+          "id": "p252-14",
+          "sourcePage": 252
+        }
+      ]
+    }
+  ]
+}

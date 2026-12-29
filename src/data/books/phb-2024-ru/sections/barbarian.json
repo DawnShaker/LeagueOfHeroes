@@ -24,8 +24,6 @@
           "alt": "Иллюстрация к разделу «Варвар».",
           "width": 1050,
           "height": 1400,
-          "smallSrc": "/images/books/phb-2024-ru/page-58-0c4cb38f70-640.webp",
-          "smallWidth": 640,
           "id": "p58-1",
           "sourcePage": 58
         },
@@ -55,20 +53,10 @@
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Художник: Художник: Denman Rooke"
+              "text": "Художник: Denman Rooke"
             }
           ],
           "id": "p58-4",
-          "sourcePage": 58
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Denman Rooke Оригинал"
-            }
-          ],
-          "id": "p58-5",
           "sourcePage": 58
         }
       ]
@@ -91,10 +79,14 @@
         {
           "kind": "table",
           "headers": [
-            "Основная характеристика",
-            "Сила"
+            "Параметр",
+            "Значение"
           ],
           "rows": [
+            [
+              "Основная характеристика",
+              "Сила"
+            ],
             [
               "Кость хитов",
               "к12 за каждый уровень Варвара"
@@ -478,7 +470,7 @@
         {
           "kind": "table",
           "headers": [
-            "Ур.",
+            "Уровень",
             "БМ",
             "Умения класса",
             "Ярость",
@@ -1110,27 +1102,8 @@
           "width": 519,
           "height": 646,
           "id": "p61-18",
-          "sourcePage": 61
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Художник: Художник: Wayne England"
-            }
-          ],
-          "id": "p61-19",
-          "sourcePage": 61
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Wayne England Оригинал"
-            }
-          ],
-          "id": "p61-20",
-          "sourcePage": 61
+          "sourcePage": 61,
+          "caption": "Художник: Wayne England"
         }
       ]
     },
@@ -1144,27 +1117,8 @@
           "width": 514,
           "height": 1400,
           "id": "p62-1",
-          "sourcePage": 62
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Подкласс Путь Берсерка Художник: Художник: Nanhaniel Himawan"
-            }
-          ],
-          "id": "p62-2",
-          "sourcePage": 62
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Nanhaniel Himawan Оригинал"
-            }
-          ],
-          "id": "p62-3",
-          "sourcePage": 62
+          "sourcePage": 62,
+          "caption": "Подкласс Путь Берсерка Художник: Nanhaniel Himawan"
         },
         {
           "kind": "heading",
@@ -1324,7 +1278,8 @@
           "width": 538,
           "height": 1400,
           "id": "p63-1",
-          "sourcePage": 63
+          "sourcePage": 63,
+          "caption": "Подкласс Путь Дикого сердца Художник: Alditha Siregar"
         },
         {
           "kind": "heading",
@@ -1597,36 +1552,6 @@
           ],
           "id": "p63-23",
           "sourcePage": 63
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Подкласс Путь Дикого сердца"
-            }
-          ],
-          "id": "p63-24",
-          "sourcePage": 63
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Художник: Художник: Alditha Siregar"
-            }
-          ],
-          "id": "p63-25",
-          "sourcePage": 63
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Alditha Siregar Оригинал"
-            }
-          ],
-          "id": "p63-26",
-          "sourcePage": 63
         }
       ]
     },
@@ -1640,37 +1565,8 @@
           "width": 505,
           "height": 1400,
           "id": "p64-1",
-          "sourcePage": 64
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Подкласс Путь Мирового древа"
-            }
-          ],
-          "id": "p64-2",
-          "sourcePage": 64
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Художник: Художник: Marcela Medeiros"
-            }
-          ],
-          "id": "p64-3",
-          "sourcePage": 64
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Marcela Medeiros Оригинал"
-            }
-          ],
-          "id": "p64-4",
-          "sourcePage": 64
+          "sourcePage": 64,
+          "caption": "Подкласс Путь Мирового древа Художник: Marcela Medeiros"
         },
         {
           "kind": "heading",
@@ -2022,27 +1918,8 @@
           "width": 556,
           "height": 1400,
           "id": "p65-16",
-          "sourcePage": 65
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Подкласс Путь Фанатика Художник: Художник: Ignatius Budi"
-            }
-          ],
-          "id": "p65-17",
-          "sourcePage": 65
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Ignatius Budi Оригинал"
-            }
-          ],
-          "id": "p65-18",
-          "sourcePage": 65
+          "sourcePage": 65,
+          "caption": "Подкласс Путь Фанатика Художник: Ignatius Budi"
         }
       ]
     }

@@ -3582,7 +3582,7 @@ export const spellCreatures: Creature[] = [
     "source": {
       "code": "XMM",
       "name": "Бестиарий (2025)",
-      "page": 103,
+      "page": 104,
       "edition": "2024",
       "href": "https://5e.tools/bestiary.html#dretch_xmm"
     },

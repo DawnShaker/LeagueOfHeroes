@@ -1,0 +1,27 @@
+---
+import CreatureDisclosure from './CreatureDisclosure.astro';
+import { bestiaryCreatures } from '../../data/creatures/bestiary';
+import { resolveFeatureCreatures } from '../../utils/creature';
+
+interface Props { ids: string[]; }
+const creatures = resolveFeatureCreatures(Astro.props.ids, bestiaryCreatures);
+---
+
+{creatures.map(creature => (
+  <div class="item-stat-block">
+    <CreatureDisclosure creature={creature} prefix="item" />
+    <a href={`/bestiary/?q=${encodeURIComponent(creature.nameEn + ' ' + creature.source.code)}#bestiary-${creature.id}`}>
+      Открыть в бестиарии · {creature.name}
+    </a>
+  </div>
+))}
+
+<style>
+  .item-stat-block { container-type: inline-size; overflow-wrap: anywhere; }
+  .item-stat-block :global(.creature-stat-overview:not(:has(> .creature-token))) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  @container (max-width: 32rem) {
+    .item-stat-block :global(.creature-abilities) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  }
+</style>

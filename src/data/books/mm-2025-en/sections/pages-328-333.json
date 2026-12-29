@@ -1,0 +1,2377 @@
+{
+  "id": "pages-328-333",
+  "title": "White Dragons — Will-o'-Wisp",
+  "description": "Детёныш белого дракона, Молодой белый дракон, Взрослый белый дракон, Древний белый дракон, Умертвие, Блуждающий огонёк",
+  "sourcePages": [
+    331,
+    332,
+    333,
+    334,
+    335,
+    336
+  ],
+  "group": "Существа от A до Z",
+  "bookId": "mm-2025-en",
+  "pages": [
+    {
+      "number": 331,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "White Dragons"
+            }
+          ],
+          "id": "p331-1",
+          "sourcePage": 331
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Dragons of Cold and Cruelty",
+              "italic": true
+            }
+          ],
+          "id": "p331-2",
+          "sourcePage": 331
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Habitat: ",
+              "bold": true
+            },
+            {
+              "text": "Arctic"
+            }
+          ],
+          "id": "p331-3",
+          "sourcePage": 331
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Treasure: ",
+              "bold": true
+            },
+            {
+              "text": "Arcana"
+            }
+          ],
+          "id": "p331-4",
+          "sourcePage": 331
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Among the most primal chromatic dragons, white dragons prioritize survival over all. Life is harsh and uncertain in the arctic expanses, glacial heights, and frozen seas where these dragons dwell. White dragons fiercely protect their territories, scouring the frigid regions for food and evidence of trespassers. Most white dragons ignore the plots of smaller creatures and other dragons, concerning themselves only with their own survival."
+            }
+          ],
+          "id": "p331-5",
+          "sourcePage": 331
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "White dragons create lairs to defend themselves from other deadly arctic creatures and from dangerous natural conditions. Within these shelters, white dragons hoard testaments to their superiority, such as monstrous skulls, the gear of defeated rivals, and curiosities that capture their interest. To protect such treasure, white dragons coax ice to form over their hoards or sink their wealth in frigid pools. For white dragons, each piece of treasure embodies a victory—the details of which inflate as these dragons age."
+            }
+          ],
+          "id": "p331-6",
+          "sourcePage": 331
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "White Dragon Wyrmling"
+            }
+          ],
+          "id": "p331-7",
+          "sourcePage": 331
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "White dragon wyrmlings usually head off on their own soon after hatching. While the cold means little to these creatures, food is scarce in arctic realms, and predators there are merciless. Most white dragon wyrmlings survive by scavenging, hunting opportunistically, and quickly fleeing foes—including other white dragons."
+            }
+          ],
+          "id": "p331-8",
+          "sourcePage": 331
+        },
+        {
+          "kind": "image",
+          "alt": "White Dragon Wyrmling",
+          "src": "/images/books/mm-2025-en/art/331-1.webp",
+          "width": 896,
+          "height": 746,
+          "zoom": true,
+          "caption": "White Dragon Wyrmling",
+          "id": "p331-9",
+          "sourcePage": 331
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "White Dragon Wyrmling"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Medium Dragon (Chromatic), Chaotic Evil",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "16   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+2 (12)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "32 (5d8 + 10)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "30 ft., Burrow 15 ft., Fly 60 ft., Swim 30 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "14",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "DEX",
+                  "10",
+                  "+0",
+                  "+2"
+                ],
+                [
+                  "CON",
+                  "14",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "INT",
+                  "5",
+                  "-3",
+                  "-3"
+                ],
+                [
+                  "WIS",
+                  "10",
+                  "+0",
+                  "+2"
+                ],
+                [
+                  "CHA",
+                  "11",
+                  "+0",
+                  "+0"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Perception +4, Stealth +2"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Immunities ",
+                  "bold": true
+                },
+                {
+                  "text": "Cold"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Blindsight 10 ft., Darkvision 60 ft., Passive Perception 14"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Draconic"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "2 (XP 450 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Ice Walk. ",
+                  "bold": true
+                },
+                {
+                  "text": "The dragon can move across and climb icy surfaces without needing to make an ability check. Additionally, Difficult Terrain composed of ice or snow doesn't cost it extra movement."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The dragon makes two Rend attacks."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Rend. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 6 (1d8 + 2) Slashing damage plus 2 (1d4) Cold damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Cold Breath (Recharge 5–6). ",
+                  "bold": true
+                },
+                {
+                  "text": "Constitution Saving Throw: DC 12, each creature in a 15-foot Cone. Failure: 22 (5d8) Cold damage. Success: Half damage."
+                }
+              ]
+            }
+          ],
+          "id": "p331-10",
+          "sourcePage": 331
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Детёныш белого дракона",
+              "link": "/bestiary/?q=White%20Dragon%20Wyrmling%20XMM#bestiary-white-dragon-wyrmling-xmm"
+            }
+          ],
+          "id": "p331-11",
+          "sourcePage": 331
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Young White Dragon"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Large Dragon (Chromatic), Chaotic Evil",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "17   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+3 (13)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "123 (13d10 + 52)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "40 ft., Burrow 20 ft., Fly 80 ft., Swim 40 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "18",
+                  "+4",
+                  "+4"
+                ],
+                [
+                  "DEX",
+                  "10",
+                  "+0",
+                  "+3"
+                ],
+                [
+                  "CON",
+                  "18",
+                  "+4",
+                  "+4"
+                ],
+                [
+                  "INT",
+                  "6",
+                  "-2",
+                  "-2"
+                ],
+                [
+                  "WIS",
+                  "11",
+                  "+0",
+                  "+3"
+                ],
+                [
+                  "CHA",
+                  "12",
+                  "+1",
+                  "+1"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Perception +6, Stealth +3"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Immunities ",
+                  "bold": true
+                },
+                {
+                  "text": "Cold"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Blindsight 30 ft., Darkvision 120 ft., Passive Perception 16"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Common, Draconic"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "6 (XP 2300 · PB +3)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Ice Walk. ",
+                  "bold": true
+                },
+                {
+                  "text": "The dragon can move across and climb icy surfaces without needing to make an ability check. Additionally, Difficult Terrain composed of ice or snow doesn't cost it extra movement."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The dragon makes three Rend attacks."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Rend. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +7, reach 10 ft. Hit: 9 (2d4 + 4) Slashing damage plus 2 (1d4) Cold damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Cold Breath (Recharge 5–6). ",
+                  "bold": true
+                },
+                {
+                  "text": "Constitution Saving Throw: DC 15, each creature in a 30-foot Cone. Failure: 40 (9d8) Cold damage. Success: Half damage."
+                }
+              ]
+            }
+          ],
+          "id": "p331-12",
+          "sourcePage": 331
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Молодой белый дракон",
+              "link": "/bestiary/?q=Young%20White%20Dragon%20XMM#bestiary-young-white-dragon-xmm"
+            }
+          ],
+          "id": "p331-13",
+          "sourcePage": 331
+        }
+      ]
+    },
+    {
+      "number": 332,
+      "blocks": [
+        {
+          "kind": "image",
+          "alt": "White Dragons",
+          "src": "/images/books/mm-2025-en/art/332-1.webp",
+          "width": 1360,
+          "height": 870,
+          "zoom": true,
+          "caption": "An adult white dragon views all creatures in its territory as prey — Vance Kovacs",
+          "id": "p332-1",
+          "sourcePage": 332
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Adult White Dragon"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Huge Dragon (Chromatic), Chaotic Evil",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "18   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+10 (20)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "200 (16d12 + 96)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "40 ft., Burrow 30 ft., Fly 80 ft., Swim 40 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "22",
+                  "+6",
+                  "+6"
+                ],
+                [
+                  "DEX",
+                  "10",
+                  "+0",
+                  "+5"
+                ],
+                [
+                  "CON",
+                  "22",
+                  "+6",
+                  "+6"
+                ],
+                [
+                  "INT",
+                  "8",
+                  "-1",
+                  "-1"
+                ],
+                [
+                  "WIS",
+                  "12",
+                  "+1",
+                  "+6"
+                ],
+                [
+                  "CHA",
+                  "12",
+                  "+1",
+                  "+1"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Perception +11, Stealth +5"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Immunities ",
+                  "bold": true
+                },
+                {
+                  "text": "Cold"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Blindsight 60 ft., Darkvision 120 ft., Passive Perception 21"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Common, Draconic"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "13 (XP 10000, or 11500 in Lair · PB +5)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Ice Walk. ",
+                  "bold": true
+                },
+                {
+                  "text": "The dragon can move across and climb icy surfaces without needing to make an ability check. Additionally, Difficult Terrain composed of ice or snow doesn't cost it extra movement."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Legendary Resistance (3/Day, or 4/Day in Lair). ",
+                  "bold": true
+                },
+                {
+                  "text": "If the dragon fails a saving throw, it can choose to succeed instead."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The dragon makes three Rend attacks."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Rend. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +11, reach 10 ft. Hit: 13 (2d6 + 6) Slashing damage plus 4 (1d8) Cold damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Cold Breath (Recharge 5–6). ",
+                  "bold": true
+                },
+                {
+                  "text": "Constitution Saving Throw: DC 19, each creature in a 60-foot Cone. Failure: 54 (12d8) Cold damage. Success: Half damage."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Legendary Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Legendary Action Uses: ",
+                  "bold": true
+                },
+                {
+                  "text": "3 (4 in Lair). Immediately after another creature’s turn, the monster can expend a use to take one of the following actions. The monster regains all expended uses at the start of each of its turns."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Freezing Burst. ",
+                  "bold": true
+                },
+                {
+                  "text": "Constitution Saving Throw: DC 14, each creature in a 30-foot-radius Sphere centered on a point the dragon can see within 120 feet. Failure: 7 (2d6) Cold damage, and the target's Speed is 0 until the end of the target's next turn. Success or Failure: The dragon can't take this action again until the start of its next turn."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Pounce. ",
+                  "bold": true
+                },
+                {
+                  "text": "The dragon moves up to half its Speed, and it makes one Rend attack."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Frightful Presence. ",
+                  "bold": true
+                },
+                {
+                  "text": "The dragon casts Fear, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 14). The dragon can't take this action again until the start of its next turn."
+                }
+              ]
+            }
+          ],
+          "id": "p332-2",
+          "sourcePage": 332
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Взрослый белый дракон",
+              "link": "/bestiary/?q=Adult%20White%20Dragon%20XMM#bestiary-adult-white-dragon-xmm"
+            }
+          ],
+          "id": "p332-3",
+          "sourcePage": 332
+        }
+      ]
+    },
+    {
+      "number": 333,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Young White Dragon"
+            }
+          ],
+          "id": "p333-1",
+          "sourcePage": 333
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Young white dragons defend their hunting grounds from rivals. In some cases, kobolds and groups of humanoids might offer food and treasure to young white dragons, attempting to keep the dragons satiated and less likely to prey on their communities."
+            }
+          ],
+          "id": "p333-2",
+          "sourcePage": 333
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Adult White Dragon"
+            }
+          ],
+          "id": "p333-3",
+          "sourcePage": 333
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Adult white dragons claim large territories and are often the mightiest predators in those lands. While some lurk in their lairs for months, others regularly soar over their domains. When they spot something moving on the ice, they might swoop down to feed or extort food and offerings from sapient creatures."
+            }
+          ],
+          "id": "p333-4",
+          "sourcePage": 333
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Ancient White Dragon"
+            }
+          ],
+          "id": "p333-5",
+          "sourcePage": 333
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Like arctic storms, ancient white dragons threaten icy realms. They emerge from their frozen lairs to indulge their hungers for food or treasure, menacing other creatures with lethal cold. While they might ignore animals or small groups of polar wanderers, these dragons are quick to challenge other dragons and creatures wielding powerful magic, hoping to add their foes' skulls and magic items to their own hoards."
+            }
+          ],
+          "id": "p333-6",
+          "sourcePage": 333
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "White Dragon Lairs"
+            }
+          ],
+          "id": "p333-7",
+          "sourcePage": 333
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "White dragons brood in bitterly cold lairs clawed from stone and ice."
+            }
+          ],
+          "id": "p333-8",
+          "sourcePage": 333
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "The region containing an adult or ancient white dragon's lair is affected by its presence, creating the following effects:"
+            }
+          ],
+          "id": "p333-9",
+          "sourcePage": 333
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Frigid Cold. ",
+              "bold": true
+            },
+            {
+              "text": "The area within 1 mile of the lair is an area of extreme cold. Any water in that area is frigid water. See the "
+            },
+            {
+              "text": "Dungeon Master's Guide",
+              "italic": true
+            },
+            {
+              "text": " for rules on extreme cold and frigid water."
+            }
+          ],
+          "id": "p333-10",
+          "sourcePage": 333
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Glacial Gloom. ",
+              "bold": true
+            },
+            {
+              "text": "The area within 1 mile of the lair is Lightly Obscured by chilly fog. Whenever a creature other than the dragon or one of its allies finishes a Long Rest in that area, that creature must succeed on a DC 15 Constitution saving throw or have its Speed reduced by 10 feet for 1 hour."
+            }
+          ],
+          "id": "p333-11",
+          "sourcePage": 333
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "If the dragon dies or moves its lair elsewhere, these effects end immediately."
+            }
+          ],
+          "id": "p333-12",
+          "sourcePage": 333
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Ancient White Dragon"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Gargantuan Dragon (Chromatic), Chaotic Evil",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "20   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+12 (22)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "333 (18d20 + 144)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "40 ft., Burrow 40 ft., Fly 80 ft., Swim 40 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "26",
+                  "+8",
+                  "+8"
+                ],
+                [
+                  "DEX",
+                  "10",
+                  "+0",
+                  "+6"
+                ],
+                [
+                  "CON",
+                  "26",
+                  "+8",
+                  "+8"
+                ],
+                [
+                  "INT",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "WIS",
+                  "13",
+                  "+1",
+                  "+7"
+                ],
+                [
+                  "CHA",
+                  "18",
+                  "+4",
+                  "+4"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Perception +13, Stealth +6"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Immunities ",
+                  "bold": true
+                },
+                {
+                  "text": "Cold"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Blindsight 60 ft., Darkvision 120 ft., Passive Perception 23"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Common, Draconic"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "20 (XP 25000, or 33000 in Lair · PB +6)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Ice Walk. ",
+                  "bold": true
+                },
+                {
+                  "text": "The dragon can move across and climb icy surfaces without needing to make an ability check. Additionally, Difficult Terrain composed of ice or snow doesn't cost it extra movement."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Legendary Resistance (4/Day, or 5/Day in Lair). ",
+                  "bold": true
+                },
+                {
+                  "text": "If the dragon fails a saving throw, it can choose to succeed instead."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The dragon makes three Rend attacks."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Rend. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +14, reach 15 ft. Hit: 17 (2d8 + 8) Slashing damage plus 7 (2d6) Cold damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Cold Breath (Recharge 5–6). ",
+                  "bold": true
+                },
+                {
+                  "text": "Constitution Saving Throw: DC 22, each creature in a 90-foot Cone. Failure: 63 (14d8) Cold damage. Success: Half damage."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Legendary Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Legendary Action Uses: ",
+                  "bold": true
+                },
+                {
+                  "text": "3 (4 in Lair). Immediately after another creature’s turn, the monster can expend a use to take one of the following actions. The monster regains all expended uses at the start of each of its turns."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Freezing Burst. ",
+                  "bold": true
+                },
+                {
+                  "text": "Constitution Saving Throw: DC 20, each creature in a 30-foot-radius Sphere centered on a point the dragon can see within 120 feet. Failure: 14 (4d6) Cold damage, and the target's Speed is 0 until the end of the target's next turn. Success or Failure: The dragon can't take this action again until the start of its next turn."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Pounce. ",
+                  "bold": true
+                },
+                {
+                  "text": "The dragon moves up to half its Speed, and it makes one Rend attack."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Frightful Presence. ",
+                  "bold": true
+                },
+                {
+                  "text": "The dragon casts Fear, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 18). The dragon can't take this action again until the start of its next turn."
+                }
+              ]
+            }
+          ],
+          "id": "p333-13",
+          "sourcePage": 333
+        },
+        {
+          "kind": "paragraph",
+          "id": "p333-14",
+          "sourcePage": 333,
+          "spans": [
+            {
+              "text": "Эррата 5.5e",
+              "link": "https://www.dndbeyond.com/sources/dnd/sae/monster-manual",
+              "bold": true
+            },
+            {
+              "text": " · Древний белый дракон. Харизма 18, модификатор +4."
+            }
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Древний белый дракон",
+              "link": "/bestiary/?q=Ancient%20White%20Dragon%20XMM#bestiary-ancient-white-dragon-xmm"
+            }
+          ],
+          "id": "p333-15",
+          "sourcePage": 333
+        }
+      ]
+    },
+    {
+      "number": 334,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "White Dragon"
+            }
+          ],
+          "id": "p334-1",
+          "sourcePage": 334
+        },
+        {
+          "kind": "image",
+          "alt": "White Dragon",
+          "src": "/images/books/mm-2025-en/art/334-1.webp",
+          "width": 1029,
+          "height": 1360,
+          "zoom": true,
+          "caption": "An ancient white dragon freezes a ship full of trespassers before they set foot in its territory — Vance Kovacs",
+          "id": "p334-2",
+          "sourcePage": 334
+        }
+      ]
+    },
+    {
+      "number": 335,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Wight"
+            }
+          ],
+          "id": "p335-1",
+          "sourcePage": 335
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Life-Leeching Corpse Warrior",
+              "italic": true
+            }
+          ],
+          "id": "p335-2",
+          "sourcePage": 335
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Habitat: ",
+              "bold": true
+            },
+            {
+              "text": "Desert, Planar (Shadowfell), Swamp, Underdark, Urban"
+            }
+          ],
+          "id": "p335-3",
+          "sourcePage": 335
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Treasure: ",
+              "bold": true
+            },
+            {
+              "text": "Armaments"
+            }
+          ],
+          "id": "p335-4",
+          "sourcePage": 335
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Wights are the withered corpses of relentless warriors whose wickedness sustains them beyond death. Unlike mere zombies, they retain the memories and evil agendas they harbored in life."
+            }
+          ],
+          "id": "p335-5",
+          "sourcePage": 335
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "After dying and returning from the grave, a wight continues its villainous ways, but it is now driven by a hunger for life. A wight drains living essence through its attacks. Humanoids slain by a wight's life-sapping grip reanimate a day later and serve the wight as obedient zombies."
+            }
+          ],
+          "id": "p335-6",
+          "sourcePage": 335
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Wights might return from the dead for a multitude of sinister reasons. Roll on or choose a result from the Wight Motives table to inspire why a wight plagues the living."
+            }
+          ],
+          "id": "p335-7",
+          "sourcePage": 335
+        },
+        {
+          "kind": "table",
+          "caption": "Wight Motives",
+          "headers": [
+            "1d8",
+            "The Wight Returned from the Dead To..."
+          ],
+          "rows": [
+            [
+              "1",
+              "Challenge anyone who passes near its grave on a certain cursed night."
+            ],
+            [
+              "2",
+              "Conquer the land it believes it should rule."
+            ],
+            [
+              "3",
+              "Continue the crimes it was executed for."
+            ],
+            [
+              "4",
+              "Follow the foul master it served in life."
+            ],
+            [
+              "5",
+              "Honor an oath it left unfulfilled in life."
+            ],
+            [
+              "6",
+              "Obey the cult or deity that gave it unlife."
+            ],
+            [
+              "7",
+              "Prove it was the greatest warrior to ever live."
+            ],
+            [
+              "8",
+              "Seek its stolen heart or other treasure."
+            ]
+          ],
+          "id": "p335-8",
+          "sourcePage": 335
+        },
+        {
+          "kind": "image",
+          "alt": "Wight",
+          "src": "/images/books/mm-2025-en/art/335-1.webp",
+          "width": 834,
+          "height": 1360,
+          "zoom": true,
+          "caption": "Wight — Valera Lutfullina",
+          "id": "p335-9",
+          "sourcePage": 335
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Wight"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Medium Undead, Neutral Evil",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "14   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+4 (14)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "82 (11d8 + 33)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "30 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "15",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "DEX",
+                  "14",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "CON",
+                  "16",
+                  "+3",
+                  "+3"
+                ],
+                [
+                  "INT",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "WIS",
+                  "13",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "CHA",
+                  "15",
+                  "+2",
+                  "+2"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Perception +3, Stealth +4"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Resistances ",
+                  "bold": true
+                },
+                {
+                  "text": "Necrotic"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Immunities ",
+                  "bold": true
+                },
+                {
+                  "text": "Poison; Exhaustion, Poisoned"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Gear ",
+                  "bold": true
+                },
+                {
+                  "text": "studded leather armor"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Darkvision 60 ft., Passive Perception 13"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Common plus one other language"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "3 (XP 700 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Sunlight Sensitivity. ",
+                  "bold": true
+                },
+                {
+                  "text": "While in sunlight, the wight has Disadvantage on ability checks and attack rolls."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The wight makes two attacks, using Necrotic Sword or Necrotic Bow in any combination. It can replace one attack with a use of Life Drain."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Necrotic Sword. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 6 (1d8 + 2) Slashing damage plus 4 (1d8) Necrotic damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Necrotic Bow. ",
+                  "bold": true
+                },
+                {
+                  "text": "Ranged Attack Roll: +4, range 150/600 ft. Hit: 6 (1d8 + 2) Piercing damage plus 4 (1d8) Necrotic damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Life Drain. ",
+                  "bold": true
+                },
+                {
+                  "text": "Constitution Saving Throw: DC 13, one creature within 5 feet. Failure: 6 (1d8 + 2) Necrotic damage, and the target's Hit Point maximum decreases by an amount equal to the damage taken."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "A Humanoid slain by this attack rises 24 hours later as a Zombie under the wight's control, unless the Humanoid is restored to life or its body is destroyed. The wight can have no more than twelve zombies under its control at a time."
+                }
+              ]
+            }
+          ],
+          "id": "p335-10",
+          "sourcePage": 335
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Умертвие",
+              "link": "/bestiary/?q=Wight%20XMM#bestiary-wight-xmm"
+            }
+          ],
+          "id": "p335-11",
+          "sourcePage": 335
+        }
+      ]
+    },
+    {
+      "number": 336,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Will-o'-Wisp"
+            }
+          ],
+          "id": "p336-1",
+          "sourcePage": 336
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Guide on the Path to Doom",
+              "italic": true
+            }
+          ],
+          "id": "p336-2",
+          "sourcePage": 336
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Habitat: ",
+              "bold": true
+            },
+            {
+              "text": "Forest, Swamp, Urban"
+            }
+          ],
+          "id": "p336-3",
+          "sourcePage": 336
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Treasure: ",
+              "bold": true
+            },
+            {
+              "text": "None"
+            }
+          ],
+          "id": "p336-4",
+          "sourcePage": 336
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "From a distance, will-o'-wisps look like lanterns bobbing in the dark. Through the windows of abandoned structures or around the bends of treacherous paths, these spirits tempt the curious into peril. Once their prey is vulnerable, will-o'-wisps feed on the life force of those they lay low."
+            }
+          ],
+          "id": "p336-5",
+          "sourcePage": 336
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Roll on or choose a result from the Will-o'-Wisp Ambushes table to inspire how a will-o'-wisp imperils its victims."
+            }
+          ],
+          "id": "p336-6",
+          "sourcePage": 336
+        },
+        {
+          "kind": "table",
+          "caption": "Will-o'-Wisp Ambushes",
+          "headers": [
+            "1d6",
+            "The Will-o'-Wisp Tempts Victims Into..."
+          ],
+          "rows": [
+            [
+              "1",
+              "An abandoned structure ready to collapse."
+            ],
+            [
+              "2",
+              "An ambush by hungry ghouls or vampires."
+            ],
+            [
+              "3",
+              "A dreaded ruin that curses those who enter."
+            ],
+            [
+              "4",
+              "The lair of a predator, like a bear or wyvern."
+            ],
+            [
+              "5",
+              "Patches of brown mold or green slime."
+            ],
+            [
+              "6",
+              "Quicksand or pools covered in thin ice."
+            ]
+          ],
+          "id": "p336-7",
+          "sourcePage": 336
+        },
+        {
+          "kind": "image",
+          "alt": "Will-o'-Wisp",
+          "src": "/images/books/mm-2025-en/art/336-1.webp",
+          "width": 1360,
+          "height": 617,
+          "zoom": true,
+          "caption": "Will-o'-Wisp — Vicki Pangestu",
+          "id": "p336-8",
+          "sourcePage": 336
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Will-o'-Wisp"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Tiny Undead, Chaotic Evil",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "19   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+9 (19)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "27 (11d4)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "5 ft., Fly 50 ft. (hover)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "1",
+                  "-5",
+                  "-5"
+                ],
+                [
+                  "DEX",
+                  "28",
+                  "+9",
+                  "+9"
+                ],
+                [
+                  "CON",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "INT",
+                  "13",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "WIS",
+                  "14",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "CHA",
+                  "11",
+                  "+0",
+                  "+0"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Resistances ",
+                  "bold": true
+                },
+                {
+                  "text": "Acid, Bludgeoning, Cold, Fire, Necrotic, Piercing, Slashing"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Immunities ",
+                  "bold": true
+                },
+                {
+                  "text": "Lightning, Poison; Exhaustion, Grappled, Paralyzed, Petrified, Poisoned, Prone, Restrained, Unconscious"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Darkvision 120 ft., Passive Perception 12"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Common plus one other language"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "2 (XP 450 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Ephemeral. ",
+                  "bold": true
+                },
+                {
+                  "text": "The wisp can't wear or carry anything."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Illumination. ",
+                  "bold": true
+                },
+                {
+                  "text": "The wisp sheds Bright Light in a 20-foot radius and Dim Light for an additional 20 feet."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Incorporeal Movement. ",
+                  "bold": true
+                },
+                {
+                  "text": "The wisp can move through other creatures and objects as if they were Difficult Terrain. It takes 5 (1d10) Force damage if it ends its turn inside an object."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Shock. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 11 (2d8 + 2) Lightning damage."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Bonus Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Consume Life. ",
+                  "bold": true
+                },
+                {
+                  "text": "Constitution Saving Throw: DC 10, one living creature the wisp can see within 5 feet that has 0 Hit Points. Failure: The target dies, and the wisp regains 10 (3d6) Hit Points."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Vanish. ",
+                  "bold": true
+                },
+                {
+                  "text": "The wisp and its light have the Invisible condition until the wisp's Concentration ends on this effect, which ends early immediately after the wisp makes an attack roll or uses Consume Life."
+                }
+              ]
+            }
+          ],
+          "id": "p336-9",
+          "sourcePage": 336
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Блуждающий огонёк",
+              "link": "/bestiary/?q=Will-o%27-Wisp%20XMM#bestiary-will-o-wisp-xmm"
+            }
+          ],
+          "id": "p336-10",
+          "sourcePage": 336
+        }
+      ]
+    }
+  ]
+}

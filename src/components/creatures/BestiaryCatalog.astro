@@ -15,6 +15,7 @@ const heading = familiarsOnly ? 'Обычные формы фамильяра' :
   <div class="bestiary">
     <header class="bestiary-heading">
       <h1>{heading}</h1>
+      {!familiarsOnly && <><a href="/books/mm-2025-en/">Monster Manual (2025)</a> · </>}
       <a href="/spells/find-familiar/">Заклинание «Поиск фамильяра»</a>
     </header>
 
@@ -27,7 +28,7 @@ const heading = familiarsOnly ? 'Обычные формы фамильяра' :
         <form id="bestiary-filters" class="bestiary-filters" role="search" aria-label="Поиск по бестиарию" hidden>
           <label class="bestiary-search">
             Поиск
-            <input name="q" type="search" autocomplete="off" placeholder="Название, тип или источник" aria-controls="bestiary-list" />
+            <input name="q" type="search" autocomplete="off" placeholder="Название, тип, ПО или источник" aria-controls="bestiary-list" />
           </label>
           <button type="reset" class="bestiary-reset" hidden>Сбросить</button>
         </form>
@@ -36,7 +37,10 @@ const heading = familiarsOnly ? 'Обычные формы фамильяра' :
       <p class="bestiary-count" id="bestiary-count" role="status">Блоков статистики: {creatures.length}</p>
       <ul id="bestiary-list" class="bestiary-list" role="list">
         {creatures.map(creature => (
-          <li data-search={normalizeSearchText([creature.name, creature.nameEn, creature.type, creature.source.code, creature.source.name, creature.contextLabel].join(' '))}>
+          <li
+            data-challenge={creature.challenge?.match(/^\d+(?:\/\d+)?(?=\s|\(|$)/)?.[0]}
+            data-search={normalizeSearchText([creature.name, creature.nameEn, creature.type, creature.source.code, creature.source.name, creature.contextLabel].join(' '))}
+          >
             <CreatureDisclosure creature={creature} prefix="bestiary" catalog />
           </li>
         ))}
@@ -106,6 +110,10 @@ const heading = familiarsOnly ? 'Обычные формы фамильяра' :
     padding: 0;
   }
   .bestiary-list > li { min-inline-size: 0; }
+  .bestiary-list > li:has(> details:not([open])) {
+    content-visibility: auto;
+    contain-intrinsic-block-size: auto 7rem;
+  }
   :global(.bestiary-list > li:has(> details[open])) { grid-column: 1 / -1; }
   .bestiary-list :global(.creature-disclosure:not([open])) { block-size: 100%; }
 </style>

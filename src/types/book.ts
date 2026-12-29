@@ -1,5 +1,7 @@
 export interface BookSpan {
   text: string;
+  link?: string;
+  linkLabel?: string;
   bold?: boolean;
   italic?: boolean;
   tone?: 'narrator' | 'player';
@@ -27,6 +29,7 @@ export interface Book {
   sections: BookSectionSummary[];
   coverageLabel?: string;
   sourceNote?: string;
+  errataUrl?: string;
   pageLabels?: Record<string, string>;
   cover?: { src: string; alt: string; width: number; height: number };
 }
@@ -35,7 +38,7 @@ export type BookBlock = (
   | { kind: 'paragraph'; spans: BookSpan[]; style?: 'attribute' | 'reference'; link?: string; targetPage?: number }
   | { kind: 'heading'; level: 2 | 3 | 4; spans: BookSpan[]; link?: string; targetPage?: number }
   | { kind: 'list'; ordered: boolean; start?: number; items: BookSpan[][] }
-  | { kind: 'table'; headers: string[]; rows: string[][]; caption?: string }
+  | { kind: 'table'; headers: string[]; rows: string[][]; caption?: string; rowLinks?: string[] }
   | { kind: 'callout'; blocks: BookBlock[] }
   | { kind: 'image'; src: string; smallSrc?: string; smallWidth?: number; alt: string; width: number; height: number; caption?: string; zoom?: boolean; text?: string; textLabel?: string }
 ) & { id?: string; sourcePage?: number };

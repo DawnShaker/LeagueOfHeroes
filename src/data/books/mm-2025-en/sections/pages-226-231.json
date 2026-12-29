@@ -1,0 +1,2762 @@
+{
+  "id": "pages-226-231",
+  "title": "Nightmare — Ogres",
+  "description": "Кошмар, Дворянин, Одарённый дворянин, Нотик, Никалот, Охряное желе, Огр, Огриллон",
+  "sourcePages": [
+    229,
+    230,
+    231,
+    232,
+    233,
+    234
+  ],
+  "group": "Существа от A до Z",
+  "bookId": "mm-2025-en",
+  "pages": [
+    {
+      "number": 229,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Nightmare"
+            }
+          ],
+          "id": "p229-1",
+          "sourcePage": 229
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Dread Steed of the Lower Planes",
+              "italic": true
+            }
+          ],
+          "id": "p229-2",
+          "sourcePage": 229
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Habitat: ",
+              "bold": true
+            },
+            {
+              "text": "Planar (Lower Planes)"
+            }
+          ],
+          "id": "p229-3",
+          "sourcePage": 229
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Treasure: ",
+              "bold": true
+            },
+            {
+              "text": "None"
+            }
+          ],
+          "id": "p229-4",
+          "sourcePage": 229
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Nightmares resemble horses with flaming manes, burning hooves, and smoldering eyes. They terrorize weaker creatures and often ally with denizens of the Lower Planes in committing evil acts. These supernatural horses can innately travel between the Ethereal Plane and the Material Plane, and many know the locations of portals to the Lower Planes, the Shadowfell, and other sinister realms."
+            }
+          ],
+          "id": "p229-5",
+          "sourcePage": 229
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Nightmares' speed, resilience, and ability to gallop between planes of existence make them steeds coveted by evildoers. Roll on or choose a result from the Nightmare Riders table to inspire what might employ a nightmare steed."
+            }
+          ],
+          "id": "p229-6",
+          "sourcePage": 229
+        },
+        {
+          "kind": "table",
+          "caption": "Nightmare Riders",
+          "headers": [
+            "1d6",
+            "The Nightmare Carries..."
+          ],
+          "rows": [
+            [
+              "1",
+              "The champion or messenger of an evil deity."
+            ],
+            [
+              "2",
+              "A group of joyriding imps or quasits."
+            ],
+            [
+              "3",
+              "An innocent soul trapped on the wild Fiend."
+            ],
+            [
+              "4",
+              "A lore-hunting mage, cultist, or lich."
+            ],
+            [
+              "5",
+              "A night hag herding larvae between planes."
+            ],
+            [
+              "6",
+              "A wicked cavalier, such as a death knight, an erinyes, an incubus, or a vampire."
+            ]
+          ],
+          "id": "p229-7",
+          "sourcePage": 229
+        },
+        {
+          "kind": "image",
+          "alt": "Nightmare",
+          "src": "/images/books/mm-2025-en/art/229-1.webp",
+          "width": 1360,
+          "height": 779,
+          "zoom": true,
+          "caption": "Nightmare — Alejandro Pacheco",
+          "id": "p229-8",
+          "sourcePage": 229
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Nightmare"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Large Fiend, Neutral Evil",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "13   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+2 (12)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "68 (8d10 + 24)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "60 ft., Fly 90 ft. (hover)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "18",
+                  "+4",
+                  "+4"
+                ],
+                [
+                  "DEX",
+                  "15",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "CON",
+                  "16",
+                  "+3",
+                  "+3"
+                ],
+                [
+                  "INT",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "WIS",
+                  "13",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "CHA",
+                  "15",
+                  "+2",
+                  "+2"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Immunities ",
+                  "bold": true
+                },
+                {
+                  "text": "Fire"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Passive Perception 11"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "understands Abyssal, Common, and Infernal but can't speak"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "3 (XP 700 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Confer Fire Resistance. ",
+                  "bold": true
+                },
+                {
+                  "text": "The nightmare can grant Resistance to Fire damage to a rider while it is on the nightmare."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Illumination. ",
+                  "bold": true
+                },
+                {
+                  "text": "The nightmare sheds Bright Light in a 10-foot radius and Dim Light for an additional 10 feet."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Hooves. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +6, reach 5 ft. Hit: 13 (2d8 + 4) Bludgeoning damage plus 10 (3d6) Fire damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Ethereal Stride. ",
+                  "bold": true
+                },
+                {
+                  "text": "The nightmare and up to three willing creatures within 5 feet of it teleport to the Ethereal Plane from the Material Plane or vice versa."
+                }
+              ]
+            }
+          ],
+          "id": "p229-9",
+          "sourcePage": 229
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Кошмар",
+              "link": "/bestiary/?q=Nightmare%20XMM#bestiary-nightmare-xmm"
+            }
+          ],
+          "id": "p229-10",
+          "sourcePage": 229
+        }
+      ]
+    },
+    {
+      "number": 230,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Nobles"
+            }
+          ],
+          "id": "p230-1",
+          "sourcePage": 230
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Royals and Rich Folk",
+              "italic": true
+            }
+          ],
+          "id": "p230-2",
+          "sourcePage": 230
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Habitat: ",
+              "bold": true
+            },
+            {
+              "text": "Any"
+            }
+          ],
+          "id": "p230-3",
+          "sourcePage": 230
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Treasure: ",
+              "bold": true
+            },
+            {
+              "text": "Individual"
+            }
+          ],
+          "id": "p230-4",
+          "sourcePage": 230
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Nobles encompass a variety of people with social influence. They might be rulers, wealthy merchants, callous bureaucrats, or the idle elite."
+            }
+          ],
+          "id": "p230-5",
+          "sourcePage": 230
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Noble"
+            }
+          ],
+          "id": "p230-6",
+          "sourcePage": 230
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "A noble's social advantages typically grant the noble access to greater education and training than most common folk, while nobles' experience with business or politics makes many adept negotiators."
+            }
+          ],
+          "id": "p230-7",
+          "sourcePage": 230
+        },
+        {
+          "kind": "image",
+          "alt": "Nobles",
+          "src": "/images/books/mm-2025-en/art/230-1.webp",
+          "width": 884,
+          "height": 1360,
+          "zoom": true,
+          "caption": "Nobles — Riccardo Moscatello",
+          "id": "p230-8",
+          "sourcePage": 230
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Noble"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Small or Medium Humanoid, Neutral",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "15   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+1 (11)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "9 (2d8)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "30 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "11",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "DEX",
+                  "12",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "CON",
+                  "11",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "INT",
+                  "12",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "WIS",
+                  "14",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "CHA",
+                  "16",
+                  "+3",
+                  "+3"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Deception +5, Insight +4, Persuasion +5"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Gear ",
+                  "bold": true
+                },
+                {
+                  "text": "breastplate, rapier"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Passive Perception 12"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Common plus two other languages"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "1/8 (XP 25 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Rapier. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +3, reach 5 ft. Hit: 5 (1d8 + 1) Piercing damage."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Reactions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Parry. ",
+                  "bold": true
+                },
+                {
+                  "text": "Trigger: The noble is hit by a melee attack roll while holding a weapon. Response: The noble adds 2 to its AC against that attack, possibly causing it to miss."
+                }
+              ]
+            }
+          ],
+          "id": "p230-9",
+          "sourcePage": 230
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Дворянин",
+              "link": "/bestiary/?q=Noble%20XMM#bestiary-noble-xmm"
+            }
+          ],
+          "id": "p230-10",
+          "sourcePage": 230
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Noble Prodigy"
+            }
+          ],
+          "id": "p230-11",
+          "sourcePage": 230
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Noble prodigies trace their lineage to a legendary hero, a demigod, a dragon, or some other ancestor that grants them magical prowess. Among some nobles, the source of a prodigy's magic might be a family secret."
+            }
+          ],
+          "id": "p230-12",
+          "sourcePage": 230
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Noble Prodigy"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Small or Medium Humanoid, Neutral",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "16   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+7 (17)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "148 (27d8 + 27)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "30 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "8",
+                  "-1",
+                  "-1"
+                ],
+                [
+                  "DEX",
+                  "16",
+                  "+3",
+                  "+7"
+                ],
+                [
+                  "CON",
+                  "12",
+                  "+1",
+                  "+5"
+                ],
+                [
+                  "INT",
+                  "15",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "WIS",
+                  "14",
+                  "+2",
+                  "+6"
+                ],
+                [
+                  "CHA",
+                  "19",
+                  "+4",
+                  "+8"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Perception +6, Persuasion +8"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Passive Perception 16"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Common plus two other languages"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "10 (XP 5900 · PB +4)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The noble makes three Beguiling Strike attacks."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Beguiling Strike. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee or Ranged Attack Roll: +8, reach 5 ft. or range 60 ft. Hit: 18 (4d6 + 4) Psychic damage, and the target has the Charmed condition until the start of the noble's next turn."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Spellcasting. ",
+                  "bold": true
+                },
+                {
+                  "text": "The noble casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 16):"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "At Will: ",
+                  "bold": true
+                },
+                {
+                  "text": "Mage Armor (included in AC), Mage Hand, Minor Illusion"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "1/Day Each: ",
+                  "bold": true
+                },
+                {
+                  "text": "Befuddlement, Detect Thoughts, Fly, Scrying, Shatter (level 7 version)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Reactions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Shield (2/Day). ",
+                  "bold": true
+                },
+                {
+                  "text": "The noble casts Shield in response to that spell's trigger, using the same spellcasting ability as Spellcasting."
+                }
+              ]
+            }
+          ],
+          "id": "p230-13",
+          "sourcePage": 230
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Одарённый дворянин",
+              "link": "/bestiary/?q=Noble%20Prodigy%20XMM#bestiary-noble-prodigy-xmm"
+            }
+          ],
+          "id": "p230-14",
+          "sourcePage": 230
+        }
+      ]
+    },
+    {
+      "number": 231,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Nothic"
+            }
+          ],
+          "id": "p231-1",
+          "sourcePage": 231
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Witness to the Weird",
+              "italic": true
+            }
+          ],
+          "id": "p231-2",
+          "sourcePage": 231
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Habitat: ",
+              "bold": true
+            },
+            {
+              "text": "Underdark"
+            }
+          ],
+          "id": "p231-3",
+          "sourcePage": 231
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Treasure: ",
+              "bold": true
+            },
+            {
+              "text": "Arcana"
+            }
+          ],
+          "id": "p231-4",
+          "sourcePage": 231
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Consumed by their thirst for forbidden knowledge, nothics are cursed lore seekers transformed by secrets never meant to be known. The bodies of these former scholars are warped into otherworldly shapes, each with a head dominated by a gigantic, unblinking eye. Nothics remember nothing of their past lives and care only for their endless pursuit of hidden mysteries and uncanny truths. They seek revelations amid the rubble of forgotten ruins, and they use their supernatural sight to pierce magical deceptions, rot the flesh of enemies, and steal the secrets of those who interrupt their investigations."
+            }
+          ],
+          "id": "p231-5",
+          "sourcePage": 231
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Some nothics seek to end the curse that warped them into their bizarre forms, but many are unaware of—or uninterested in—their transformation."
+            }
+          ],
+          "id": "p231-6",
+          "sourcePage": 231
+        },
+        {
+          "kind": "image",
+          "alt": "Nothic",
+          "src": "/images/books/mm-2025-en/art/231-1.webp",
+          "width": 507,
+          "height": 1360,
+          "zoom": true,
+          "caption": "Nothic — Brian Valenzuela",
+          "id": "p231-7",
+          "sourcePage": 231
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Nothic"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Medium Aberration, Neutral Evil",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "15   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+3 (13)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "45 (6d8 + 18)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "30 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "14",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "DEX",
+                  "16",
+                  "+3",
+                  "+3"
+                ],
+                [
+                  "CON",
+                  "16",
+                  "+3",
+                  "+3"
+                ],
+                [
+                  "INT",
+                  "13",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "WIS",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "CHA",
+                  "8",
+                  "-1",
+                  "-1"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Arcana +3, Insight +4, Perception +4, Stealth +5"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Truesight 120 ft., Passive Perception 14"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Undercommon"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "2 (XP 450 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The nothic makes two Claw attacks."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Claw. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 8 (1d10 + 3) Slashing damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Rotting Gaze. ",
+                  "bold": true
+                },
+                {
+                  "text": "Constitution Saving Throw: DC 13, one creature the nothic can see within 120 feet. Failure: 17 (5d6) Necrotic damage. Success: Half damage."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Bonus Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Weird Insight (Recharge 6). ",
+                  "bold": true
+                },
+                {
+                  "text": "Wisdom Saving Throw: DC 14, one creature the nothic can see within 120 feet. Failure: The nothic magically learns one fact or secret about the target."
+                }
+              ]
+            }
+          ],
+          "id": "p231-8",
+          "sourcePage": 231
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Нотик",
+              "link": "/bestiary/?q=Nothic%20XMM#bestiary-nothic-xmm"
+            }
+          ],
+          "id": "p231-9",
+          "sourcePage": 231
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Deeper. Deeper and Deeper. Deeper and creeper. Creeping they come. Up from the place that isn't a place. They come to feed. Feed on what I know. So I hide. I hide away. Away in the secret dark. Secret and dark, like all that I know I shouldn't know!",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "— Scratches in Shadowdusk Hold"
+                }
+              ],
+              "style": "reference"
+            }
+          ],
+          "id": "p231-10",
+          "sourcePage": 231
+        }
+      ]
+    },
+    {
+      "number": 232,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Nycaloth"
+            }
+          ],
+          "id": "p232-1",
+          "sourcePage": 232
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Yugoloth of Strategy and Strife",
+              "italic": true
+            }
+          ],
+          "id": "p232-2",
+          "sourcePage": 232
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Habitat: ",
+              "bold": true
+            },
+            {
+              "text": "Planar (Gehenna)"
+            }
+          ],
+          "id": "p232-3",
+          "sourcePage": 232
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Treasure: ",
+              "bold": true
+            },
+            {
+              "text": "Armaments"
+            }
+          ],
+          "id": "p232-4",
+          "sourcePage": 232
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Fiendish warmongers, nycaloths relish combat and conquest. These tremendous winged yugoloths teleport around battlefields and into the air to bewilder their foes and attack with constantly shifting, Gehenna-forged axes—mercurial weapons similar to those favored by many yugoloths."
+            }
+          ],
+          "id": "p232-5",
+          "sourcePage": 232
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Nycaloths might command groups of mezzoloths and make pacts to serve arcanaloths, ultroloths, fiendish warlords, or wicked mortals. So long as they can indulge their bloodlust, most nycaloths are willing to obey more powerful or cunning creatures. Some even serve competent leaders past the terms of their agreements to achieve long-pursued victories. But masters that lead nycaloths to defeat should fear these proud yugoloths' retribution."
+            }
+          ],
+          "id": "p232-6",
+          "sourcePage": 232
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Nycaloths and other yugoloths frequently serve as mercenary forces in extraplanar conflicts that spill onto the Material Plane. Roll on or choose a result from the Yugoloth Incursions table to inspire the plans of a yugoloth war band."
+            }
+          ],
+          "id": "p232-7",
+          "sourcePage": 232
+        },
+        {
+          "kind": "table",
+          "caption": "Yugoloth Incursions",
+          "headers": [
+            "1d4",
+            "Yugoloth Mercenaries Seek To..."
+          ],
+          "rows": [
+            [
+              "1",
+              "Claim a portal with strategic importance."
+            ],
+            [
+              "2",
+              "Enlist monsters as allies or beasts of war."
+            ],
+            [
+              "3",
+              "Destroy a city harboring enemy cultists."
+            ],
+            [
+              "4",
+              "Liberate an imprisoned fiendish ally."
+            ]
+          ],
+          "id": "p232-8",
+          "sourcePage": 232
+        },
+        {
+          "kind": "image",
+          "alt": "Nycaloth",
+          "src": "/images/books/mm-2025-en/art/232-1.webp",
+          "width": 904,
+          "height": 1340,
+          "zoom": true,
+          "caption": "Nycaloth — Lars Grant-West",
+          "id": "p232-9",
+          "sourcePage": 232
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Nycaloth"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Large Fiend (Yugoloth), Neutral Evil",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "18   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+4 (14)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "152 (16d10 + 64)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "40 ft., Fly 60 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "20",
+                  "+5",
+                  "+5"
+                ],
+                [
+                  "DEX",
+                  "11",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "CON",
+                  "19",
+                  "+4",
+                  "+4"
+                ],
+                [
+                  "INT",
+                  "12",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "WIS",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "CHA",
+                  "15",
+                  "+2",
+                  "+2"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Perception +4, Stealth +4"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Resistances ",
+                  "bold": true
+                },
+                {
+                  "text": "Cold, Fire, Lightning"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Immunities ",
+                  "bold": true
+                },
+                {
+                  "text": "Acid, Poison; Poisoned"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Blindsight 60 ft., Passive Perception 14"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Abyssal, Infernal; telepathy 60 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "9 (XP 5000 · PB +4)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Fiendish Restoration. ",
+                  "bold": true
+                },
+                {
+                  "text": "If the nycaloth dies outside Gehenna, its body dissolves into ichor, and it gains a new body instantly, reviving with all its Hit Points somewhere in Gehenna."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Magic Resistance. ",
+                  "bold": true
+                },
+                {
+                  "text": "The nycaloth has Advantage on saving throws against spells and other magical effects."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The nycaloth makes two Mercurial Axe attacks."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Mercurial Axe. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee or Ranged Attack Roll: +9, reach 10 ft. or range 30/90 ft. Hit: 18 (2d12 + 5) Slashing damage plus 10 (3d6) Force damage. Hit or Miss: The axe magically returns to the nycaloth's hand immediately after a ranged attack."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Bonus Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Shadowy Teleport. ",
+                  "bold": true
+                },
+                {
+                  "text": "The nycaloth has the Invisible condition for 1 minute, and it teleports up to 30 feet to an unoccupied space it can see. The condition ends early immediately after it deals damage."
+                }
+              ]
+            }
+          ],
+          "id": "p232-10",
+          "sourcePage": 232
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Никалот",
+              "link": "/bestiary/?q=Nycaloth%20XMM#bestiary-nycaloth-xmm"
+            }
+          ],
+          "id": "p232-11",
+          "sourcePage": 232
+        }
+      ]
+    },
+    {
+      "number": 233,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Ochre Jelly"
+            }
+          ],
+          "id": "p233-1",
+          "sourcePage": 233
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Multiplying Amoeboid Hunter",
+              "italic": true
+            }
+          ],
+          "id": "p233-2",
+          "sourcePage": 233
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Habitat: ",
+              "bold": true
+            },
+            {
+              "text": "Underdark"
+            }
+          ],
+          "id": "p233-3",
+          "sourcePage": 233
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Treasure: ",
+              "bold": true
+            },
+            {
+              "text": "None"
+            }
+          ],
+          "id": "p233-4",
+          "sourcePage": 233
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Ochre jellies are giant, yellow-brown amoebas that digest organic creatures. They tirelessly hunt any prey smaller than themselves, oozing over, under, and around obstacles in their path. Once they overwhelm their quarry, these acidic slimes dissolve the flesh, hair, and scales of their prey, leaving behind clothing, equipment, treated leather, and bone."
+            }
+          ],
+          "id": "p233-5",
+          "sourcePage": 233
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "If damaged by lightning or a slashing weapon, an ochre jelly splits in two. These smaller jellies work together to consume foes, but afterward they move on to hunt independently. Both eventually grow into full-size jellies."
+            }
+          ],
+          "id": "p233-6",
+          "sourcePage": 233
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "What ochre jellies can't dissolve they leave behind. Roll on or choose a result from the Ochre Jelly Leftovers table to inspire such remains."
+            }
+          ],
+          "id": "p233-7",
+          "sourcePage": 233
+        },
+        {
+          "kind": "table",
+          "caption": "Ochre Jelly Leftovers",
+          "headers": [
+            "1d6",
+            "After a Meal, the Ochre Jelly Leaves Behind..."
+          ],
+          "rows": [
+            [
+              "1",
+              "A bone etched with a word or an eerie symbol."
+            ],
+            [
+              "2",
+              "Broken dragonborn or tiefling horns."
+            ],
+            [
+              "3",
+              "An ornate prosthetic limb."
+            ],
+            [
+              "4",
+              "The skeleton of an explorer's pet (perhaps a small dog, monkey, or parrot)."
+            ],
+            [
+              "5",
+              "A skull with gold teeth worth 1d4 GP."
+            ],
+            [
+              "6",
+              "A spotless suit of metal armor."
+            ]
+          ],
+          "id": "p233-8",
+          "sourcePage": 233
+        },
+        {
+          "kind": "image",
+          "alt": "Ochre Jelly",
+          "src": "/images/books/mm-2025-en/art/233-1.webp",
+          "width": 1360,
+          "height": 651,
+          "zoom": true,
+          "caption": "Ochre Jelly — Mark Behm",
+          "id": "p233-9",
+          "sourcePage": 233
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Ochre Jelly"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Large Ooze, Unaligned",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "8   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "-2 (8)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "52 (7d10 + 14)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "20 ft., Climb 20 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "15",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "DEX",
+                  "6",
+                  "-2",
+                  "-2"
+                ],
+                [
+                  "CON",
+                  "14",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "INT",
+                  "2",
+                  "-4",
+                  "-4"
+                ],
+                [
+                  "WIS",
+                  "6",
+                  "-2",
+                  "-2"
+                ],
+                [
+                  "CHA",
+                  "1",
+                  "-5",
+                  "-5"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Resistances ",
+                  "bold": true
+                },
+                {
+                  "text": "Acid"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Immunities ",
+                  "bold": true
+                },
+                {
+                  "text": "Lightning, Slashing; Charmed, Deafened, Exhaustion, Frightened, Grappled, Prone, Restrained"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Blindsight 60 ft., Passive Perception 8"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "—"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "2 (XP 450 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Amorphous. ",
+                  "bold": true
+                },
+                {
+                  "text": "The jelly can move through a space as narrow as 1 inch without expending extra movement to do so."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Spider Climb. ",
+                  "bold": true
+                },
+                {
+                  "text": "The jelly can climb difficult surfaces, including along ceilings, without needing to make an ability check."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Pseudopod. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 12 (3d6 + 2) Acid damage."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Reactions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Split. ",
+                  "bold": true
+                },
+                {
+                  "text": "Trigger: While the jelly is Large or Medium and has 10+ Hit Points, it becomes Bloodied or is subjected to Lightning or Slashing damage. Response: The jelly splits into two new Ochre Jellies. Each new jelly is one size smaller than the original jelly and acts on its Initiative. The original jelly's Hit Points are divided evenly between the new jellies (round down)."
+                }
+              ]
+            }
+          ],
+          "id": "p233-10",
+          "sourcePage": 233
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Охряное желе",
+              "link": "/bestiary/?q=Ochre%20Jelly%20XMM#bestiary-ochre-jelly-xmm"
+            }
+          ],
+          "id": "p233-11",
+          "sourcePage": 233
+        }
+      ]
+    },
+    {
+      "number": 234,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Ogres"
+            }
+          ],
+          "id": "p234-1",
+          "sourcePage": 234
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Raging Hulks and Hoarders",
+              "italic": true
+            }
+          ],
+          "id": "p234-2",
+          "sourcePage": 234
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Habitat: ",
+              "bold": true
+            },
+            {
+              "text": "Arctic, Desert, Forest, Grassland, Hill, Mountain, Swamp, Underdark"
+            }
+          ],
+          "id": "p234-3",
+          "sourcePage": 234
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Treasure: ",
+              "bold": true
+            },
+            {
+              "text": "Armaments"
+            }
+          ],
+          "id": "p234-4",
+          "sourcePage": 234
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Ogres are selfish raiders and hulking gluttons spawned of hateful supernatural forces. From dismal ruins and bleak hinterlands, they raid vulnerable communities and ambush travelers. Ogres covet food and treasure, and they spitefully destroy art, books, clockwork devices, and other delicate or lovingly made things. Occasionally they kidnap victims to eat later or, more rarely, performers who catch their interest."
+            }
+          ],
+          "id": "p234-5",
+          "sourcePage": 234
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Ogres trace their origins to wrathful deities such as Erythnul, Takhisis, and Vaprak. They magically emerge from the earth of lands corrupted by evil gods, sinister magic, or ancient curses. Some bear evidence of the places that spawned them, sporting rocky calluses, mossy growths, or frozen scars."
+            }
+          ],
+          "id": "p234-6",
+          "sourcePage": 234
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Ogre"
+            }
+          ],
+          "id": "p234-7",
+          "sourcePage": 234
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Ogres are 10-foot-tall brutes that overwhelm their foes and take what spoils they please. Ogre raiders ally with other evil forces in return for food, riches, and promises of battle."
+            }
+          ],
+          "id": "p234-8",
+          "sourcePage": 234
+        },
+        {
+          "kind": "image",
+          "alt": "Ogres",
+          "src": "/images/books/mm-2025-en/art/234-1.webp",
+          "width": 822,
+          "height": 1360,
+          "zoom": true,
+          "caption": "Ogres — Hinchel Or",
+          "id": "p234-9",
+          "sourcePage": 234
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Ogre"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Large Giant, Chaotic Evil",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "11   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "-1 (9)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "68 (8d10 + 24)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "40 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "19",
+                  "+4",
+                  "+4"
+                ],
+                [
+                  "DEX",
+                  "8",
+                  "-1",
+                  "-1"
+                ],
+                [
+                  "CON",
+                  "16",
+                  "+3",
+                  "+3"
+                ],
+                [
+                  "INT",
+                  "5",
+                  "-3",
+                  "-3"
+                ],
+                [
+                  "WIS",
+                  "7",
+                  "-2",
+                  "-2"
+                ],
+                [
+                  "CHA",
+                  "7",
+                  "-2",
+                  "-2"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Gear ",
+                  "bold": true
+                },
+                {
+                  "text": "greatclub, javelin × 3"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Darkvision 60 ft., Passive Perception 8"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Common, Giant"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "2 (XP 450 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Greatclub. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +6, reach 5 ft. Hit: 13 (2d8 + 4) Bludgeoning damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Javelin. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee or Ranged Attack Roll: +6, reach 5 ft. or range 30/120 ft. Hit: 11 (2d6 + 4) Piercing damage."
+                }
+              ]
+            }
+          ],
+          "id": "p234-10",
+          "sourcePage": 234
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Огр",
+              "link": "/bestiary/?q=Ogre%20XMM#bestiary-ogre-xmm"
+            }
+          ],
+          "id": "p234-11",
+          "sourcePage": 234
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Ogrillon Ogre"
+            }
+          ],
+          "id": "p234-12",
+          "sourcePage": 234
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Ogrillons arise from Humanoids cursed by foul magic or the will of wrathful deities. They appear similar to whoever they once were, but they grow to over 8 feet tall and gain ogre-like features. Ogrillons constantly seethe with supernatural anger, which they might struggle to control or purposefully vent on other creatures."
+            }
+          ],
+          "id": "p234-13",
+          "sourcePage": 234
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Ogrillon Ogre"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Large Giant, Chaotic Evil",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "12   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+0 (10)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "52 (7d10 + 14)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "30 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "17",
+                  "+3",
+                  "+3"
+                ],
+                [
+                  "DEX",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "CON",
+                  "14",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "INT",
+                  "7",
+                  "-2",
+                  "-2"
+                ],
+                [
+                  "WIS",
+                  "9",
+                  "-1",
+                  "-1"
+                ],
+                [
+                  "CHA",
+                  "10",
+                  "+0",
+                  "+0"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Gear ",
+                  "bold": true
+                },
+                {
+                  "text": "battleaxe, javelin × 3"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Darkvision 60 ft., Passive Perception 9"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Common, Giant"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "1 (XP 200 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Battleaxe. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 7 (1d8 + 3) Slashing damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Javelin. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee or Ranged Attack Roll: +5, reach 5 ft. or range 30/120 ft. Hit: 6 (1d6 + 3) Piercing damage."
+                }
+              ]
+            }
+          ],
+          "id": "p234-14",
+          "sourcePage": 234
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Огриллон",
+              "link": "/bestiary/?q=Ogrillon%20Ogre%20XMM#bestiary-ogrillon-ogre-xmm"
+            }
+          ],
+          "id": "p234-15",
+          "sourcePage": 234
+        }
+      ]
+    }
+  ]
+}

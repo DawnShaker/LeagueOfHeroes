@@ -1,0 +1,2409 @@
+{
+  "id": "pages-40-45",
+  "title": "Black Dragons — Blights",
+  "description": "Древний чёрный дракон, Чёрный слизень, Игольчатая зараза, Ветвистая зараза, Древесная зараза, Вьющаяся зараза, Заражённое дерево Галтиаса",
+  "sourcePages": [
+    43,
+    44,
+    45,
+    46,
+    47,
+    48
+  ],
+  "group": "Существа от A до Z",
+  "bookId": "mm-2025-en",
+  "pages": [
+    {
+      "number": 43,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Adult Black Dragon"
+            }
+          ],
+          "id": "p43-1",
+          "sourcePage": 43
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "By the time they're adults, black dragons are among the greatest terrors in the lands they claim. Wretched swamps and monster-haunted ruins grow more dismal and spread under an adult black dragon's influence. Morbid cultists and doomsayers frequently gather in the dragon's service, bringing with them undead terrors that answer to the black dragon and aid it in spreading ruin to nearby bastions of beauty and peace."
+            }
+          ],
+          "id": "p43-2",
+          "sourcePage": 43
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Ancient Black Dragon"
+            }
+          ],
+          "id": "p43-3",
+          "sourcePage": 43
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Ancient black dragons plot the ruin of whole realms. They seek magic to corrupt the land, raise undead hordes, bind fiends, and replicate magical disasters. Ancient black dragons strive to create vast, dead domains where they are the greatest things that remain."
+            }
+          ],
+          "id": "p43-4",
+          "sourcePage": 43
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Black Dragon Lairs"
+            }
+          ],
+          "id": "p43-5",
+          "sourcePage": 43
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Black dragons lurk in dismal ruins, polluted bogs, or other sites gripped by decay."
+            }
+          ],
+          "id": "p43-6",
+          "sourcePage": 43
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "The region containing an adult or ancient black dragon's lair is warped by its presence, creating the following effects:"
+            }
+          ],
+          "id": "p43-7",
+          "sourcePage": 43
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Acrid Haze. ",
+              "bold": true
+            },
+            {
+              "text": "Odorous and stifling fog covers the area within 1 mile of the lair, rendering that area Lightly Obscured. Travel for creatures other than the dragon and its allies takes twice the usual time in that area."
+            }
+          ],
+          "id": "p43-8",
+          "sourcePage": 43
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Foul Water. ",
+              "bold": true
+            },
+            {
+              "text": "Water sources within 1 mile of the lair are supernaturally fouled. A creature that drinks such water must succeed on a DC 15 Constitution saving throw or have the Poisoned condition for 1 hour."
+            }
+          ],
+          "id": "p43-9",
+          "sourcePage": 43
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "If the dragon dies or moves its lair elsewhere, these effects end immediately."
+            }
+          ],
+          "id": "p43-10",
+          "sourcePage": 43
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Ancient Black Dragon"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Gargantuan Dragon (Chromatic), Chaotic Evil",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "22   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+16 (26)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "367 (21d20 + 147)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "40 ft., Fly 80 ft., Swim 40 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "27",
+                  "+8",
+                  "+8"
+                ],
+                [
+                  "DEX",
+                  "14",
+                  "+2",
+                  "+9"
+                ],
+                [
+                  "CON",
+                  "25",
+                  "+7",
+                  "+7"
+                ],
+                [
+                  "INT",
+                  "16",
+                  "+3",
+                  "+3"
+                ],
+                [
+                  "WIS",
+                  "15",
+                  "+2",
+                  "+9"
+                ],
+                [
+                  "CHA",
+                  "22",
+                  "+6",
+                  "+6"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Perception +16, Stealth +9"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Immunities ",
+                  "bold": true
+                },
+                {
+                  "text": "Acid"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Blindsight 60 ft., Darkvision 120 ft., Passive Perception 26"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Common, Draconic"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "21 (XP 33000, or 41000 in Lair · PB +7)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Amphibious. ",
+                  "bold": true
+                },
+                {
+                  "text": "The dragon can breathe air and water."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Legendary Resistance (4/Day, or 5/Day in Lair). ",
+                  "bold": true
+                },
+                {
+                  "text": "If the dragon fails a saving throw, it can choose to succeed instead."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The dragon makes three Rend attacks. It can replace one attack with a use of Spellcasting to cast Melf's Acid Arrow (level 4 version)."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Rend. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +15, reach 15 ft. Hit: 17 (2d8 + 8) Slashing damage plus 9 (2d8) Acid damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Acid Breath (Recharge 5–6). ",
+                  "bold": true
+                },
+                {
+                  "text": "Dexterity Saving Throw: DC 22, each creature in a 90-foot-long, 10-foot-wide Line. Failure: 67 (15d8) Acid damage. Success: Half damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Spellcasting. ",
+                  "bold": true
+                },
+                {
+                  "text": "The dragon casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 21, +13 to hit with spell attacks):"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "At Will: ",
+                  "bold": true
+                },
+                {
+                  "text": "Detect Magic, Fear, Melf's Acid Arrow (level 4 version)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "1/Day Each: ",
+                  "bold": true
+                },
+                {
+                  "text": "Create Undead, Speak with Dead, Vitriolic Sphere (level 5 version)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Legendary Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Legendary Action Uses: ",
+                  "bold": true
+                },
+                {
+                  "text": "3 (4 in Lair). Immediately after another creature’s turn, the monster can expend a use to take one of the following actions. The monster regains all expended uses at the start of each of its turns."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Cloud of Insects. ",
+                  "bold": true
+                },
+                {
+                  "text": "Dexterity Saving Throw: DC 21, one creature the dragon can see within 120 feet. Failure: 33 (6d10) Poison damage, and the target has Disadvantage on saving throws to maintain Concentration until the end of its next turn. Success or Failure: The dragon can't take this action again until the start of its next turn."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Frightful Presence. ",
+                  "bold": true
+                },
+                {
+                  "text": "The dragon uses Spellcasting to cast Fear. The dragon can't take this action again until the start of its next turn."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Pounce. ",
+                  "bold": true
+                },
+                {
+                  "text": "The dragon moves up to half its Speed, and it makes one Rend attack."
+                }
+              ]
+            }
+          ],
+          "id": "p43-11",
+          "sourcePage": 43
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Древний чёрный дракон",
+              "link": "/bestiary/?q=Ancient%20Black%20Dragon%20XMM#bestiary-ancient-black-dragon-xmm"
+            }
+          ],
+          "id": "p43-12",
+          "sourcePage": 43
+        }
+      ]
+    },
+    {
+      "number": 44,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Black Dragon"
+            }
+          ],
+          "id": "p44-1",
+          "sourcePage": 44
+        },
+        {
+          "kind": "image",
+          "alt": "Black Dragon",
+          "src": "/images/books/mm-2025-en/art/044-1.webp",
+          "width": 1025,
+          "height": 1360,
+          "zoom": true,
+          "caption": "As terrifying as it is titanic, an ancient black dragon eradicates unwanted life in its despoiled territory — Martin Mottet",
+          "id": "p44-2",
+          "sourcePage": 44
+        }
+      ]
+    },
+    {
+      "number": 45,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Black Pudding"
+            }
+          ],
+          "id": "p45-1",
+          "sourcePage": 45
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Divisible, Corrosive Blob",
+              "italic": true
+            }
+          ],
+          "id": "p45-2",
+          "sourcePage": 45
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Habitat: ",
+              "bold": true
+            },
+            {
+              "text": "Underdark"
+            }
+          ],
+          "id": "p45-3",
+          "sourcePage": 45
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Treasure: ",
+              "bold": true
+            },
+            {
+              "text": "None"
+            }
+          ],
+          "id": "p45-4",
+          "sourcePage": 45
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Black puddings are shapeless masses of predatory cells. Once a pudding detects organic matter, it oozes toward its prey, dissolving living matter and various objects. If a black pudding is split by lightning or slashing attacks, it divides into two smaller, independent puddings."
+            }
+          ],
+          "id": "p45-5",
+          "sourcePage": 45
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Various supernatural conditions might bring black puddings into being. Roll on or choose a result from the Black Pudding Sources table to inspire a pudding's origins."
+            }
+          ],
+          "id": "p45-6",
+          "sourcePage": 45
+        },
+        {
+          "kind": "table",
+          "caption": "Black Pudding Sources",
+          "headers": [
+            "1d6",
+            "The Black Pudding Formed From..."
+          ],
+          "rows": [
+            [
+              "1",
+              "An ancient black dragon's acidic saliva."
+            ],
+            [
+              "2",
+              "The blood or extreme emotions of a foul deity."
+            ],
+            [
+              "3",
+              "Cosmic entropy or ruinous planar forces."
+            ],
+            [
+              "4",
+              "A curse that transformed a forgotten tyrant."
+            ],
+            [
+              "5",
+              "Forbidden or industrialized magic."
+            ],
+            [
+              "6",
+              "Necrotic material animated by aimless spirits."
+            ]
+          ],
+          "id": "p45-7",
+          "sourcePage": 45
+        },
+        {
+          "kind": "image",
+          "alt": "Black Pudding",
+          "src": "/images/books/mm-2025-en/art/045-1.webp",
+          "width": 898,
+          "height": 1218,
+          "zoom": true,
+          "caption": "Black Pudding — Steven Belledin",
+          "id": "p45-8",
+          "sourcePage": 45
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Black Pudding"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Large Ooze, Unaligned",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "7   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "-3 (7)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "68 (8d10 + 24)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "20 ft., Climb 20 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "16",
+                  "+3",
+                  "+3"
+                ],
+                [
+                  "DEX",
+                  "5",
+                  "-3",
+                  "-3"
+                ],
+                [
+                  "CON",
+                  "16",
+                  "+3",
+                  "+3"
+                ],
+                [
+                  "INT",
+                  "1",
+                  "-5",
+                  "-5"
+                ],
+                [
+                  "WIS",
+                  "6",
+                  "-2",
+                  "-2"
+                ],
+                [
+                  "CHA",
+                  "1",
+                  "-5",
+                  "-5"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Immunities ",
+                  "bold": true
+                },
+                {
+                  "text": "Acid, Cold, Lightning, Slashing; Charmed, Deafened, Exhaustion, Frightened, Grappled, Prone, Restrained"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Blindsight 60 ft., Passive Perception 8"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "—"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "4 (XP 1100 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Amorphous. ",
+                  "bold": true
+                },
+                {
+                  "text": "The pudding can move through a space as narrow as 1 inch without expending extra movement to do so."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Corrosive Form. ",
+                  "bold": true
+                },
+                {
+                  "text": "A creature that hits the pudding with a melee attack roll takes 4 (1d8) Acid damage. Nonmagical ammunition is destroyed immediately after hitting the pudding and dealing any damage. Any nonmagical weapon takes a cumulative -1 penalty to attack rolls immediately after dealing damage to the pudding and coming into contact with it. The weapon is destroyed if the penalty reaches -5. The penalty can be removed by casting the Mending spell on the weapon."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "In 1 minute, the pudding can eat through 2 feet of nonmagical wood or metal."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Spider Climb. ",
+                  "bold": true
+                },
+                {
+                  "text": "The pudding can climb difficult surfaces, including along ceilings, without needing to make an ability check."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Dissolving Pseudopod. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +5, reach 10 ft. Hit: 17 (4d6 + 3) Acid damage. Nonmagical armor worn by the target takes a -1 penalty to the AC it offers. The armor is destroyed if the penalty reduces its AC to 10. The penalty can be removed by casting the Mending spell on the armor."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Reactions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Split. ",
+                  "bold": true
+                },
+                {
+                  "text": "Trigger: While the pudding is Large or Medium and has 10+ Hit Points, it becomes Bloodied or is subjected to Lightning or Slashing damage. Response: The pudding splits into two new Black Puddings. Each new pudding is one size smaller than the original pudding and acts on its Initiative. The original pudding's Hit Points are divided evenly between the new puddings (round down)."
+                }
+              ]
+            }
+          ],
+          "id": "p45-9",
+          "sourcePage": 45
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Чёрный слизень",
+              "link": "/bestiary/?q=Black%20Pudding%20XMM#bestiary-black-pudding-xmm"
+            }
+          ],
+          "id": "p45-10",
+          "sourcePage": 45
+        }
+      ]
+    },
+    {
+      "number": 46,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Blights"
+            }
+          ],
+          "id": "p46-1",
+          "sourcePage": 46
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Plants Sprouted from Evil",
+              "italic": true
+            }
+          ],
+          "id": "p46-2",
+          "sourcePage": 46
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Habitat: ",
+              "bold": true
+            },
+            {
+              "text": "Forest"
+            }
+          ],
+          "id": "p46-3",
+          "sourcePage": 46
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Treasure: ",
+              "bold": true
+            },
+            {
+              "text": "None"
+            }
+          ],
+          "id": "p46-4",
+          "sourcePage": 46
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Blights are malicious plants that sprout from deep-rooted evil. Their gnarled forms twist with fearsome features suggestive of human limbs and vicious maws. Blights lurk in ambush amid mundane vegetation and lash out at non-Plant creatures. While blights can act independently, they're usually motivated by whatever sinister forces spawned them or by wicked creatures with control over nature. The magic that creates blights often affects other vegetation as well, causing brambles, vines, and gnarled trees to overwhelm roads and fields, choke wells and streams, and force animals from their natural habitat. This might make blights the first sign of an oncoming wave of corruption."
+            }
+          ],
+          "id": "p46-5",
+          "sourcePage": 46
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Twig Blight"
+            }
+          ],
+          "id": "p46-6",
+          "sourcePage": 46
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Resembling bundles of sticks or dead brush, twig blights easily blend in among deadwood, flotsam, and the wood piles common in many rural settings. Groups of them are often found near river crossings, forgotten wells, or natural campsites, where they ambush those who let down their guard."
+            }
+          ],
+          "id": "p46-7",
+          "sourcePage": 46
+        },
+        {
+          "kind": "image",
+          "alt": "Blights",
+          "src": "/images/books/mm-2025-en/art/046-1.webp",
+          "width": 901,
+          "height": 1019,
+          "zoom": true,
+          "caption": "Twig Blight",
+          "id": "p46-8",
+          "sourcePage": 46
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Twig Blight"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Small Plant, Neutral Evil",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "14   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+2 (12)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "7 (2d6)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "20 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "6",
+                  "-2",
+                  "-2"
+                ],
+                [
+                  "DEX",
+                  "14",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "CON",
+                  "11",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "INT",
+                  "4",
+                  "-3",
+                  "-3"
+                ],
+                [
+                  "WIS",
+                  "8",
+                  "-1",
+                  "-1"
+                ],
+                [
+                  "CHA",
+                  "3",
+                  "-4",
+                  "-4"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Stealth +4"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Vulnerabilities ",
+                  "bold": true
+                },
+                {
+                  "text": "Fire"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Immunities ",
+                  "bold": true
+                },
+                {
+                  "text": "Deafened"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Blindsight 60 ft., Passive Perception 9"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "understands Common but can't speak"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "1/8 (XP 25 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Pack Tactics. ",
+                  "bold": true
+                },
+                {
+                  "text": "The blight has Advantage on an attack roll against a creature if at least one of the blight's allies is within 5 feet of the creature and the ally doesn't have the Incapacitated condition."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Claw. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 4 (1d4 + 2) Slashing damage."
+                }
+              ]
+            }
+          ],
+          "id": "p46-9",
+          "sourcePage": 46
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Ветвистая зараза",
+              "link": "/bestiary/?q=Twig%20Blight%20XMM#bestiary-twig-blight-xmm"
+            }
+          ],
+          "id": "p46-10",
+          "sourcePage": 46
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Needle Blight"
+            }
+          ],
+          "id": "p46-11",
+          "sourcePage": 46
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Needle blights have vaguely bipedal forms, with gaunt, misshapen limbs. Whether standing unnaturally still or lurching with their awkward gaits, these blights can't pass as either normal plants or woodland travelers. Once they spot foes, needle blights attack using their thorn-covered claws or by rapidly growing and flinging volleys of serrated, needlelike projectiles."
+            }
+          ],
+          "id": "p46-12",
+          "sourcePage": 46
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Needle Blight"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Medium Plant, Neutral Evil",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "12   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+1 (11)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "16 (3d8 + 3)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "30 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "12",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "DEX",
+                  "12",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "CON",
+                  "13",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "INT",
+                  "4",
+                  "-3",
+                  "-3"
+                ],
+                [
+                  "WIS",
+                  "8",
+                  "-1",
+                  "-1"
+                ],
+                [
+                  "CHA",
+                  "3",
+                  "-4",
+                  "-4"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Immunities ",
+                  "bold": true
+                },
+                {
+                  "text": "Deafened"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Blindsight 60 ft., Passive Perception 9"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "understands Common but can't speak"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "1/4 (XP 50 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Claw. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +3, reach 5 ft. Hit: 6 (2d4 + 1) Slashing damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Needles. ",
+                  "bold": true
+                },
+                {
+                  "text": "Ranged Attack Roll: +3, range 30/60 ft. Hit: 6 (2d4 + 1) Piercing damage."
+                }
+              ]
+            }
+          ],
+          "id": "p46-13",
+          "sourcePage": 46
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Игольчатая зараза",
+              "link": "/bestiary/?q=Needle%20Blight%20XMM#bestiary-needle-blight-xmm"
+            }
+          ],
+          "id": "p46-14",
+          "sourcePage": 46
+        }
+      ]
+    },
+    {
+      "number": 47,
+      "blocks": [
+        {
+          "kind": "image",
+          "alt": "Blights",
+          "src": "/images/books/mm-2025-en/art/047-1.webp",
+          "width": 1360,
+          "height": 722,
+          "zoom": true,
+          "caption": "Left to Right: Vine Blight, Tree Blight, and Needle Blight — Brian Valeza",
+          "id": "p47-1",
+          "sourcePage": 47
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Vine Blight"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Medium Plant, Neutral Evil",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "12   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "-1 (9)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "19 (3d8 + 6)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "20 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "15",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "DEX",
+                  "8",
+                  "-1",
+                  "-1"
+                ],
+                [
+                  "CON",
+                  "14",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "INT",
+                  "5",
+                  "-3",
+                  "-3"
+                ],
+                [
+                  "WIS",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "CHA",
+                  "3",
+                  "-4",
+                  "-4"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Stealth +1"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Immunities ",
+                  "bold": true
+                },
+                {
+                  "text": "Deafened"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Blindsight 60 ft., Passive Perception 10"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Common"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "1/2 (XP 100 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Constricting Vine. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +4, reach 10 ft. Hit: 6 (1d8 + 2) Bludgeoning damage. If the target is a Large or smaller creature, it has the Grappled condition (escape DC 12). Until the grapple ends, the target takes 4 (1d8) Bludgeoning damage at the start of each of its turns, and the blight can't make Constricting Vine attacks."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Entangling Plants (Recharge 5–6). ",
+                  "bold": true
+                },
+                {
+                  "text": "The blight casts the Entangle spell, using Constitution as the spellcasting ability (spell save DC 12)."
+                }
+              ]
+            }
+          ],
+          "id": "p47-2",
+          "sourcePage": 47
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Вьющаяся зараза",
+              "link": "/bestiary/?q=Vine%20Blight%20XMM#bestiary-vine-blight-xmm"
+            }
+          ],
+          "id": "p47-3",
+          "sourcePage": 47
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Tree Blight"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Huge Plant, Neutral Evil",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "15   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+3 (13)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "115 (10d12 + 50)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "30 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "23",
+                  "+6",
+                  "+6"
+                ],
+                [
+                  "DEX",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "CON",
+                  "20",
+                  "+5",
+                  "+5"
+                ],
+                [
+                  "INT",
+                  "6",
+                  "-2",
+                  "-2"
+                ],
+                [
+                  "WIS",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "CHA",
+                  "3",
+                  "-4",
+                  "-4"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Immunities ",
+                  "bold": true
+                },
+                {
+                  "text": "Deafened"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Blindsight 60 ft., Passive Perception 10"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "understands Common and Druidic but can't speak"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "7 (XP 2900 · PB +3)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The blight makes two Branch attacks and uses Grasping Root."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Branch. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +9, reach 15 ft. Hit: 16 (3d6 + 6) Bludgeoning damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Grasping Root. ",
+                  "bold": true
+                },
+                {
+                  "text": "Strength Saving Throw: DC 17, one Large or smaller creature the blight can see within 15 feet. Failure: The target is pulled up to 10 feet straight toward the blight and has the Grappled condition (escape DC 16) from one of six roots. Until the grapple ends, the target takes 13 (2d6 + 6) Bludgeoning damage at the start of each of its turns."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Bonus Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Gnash. ",
+                  "bold": true
+                },
+                {
+                  "text": "Dexterity Saving Throw: DC 17, one creature Grappled by the blight. Failure: 19 (3d8 + 6) Piercing damage. Success: Half damage."
+                }
+              ]
+            }
+          ],
+          "id": "p47-4",
+          "sourcePage": 47
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Древесная зараза",
+              "link": "/bestiary/?q=Tree%20Blight%20XMM#bestiary-tree-blight-xmm"
+            }
+          ],
+          "id": "p47-5",
+          "sourcePage": 47
+        }
+      ]
+    },
+    {
+      "number": 48,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Vine Blight"
+            }
+          ],
+          "id": "p48-1",
+          "sourcePage": 48
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Vine blights resemble humans wrapped in vines common to the areas in which they grow, from hairy ivy vines to flowering kudzu. They can cause plants to burst from the ground around themselves and entangle nearby foes."
+            }
+          ],
+          "id": "p48-2",
+          "sourcePage": 48
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Unlike most other blights, vine blights can speak. They do so rarely, typically only to convey messages from their masters or to repeat the words of their victims in rasping voices."
+            }
+          ],
+          "id": "p48-3",
+          "sourcePage": 48
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Tree Blight"
+            }
+          ],
+          "id": "p48-4",
+          "sourcePage": 48
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Tree blights look like ancient, dead trees with gnarled limbs and splintered hollows. Imbued with bloodlust, these blights feed on the living. Evidence of their past meals is often tangled amid their branches and roots. Tree blights cooperate with other blights, but they attack other tree-shaped beings they encounter, such as awakened trees and treants."
+            }
+          ],
+          "id": "p48-5",
+          "sourcePage": 48
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Gulthias Blight"
+            }
+          ],
+          "id": "p48-6",
+          "sourcePage": 48
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Ancient plants twisted by evil, Gulthias blights feed on blood and despoil the surrounding land, often giving rise to subservient blights. These cursed plants take their name from the story of their creation; the first of their kind was a tree that grew from the stake piercing the heart of the vampire Gulthias. These blights consider all creatures either servants or fertilizer for the blights' corruption."
+            }
+          ],
+          "id": "p48-7",
+          "sourcePage": 48
+        },
+        {
+          "kind": "image",
+          "alt": "Blights",
+          "src": "/images/books/mm-2025-en/art/048-1.webp",
+          "width": 845,
+          "height": 1067,
+          "zoom": true,
+          "caption": "Gulthias Blight",
+          "id": "p48-8",
+          "sourcePage": 48
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Gulthias Blight"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Gargantuan Plant, Neutral Evil",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "20   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+5 (15)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "264 (16d20 + 96)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "50 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "25",
+                  "+7",
+                  "+7"
+                ],
+                [
+                  "DEX",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "CON",
+                  "22",
+                  "+6",
+                  "+6"
+                ],
+                [
+                  "INT",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "WIS",
+                  "18",
+                  "+4",
+                  "+4"
+                ],
+                [
+                  "CHA",
+                  "12",
+                  "+1",
+                  "+1"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Perception +9"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Resistances ",
+                  "bold": true
+                },
+                {
+                  "text": "Fire, Necrotic"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Immunities ",
+                  "bold": true
+                },
+                {
+                  "text": "Deafened"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Blindsight 120 ft., Passive Perception 19"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Common, Druidic"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "16 (XP 15000 · PB +5)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Blight Seeds. ",
+                  "bold": true
+                },
+                {
+                  "text": "When it finishes a Long Rest, the blight expels 1d6 seeds into unoccupied spaces on the ground within 30 feet of itself. After 24 hours, the seeds become creatures under the blight's control. Roll 1d8 for each seed to determine the creature it becomes: on 1-4, Twig Blight; on 5-6, Needle Blight; on 7-8, Vine Blight."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The blight makes two attacks, using Slam or Thorn Volley in any combination. It also uses Life-Draining Root."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Slam. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +12, reach 10 ft. Hit: 25 (4d8 + 7) Bludgeoning damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Thorn Volley. ",
+                  "bold": true
+                },
+                {
+                  "text": "Ranged Attack Roll: +12, range 60/180 ft. Hit: 20 (3d8 + 7) Piercing damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Life-Draining Root. ",
+                  "bold": true
+                },
+                {
+                  "text": "Constitution Saving Throw: DC 20, one Huge or smaller creature the blight can see within 30 feet. Failure: 14 (2d6 + 7) Necrotic damage, and the target has the Grappled condition (escape DC 17) from one of six roots. Until the grapple ends, the target has the Restrained condition and takes 14 (4d6) Necrotic damage at the start of each of its turns. The target's Hit Point maximum decreases by an amount equal to the Necrotic damage taken, and the blight regains Hit Points equal to that amount."
+                }
+              ]
+            }
+          ],
+          "id": "p48-9",
+          "sourcePage": 48
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Заражённое дерево Галтиаса",
+              "link": "/bestiary/?q=Gulthias%20Blight%20XMM#bestiary-gulthias-blight-xmm"
+            }
+          ],
+          "id": "p48-10",
+          "sourcePage": 48
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "It lives, though it looks dead. In an age long past, someone staked a vampire to the earth on this very spot. The wooden stake was yet green and took root. And so grew the Gulthias Tree, reverberating with primal power.",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "— Belak the Outcast, Druid of the Twilight Grove"
+                }
+              ],
+              "style": "reference"
+            }
+          ],
+          "id": "p48-11",
+          "sourcePage": 48
+        }
+      ]
+    }
+  ]
+}

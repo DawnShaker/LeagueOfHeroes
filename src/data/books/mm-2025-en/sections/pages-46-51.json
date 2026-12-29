@@ -1,0 +1,2357 @@
+{
+  "id": "pages-46-51",
+  "title": "Blink Dog — Blue Dragon",
+  "description": "Мерцающий пёс, Сгусток аннигиляции, Детёныш синего дракона, Молодой синий дракон, Взрослый синий дракон, Древний синий дракон",
+  "sourcePages": [
+    49,
+    50,
+    51,
+    52,
+    53,
+    54
+  ],
+  "group": "Существа от A до Z",
+  "bookId": "mm-2025-en",
+  "pages": [
+    {
+      "number": 49,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Blink Dog"
+            }
+          ],
+          "id": "p49-1",
+          "sourcePage": 49
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Elusive Feywild Canine",
+              "italic": true
+            }
+          ],
+          "id": "p49-2",
+          "sourcePage": 49
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Habitat: ",
+              "bold": true
+            },
+            {
+              "text": "Forest, Planar (Feywild)"
+            }
+          ],
+          "id": "p49-3",
+          "sourcePage": 49
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Treasure: ",
+              "bold": true
+            },
+            {
+              "text": "None"
+            }
+          ],
+          "id": "p49-4",
+          "sourcePage": 49
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Blink dogs glimmer with a magic that allows them to teleport, \"blinking\" from one spot to another. These dogs use this power to chase prey, baffle foes, and express joy. They're frequently found among Feywild folk, such as centaurs and pixies—often as members of rollicking hunts between worlds."
+            }
+          ],
+          "id": "p49-5",
+          "sourcePage": 49
+        },
+        {
+          "kind": "image",
+          "alt": "Blink Dog",
+          "src": "/images/books/mm-2025-en/art/049-1.webp",
+          "width": 897,
+          "height": 944,
+          "zoom": true,
+          "caption": "Blink Dog — John Patrick gañas",
+          "id": "p49-6",
+          "sourcePage": 49
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Blink Dog"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Medium Fey, Lawful Good",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "13   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+3 (13)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "22 (4d8 + 4)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "40 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "12",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "DEX",
+                  "17",
+                  "+3",
+                  "+3"
+                ],
+                [
+                  "CON",
+                  "12",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "INT",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "WIS",
+                  "13",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "CHA",
+                  "11",
+                  "+0",
+                  "+0"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Perception +5, Stealth +5"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Darkvision 60 ft., Passive Perception 15"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Blink Dog, understands Elvish and Sylvan but can't speak them"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "1/4 (XP 50 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Bite. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 5 (1d4 + 3) Piercing damage."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Bonus Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Teleport (Recharge 4–6). ",
+                  "bold": true
+                },
+                {
+                  "text": "The dog teleports up to 40 feet to an unoccupied space it can see."
+                }
+              ]
+            }
+          ],
+          "id": "p49-7",
+          "sourcePage": 49
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Мерцающий пёс",
+              "link": "/bestiary/?q=Blink%20Dog%20XMM#bestiary-blink-dog-xmm"
+            }
+          ],
+          "id": "p49-8",
+          "sourcePage": 49
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Blob of Annihilation"
+            }
+          ],
+          "id": "p49-9",
+          "sourcePage": 49
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "All-Consuming Cosmic Entropy Unleashed",
+              "italic": true
+            }
+          ],
+          "id": "p49-10",
+          "sourcePage": 49
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Habitat: ",
+              "bold": true
+            },
+            {
+              "text": "Any"
+            }
+          ],
+          "id": "p49-11",
+          "sourcePage": 49
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Treasure: ",
+              "bold": true
+            },
+            {
+              "text": "Any"
+            }
+          ],
+          "id": "p49-12",
+          "sourcePage": 49
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "The blob of annihilation is a coagulation of cosmic entropy conjoined to the remains of dead gods. This malicious entity drifts through Wildspace and multiversal expanses inimical to life—vast regions where the chance of encountering it is low."
+            }
+          ],
+          "id": "p49-13",
+          "sourcePage": 49
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "The blob poses the greatest threat when disasters or nihilistic magic-users summon it to inhabited realms. Once unleashed, the blob of annihilation rolls across the land in vast, cosmic gyres, with fragments of the blob splitting off to engulf targets. The blob consumes anything it encounters, sweeping forests, villages, and fortresses into its mass. Within the blob is an expanse without air or gravity where entropic forces destroy whatever they engulf. Nothing can survive within for long."
+            }
+          ],
+          "id": "p49-14",
+          "sourcePage": 49
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Only magic items and the corpses of gods and titans can endure inside the blob. Because of that fact, treasure hunters and theologians sometimes give themselves the deadly task of trying to retrieve something from within the blob. This quest usually ends in annihilation, but occasionally it results in the find of a lifetime."
+            }
+          ],
+          "id": "p49-15",
+          "sourcePage": 49
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "When the blob appears, roll on or choose a result from the Blob of Annihilation Contents table to inspire what extraordinary thing remains within its goop."
+            }
+          ],
+          "id": "p49-16",
+          "sourcePage": 49
+        },
+        {
+          "kind": "table",
+          "caption": "Blob of Annihilation Contents",
+          "headers": [
+            "1d10",
+            "The Blob Contains..."
+          ],
+          "rows": [
+            [
+              "1",
+              "An Amulet of the Planes."
+            ],
+            [
+              "2",
+              "An Artifact of the DM's choice."
+            ],
+            [
+              "3",
+              "The corpses of two gods who were entangled in battle when the blob consumed them."
+            ],
+            [
+              "4",
+              "A Cubic Gate."
+            ],
+            [
+              "5",
+              "A Deck of Many Things."
+            ],
+            [
+              "6",
+              "A magic key that opens a door in Sigil that no other key and no spell can open."
+            ],
+            [
+              "7",
+              "The preserved corpse of an empyrean."
+            ],
+            [
+              "8",
+              "The remains of half a kraken."
+            ],
+            [
+              "9",
+              "The skull of a death god."
+            ],
+            [
+              "10",
+              "A tarrasque that just died."
+            ]
+          ],
+          "id": "p49-17",
+          "sourcePage": 49
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Honey, I've seen horrors that would make you shit your drawers and reach for the nearest drink. And then there's the blob of annihilation. If you see it, run. And if you can't get away from it, just hope you dissolve fast.",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "— Vi, Artificer of Eberron"
+                }
+              ],
+              "style": "reference"
+            }
+          ],
+          "id": "p49-18",
+          "sourcePage": 49
+        }
+      ]
+    },
+    {
+      "number": 50,
+      "blocks": [
+        {
+          "kind": "image",
+          "alt": "Blob of Annihilation",
+          "src": "/images/books/mm-2025-en/art/050-1.webp",
+          "width": 827,
+          "height": 1360,
+          "zoom": true,
+          "caption": "Blob of Annihilation — Mathias Kollros",
+          "id": "p50-1",
+          "sourcePage": 50
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Blob of Annihilation"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Gargantuan Ooze (Titan), Neutral Evil",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "18   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+16 (26)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "448 (23d20 + 207)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "30 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "27",
+                  "+8",
+                  "+8"
+                ],
+                [
+                  "DEX",
+                  "14",
+                  "+2",
+                  "+9"
+                ],
+                [
+                  "CON",
+                  "28",
+                  "+9",
+                  "+16"
+                ],
+                [
+                  "INT",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "WIS",
+                  "16",
+                  "+3",
+                  "+3"
+                ],
+                [
+                  "CHA",
+                  "10",
+                  "+0",
+                  "+0"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Resistances ",
+                  "bold": true
+                },
+                {
+                  "text": "Bludgeoning, Piercing, Slashing"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Immunities ",
+                  "bold": true
+                },
+                {
+                  "text": "Acid, Necrotic, Poison; Charmed, Exhaustion, Frightened, Grappled, Paralyzed, Petrified, Poisoned, Prone, Restrained, Stunned, Unconscious"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Blindsight 120 ft., Passive Perception 13"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "—"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "23 (XP 50000 · PB +7)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Astral Implosion. ",
+                  "bold": true
+                },
+                {
+                  "text": "If the blob is reduced to 0 Hit Points, it implodes and ejects any creatures and objects engulfed by it into the Astral Sea. The blob itself vanishes, leaving behind a layer of slime on everything that was within 600 feet of it. In 1d20 years, the blob reconstitutes on a random world in the Material Plane."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Legendary Resistance (4/Day). ",
+                  "bold": true
+                },
+                {
+                  "text": "If the blob fails a saving throw, it can choose to succeed instead."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Magic Resistance. ",
+                  "bold": true
+                },
+                {
+                  "text": "The blob has Advantage on saving throws against spells and other magical effects."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The blob makes two Pseudopod attacks and uses Engulf. It can replace one attack with a use of Restraining Glob."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Pseudopod. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +15, reach 30 ft. Hit: 24 (3d10 + 8) Force damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Engulf. ",
+                  "bold": true
+                },
+                {
+                  "text": "The blob moves up to its Speed and can move through the spaces of Huge or smaller creatures and objects. Strength Saving Throw: DC 23, each creature or object whose space the blob enters for the first time during this move. Failure: The target is engulfed. While engulfed, a target has Total Cover against attacks and other effects outside the blob, and when the blob moves, the engulfed target moves with it. A nonmagical object is destroyed after spending 1 minute engulfed."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "While engulfed, a creature takes 21 (6d6) Force damage at the start of each of its turns, is suffocating, has the Restrained condition, and repeats the save at the end of each of its turns. An engulfed creature that is reduced to 0 Hit Points dissolves into ash, which is ejected into the Astral Sea. Success: The target escapes and enters the nearest unoccupied space."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Restraining Glob. ",
+                  "bold": true
+                },
+                {
+                  "text": "The blob lobs a slimy glob at one Large or smaller creature it can see within 600 feet of itself. Dexterity Saving Throw: DC 23, the targeted creature. Failure: 18 (3d6 + 8) Acid damage. The glob rolls the target 60 feet straight toward the blob, and the target has the Restrained condition until the end of its next turn, when the glob harmlessly dissolves. Success: Half damage only."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Legendary Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Legendary Action Uses: ",
+                  "bold": true
+                },
+                {
+                  "text": "3. Immediately after another creature’s turn, the monster can expend a use to take one of the following actions. The monster regains all expended uses at the start of each of its turns."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Decay. ",
+                  "bold": true
+                },
+                {
+                  "text": "The blob deals 14 (4d6) Necrotic damage to each creature engulfed by it. The blob can't take this action again until the start of its next turn."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Grasping Glob. ",
+                  "bold": true
+                },
+                {
+                  "text": "The blob uses Restraining Glob. The blob can't take this action again until the start of its next turn."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Lashing Goop. ",
+                  "bold": true
+                },
+                {
+                  "text": "The blob makes one Pseudopod attack."
+                }
+              ]
+            }
+          ],
+          "id": "p50-2",
+          "sourcePage": 50
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Сгусток аннигиляции",
+              "link": "/bestiary/?q=Blob%20of%20Annihilation%20XMM#bestiary-blob-of-annihilation-xmm"
+            }
+          ],
+          "id": "p50-3",
+          "sourcePage": 50
+        }
+      ]
+    },
+    {
+      "number": 51,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Blue Dragons"
+            }
+          ],
+          "id": "p51-1",
+          "sourcePage": 51
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Dragons of Tyranny and Tempests",
+              "italic": true
+            }
+          ],
+          "id": "p51-2",
+          "sourcePage": 51
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Habitat: ",
+              "bold": true
+            },
+            {
+              "text": "Desert"
+            }
+          ],
+          "id": "p51-3",
+          "sourcePage": 51
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Treasure: ",
+              "bold": true
+            },
+            {
+              "text": "Relics"
+            }
+          ],
+          "id": "p51-4",
+          "sourcePage": 51
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Arrogant and imperious, blue dragons are chromatic dragons that crave control and collect followers like other dragons hoard treasure. They seek to transform their territories into empires, domains to be feared by nations."
+            }
+          ],
+          "id": "p51-5",
+          "sourcePage": 51
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Blue dragons have sharp features with piercing horns and scales that range from sapphire to the shades of stormy skies. They dwell in deserts and badlands, particularly regions with dramatic spires from whose tops they might see for miles. They seek lairs near sites of symbolic power, such as the abandoned fortresses of giants, the colossi of fallen empires, or monuments raised by their followers."
+            }
+          ],
+          "id": "p51-6",
+          "sourcePage": 51
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Regalia of rulership and artistic masterpieces fill blue dragons' hoards. These dragons have no interest in treasures that are common or flawed, preferring one-of-a-kind gemstones, the crowns of fallen royals, and magic items capable of spreading the dragons' influence."
+            }
+          ],
+          "id": "p51-7",
+          "sourcePage": 51
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Blue Dragon Wyrmling"
+            }
+          ],
+          "id": "p51-8",
+          "sourcePage": 51
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Blue dragon wyrmlings often serve other powerful creatures, learning the ways of control and establishing fearful reputations among weaker creatures. Many wyrmlings initially serve loyally, but as their powers grow to match their ambitions, they eventually betray or abandon their associates. These wyrmlings tempt small groups of creatures into their service, rewarding them with modest treasures and promises of future power."
+            }
+          ],
+          "id": "p51-9",
+          "sourcePage": 51
+        },
+        {
+          "kind": "image",
+          "alt": "Blue Dragons",
+          "src": "/images/books/mm-2025-en/art/051-1.webp",
+          "width": 895,
+          "height": 919,
+          "zoom": true,
+          "caption": "Blue Dragon Wyrmling",
+          "id": "p51-10",
+          "sourcePage": 51
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Blue Dragon Wyrmling"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Medium Dragon (Chromatic), Lawful Evil",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "17   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+2 (12)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "65 (10d8 + 20)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "30 ft., Burrow 15 ft., Fly 60 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "17",
+                  "+3",
+                  "+3"
+                ],
+                [
+                  "DEX",
+                  "10",
+                  "+0",
+                  "+2"
+                ],
+                [
+                  "CON",
+                  "15",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "INT",
+                  "12",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "WIS",
+                  "11",
+                  "+0",
+                  "+2"
+                ],
+                [
+                  "CHA",
+                  "15",
+                  "+2",
+                  "+2"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Perception +4, Stealth +2"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Immunities ",
+                  "bold": true
+                },
+                {
+                  "text": "Lightning"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Blindsight 10 ft., Darkvision 60 ft., Passive Perception 14"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Draconic"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "3 (XP 700 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The dragon makes two Rend attacks."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Rend. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 8 (1d10 + 3) Slashing damage plus 3 (1d6) Lightning damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Lightning Breath (Recharge 5–6). ",
+                  "bold": true
+                },
+                {
+                  "text": "Dexterity Saving Throw: DC 12, each creature in a 30-foot-long, 5-foot-wide Line. Failure: 21 (6d6) Lightning damage. Success: Half damage."
+                }
+              ]
+            }
+          ],
+          "id": "p51-11",
+          "sourcePage": 51
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Детёныш синего дракона",
+              "link": "/bestiary/?q=Blue%20Dragon%20Wyrmling%20XMM#bestiary-blue-dragon-wyrmling-xmm"
+            }
+          ],
+          "id": "p51-12",
+          "sourcePage": 51
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Young Blue Dragon"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Large Dragon (Chromatic), Lawful Evil",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "18   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+4 (14)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "152 (16d10 + 64)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "40 ft., Burrow 20 ft., Fly 80 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "21",
+                  "+5",
+                  "+5"
+                ],
+                [
+                  "DEX",
+                  "10",
+                  "+0",
+                  "+4"
+                ],
+                [
+                  "CON",
+                  "19",
+                  "+4",
+                  "+4"
+                ],
+                [
+                  "INT",
+                  "14",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "WIS",
+                  "13",
+                  "+1",
+                  "+5"
+                ],
+                [
+                  "CHA",
+                  "17",
+                  "+3",
+                  "+3"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Perception +9, Stealth +4"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Immunities ",
+                  "bold": true
+                },
+                {
+                  "text": "Lightning"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Blindsight 30 ft., Darkvision 120 ft., Passive Perception 19"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Common, Draconic"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "9 (XP 5000 · PB +4)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The dragon makes three Rend attacks."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Rend. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +9, reach 10 ft. Hit: 12 (2d6 + 5) Slashing damage plus 5 (1d10) Lightning damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Lightning Breath (Recharge 5–6). ",
+                  "bold": true
+                },
+                {
+                  "text": "Dexterity Saving Throw: DC 16, each creature in a 60-foot-long, 5-foot-wide Line. Failure: 55 (10d10) Lightning damage. Success: Half damage."
+                }
+              ]
+            }
+          ],
+          "id": "p51-13",
+          "sourcePage": 51
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Молодой синий дракон",
+              "link": "/bestiary/?q=Young%20Blue%20Dragon%20XMM#bestiary-young-blue-dragon-xmm"
+            }
+          ],
+          "id": "p51-14",
+          "sourcePage": 51
+        }
+      ]
+    },
+    {
+      "number": 52,
+      "blocks": [
+        {
+          "kind": "image",
+          "alt": "Blue Dragons",
+          "src": "/images/books/mm-2025-en/art/052-1.webp",
+          "width": 1360,
+          "height": 907,
+          "zoom": true,
+          "caption": "An adult blue dragon invades the territory of a silver dragon rival — Antonio José manzanedo",
+          "id": "p52-1",
+          "sourcePage": 52
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Adult Blue Dragon"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Huge Dragon (Chromatic), Lawful Evil",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "19   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+10 (20)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "212 (17d12 + 102)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "40 ft., Burrow 30 ft., Fly 80 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "25",
+                  "+7",
+                  "+7"
+                ],
+                [
+                  "DEX",
+                  "10",
+                  "+0",
+                  "+5"
+                ],
+                [
+                  "CON",
+                  "23",
+                  "+6",
+                  "+6"
+                ],
+                [
+                  "INT",
+                  "16",
+                  "+3",
+                  "+3"
+                ],
+                [
+                  "WIS",
+                  "15",
+                  "+2",
+                  "+7"
+                ],
+                [
+                  "CHA",
+                  "20",
+                  "+5",
+                  "+5"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Perception +12, Stealth +5"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Immunities ",
+                  "bold": true
+                },
+                {
+                  "text": "Lightning"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Blindsight 60 ft., Darkvision 120 ft., Passive Perception 22"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Common, Draconic"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "16 (XP 15000, or 18000 in Lair · PB +5)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Legendary Resistance (3/Day, or 4/Day in Lair). ",
+                  "bold": true
+                },
+                {
+                  "text": "If the dragon fails a saving throw, it can choose to succeed instead."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The dragon makes three Rend attacks. It can replace one attack with a use of Spellcasting to cast Shatter."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Rend. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +12, reach 10 ft. Hit: 16 (2d8 + 7) Slashing damage plus 5 (1d10) Lightning damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Lightning Breath (Recharge 5–6). ",
+                  "bold": true
+                },
+                {
+                  "text": "Dexterity Saving Throw: DC 19, each creature in a 90-foot-long, 5-foot-wide Line. Failure: 60 (11d10) Lightning damage. Success: Half damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Spellcasting. ",
+                  "bold": true
+                },
+                {
+                  "text": "The dragon casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 18):"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "At Will: ",
+                  "bold": true
+                },
+                {
+                  "text": "Detect Magic, Invisibility, Mage Hand, Shatter"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "1/Day Each: ",
+                  "bold": true
+                },
+                {
+                  "text": "Scrying, Sending"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Legendary Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Legendary Action Uses: ",
+                  "bold": true
+                },
+                {
+                  "text": "3 (4 in Lair). Immediately after another creature’s turn, the monster can expend a use to take one of the following actions. The monster regains all expended uses at the start of each of its turns."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Cloaked Flight. ",
+                  "bold": true
+                },
+                {
+                  "text": "The dragon uses Spellcasting to cast Invisibility on itself, and it can fly up to half its Fly Speed. The dragon can't take this action again until the start of its next turn."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Sonic Boom. ",
+                  "bold": true
+                },
+                {
+                  "text": "The dragon uses Spellcasting to cast Shatter. The dragon can't take this action again until the start of its next turn."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Tail Swipe. ",
+                  "bold": true
+                },
+                {
+                  "text": "The dragon makes one Rend attack."
+                }
+              ]
+            }
+          ],
+          "id": "p52-2",
+          "sourcePage": 52
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Взрослый синий дракон",
+              "link": "/bestiary/?q=Adult%20Blue%20Dragon%20XMM#bestiary-adult-blue-dragon-xmm"
+            }
+          ],
+          "id": "p52-3",
+          "sourcePage": 52
+        }
+      ]
+    },
+    {
+      "number": 53,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Young Blue Dragon"
+            }
+          ],
+          "id": "p53-1",
+          "sourcePage": 53
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Young blue dragons seek to establish themselves as forces to be feared. Many claim isolated communities to rule over or ancient ruins where they might find magical paths to power. These blue dragons might temporarily cooperate with other dragons or powerful villains to gain followers and influence."
+            }
+          ],
+          "id": "p53-2",
+          "sourcePage": 53
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Adult Blue Dragon"
+            }
+          ],
+          "id": "p53-3",
+          "sourcePage": 53
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Adult blue dragons command small empires, which might be territories of subjugated followers, shadowy criminal networks, or cultic enclaves. Endlessly suspicious and wary of rivals, these dragons enact elaborate schemes to ruin their foes, test the loyalty of their servants, and ensure their dominance for centuries."
+            }
+          ],
+          "id": "p53-4",
+          "sourcePage": 53
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Ancient Blue Dragon"
+            }
+          ],
+          "id": "p53-5",
+          "sourcePage": 53
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Ancient blue dragons think beyond dominating groups of short-lived servants. Instead, they seek to claim their places above other dragons and their world's most powerful inhabitants. If world domination seems too tedious or cliché, these dragons might seek to seize control of extraplanar realms, multi-world empires, or forces of reality—like life, storms, or time itself."
+            }
+          ],
+          "id": "p53-6",
+          "sourcePage": 53
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Blue Dragon Lairs"
+            }
+          ],
+          "id": "p53-7",
+          "sourcePage": 53
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Blue dragons dwell in arid lands. Their lairs might be death traps meant to entomb invaders or ostentatious fortresses where they plot domination."
+            }
+          ],
+          "id": "p53-8",
+          "sourcePage": 53
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "The region containing an adult or ancient blue dragon's lair is changed by its presence, creating the following effects:"
+            }
+          ],
+          "id": "p53-9",
+          "sourcePage": 53
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Sinkholes. ",
+              "bold": true
+            },
+            {
+              "text": "Sinkholes form more frequently in the area within 1 mile of the lair. Whenever a creature in that area other than the dragon and its allies finishes a Long Rest, roll 1d20. On a 1, a sinkhole opens beneath the creature, and the creature must succeed on a DC 15 Dexterity saving throw or fall 2d4 × 10 feet into the sinkhole."
+            }
+          ],
+          "id": "p53-10",
+          "sourcePage": 53
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Spiteful Storms. ",
+              "bold": true
+            },
+            {
+              "text": "Dust devils and thunderstorms rage within 1 mile of the lair. The area is Lightly Obscured."
+            }
+          ],
+          "id": "p53-11",
+          "sourcePage": 53
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "If the dragon dies or moves its lair elsewhere, these effects end immediately."
+            }
+          ],
+          "id": "p53-12",
+          "sourcePage": 53
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Ancient Blue Dragon"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Gargantuan Dragon (Chromatic), Lawful Evil",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "22   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+14 (24)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "481 (26d20 + 208)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "40 ft., Burrow 40 ft., Fly 80 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "29",
+                  "+9",
+                  "+9"
+                ],
+                [
+                  "DEX",
+                  "10",
+                  "+0",
+                  "+7"
+                ],
+                [
+                  "CON",
+                  "27",
+                  "+8",
+                  "+8"
+                ],
+                [
+                  "INT",
+                  "18",
+                  "+4",
+                  "+4"
+                ],
+                [
+                  "WIS",
+                  "17",
+                  "+3",
+                  "+10"
+                ],
+                [
+                  "CHA",
+                  "25",
+                  "+7",
+                  "+7"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Perception +17, Stealth +7"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Immunities ",
+                  "bold": true
+                },
+                {
+                  "text": "Lightning"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Blindsight 60 ft., Darkvision 120 ft., Passive Perception 27"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Common, Draconic"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "23 (XP 50000, or 62000 in Lair · PB +7)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Legendary Resistance (4/Day, or 5/Day in Lair). ",
+                  "bold": true
+                },
+                {
+                  "text": "If the dragon fails a saving throw, it can choose to succeed instead."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The dragon makes three Rend attacks. It can replace one attack with a use of Spellcasting to cast Shatter (level 3 version)."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Rend. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +16, reach 15 ft. Hit: 18 (2d8 + 9) Slashing damage plus 11 (2d10) Lightning damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Lightning Breath (Recharge 5–6). ",
+                  "bold": true
+                },
+                {
+                  "text": "Dexterity Saving Throw: DC 23, each creature in a 120-foot-long, 10-foot-wide Line. Failure: 88 (16d10) Lightning damage. Success: Half damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Spellcasting. ",
+                  "bold": true
+                },
+                {
+                  "text": "The dragon casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 22):"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "At Will: ",
+                  "bold": true
+                },
+                {
+                  "text": "Detect Magic, Invisibility, Mage Hand, Shatter (level 3 version)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "1/Day Each: ",
+                  "bold": true
+                },
+                {
+                  "text": "Scrying, Sending"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Legendary Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Legendary Action Uses: ",
+                  "bold": true
+                },
+                {
+                  "text": "3 (4 in Lair). Immediately after another creature’s turn, the monster can expend a use to take one of the following actions. The monster regains all expended uses at the start of each of its turns."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Cloaked Flight. ",
+                  "bold": true
+                },
+                {
+                  "text": "The dragon uses Spellcasting to cast Invisibility on itself, and it can fly up to half its Fly Speed. The dragon can't take this action again until the start of its next turn."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Sonic Boom. ",
+                  "bold": true
+                },
+                {
+                  "text": "The dragon uses Spellcasting to cast Shatter (level 3 version). The dragon can't take this action again until the start of its next turn."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Tail Swipe. ",
+                  "bold": true
+                },
+                {
+                  "text": "The dragon makes one Rend attack."
+                }
+              ]
+            }
+          ],
+          "id": "p53-13",
+          "sourcePage": 53
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Древний синий дракон",
+              "link": "/bestiary/?q=Ancient%20Blue%20Dragon%20XMM#bestiary-ancient-blue-dragon-xmm"
+            }
+          ],
+          "id": "p53-14",
+          "sourcePage": 53
+        }
+      ]
+    },
+    {
+      "number": 54,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Blue Dragon"
+            }
+          ],
+          "id": "p54-1",
+          "sourcePage": 54
+        },
+        {
+          "kind": "image",
+          "alt": "Blue Dragon",
+          "src": "/images/books/mm-2025-en/art/054-1.webp",
+          "width": 1030,
+          "height": 1360,
+          "zoom": true,
+          "caption": "Shattering the enemy's defenses, an ancient blue dragon leads its armies in conquest — Antonio José manzanedo",
+          "id": "p54-2",
+          "sourcePage": 54
+        }
+      ]
+    }
+  ]
+}

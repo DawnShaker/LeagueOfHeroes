@@ -19,6 +19,10 @@ const next = book.sections[position + 1];
 const contents = section.pages.flatMap((page) => page.blocks.flatMap((block) => {
   const heading = block.kind === 'heading' ? block
     : block.kind === 'callout' ? block.blocks.find((child) => child.kind === 'heading') : undefined;
+  if (book.id === 'mm-2025-en' && block.kind === 'callout' && heading?.kind === 'heading') {
+    const label = heading.spans.map(span => span.text).join('');
+    if (page.blocks.some(other => other.kind === 'heading' && other.spans.map(span => span.text).join('') === label)) return [];
+  }
   return heading?.kind === 'heading' ? [{ title: heading.spans.map((span) => span.text).join(''), anchor: block.id }] : [];
 }));
 ---
@@ -29,17 +33,17 @@ const contents = section.pages.flatMap((page) => page.blocks.flatMap((block) => 
     <header class="book-reading-header">
       <p class="books-eyebrow"><a href={`/books/${book.id}/`}>{book.title}</a> · D&D {book.edition}</p>
       <h1>{section.title}</h1>
-      <p class="book-source-range">Страницы {bookPageRange(section.sourcePages, book.pageLabels)} русского издания</p>
+      <p class="book-source-range">Страницы {bookPageRange(section.sourcePages, book.pageLabels)} {book.language === 'en' ? 'английского' : 'русского'} издания</p>
       {contents.length > 1 && <details class="book-section-contents">
         <summary>В этом разделе</summary>
         <ul>{contents.map((entry) => <li><a href={`#${entry.anchor}`}>{entry.title}</a></li>)}</ul>
       </details>}
     </header>
-    <article class="book-content" aria-label={section.title}>
+    <article class="book-content" lang={book.language} aria-label={section.title}>
       {section.pages.map((page) => (
         <section class="book-source-page" id={`page-${page.number}`} data-book-page={page.number} aria-label={`Страница ${book.pageLabels?.[page.number] || page.number}`}>
           <p class="book-page-label">Страница {book.pageLabels?.[page.number] || page.number}</p>
-          {page.blocks.map((block) => <BookBlock block={block} />)}
+          {page.blocks.map((block, i) => <BookBlock block={block} eager={page === section.pages[0] && i < 2 && book.id === 'mm-2025-en'} />)}
         </section>
       ))}
     </article>

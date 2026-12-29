@@ -1,0 +1,2239 @@
+{
+  "id": "pages-172-177",
+  "title": "Homunculus — Imp",
+  "description": "Гомункул, Крюкастый ужас, Рогатый дьявол, Гидра, Ледяной дьявол, Бес",
+  "sourcePages": [
+    175,
+    176,
+    177,
+    178,
+    179,
+    180
+  ],
+  "group": "Существа от A до Z",
+  "bookId": "mm-2025-en",
+  "pages": [
+    {
+      "number": 175,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Homunculus"
+            }
+          ],
+          "id": "p175-1",
+          "sourcePage": 175
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Winged Servant Given Magical Life",
+              "italic": true
+            }
+          ],
+          "id": "p175-2",
+          "sourcePage": 175
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Habitat: ",
+              "bold": true
+            },
+            {
+              "text": "Any"
+            }
+          ],
+          "id": "p175-3",
+          "sourcePage": 175
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Treasure: ",
+              "bold": true
+            },
+            {
+              "text": "None"
+            }
+          ],
+          "id": "p175-4",
+          "sourcePage": 175
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "A mage can create a cat-sized, obedient assistant called a homunculus through a ritual that uses the mage's blood. Each homunculus shares a telepathic bond with the mage who created it and loyally serves its creator. A homunculus is reduced to inert material if its creator dies."
+            }
+          ],
+          "id": "p175-5",
+          "sourcePage": 175
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "A homunculus's appearance reflects its creator's tastes. Roll on or choose a result from the Homunculus Features table to inspire a homunculus's form."
+            }
+          ],
+          "id": "p175-6",
+          "sourcePage": 175
+        },
+        {
+          "kind": "table",
+          "caption": "Homunculus Features",
+          "headers": [
+            "1d8",
+            "The Homunculus Has Features That Are..."
+          ],
+          "rows": [
+            [
+              "1",
+              "Bat-like with tattered wings."
+            ],
+            [
+              "2",
+              "Made of soft metal and delicate gears."
+            ],
+            [
+              "3",
+              "Marked with its creator's symbol."
+            ],
+            [
+              "4",
+              "Similar to those of a winged humanoid."
+            ],
+            [
+              "5",
+              "Sprouting flowers and leaves."
+            ],
+            [
+              "6",
+              "Suggestive of its creator's appearance."
+            ],
+            [
+              "7",
+              "Underdeveloped and fleshy with beady eyes."
+            ],
+            [
+              "8",
+              "Woven and patchwork, like a well-loved toy."
+            ]
+          ],
+          "id": "p175-7",
+          "sourcePage": 175
+        },
+        {
+          "kind": "image",
+          "alt": "Homunculus",
+          "src": "/images/books/mm-2025-en/art/175-1.webp",
+          "width": 557,
+          "height": 1360,
+          "zoom": true,
+          "caption": "Homunculi are as varied as the magic-users who create them — Taras Susak",
+          "id": "p175-8",
+          "sourcePage": 175
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Homunculus"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Tiny Construct, Neutral",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "13   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+2 (12)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "4 (1d4 + 2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "20 ft., Fly 40 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "4",
+                  "-3",
+                  "-3"
+                ],
+                [
+                  "DEX",
+                  "15",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "CON",
+                  "14",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "INT",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "WIS",
+                  "10",
+                  "+0",
+                  "+2"
+                ],
+                [
+                  "CHA",
+                  "7",
+                  "-2",
+                  "+0"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Immunities ",
+                  "bold": true
+                },
+                {
+                  "text": "Poison; Charmed, Poisoned"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Darkvision 60 ft., Passive Perception 10"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "understands Common plus one other language but can't speak"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "0 (XP 10 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Telepathic Bond. ",
+                  "bold": true
+                },
+                {
+                  "text": "While the homunculus is on the same plane of existence as its master, the two of them can communicate telepathically with each other."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Bite. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 1 Piercing damage, and the target is subjected to the following effect. Constitution Saving Throw: DC 12. Failure: The target has the Poisoned condition until the end of the homunculus's next turn. Failure by 5 or More: The target has the Poisoned condition for 1 minute. While Poisoned, the target has the Unconscious condition, which ends early if the target takes any damage."
+                }
+              ]
+            }
+          ],
+          "id": "p175-9",
+          "sourcePage": 175
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Гомункул",
+              "link": "/bestiary/?q=Homunculus%20XMM#bestiary-homunculus-xmm"
+            }
+          ],
+          "id": "p175-10",
+          "sourcePage": 175
+        }
+      ]
+    },
+    {
+      "number": 176,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Hook Horror"
+            }
+          ],
+          "id": "p176-1",
+          "sourcePage": 176
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Echo-Stalking Underdark Hunter",
+              "italic": true
+            }
+          ],
+          "id": "p176-2",
+          "sourcePage": 176
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Habitat: ",
+              "bold": true
+            },
+            {
+              "text": "Underdark"
+            }
+          ],
+          "id": "p176-3",
+          "sourcePage": 176
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Treasure: ",
+              "bold": true
+            },
+            {
+              "text": "None"
+            }
+          ],
+          "id": "p176-4",
+          "sourcePage": 176
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Hook horrors are beaked predators whose forelimbs end in massive, hook-like claws. They flourish in the cavernous mazes of the Underdark, with its miles-deep trenches and stalactite forests suspended over empty darkness, where they barrel through caves and swing across cavern ceilings."
+            }
+          ],
+          "id": "p176-5",
+          "sourcePage": 176
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Hook horrors feed opportunistically on plants, fungi, and any creatures that come close enough to hook. To perceive their surroundings, hook horrors echolocate via a range of noises, from banging on rocks and their own bodies to vocalizations that sound like strange squawks, screams, or clicks. Only hook horrors know the meaning of these noises, but many people who explore the Underdark or live near deep-reaching caves have sought the sources of such sounds only to fall victim to hungry hook horrors."
+            }
+          ],
+          "id": "p176-6",
+          "sourcePage": 176
+        },
+        {
+          "kind": "image",
+          "alt": "Hook Horror",
+          "src": "/images/books/mm-2025-en/art/176-1.webp",
+          "width": 1360,
+          "height": 869,
+          "zoom": true,
+          "caption": "Hook Horror — Richard Luong",
+          "id": "p176-7",
+          "sourcePage": 176
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Hook Horror"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Large Monstrosity, Neutral",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "15   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+0 (10)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "75 (10d10 + 20)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "30 ft., Climb 30 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "18",
+                  "+4",
+                  "+4"
+                ],
+                [
+                  "DEX",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "CON",
+                  "15",
+                  "+2",
+                  "+4"
+                ],
+                [
+                  "INT",
+                  "6",
+                  "-2",
+                  "-2"
+                ],
+                [
+                  "WIS",
+                  "12",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "CHA",
+                  "7",
+                  "-2",
+                  "-2"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Perception +5"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Blindsight 60 ft., Darkvision 120 ft., Passive Perception 15"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Hook Horror"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "3 (XP 700 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The hook horror makes two Hook attacks."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Hook. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +6, reach 10 ft. Hit: 11 (2d6 + 4) Piercing damage. If the target is a Large or smaller creature, the hook horror moves the target 5 feet straight toward or away from itself."
+                }
+              ]
+            }
+          ],
+          "id": "p176-8",
+          "sourcePage": 176
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Крюкастый ужас",
+              "link": "/bestiary/?q=Hook%20Horror%20XMM#bestiary-hook-horror-xmm"
+            }
+          ],
+          "id": "p176-9",
+          "sourcePage": 176
+        }
+      ]
+    },
+    {
+      "number": 177,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Horned Devil"
+            }
+          ],
+          "id": "p177-1",
+          "sourcePage": 177
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Devil of Hatred and Subjugation",
+              "italic": true
+            }
+          ],
+          "id": "p177-2",
+          "sourcePage": 177
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Habitat: ",
+              "bold": true
+            },
+            {
+              "text": "Planar (Nine Hells)"
+            }
+          ],
+          "id": "p177-3",
+          "sourcePage": 177
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Treasure: ",
+              "bold": true
+            },
+            {
+              "text": "Relics"
+            }
+          ],
+          "id": "p177-4",
+          "sourcePage": 177
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Horned devils, also known as cornugons or malebranche, are infernal warriors that exact the will of diabolical generals and lead other devils in battle. Their bodies and weapons are forged in the Nine Hells, and they torment their foes with diabolical flames and pernicious wounds."
+            }
+          ],
+          "id": "p177-5",
+          "sourcePage": 177
+        },
+        {
+          "kind": "image",
+          "alt": "Horned Devil",
+          "src": "/images/books/mm-2025-en/art/177-1.webp",
+          "width": 497,
+          "height": 1360,
+          "zoom": true,
+          "caption": "Horned Devil — Yongjae Choi",
+          "id": "p177-6",
+          "sourcePage": 177
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Horned Devil"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Large Fiend (Devil), Lawful Evil",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "18   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+7 (17)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "199 (19d10 + 95)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "30 ft., Fly 60 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "22",
+                  "+6",
+                  "+10"
+                ],
+                [
+                  "DEX",
+                  "17",
+                  "+3",
+                  "+7"
+                ],
+                [
+                  "CON",
+                  "21",
+                  "+5",
+                  "+5"
+                ],
+                [
+                  "INT",
+                  "12",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "WIS",
+                  "16",
+                  "+3",
+                  "+7"
+                ],
+                [
+                  "CHA",
+                  "18",
+                  "+4",
+                  "+8"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Immunities ",
+                  "bold": true
+                },
+                {
+                  "text": "Fire, Poison; Poisoned"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Darkvision 150 ft. (unimpeded by magical Darkness), Passive Perception 13"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Infernal; telepathy 120 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "11 (XP 7200 · PB +4)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Diabolical Restoration. ",
+                  "bold": true
+                },
+                {
+                  "text": "If the devil dies outside the Nine Hells, its body disappears in sulfurous smoke, and it gains a new body instantly, reviving with all its Hit Points somewhere in the Nine Hells."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Magic Resistance. ",
+                  "bold": true
+                },
+                {
+                  "text": "The devil has Advantage on saving throws against spells and other magical effects."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The devil makes three attacks, using Searing Fork or Hurl Flame in any combination. It can replace one attack with a use of Infernal Tail."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Searing Fork. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +10, reach 10 ft. Hit: 15 (2d8 + 6) Piercing damage plus 9 (2d8) Fire damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Hurl Flame. ",
+                  "bold": true
+                },
+                {
+                  "text": "Ranged Attack Roll: +8, range 150 ft. Hit: 26 (5d8 + 4) Fire damage. If the target is a flammable object that isn't being worn or carried, it starts burning."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Infernal Tail. ",
+                  "bold": true
+                },
+                {
+                  "text": "Dexterity Saving Throw: DC 17, one creature the devil can see within 10 feet. Failure: 10 (1d8 + 6) Necrotic damage, and the target receives an infernal wound if it doesn't have one. While wounded, the target loses 10 (3d6) Hit Points at the start of each of its turns. The wound closes after 1 minute, after a spell restores Hit Points to the target, or after the target or a creature within 5 feet of it takes an action to stanch the wound, doing so by succeeding on a DC 17 Wisdom (Medicine) check."
+                }
+              ]
+            }
+          ],
+          "id": "p177-7",
+          "sourcePage": 177
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Рогатый дьявол",
+              "link": "/bestiary/?q=Horned%20Devil%20XMM#bestiary-horned-devil-xmm"
+            }
+          ],
+          "id": "p177-8",
+          "sourcePage": 177
+        }
+      ]
+    },
+    {
+      "number": 178,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Hydra"
+            }
+          ],
+          "id": "p178-1",
+          "sourcePage": 178
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Multiheaded Serpent of Legend",
+              "italic": true
+            }
+          ],
+          "id": "p178-2",
+          "sourcePage": 178
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Habitat: ",
+              "bold": true
+            },
+            {
+              "text": "Coastal, Swamp"
+            }
+          ],
+          "id": "p178-3",
+          "sourcePage": 178
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Treasure: ",
+              "bold": true
+            },
+            {
+              "text": "Any"
+            }
+          ],
+          "id": "p178-4",
+          "sourcePage": 178
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Hydras are storied hero slayers with vicious, serpentine heads and infamous regenerative powers. Endlessly hungry, they devour any creatures they catch. Hydras that deplete an area of prey often go into a lengthy torpor until new prey arrives."
+            }
+          ],
+          "id": "p178-5",
+          "sourcePage": 178
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Most hydras have five heads, but some mature or battle-tested hydras have more. Such elder hydras might become local legends, known for their battles with heroes or for the riches lost in their domains."
+            }
+          ],
+          "id": "p178-6",
+          "sourcePage": 178
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "While many hydras claim their own territories, wicked deities might use them to guard treasures or magical sites. Roll on or choose a result from the Hydra Lairs table to inspire why a hydra lurks where it does."
+            }
+          ],
+          "id": "p178-7",
+          "sourcePage": 178
+        },
+        {
+          "kind": "table",
+          "caption": "Hydra Lairs",
+          "headers": [
+            "1d4",
+            "The Hydra Lurks Where It Does To..."
+          ],
+          "rows": [
+            [
+              "1",
+              "Ensure none claim the weapon of a fallen hero."
+            ],
+            [
+              "2",
+              "Defend the home of a wise but sinister oracle."
+            ],
+            [
+              "3",
+              "Guard a magical herb that blooms once a year."
+            ],
+            [
+              "4",
+              "Protect a font of poison that pollutes a river."
+            ]
+          ],
+          "id": "p178-8",
+          "sourcePage": 178
+        },
+        {
+          "kind": "image",
+          "alt": "Hydra",
+          "src": "/images/books/mm-2025-en/art/178-1.webp",
+          "width": 1360,
+          "height": 650,
+          "zoom": true,
+          "caption": "Hydra — John Tedrick",
+          "id": "p178-9",
+          "sourcePage": 178
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Hydra"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Huge Monstrosity, Unaligned",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "15   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+4 (14)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "184 (16d12 + 80)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "40 ft., Swim 40 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "20",
+                  "+5",
+                  "+5"
+                ],
+                [
+                  "DEX",
+                  "12",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "CON",
+                  "20",
+                  "+5",
+                  "+5"
+                ],
+                [
+                  "INT",
+                  "2",
+                  "-4",
+                  "-4"
+                ],
+                [
+                  "WIS",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "CHA",
+                  "7",
+                  "-2",
+                  "-2"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Perception +6"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Immunities ",
+                  "bold": true
+                },
+                {
+                  "text": "Blinded, Charmed, Deafened, Frightened, Stunned, Unconscious"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Darkvision 60 ft., Passive Perception 16"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "—"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "8 (XP 3900 · PB +3)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Hold Breath. ",
+                  "bold": true
+                },
+                {
+                  "text": "The hydra can hold its breath for 1 hour."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiple Heads. ",
+                  "bold": true
+                },
+                {
+                  "text": "The hydra has five heads. Whenever the hydra takes 25 damage or more on a single turn, one of its heads dies. The hydra dies if all its heads are dead. At the end of each of its turns when it has at least one living head, the hydra grows two heads for each of its heads that died since its last turn, unless it has taken Fire damage since its last turn. The hydra regains 20 Hit Points when it grows new heads."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Reactive Heads. ",
+                  "bold": true
+                },
+                {
+                  "text": "For each head the hydra has beyond one, it gets an extra Reaction that can be used only for Opportunity Attacks."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The hydra makes as many Bite attacks as it has heads."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Bite. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +8, reach 10 ft. Hit: 10 (1d10 + 5) Piercing damage."
+                }
+              ]
+            }
+          ],
+          "id": "p178-10",
+          "sourcePage": 178
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Гидра",
+              "link": "/bestiary/?q=Hydra%20XMM#bestiary-hydra-xmm"
+            }
+          ],
+          "id": "p178-11",
+          "sourcePage": 178
+        }
+      ]
+    },
+    {
+      "number": 179,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Ice Devil"
+            }
+          ],
+          "id": "p179-1",
+          "sourcePage": 179
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Devil of Antipathy and Intellectual Arrogance",
+              "italic": true
+            }
+          ],
+          "id": "p179-2",
+          "sourcePage": 179
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Habitat: ",
+              "bold": true
+            },
+            {
+              "text": "Planar (Nine Hells)"
+            }
+          ],
+          "id": "p179-3",
+          "sourcePage": 179
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Treasure: ",
+              "bold": true
+            },
+            {
+              "text": "Arcana"
+            }
+          ],
+          "id": "p179-4",
+          "sourcePage": 179
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Heartless strategists of the Nine Hells, ice devils—also known as gelugons—forsake emotion to indulge in their own malicious interpretations of logic. For them, the multiverse is a puzzle that must be solved to benefit them, their masters, and the Nine Hells."
+            }
+          ],
+          "id": "p179-5",
+          "sourcePage": 179
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Ice devils act maliciously, disguising their whims as reason and strategy. In the service of evil masters, these insectile devils patiently plot the movements of infernal armies and scheme ways to fulfill wicked goals. They might also serve as guardians, owing to their martial prowess and ability to reshape battlefields with walls of ice."
+            }
+          ],
+          "id": "p179-6",
+          "sourcePage": 179
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "When indulging their own schemes, ice devils tempt mortals to forsake empathy and social connections to embrace selfish, destructive visions of intellectualism. After isolating victims, these devils drain them of their secrets or send them forth to spread fractious dogmas cloaked as reason."
+            }
+          ],
+          "id": "p179-7",
+          "sourcePage": 179
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Ice devils usually lurk in frozen realms, particularly the frigid layer of Cania in the Nine Hells."
+            }
+          ],
+          "id": "p179-8",
+          "sourcePage": 179
+        },
+        {
+          "kind": "image",
+          "alt": "Ice Devil",
+          "src": "/images/books/mm-2025-en/art/179-1.webp",
+          "width": 874,
+          "height": 1360,
+          "zoom": true,
+          "caption": "Ice Devil — Nils Hamm",
+          "id": "p179-9",
+          "sourcePage": 179
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Ice Devil"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Large Fiend (Devil), Lawful Evil",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "18   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+7 (17)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "228 (24d10 + 96)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "40 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "21",
+                  "+5",
+                  "+5"
+                ],
+                [
+                  "DEX",
+                  "14",
+                  "+2",
+                  "+7"
+                ],
+                [
+                  "CON",
+                  "18",
+                  "+4",
+                  "+9"
+                ],
+                [
+                  "INT",
+                  "18",
+                  "+4",
+                  "+4"
+                ],
+                [
+                  "WIS",
+                  "15",
+                  "+2",
+                  "+7"
+                ],
+                [
+                  "CHA",
+                  "18",
+                  "+4",
+                  "+9"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Insight +7, Perception +7, Persuasion +9"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Immunities ",
+                  "bold": true
+                },
+                {
+                  "text": "Cold, Fire, Poison; Poisoned"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Blindsight 120 ft., Passive Perception 17"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Infernal; telepathy 120 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "14 (XP 11500 · PB +5)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Diabolical Restoration. ",
+                  "bold": true
+                },
+                {
+                  "text": "If the devil dies outside the Nine Hells, its body disappears in sulfurous smoke, and it gains a new body instantly, reviving with all its Hit Points somewhere in the Nine Hells."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Magic Resistance. ",
+                  "bold": true
+                },
+                {
+                  "text": "The devil has Advantage on saving throws against spells and other magical effects."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The devil makes three Ice Spear attacks. It can replace one attack with a Tail attack."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Ice Spear. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee or Ranged Attack Roll: +10, reach 5 ft. or range 30/120 ft. Hit: 14 (2d8 + 5) Piercing damage plus 10 (3d6) Cold damage. Until the end of its next turn, the target can't take a Bonus Action or Reaction, its Speed decreases by 10 feet, and it can move or take one action on its turn, not both. Hit or Miss: The spear magically returns to the devil's hand immediately after a ranged attack."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Tail. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +10, reach 10 ft. Hit: 15 (3d6 + 5) Bludgeoning damage plus 18 (4d8) Cold damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Ice Wall (Recharge 6). ",
+                  "bold": true
+                },
+                {
+                  "text": "The devil casts Wall of Ice (level 8 version), requiring no spell components and using Intelligence as the spellcasting ability (spell save DC 17)."
+                }
+              ]
+            }
+          ],
+          "id": "p179-10",
+          "sourcePage": 179
+        },
+        {
+          "kind": "paragraph",
+          "id": "p179-11",
+          "sourcePage": 179,
+          "spans": [
+            {
+              "text": "Эррата 5.5e",
+              "link": "https://www.dndbeyond.com/sources/dnd/sae/monster-manual",
+              "bold": true
+            },
+            {
+              "text": " · Ледяной дьявол. У ледяного дьявола слепое зрение 120 футов и пассивное Восприятие 17. Тёмного зрения нет."
+            }
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Ледяной дьявол",
+              "link": "/bestiary/?q=Ice%20Devil%20XMM#bestiary-ice-devil-xmm"
+            }
+          ],
+          "id": "p179-12",
+          "sourcePage": 179
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Part of the charm of ice devils is that they always think they're smarter than you. Mmm—there are few pleasures sweeter than proving a devil wrong.",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "— Tasha"
+                }
+              ],
+              "style": "reference"
+            }
+          ],
+          "id": "p179-13",
+          "sourcePage": 179
+        }
+      ]
+    },
+    {
+      "number": 180,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Imp"
+            }
+          ],
+          "id": "p180-1",
+          "sourcePage": 180
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Devil of Pettiness and Suspicion",
+              "italic": true
+            }
+          ],
+          "id": "p180-2",
+          "sourcePage": 180
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Habitat: ",
+              "bold": true
+            },
+            {
+              "text": "Any"
+            }
+          ],
+          "id": "p180-3",
+          "sourcePage": 180
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Treasure: ",
+              "bold": true
+            },
+            {
+              "text": "None"
+            }
+          ],
+          "id": "p180-4",
+          "sourcePage": 180
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Known for their cowardice and toadying, imps serve devils and wicked magic-users. Their abilities to shape-shift and pass unseen make them skillful spies and adept at fleeing danger. Imps sent to surveil other creatures relate what they discover to their masters, but they frequently omit important details or cast events in the worst possible light to mislead their masters into following the imps' devilish council."
+            }
+          ],
+          "id": "p180-5",
+          "sourcePage": 180
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Imps without masters delight in manipulating other creatures and inflating their own egos. They might take over bands of weaker monsters, or they might pose as helpful spirits and trick influential individuals into pursuing nefarious ends."
+            }
+          ],
+          "id": "p180-6",
+          "sourcePage": 180
+        },
+        {
+          "kind": "image",
+          "alt": "Imp",
+          "src": "/images/books/mm-2025-en/art/180-1.webp",
+          "width": 1361,
+          "height": 918,
+          "zoom": true,
+          "caption": "Imp — Patrik Hell",
+          "id": "p180-7",
+          "sourcePage": 180
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Imp"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Tiny Fiend (Devil), Lawful Evil",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "13   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+3 (13)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "21 (6d4 + 6)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "20 ft., Fly 40 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "6",
+                  "-2",
+                  "-2"
+                ],
+                [
+                  "DEX",
+                  "17",
+                  "+3",
+                  "+3"
+                ],
+                [
+                  "CON",
+                  "13",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "INT",
+                  "11",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "WIS",
+                  "12",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "CHA",
+                  "14",
+                  "+2",
+                  "+2"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Deception +4, Insight +3, Stealth +5"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Resistances ",
+                  "bold": true
+                },
+                {
+                  "text": "Cold"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Immunities ",
+                  "bold": true
+                },
+                {
+                  "text": "Fire, Poison; Poisoned"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Darkvision 120 ft. (unimpeded by magical Darkness), Passive Perception 11"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Common, Infernal"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "1 (XP 200 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Magic Resistance. ",
+                  "bold": true
+                },
+                {
+                  "text": "The imp has Advantage on saving throws against spells and other magical effects."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Sting. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 6 (1d6 + 3) Piercing damage plus 7 (2d6) Poison damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Shape-Shift. ",
+                  "bold": true
+                },
+                {
+                  "text": "The imp shape-shifts to resemble a rat (Speed 20 ft.), a raven (20 ft., Fly 60 ft.), or a spider (20 ft., Climb 20 ft.), or it returns to its true form. Its statistics are the same in each form, except for its Speed. Any equipment it is wearing or carrying isn't transformed."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Invisibility. ",
+                  "bold": true
+                },
+                {
+                  "text": "The imp casts Invisibility on itself, requiring no spell components and using Charisma as the spellcasting ability."
+                }
+              ]
+            }
+          ],
+          "id": "p180-8",
+          "sourcePage": 180
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Бес",
+              "link": "/bestiary/?q=Imp%20XMM#bestiary-imp-xmm"
+            }
+          ],
+          "id": "p180-9",
+          "sourcePage": 180
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "I can tell you what I know, but wouldn't you rather I tell you what'll let you do what you know you're going to do anyway?",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "— Skeever, Imp Servant of Firan Zal'Honan"
+                }
+              ],
+              "style": "reference"
+            }
+          ],
+          "id": "p180-10",
+          "sourcePage": 180
+        }
+      ]
+    }
+  ]
+}

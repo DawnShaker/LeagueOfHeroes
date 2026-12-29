@@ -11,6 +11,7 @@ interface Item {
   description: string;
   contents?: string[];
   additionalRulesSource?: string;
+  statBlockIds?: string[];
 }
 
 export const items: Item[] = [
@@ -1827,6 +1828,7 @@ export const items: Item[] = [
   },
   {
     id: 'camel',
+    statBlockIds: ['camel-xmm'],
     name: 'Верблюд',
     nameEn: 'Camel',
     type: 'Верховые и прочие животные',
@@ -1837,6 +1839,7 @@ export const items: Item[] = [
   },
   {
     id: 'elephant',
+    statBlockIds: ['elephant-xmm'],
     name: 'Слон',
     nameEn: 'Elephant',
     type: 'Верховые и прочие животные',
@@ -1847,6 +1850,7 @@ export const items: Item[] = [
   },
   {
     id: 'draft-horse',
+    statBlockIds: ['draft-horse-xmm'],
     name: 'Упряжная лошадь',
     nameEn: 'Draft Horse',
     type: 'Верховые и прочие животные',
@@ -1857,6 +1861,7 @@ export const items: Item[] = [
   },
   {
     id: 'riding-horse',
+    statBlockIds: ['riding-horse-xmm'],
     name: 'Ездовая лошадь',
     nameEn: 'Riding Horse',
     type: 'Верховые и прочие животные',
@@ -1867,6 +1872,7 @@ export const items: Item[] = [
   },
   {
     id: 'mastiff',
+    statBlockIds: ['mastiff-xmm'],
     name: 'Мастиф',
     nameEn: 'Mastiff',
     type: 'Верховые и прочие животные',
@@ -1877,6 +1883,7 @@ export const items: Item[] = [
   },
   {
     id: 'mule',
+    statBlockIds: ['mule-xmm'],
     name: 'Мул',
     nameEn: 'Mule',
     type: 'Верховые и прочие животные',
@@ -1887,6 +1894,7 @@ export const items: Item[] = [
   },
   {
     id: 'pony',
+    statBlockIds: ['pony-xmm'],
     name: 'Пони',
     nameEn: 'Pony',
     type: 'Верховые и прочие животные',
@@ -1897,6 +1905,7 @@ export const items: Item[] = [
   },
   {
     id: 'warhorse',
+    statBlockIds: ['warhorse-xmm'],
     name: 'Боевой конь',
     nameEn: 'Warhorse',
     type: 'Верховые и прочие животные',
@@ -2147,6 +2156,7 @@ export const items: Item[] = [
   },
   {
     id: 'axe-beak',
+    statBlockIds: ['axe-beak-xmm'],
     name: 'Топороклюв',
     nameEn: 'Axe Beak',
     type: 'Верховые и прочие животные',
@@ -2157,6 +2167,7 @@ export const items: Item[] = [
   },
   {
     id: 'flying-snake',
+    statBlockIds: ['flying-snake-xmm'],
     name: 'Летающая змея',
     nameEn: 'Flying Snake',
     type: 'Верховые и прочие животные',
@@ -2167,6 +2178,7 @@ export const items: Item[] = [
   },
   {
     id: 'sled-dog',
+    statBlockIds: ['wolf-xmm'],
     name: 'Ездовая собака',
     nameEn: 'Sled Dog',
     type: 'Верховые и прочие животные',

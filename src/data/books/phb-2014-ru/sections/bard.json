@@ -161,15 +161,6 @@
       "number": 53,
       "blocks": [
         {
-          "kind": "image",
-          "src": "/images/books/phb-2014-ru/page-53-80cfed1538.webp",
-          "alt": "Иллюстрация к разделу «Бард».",
-          "width": 1203,
-          "height": 894,
-          "id": "p53-1",
-          "sourcePage": 53
-        },
-        {
           "kind": "paragraph",
           "spans": [
             {
@@ -177,6 +168,15 @@
             }
           ],
           "id": "p53-2",
+          "sourcePage": 53
+        },
+        {
+          "kind": "image",
+          "src": "/images/books/phb-2014-ru/page-53-80cfed1538.webp",
+          "alt": "Иллюстрация к разделу «Бард».",
+          "width": 1203,
+          "height": 894,
+          "id": "p53-1",
           "sourcePage": 53
         },
         {
@@ -404,7 +404,7 @@
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Оружие: Простое оружие, длинные мечи, короткие"
+              "text": "Оружие: Простое оружие, длинные мечи, короткие мечи, рапиры, ручные арбалеты"
             }
           ],
           "style": "attribute",
@@ -415,9 +415,10 @@
           "kind": "paragraph",
           "spans": [
             {
-              "text": "мечи, рапиры, ручные арбалеты Инструменты: Три музыкальных инструмента на"
+              "text": "Инструменты: Три музыкальных инструмента на ваш выбор"
             }
           ],
+          "style": "attribute",
           "id": "p53-15",
           "sourcePage": 53
         },
@@ -425,10 +426,22 @@
           "kind": "paragraph",
           "spans": [
             {
-              "text": "ваш выбор Спасброски: Ловкость, Харизма Навыки: Выберите три любых"
+              "text": "Спасброски: Ловкость, Харизма"
             }
           ],
+          "style": "attribute",
           "id": "p53-16",
+          "sourcePage": 53
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Навыки: Выберите три любых"
+            }
+          ],
+          "style": "attribute",
+          "id": "p53-27",
           "sourcePage": 53
         },
         {
@@ -595,14 +608,15 @@
           "sourcePage": 54
         },
         {
-          "kind": "paragraph",
+          "kind": "heading",
           "spans": [
             {
               "text": "БАРД"
             }
           ],
           "id": "p54-2",
-          "sourcePage": 54
+          "sourcePage": 54,
+          "level": 3
         },
         {
           "kind": "table",
@@ -1064,7 +1078,7 @@
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Сл спасброска = 8 + бонус мастерства +"
+              "text": "Сл спасброска = 8 + бонус мастерства + модификатор Харизмы"
             }
           ],
           "id": "p54-13",
@@ -1074,20 +1088,10 @@
           "kind": "paragraph",
           "spans": [
             {
-              "text": "модификатор Харизмы Модификатор броска атаки = бонус мастерства"
+              "text": "Модификатор броска атаки = бонус мастерства + модификатор Харизмы"
             }
           ],
           "id": "p54-14",
-          "sourcePage": 54
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "+ модификатор Харизмы"
-            }
-          ],
-          "id": "p54-15",
           "sourcePage": 54
         },
         {
@@ -1684,15 +1688,6 @@
       "number": 56,
       "blocks": [
         {
-          "kind": "image",
-          "src": "/images/books/phb-2014-ru/page-56-4e568d5fcb.webp",
-          "alt": "Иллюстрация к разделу «Бард».",
-          "width": 1203,
-          "height": 881,
-          "id": "p56-1",
-          "sourcePage": 56
-        },
-        {
           "kind": "paragraph",
           "spans": [
             {
@@ -1700,6 +1695,15 @@
             }
           ],
           "id": "p56-2",
+          "sourcePage": 56
+        },
+        {
+          "kind": "image",
+          "src": "/images/books/phb-2014-ru/page-56-4e568d5fcb.webp",
+          "alt": "Иллюстрация к разделу «Бард».",
+          "width": 1203,
+          "height": 881,
+          "id": "p56-1",
           "sourcePage": 56
         },
         {

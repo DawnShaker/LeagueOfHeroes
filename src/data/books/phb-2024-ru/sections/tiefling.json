@@ -13,33 +13,14 @@
       "number": 188,
       "blocks": [
         {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Художник: Художник: Clint Cearley"
-            }
-          ],
-          "id": "p188-1",
-          "sourcePage": 188
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Clint Cearley Оригинал"
-            }
-          ],
-          "id": "p188-2",
-          "sourcePage": 188
-        },
-        {
           "kind": "image",
           "src": "/images/books/phb-2024-ru/page-188-1a4b4096ea.webp",
           "alt": "Иллюстрация к разделу «Тифлинг».",
           "width": 548,
           "height": 1400,
           "id": "p188-3",
-          "sourcePage": 188
+          "sourcePage": 188,
+          "caption": "Художник: Clint Cearley"
         },
         {
           "kind": "heading",
@@ -154,47 +135,8 @@
           "width": 555,
           "height": 425,
           "id": "p188-13",
-          "sourcePage": 188
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Инфернальный тифлинг, хтонический"
-            }
-          ],
-          "id": "p188-14",
-          "sourcePage": 188
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "тифлинг и тифлинг бездны"
-            }
-          ],
-          "id": "p188-15",
-          "sourcePage": 188
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Художник: Художник: John Grello"
-            }
-          ],
-          "id": "p188-16",
-          "sourcePage": 188
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "John Grello Оригинал"
-            }
-          ],
-          "id": "p188-17",
-          "sourcePage": 188
+          "sourcePage": 188,
+          "caption": "Инфернальный тифлинг, хтонический тифлинг и тифлинг бездны Художник: John Grello"
         }
       ]
     },
@@ -371,45 +313,14 @@
           "sourcePage": 189
         },
         {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Художник: Художник: Clint Cearley"
-            }
-          ],
-          "id": "p189-13",
-          "sourcePage": 189
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Clint Cearley"
-            }
-          ],
-          "id": "p189-14",
-          "sourcePage": 189
-        },
-        {
           "kind": "image",
           "src": "/images/books/phb-2024-ru/page-189-f6f548dc63.webp",
           "alt": "Иллюстрация к разделу «Тифлинг».",
           "width": 1191,
           "height": 779,
-          "smallSrc": "/images/books/phb-2024-ru/page-189-f6f548dc63-640.webp",
-          "smallWidth": 640,
           "id": "p189-15",
-          "sourcePage": 189
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Оригинал"
-            }
-          ],
-          "id": "p189-16",
-          "sourcePage": 189
+          "sourcePage": 189,
+          "caption": "Художник: Clint Cearley"
         }
       ]
     }

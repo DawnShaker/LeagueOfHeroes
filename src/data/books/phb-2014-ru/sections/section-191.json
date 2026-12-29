@@ -485,15 +485,6 @@
       "number": 192,
       "blocks": [
         {
-          "kind": "image",
-          "src": "/images/books/phb-2014-ru/page-192-ec34add855.webp",
-          "alt": "Иллюстрация к разделу «Взаимодействие с предметами».",
-          "width": 664,
-          "height": 1400,
-          "id": "p192-1",
-          "sourcePage": 192
-        },
-        {
           "kind": "paragraph",
           "spans": [
             {
@@ -501,6 +492,15 @@
             }
           ],
           "id": "p192-2",
+          "sourcePage": 192
+        },
+        {
+          "kind": "image",
+          "src": "/images/books/phb-2014-ru/page-192-ec34add855.webp",
+          "alt": "Иллюстрация к разделу «Взаимодействие с предметами».",
+          "width": 664,
+          "height": 1400,
+          "id": "p192-1",
           "sourcePage": 192
         },
         {

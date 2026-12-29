@@ -78,7 +78,8 @@
 .book-content h4 { font-size: 1em; }
 .book-content .book-attribute { margin-bottom: .2em; font-size: .9em; }
 .book-content .book-reference { margin-bottom: .35em; }
-.book-content .book-reference a { color: var(--link); text-underline-offset: .15em; }
+.book-content .book-reference a, .book-content th a { color: var(--link); text-underline-offset: .15em; }
+.book-content .book-reference a[aria-label] { white-space: nowrap; }
 .book-content ul, .book-content ol { padding-left: 1.5em; margin: .7em 0 1.2em; }
 .book-content li { padding-left: .2em; margin-bottom: .6em; }
 .book-narrator { color: #985626; }
@@ -95,22 +96,25 @@
 .book-content tbody th { font-weight: 400; }
 .book-content th { white-space: normal; }
 .book-content caption { padding: .7em; font-weight: 700; }
-:is([data-book-id="dmg-2014-ru"], [data-book-id="phb-2014-ru"]) .book-table-scroll {
+:is([data-book-id="dmg-2014-ru"], [data-book-id="phb-2014-ru"], [data-book-id="phb-2024-ru"], [data-book-id="mm-2025-en"]) .book-table-scroll {
   container-type: inline-size;
 }
-:is([data-book-id="dmg-2014-ru"], [data-book-id="phb-2014-ru"]) .book-content table {
+:is([data-book-id="dmg-2014-ru"], [data-book-id="phb-2014-ru"], [data-book-id="phb-2024-ru"], [data-book-id="mm-2025-en"]) .book-content table {
   font-variant-numeric: lining-nums tabular-nums;
   border-collapse: separate;
   border-spacing: 0;
 }
-:is([data-book-id="dmg-2014-ru"], [data-book-id="phb-2014-ru"]) .book-content caption {
+:is([data-book-id="dmg-2014-ru"], [data-book-id="phb-2014-ru"], [data-book-id="phb-2024-ru"], [data-book-id="mm-2025-en"]) .book-content caption {
   position: sticky;
   inset-inline-start: 0;
   max-inline-size: 100cqi;
   box-sizing: border-box;
 }
+[data-book-id="mm-2025-en"] .book-callout .book-table-scroll { margin-block: .8em; }
+[data-book-id="mm-2025-en"] .book-content figure img { width: auto; max-width: 100%; max-height: 75vh; margin-inline: auto; }
+[data-book-id="mm-2025-en"] [data-roll-table],
 [data-book-id="dmg-2014-ru"] [data-roll-table],
-[data-book-id="phb-2014-ru"] :is([data-roll-table], [data-level-table]) {
+:is([data-book-id="phb-2014-ru"], [data-book-id="phb-2024-ru"]) :is([data-roll-table], [data-level-table]) {
   & th:first-child {
     white-space: nowrap;
     position: sticky;
@@ -127,6 +131,7 @@
 :root.dark .book-content tbody tr:nth-child(even) { background: #20313f; }
 .book-content figure { margin: 1.5em 0; }
 .book-content figure img { display: block; width: 100%; height: auto; border-radius: .35rem; }
+[data-book-id="phb-2024-ru"] #page-37 figure img { width: auto; max-width: 100%; margin-inline: auto; }
 .book-content figcaption { font-family: system-ui, sans-serif; font-size: .7em; opacity: .65; text-align: center; margin-top: .65em; }
 .book-content mark { color: inherit; background: #efcb6370; border-radius: 2px; }
 .book-pagination { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; padding: 1.3rem 2.5rem; border-top: 1px solid var(--card-border); }

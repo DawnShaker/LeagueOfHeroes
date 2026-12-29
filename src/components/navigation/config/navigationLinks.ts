@@ -6,7 +6,7 @@ export const rulesLinks = [
   { href: '/test/cabinet/master/', label: 'Кабинет мастера' },
   { href: '/rules/downtime-activities', label: 'Активности простоя' },
   { href: '/bastions', label: 'Бастионы' },
-  { href: '/rules/pudj-napkins/', label: 'Сафлетки Пуджа' }
+  { href: '/rules/pudj-napkins/', label: 'Салфетки Пуджа' }
 ];
 
 export const characterLinks = [

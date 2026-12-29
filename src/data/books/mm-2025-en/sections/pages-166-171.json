@@ -1,0 +1,2501 @@
+{
+  "id": "pages-166-171",
+  "title": "Helmed Horror — Hobgoblins",
+  "description": "Шлемоносный ужас, Хезроу, Холмовой великан, Гиппогриф, Хобгоблин-воин, Хобгоблин-капитан, Хобгоблин-военачальник",
+  "sourcePages": [
+    169,
+    170,
+    171,
+    172,
+    173,
+    174
+  ],
+  "group": "Существа от A до Z",
+  "bookId": "mm-2025-en",
+  "pages": [
+    {
+      "number": 169,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Helmed Horror"
+            }
+          ],
+          "id": "p169-1",
+          "sourcePage": 169
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Armor with a Warrior's Purpose",
+              "italic": true
+            }
+          ],
+          "id": "p169-2",
+          "sourcePage": 169
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Habitat: ",
+              "bold": true
+            },
+            {
+              "text": "Any"
+            }
+          ],
+          "id": "p169-3",
+          "sourcePage": 169
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Treasure: ",
+              "bold": true
+            },
+            {
+              "text": "Armaments"
+            }
+          ],
+          "id": "p169-4",
+          "sourcePage": 169
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Helmed horrors are suits of armor animated by magic. Rather than being unreasoning automatons, these armored shells possess the guile of soldiers and resilience against destructive magic. While their name suggests sinister intentions, these creatures serve their creators loyally. Helmed horrors are also sometimes called doom guards or spirit armors. Most show no evidence of a personality, but exceptions exist."
+            }
+          ],
+          "id": "p169-5",
+          "sourcePage": 169
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Helmed horrors might perform any number of assignments. Roll on or choose a result from the Helmed Horror Directives table to inspire what tasks helmed horrors perform."
+            }
+          ],
+          "id": "p169-6",
+          "sourcePage": 169
+        },
+        {
+          "kind": "table",
+          "caption": "Helmed Horror Directives",
+          "headers": [
+            "1d6",
+            "The Helmed Horror Follows Commands To..."
+          ],
+          "rows": [
+            [
+              "1",
+              "Carry its master's palanquin through the air."
+            ],
+            [
+              "2",
+              "Defend a remarkable treasure or piece of armor by incorporating the item into its being."
+            ],
+            [
+              "3",
+              "Imitate a dead or imprisoned hero by using their armor and weapons."
+            ],
+            [
+              "4",
+              "Perform as a laborer or servant."
+            ],
+            [
+              "5",
+              "Serve in a legion formed from the armors of a land's ancient defenders."
+            ],
+            [
+              "6",
+              "Stand sentry in a gallery of mundane armors."
+            ]
+          ],
+          "id": "p169-7",
+          "sourcePage": 169
+        },
+        {
+          "kind": "image",
+          "alt": "Helmed Horror",
+          "src": "/images/books/mm-2025-en/art/169-1.webp",
+          "width": 1360,
+          "height": 741,
+          "zoom": true,
+          "caption": "A helmed horror proves immune to a mage's Lightning Bolt spell — Nikki Dawes",
+          "id": "p169-8",
+          "sourcePage": 169
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Helmed Horror"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Medium Construct, Neutral",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "20   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+3 (13)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "67 (9d8 + 27)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "30 ft., Fly 30 ft. (hover)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "18",
+                  "+4",
+                  "+4"
+                ],
+                [
+                  "DEX",
+                  "13",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "CON",
+                  "16",
+                  "+3",
+                  "+3"
+                ],
+                [
+                  "INT",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "WIS",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "CHA",
+                  "10",
+                  "+0",
+                  "+0"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Perception +4"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Immunities ",
+                  "bold": true
+                },
+                {
+                  "text": "Necrotic, Poison; Blinded, Charmed, Deafened, Exhaustion, Frightened, Paralyzed, Petrified, Poisoned, Stunned"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Gear ",
+                  "bold": true
+                },
+                {
+                  "text": "shield"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Blindsight 60 ft., Passive Perception 14"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "understands Common plus one other language but can't speak"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "4 (XP 1100 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Magic Resistance. ",
+                  "bold": true
+                },
+                {
+                  "text": "The helmed horror has Advantage on saving throws against spells and other magical effects."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Spell Immunity. ",
+                  "bold": true
+                },
+                {
+                  "text": "The helmed horror is immune to three spells chosen by its creator. Typical choices include Heat Metal, Lightning Bolt, and Magic Missile."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The helmed horror makes two Arcane Sword attacks."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Arcane Sword. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +6, reach 5 ft. Hit: 8 (1d8 + 4) Slashing damage plus 5 (1d10) Force damage."
+                }
+              ]
+            }
+          ],
+          "id": "p169-9",
+          "sourcePage": 169
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Шлемоносный ужас",
+              "link": "/bestiary/?q=Helmed%20Horror%20XMM#bestiary-helmed-horror-xmm"
+            }
+          ],
+          "id": "p169-10",
+          "sourcePage": 169
+        }
+      ]
+    },
+    {
+      "number": 170,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Hezrou"
+            }
+          ],
+          "id": "p170-1",
+          "sourcePage": 170
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Demon of Obscenity and Outrage",
+              "italic": true
+            }
+          ],
+          "id": "p170-2",
+          "sourcePage": 170
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Habitat: ",
+              "bold": true
+            },
+            {
+              "text": "Planar (Abyss)"
+            }
+          ],
+          "id": "p170-3",
+          "sourcePage": 170
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Treasure: ",
+              "bold": true
+            },
+            {
+              "text": "Any"
+            }
+          ],
+          "id": "p170-4",
+          "sourcePage": 170
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Hezrous compose the bulk of many demonic hordes. In croaking, reeking throngs, these ogre-size brutes seek to crush and consume foes. Their oozing hides are manifestations of embodied evils. Every few moments, patches of their slimy skins erupt with grotesque transformations such as rows of mismatched fangs, fungal growths, or half-formed features. These unsettling manifestations emerge, then roil away."
+            }
+          ],
+          "id": "p170-5",
+          "sourcePage": 170
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Hezrous serve more powerful demons, such as nalfeshnees and mariliths. They take the abuse and intimidation of these deadlier demons and pass it on to droves of weaker dretches and manes. This predictable brutality makes hezrous useful links in the chaotic structure of a demonic horde."
+            }
+          ],
+          "id": "p170-6",
+          "sourcePage": 170
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "When on the Material Plane or otherwise left to their own devices, hezrous recklessly indulge in destructive, short-sighted rampages. Only magic and threats from more powerful masters can curb these demons' outrages and compel hezrous to pursue greater plots. Powerful spellcasters often use sinister coercions, spells like Magic Circle and Planar Binding, or other magic to force hezrous to serve them. Roll on or choose a result from the Demonic Undertakings table to inspire how a magic-user might employ a hezrou or similar demon."
+            }
+          ],
+          "id": "p170-7",
+          "sourcePage": 170
+        },
+        {
+          "kind": "table",
+          "caption": "Demonic Undertakings",
+          "headers": [
+            "1d6",
+            "The Demon Is Compelled To..."
+          ],
+          "rows": [
+            [
+              "1",
+              "Break open a vault and steal what's within."
+            ],
+            [
+              "2",
+              "Defile a place using blasphemous symbols and demonic gore."
+            ],
+            [
+              "3",
+              "Fetch or otherwise provide materials for a profane ritual."
+            ],
+            [
+              "4",
+              "Guard a site and slay anyone who comes near."
+            ],
+            [
+              "5",
+              "Hunt down a foe, destroying everything barring the demon's path."
+            ],
+            [
+              "6",
+              "Intimidate someone into following orders."
+            ]
+          ],
+          "id": "p170-8",
+          "sourcePage": 170
+        },
+        {
+          "kind": "image",
+          "alt": "Hezrou",
+          "src": "/images/books/mm-2025-en/art/170-1.webp",
+          "width": 900,
+          "height": 1217,
+          "zoom": true,
+          "caption": "Hezrou — Justin Gerard",
+          "id": "p170-9",
+          "sourcePage": 170
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Hezrou"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Large Fiend (Demon), Chaotic Evil",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "18   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+6 (16)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "157 (15d10 + 75)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "30 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "19",
+                  "+4",
+                  "+7"
+                ],
+                [
+                  "DEX",
+                  "17",
+                  "+3",
+                  "+3"
+                ],
+                [
+                  "CON",
+                  "20",
+                  "+5",
+                  "+8"
+                ],
+                [
+                  "INT",
+                  "5",
+                  "-3",
+                  "-3"
+                ],
+                [
+                  "WIS",
+                  "12",
+                  "+1",
+                  "+4"
+                ],
+                [
+                  "CHA",
+                  "13",
+                  "+1",
+                  "+1"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Resistances ",
+                  "bold": true
+                },
+                {
+                  "text": "Cold, Fire, Lightning"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Immunities ",
+                  "bold": true
+                },
+                {
+                  "text": "Poison; Poisoned"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Darkvision 120 ft., Passive Perception 11"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Abyssal; telepathy 120 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "8 (XP 3900 · PB +3)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Demonic Restoration. ",
+                  "bold": true
+                },
+                {
+                  "text": "If the hezrou dies outside the Abyss, its body dissolves into ichor, and it gains a new body instantly, reviving with all its Hit Points somewhere in the Abyss."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Magic Resistance. ",
+                  "bold": true
+                },
+                {
+                  "text": "The hezrou has Advantage on saving throws against spells and other magical effects."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Stench. ",
+                  "bold": true
+                },
+                {
+                  "text": "Constitution Saving Throw: DC 16, any creature that starts its turn in a 10-foot Emanation originating from the hezrou. Failure: The target has the Poisoned condition until the start of its next turn."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The hezrou makes three Rend attacks."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Rend. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +7, reach 5 ft. Hit: 6 (1d4 + 4) Slashing damage plus 9 (2d8) Poison damage."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Bonus Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Leap. ",
+                  "bold": true
+                },
+                {
+                  "text": "The hezrou jumps up to 30 feet by spending 10 feet of movement."
+                }
+              ]
+            }
+          ],
+          "id": "p170-10",
+          "sourcePage": 170
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Хезроу",
+              "link": "/bestiary/?q=Hezrou%20XMM#bestiary-hezrou-xmm"
+            }
+          ],
+          "id": "p170-11",
+          "sourcePage": 170
+        }
+      ]
+    },
+    {
+      "number": 171,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Hill Giant"
+            }
+          ],
+          "id": "p171-1",
+          "sourcePage": 171
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Giant of Crags and Valleys",
+              "italic": true
+            }
+          ],
+          "id": "p171-2",
+          "sourcePage": 171
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Habitat: ",
+              "bold": true
+            },
+            {
+              "text": "Hill"
+            }
+          ],
+          "id": "p171-3",
+          "sourcePage": 171
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Treasure: ",
+              "bold": true
+            },
+            {
+              "text": "Armaments"
+            }
+          ],
+          "id": "p171-4",
+          "sourcePage": 171
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Hill giants live among rugged bluffs and highlands. Standing three times the size of most humans, these giants exhibit skin and hair in a range of shades, including hues suggestive of the earth and mosses near their dwellings."
+            }
+          ],
+          "id": "p171-5",
+          "sourcePage": 171
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Among hidden valleys, pristine waterfalls, and game-filled slopes, hill giants usually find their needs met by nature's bounty. What the wilderness doesn't provide, hill giants make, crafting clothes, tools, and weapons from rocks, wood, and hides. When they encounter strangers, hill giants might be suspicious and protective of their territories, but some might be convinced to share their bounties with travelers willing to entertain them."
+            }
+          ],
+          "id": "p171-6",
+          "sourcePage": 171
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Disaster, invasion, or want might drive hill giants from their homes into other people's lands. Some displaced hill giants might steal what they need or seek revenge for their losses by causing ruin among smaller beings. Others might take up lives of raiding or serve other giants in return for protection."
+            }
+          ],
+          "id": "p171-7",
+          "sourcePage": 171
+        },
+        {
+          "kind": "image",
+          "alt": "Hill Giant",
+          "src": "/images/books/mm-2025-en/art/171-1.webp",
+          "width": 1360,
+          "height": 944,
+          "zoom": true,
+          "caption": "Hill Giant — Johan Grenier",
+          "id": "p171-8",
+          "sourcePage": 171
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Hill Giant"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Huge Giant, Chaotic Evil",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "13   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+2 (12)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "105 (10d12 + 40)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "40 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "21",
+                  "+5",
+                  "+5"
+                ],
+                [
+                  "DEX",
+                  "8",
+                  "-1",
+                  "-1"
+                ],
+                [
+                  "CON",
+                  "19",
+                  "+4",
+                  "+4"
+                ],
+                [
+                  "INT",
+                  "5",
+                  "-3",
+                  "-3"
+                ],
+                [
+                  "WIS",
+                  "9",
+                  "-1",
+                  "-1"
+                ],
+                [
+                  "CHA",
+                  "6",
+                  "-2",
+                  "-2"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Perception +2"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Passive Perception 12"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Giant"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "5 (XP 1800 · PB +3)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The giant makes two attacks, using Tree Club or Trash Lob in any combination."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Tree Club. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +8, reach 10 ft. Hit: 18 (3d8 + 5) Bludgeoning damage. If the target is a Large or smaller creature, it has the Prone condition."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Trash Lob. ",
+                  "bold": true
+                },
+                {
+                  "text": "Ranged Attack Roll: +8, range 60/240 ft. Hit: 16 (2d10 + 5) Bludgeoning damage, and the target has the Poisoned condition until the end of its next turn."
+                }
+              ]
+            }
+          ],
+          "id": "p171-9",
+          "sourcePage": 171
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Холмовой великан",
+              "link": "/bestiary/?q=Hill%20Giant%20XMM#bestiary-hill-giant-xmm"
+            }
+          ],
+          "id": "p171-10",
+          "sourcePage": 171
+        }
+      ]
+    },
+    {
+      "number": 172,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Hippogriff"
+            }
+          ],
+          "id": "p172-1",
+          "sourcePage": 172
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "World-Traveling Hunter and Steed",
+              "italic": true
+            }
+          ],
+          "id": "p172-2",
+          "sourcePage": 172
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Habitat: ",
+              "bold": true
+            },
+            {
+              "text": "Grassland, Hill, Mountain"
+            }
+          ],
+          "id": "p172-3",
+          "sourcePage": 172
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Treasure: ",
+              "bold": true
+            },
+            {
+              "text": "None"
+            }
+          ],
+          "id": "p172-4",
+          "sourcePage": 172
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Part hunting bird, part horse, hippogriffs are majestic creatures that hunt opportunistically as they migrate, often targeting lone travelers and livestock. Hippogriffs might carry riders with them in their travels in return for food or other aid."
+            }
+          ],
+          "id": "p172-5",
+          "sourcePage": 172
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Hippogriff migrations might take months or years, and sages frequently predict their routes. Roll on or choose a result from the Hippogriff Destination table to inspire where a hippogriff might be en route to."
+            }
+          ],
+          "id": "p172-6",
+          "sourcePage": 172
+        },
+        {
+          "kind": "table",
+          "caption": "Hippogriff Destination",
+          "headers": [
+            "1d6",
+            "The Hippogriff Is Traveling to A..."
+          ],
+          "rows": [
+            [
+              "1",
+              "Lost ruin hidden by clouds or fog."
+            ],
+            [
+              "2",
+              "Low-hanging moon, star, or other solar body."
+            ],
+            [
+              "3",
+              "Magical garden on a floating island."
+            ],
+            [
+              "4",
+              "Mountaintop with a view of a giant geoglyph."
+            ],
+            [
+              "5",
+              "Nest full of hippogriff eggs atop a spire."
+            ],
+            [
+              "6",
+              "Portal to the Feywild or an Upper Plane."
+            ]
+          ],
+          "id": "p172-7",
+          "sourcePage": 172
+        },
+        {
+          "kind": "image",
+          "alt": "Hippogriff",
+          "src": "/images/books/mm-2025-en/art/172-1.webp",
+          "width": 1360,
+          "height": 955,
+          "zoom": true,
+          "caption": "Hippogriff — Axel Defois",
+          "id": "p172-8",
+          "sourcePage": 172
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Hippogriff"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Large Monstrosity, Unaligned",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "11   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+1 (11)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "26 (4d10 + 4)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "40 ft., Fly 60 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "17",
+                  "+3",
+                  "+3"
+                ],
+                [
+                  "DEX",
+                  "13",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "CON",
+                  "13",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "INT",
+                  "2",
+                  "-4",
+                  "-4"
+                ],
+                [
+                  "WIS",
+                  "12",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "CHA",
+                  "8",
+                  "-1",
+                  "-1"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Perception +5"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Passive Perception 15"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "—"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "1 (XP 200 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Flyby. ",
+                  "bold": true
+                },
+                {
+                  "text": "The hippogriff doesn't provoke an Opportunity Attack when it flies out of an enemy's reach."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The hippogriff makes two Rend attacks."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Rend. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +5, reach 5 ft. Hit: 7 (1d8 + 3) Slashing damage."
+                }
+              ]
+            }
+          ],
+          "id": "p172-9",
+          "sourcePage": 172
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Гиппогриф",
+              "link": "/bestiary/?q=Hippogriff%20XMM#bestiary-hippogriff-xmm"
+            }
+          ],
+          "id": "p172-10",
+          "sourcePage": 172
+        }
+      ]
+    },
+    {
+      "number": 173,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Hobgoblins"
+            }
+          ],
+          "id": "p173-1",
+          "sourcePage": 173
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Conquerors of Every Horizon",
+              "italic": true
+            }
+          ],
+          "id": "p173-2",
+          "sourcePage": 173
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Habitat: ",
+              "bold": true
+            },
+            {
+              "text": "Desert, Forest, Grassland, Hill, Mountain, Planar (Acheron), Underdark"
+            }
+          ],
+          "id": "p173-3",
+          "sourcePage": 173
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Treasure: ",
+              "bold": true
+            },
+            {
+              "text": "Armaments, Individual"
+            }
+          ],
+          "id": "p173-4",
+          "sourcePage": 173
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Hobgoblins embody the primal urge to grow and spread, expressing such drives by bending the world to their whims. Lone hobgoblins claim woodland territories and plunder the wilds. In groups, they form hierarchical, martial societies bent on conquering lands and stripping them of resources to serve their expansionist zeal."
+            }
+          ],
+          "id": "p173-5",
+          "sourcePage": 173
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Hobgoblins often subjugate animals, monsters, and destructive Fey—particularly goblins and bugbears—to serve their plans. Hobgoblins might ally with dragons, warlords, the servants of warlike gods, or other powerful creatures that promise them control of new territories. Should hobgoblins bring an entire land to heel, they seek new conquests, venturing across seas, into the Underdark, or to stars and planes of existence beyond."
+            }
+          ],
+          "id": "p173-6",
+          "sourcePage": 173
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Many hobgoblins serve the violent god Maglubiyet, whose hunger for conquest matches their own. Hobgoblin followers of Maglubiyet flourish in the Infinite Battlefield of Acheron, where they endlessly indulge their drive for domination. These war-obsessed hobgoblins employ elaborate tactics and strange weapons, which they sometimes unleash on worlds of the Material Plane."
+            }
+          ],
+          "id": "p173-7",
+          "sourcePage": 173
+        },
+        {
+          "kind": "image",
+          "alt": "Hobgoblins",
+          "src": "/images/books/mm-2025-en/art/173-1.webp",
+          "width": 1360,
+          "height": 759,
+          "zoom": true,
+          "caption": "A hobgoblin warlord oversees a hobgoblin captain and hobgoblin warriors marching to war — Taras Susak",
+          "id": "p173-8",
+          "sourcePage": 173
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Hobgoblin Warrior"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Medium Fey (Goblinoid), Lawful Evil",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "18   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+3 (13)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "11 (2d8 + 2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "30 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "13",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "DEX",
+                  "12",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "CON",
+                  "12",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "INT",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "WIS",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "CHA",
+                  "9",
+                  "-1",
+                  "-1"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Gear ",
+                  "bold": true
+                },
+                {
+                  "text": "half plate armor, longbow, longsword, shield"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Darkvision 60 ft., Passive Perception 10"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Common, Goblin"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "1/2 (XP 100 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Pack Tactics. ",
+                  "bold": true
+                },
+                {
+                  "text": "The hobgoblin has Advantage on an attack roll against a creature if at least one of the hobgoblin's allies is within 5 feet of the creature and the ally doesn't have the Incapacitated condition."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Longsword. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +3, reach 5 ft. Hit: 12 (2d10 + 1) Slashing damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Longbow. ",
+                  "bold": true
+                },
+                {
+                  "text": "Ranged Attack Roll: +3, range 150/600 ft. Hit: 5 (1d8 + 1) Piercing damage plus 7 (3d4) Poison damage."
+                }
+              ]
+            }
+          ],
+          "id": "p173-9",
+          "sourcePage": 173
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Хобгоблин-воин",
+              "link": "/bestiary/?q=Hobgoblin%20Warrior%20XMM#bestiary-hobgoblin-warrior-xmm"
+            }
+          ],
+          "id": "p173-10",
+          "sourcePage": 173
+        }
+      ]
+    },
+    {
+      "number": 174,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Hobgoblin Warfare"
+            }
+          ],
+          "id": "p174-1",
+          "sourcePage": 174
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "The drive to subjugate and pillage is part of hobgoblins' supernatural nature, though a few might repress their warlike tendencies or turn them to more useful ends. Roll on or choose a result from the Hobgoblin Strategies table to inspire how a hobgoblin carries out its conquest."
+            }
+          ],
+          "id": "p174-2",
+          "sourcePage": 174
+        },
+        {
+          "kind": "table",
+          "caption": "Hobgoblin Strategies",
+          "headers": [
+            "1d6",
+            "The Hobgoblin Works To..."
+          ],
+          "rows": [
+            [
+              "1",
+              "Build a vessel to carry hobgoblin armies to new conquests."
+            ],
+            [
+              "2",
+              "Capture monsters and train them to fight."
+            ],
+            [
+              "3",
+              "Collapse a region into the Underdark so riches can be sifted from the ruins."
+            ],
+            [
+              "4",
+              "Construct a giant machine to strip resources."
+            ],
+            [
+              "5",
+              "Convince devils, dragons, or hobgoblins from Acheron to invade an enemy land."
+            ],
+            [
+              "6",
+              "Help shortsighted merchants undermine a government or despoil the environment."
+            ]
+          ],
+          "id": "p174-3",
+          "sourcePage": 174
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Hobgoblin Warrior"
+            }
+          ],
+          "id": "p174-4",
+          "sourcePage": 174
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Hobgoblin warriors might hunt and raid alone or with trained mastiffs, worgs, goblin gangs, or other allies. They employ simple tactics and exploit every advantage their allies provide. They willingly sacrifice companions in their pursuit of victory."
+            }
+          ],
+          "id": "p174-5",
+          "sourcePage": 174
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Hobgoblin Captain"
+            }
+          ],
+          "id": "p174-6",
+          "sourcePage": 174
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Hobgoblin captains are battlefield tacticians. They lead their allies to victory by employing martial skill and rallying others with orders and threats. Hobgoblin captains usually oversee hobgoblin battle groups or gangs of weaker monsters."
+            }
+          ],
+          "id": "p174-7",
+          "sourcePage": 174
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Hobgoblin Captain"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Medium Fey (Goblinoid), Lawful Evil",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "17   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+4 (14)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "58 (9d8 + 18)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "30 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "15",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "DEX",
+                  "14",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "CON",
+                  "14",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "INT",
+                  "12",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "WIS",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "CHA",
+                  "13",
+                  "+1",
+                  "+1"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Gear ",
+                  "bold": true
+                },
+                {
+                  "text": "greatsword, half plate armor, longbow"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Darkvision 60 ft., Passive Perception 10"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Common, Goblin"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "3 (XP 700 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Aura of Authority. ",
+                  "bold": true
+                },
+                {
+                  "text": "While in a 10-foot Emanation originating from the hobgoblin, the hobgoblin and its allies have Advantage on attack rolls and saving throws, provided the hobgoblin doesn't have the Incapacitated condition."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The hobgoblin makes two attacks, using Greatsword or Longbow in any combination."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Greatsword. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 9 (2d6 + 2) Slashing damage plus 3 (1d6) Poison damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Longbow. ",
+                  "bold": true
+                },
+                {
+                  "text": "Ranged Attack Roll: +4, range 150/600 ft. Hit: 6 (1d8 + 2) Piercing damage plus 5 (2d4) Poison damage."
+                }
+              ]
+            }
+          ],
+          "id": "p174-8",
+          "sourcePage": 174
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Хобгоблин-капитан",
+              "link": "/bestiary/?q=Hobgoblin%20Captain%20XMM#bestiary-hobgoblin-captain-xmm"
+            }
+          ],
+          "id": "p174-9",
+          "sourcePage": 174
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Hobgoblin Warlord"
+            }
+          ],
+          "id": "p174-10",
+          "sourcePage": 174
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Hobgoblin warlords lead armies of hobgoblins and their allies, using their experience and strategic minds to command amid the ebb and flow of battle."
+            }
+          ],
+          "id": "p174-11",
+          "sourcePage": 174
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Hobgoblin Warlord"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Medium Fey (Goblinoid), Lawful Evil",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "20   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+5 (15)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "112 (15d8 + 45)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "30 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "17",
+                  "+3",
+                  "+3"
+                ],
+                [
+                  "DEX",
+                  "14",
+                  "+2",
+                  "+5"
+                ],
+                [
+                  "CON",
+                  "16",
+                  "+3",
+                  "+3"
+                ],
+                [
+                  "INT",
+                  "14",
+                  "+2",
+                  "+5"
+                ],
+                [
+                  "WIS",
+                  "11",
+                  "+0",
+                  "+3"
+                ],
+                [
+                  "CHA",
+                  "15",
+                  "+2",
+                  "+5"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Gear ",
+                  "bold": true
+                },
+                {
+                  "text": "javelin × 9, longsword, plate armor, shield"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Darkvision 60 ft., Passive Perception 10"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Common, Goblin"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "6 (XP 2300 · PB +3)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Aura of Authority. ",
+                  "bold": true
+                },
+                {
+                  "text": "While in a 30-foot Emanation originating from the hobgoblin, the hobgoblin and its allies have Advantage on attack rolls and saving throws, provided the hobgoblin doesn't have the Incapacitated condition."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The hobgoblin makes three attacks, using Javelin or Longsword in any combination."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Javelin. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee or Ranged Attack Roll: +6, reach 5 ft. or range 30/120 ft. Hit: 11 (2d6 + 4) Piercing damage, and the target's Speed decreases by 10 feet until the start of the hobgoblin's next turn."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Longsword. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +6, reach 5 ft. Hit: 12 (2d8 + 3) Slashing damage."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Reactions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Parry. ",
+                  "bold": true
+                },
+                {
+                  "text": "Trigger: The hobgoblin is hit by a melee attack roll while holding a weapon. Response: The hobgoblin adds 3 to its AC against that attack, possibly causing it to miss."
+                }
+              ]
+            }
+          ],
+          "id": "p174-12",
+          "sourcePage": 174
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Хобгоблин-военачальник",
+              "link": "/bestiary/?q=Hobgoblin%20Warlord%20XMM#bestiary-hobgoblin-warlord-xmm"
+            }
+          ],
+          "id": "p174-13",
+          "sourcePage": 174
+        }
+      ]
+    }
+  ]
+}

@@ -28,8 +28,6 @@
           "alt": "Иллюстрация к разделу «Волшебник».",
           "width": 994,
           "height": 1400,
-          "smallSrc": "/images/books/phb-2024-ru/page-76-f5a3368212-640.webp",
-          "smallWidth": 640,
           "id": "p76-1",
           "sourcePage": 76
         },
@@ -59,20 +57,10 @@
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Художник: Художник: Billy Christian"
+              "text": "Художник: Billy Christian"
             }
           ],
           "id": "p76-4",
-          "sourcePage": 76
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Billy Christian Оригинал"
-            }
-          ],
-          "id": "p76-5",
           "sourcePage": 76
         }
       ]
@@ -95,10 +83,14 @@
         {
           "kind": "table",
           "headers": [
-            "Основная характеристика",
-            "Интеллект"
+            "Параметр",
+            "Значение"
           ],
           "rows": [
+            [
+              "Основная характеристика",
+              "Интеллект"
+            ],
             [
               "Кость хитов",
               "к6 за каждый уровень волшебника"
@@ -432,33 +424,17 @@
             "Умения волшебника",
             "Заговоры",
             "Подг. Закл.",
-            "Ячейки заклинаний на уровень заклинаний",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
+            "1 ур.",
+            "2 ур.",
+            "3 ур.",
+            "4 ур.",
+            "5 ур.",
+            "6 ур.",
+            "7 ур.",
+            "8 ур.",
+            "9 ур."
           ],
           "rows": [
-            [
-              "",
-              "",
-              "",
-              "",
-              "",
-              "1",
-              "2",
-              "3",
-              "4",
-              "5",
-              "6",
-              "7",
-              "8",
-              "9"
-            ],
             [
               "1",
               "+2",
@@ -781,7 +757,8 @@
             ]
           ],
           "id": "p78-2",
-          "sourcePage": 78
+          "sourcePage": 78,
+          "caption": "Умения и ячейки заклинаний по уровням"
         },
         {
           "kind": "paragraph",
@@ -954,10 +931,9 @@
           "alt": "Иллюстрация к разделу «Волшебник».",
           "width": 850,
           "height": 933,
-          "smallSrc": "/images/books/phb-2024-ru/page-79-2992d98337-640.webp",
-          "smallWidth": 640,
           "id": "p79-1",
-          "sourcePage": 79
+          "sourcePage": 79,
+          "caption": "Королева эльфов Йоланди наводит ужас на красного дракона заклинанием Величественное присутствие Йоланды Художник: Billy Christian"
         },
         {
           "kind": "heading",
@@ -1080,36 +1056,6 @@
           "sourcePage": 79
         },
         {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Королева эльфов Йоланди наводит ужас на красного дракона заклинанием Величественное присутствие Йоланды"
-            }
-          ],
-          "id": "p79-13",
-          "sourcePage": 79
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Художник: Художник: Billy Christian"
-            }
-          ],
-          "id": "p79-14",
-          "sourcePage": 79
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Billy Christian Оригинал"
-            }
-          ],
-          "id": "p79-15",
-          "sourcePage": 79
-        },
-        {
           "kind": "callout",
           "blocks": [
             {
@@ -1171,10 +1117,9 @@
           "alt": "Иллюстрация к разделу «Волшебник».",
           "width": 1191,
           "height": 686,
-          "smallSrc": "/images/books/phb-2024-ru/page-80-572be573e0-640.webp",
-          "smallWidth": 640,
           "id": "p80-1",
-          "sourcePage": 80
+          "sourcePage": 80,
+          "caption": "Волшебник Леомунд изучает книгу заклинаний, чтобы подготовить свою магию Художник: Michele Giorgi"
         },
         {
           "kind": "heading",
@@ -1320,36 +1265,6 @@
             ]
           ],
           "id": "p80-5",
-          "sourcePage": 80
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Волшебник Леомунд изучает книгу заклинаний, чтобы подготовить свою магию"
-            }
-          ],
-          "id": "p80-6",
-          "sourcePage": 80
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Художник: Художник: Michele Giorgi"
-            }
-          ],
-          "id": "p80-7",
-          "sourcePage": 80
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Michele Giorgi Оригинал"
-            }
-          ],
-          "id": "p80-8",
           "sourcePage": 80
         },
         {
@@ -2288,30 +2203,9 @@
           "alt": "Иллюстрация к разделу «Волшебник».",
           "width": 850,
           "height": 321,
-          "smallSrc": "/images/books/phb-2024-ru/page-82-46152f099a-640.webp",
-          "smallWidth": 640,
           "id": "p82-5",
-          "sourcePage": 82
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Художник: Художник: Jane Katsubo"
-            }
-          ],
-          "id": "p82-6",
-          "sourcePage": 82
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Jane Katsubo Оригинал"
-            }
-          ],
-          "id": "p82-7",
-          "sourcePage": 82
+          "sourcePage": 82,
+          "caption": "Художник: Jane Katsubo"
         }
       ]
     },
@@ -2736,27 +2630,8 @@
           "width": 601,
           "height": 1244,
           "id": "p84-1",
-          "sourcePage": 84
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Подкласс Прорицатель Художник: Художник: Jodie Muir"
-            }
-          ],
-          "id": "p84-2",
-          "sourcePage": 84
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Jodie Muir Оригинал"
-            }
-          ],
-          "id": "p84-3",
-          "sourcePage": 84
+          "sourcePage": 84,
+          "caption": "Подкласс Прорицатель Художник: Jodie Muir"
         },
         {
           "kind": "heading",
@@ -3182,27 +3057,8 @@
           "width": 542,
           "height": 1400,
           "id": "p85-17",
-          "sourcePage": 85
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Подкласс Оградитель Художник: Художник: Jane Katsubo"
-            }
-          ],
-          "id": "p85-18",
-          "sourcePage": 85
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Jane Katsubo Оригинал"
-            }
-          ],
-          "id": "p85-19",
-          "sourcePage": 85
+          "sourcePage": 85,
+          "caption": "Подкласс Оградитель Художник: Jane Katsubo"
         }
       ]
     },
@@ -3216,27 +3072,8 @@
           "width": 543,
           "height": 1400,
           "id": "p86-1",
-          "sourcePage": 86
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Подкласс Воплотитель Художник: Художник: Caroline Gariba"
-            }
-          ],
-          "id": "p86-2",
-          "sourcePage": 86
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Caroline Gariba Оригинал"
-            }
-          ],
-          "id": "p86-3",
-          "sourcePage": 86
+          "sourcePage": 86,
+          "caption": "Подкласс Воплотитель Художник: Caroline Gariba"
         },
         {
           "kind": "heading",
@@ -3598,27 +3435,8 @@
           "width": 523,
           "height": 1400,
           "id": "p87-16",
-          "sourcePage": 87
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Подкласс Иллюзионист Художник: Художник: Polar Engine"
-            }
-          ],
-          "id": "p87-17",
-          "sourcePage": 87
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Polar Engine Оригинал"
-            }
-          ],
-          "id": "p87-18",
-          "sourcePage": 87
+          "sourcePage": 87,
+          "caption": "Подкласс Иллюзионист Художник: Polar Engine"
         }
       ]
     }

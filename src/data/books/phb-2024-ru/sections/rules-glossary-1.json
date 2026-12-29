@@ -130,181 +130,128 @@
         {
           "kind": "table",
           "headers": [
-            "Сил.",
-            "Сила",
-            "Тел.",
-            "Телосложение"
+            "Сокращение",
+            "Значение"
           ],
           "rows": [
             [
+              "Сил.",
+              "Сила"
+            ],
+            [
+              "Тел.",
+              "Телосложение"
+            ],
+            [
               "Лов.",
-              "Ловкость",
+              "Ловкость"
+            ],
+            [
               "Инт.",
               "Интеллект"
             ],
             [
               "Мдр.",
-              "Мудрость",
+              "Мудрость"
+            ],
+            [
               "Хар.",
               "Харизма"
             ],
             [
-              "",
-              "",
-              "",
-              ""
+              "ЗД",
+              "Законный добрый"
             ],
             [
-              "ЗД",
-              "Законный добрый",
               "НД",
               "Нейтральный добрый"
             ],
             [
               "ХД",
-              "Хаотичный добрый",
+              "Хаотичный добрый"
+            ],
+            [
               "ЗН",
               "Законный нейтральный"
             ],
             [
               "Н",
-              "Нейтральный",
+              "Нейтральный"
+            ],
+            [
               "ХН",
               "Хаотичный нейтральный"
             ],
             [
               "ЗЗ",
-              "Законный злой",
+              "Законный злой"
+            ],
+            [
               "НЗ",
               "Нейтральный злой"
             ],
             [
               "ХЗ",
-              "Хаотичный злой",
-              "",
-              ""
-            ]
-          ],
-          "id": "p348-10",
-          "sourcePage": 348
-        },
-        {
-          "kind": "table",
-          "headers": [
-            "пп",
-            "Платиновая монета",
-            "зм",
-            "Золотая монета"
-          ],
-          "rows": [
+              "Хаотичный злой"
+            ],
+            [
+              "пп",
+              "Платиновая монета"
+            ],
+            [
+              "зм",
+              "Золотая монета"
+            ],
             [
               "эм",
-              "Электрумовая монета",
+              "Электрумовая монета"
+            ],
+            [
               "см",
               "Серебряная монета"
             ],
             [
               "мм",
-              "Медная монета",
-              "",
-              ""
-            ],
-            [
-              "",
-              "",
-              "",
-              ""
+              "Медная монета"
             ],
             [
               "В",
-              "Вербальный компонент",
+              "Вербальный компонент"
+            ],
+            [
               "С",
               "Соматический компонент"
             ],
             [
               "М",
-              "Материальный компонент",
+              "Материальный компонент"
+            ],
+            [
               "К",
               "Концентрация"
             ],
             [
               "Р",
-              "Ритуал",
-              "",
-              ""
+              "Ритуал"
+            ],
+            [
+              "КД",
+              "Класс доспеха"
+            ],
+            [
+              "БМ",
+              "Бонус мастерства"
+            ],
+            [
+              "Сл.",
+              "Сложность"
+            ],
+            [
+              "ПМ",
+              "Персонаж Мастера"
             ]
           ],
-          "id": "p348-11",
-          "sourcePage": 348
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "КД"
-            }
-          ],
-          "id": "p348-12",
-          "sourcePage": 348
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Класс доспеха"
-            }
-          ],
-          "id": "p348-13",
-          "sourcePage": 348
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "БМ"
-            }
-          ],
-          "id": "p348-14",
-          "sourcePage": 348
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Бонус мастерства Сл."
-            }
-          ],
-          "id": "p348-15",
-          "sourcePage": 348
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Сложность"
-            }
-          ],
-          "id": "p348-16",
-          "sourcePage": 348
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "ПМ"
-            }
-          ],
-          "id": "p348-17",
-          "sourcePage": 348
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Персонаж Мастера"
-            }
-          ],
-          "id": "p348-18",
+          "id": "p348-10",
           "sourcePage": 348
         },
         {
@@ -323,7 +270,7 @@
           "kind": "paragraph",
           "spans": [
             {
-              "text": "нии в алфавитном порядке:"
+              "text": "Следующие термины описаны далее в этом приложении в алфавитном порядке."
             }
           ],
           "id": "p348-20",
@@ -340,137 +287,137 @@
           "style": "reference",
           "id": "p348-21",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-1/#page-349"
+          "link": "/books/phb-2024-ru/rules-glossary-1/#p349-1"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Атака заклинанием"
+              "text": "Атака заклинанием 349"
             }
           ],
           "targetPage": 349,
           "style": "reference",
           "id": "p348-22",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-1/#page-349"
+          "link": "/books/phb-2024-ru/rules-glossary-1/#p349-6"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Атака оружием"
+              "text": "Атака оружием 349"
             }
           ],
           "targetPage": 349,
           "style": "reference",
           "id": "p348-23",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-1/#page-349"
+          "link": "/books/phb-2024-ru/rules-glossary-1/#p349-9"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Безоружный удар"
+              "text": "Безоружный удар 349"
             }
           ],
           "targetPage": 349,
           "style": "reference",
           "id": "p348-24",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-1/#page-349"
+          "link": "/books/phb-2024-ru/rules-glossary-1/#p349-12"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Бессознательный"
+              "text": "Бессознательный 349"
             }
           ],
           "targetPage": 349,
           "style": "reference",
           "id": "p348-25",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-1/#page-349"
+          "link": "/books/phb-2024-ru/rules-glossary-1/#p349-19"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Бонусное действие"
+              "text": "Бонусное действие 349"
             }
           ],
           "targetPage": 349,
           "style": "reference",
           "id": "p348-26",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-1/#page-349"
+          "link": "/books/phb-2024-ru/rules-glossary-1/#p349-28"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Бросок атаки"
+              "text": "Бросок атаки 349"
             }
           ],
           "targetPage": 349,
           "style": "reference",
           "id": "p348-27",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-1/#page-349"
+          "link": "/books/phb-2024-ru/rules-glossary-1/#p349-31"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Бросок урона"
+              "text": "Бросок урона 349"
             }
           ],
           "targetPage": 349,
           "style": "reference",
           "id": "p348-28",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-1/#page-349"
+          "link": "/books/phb-2024-ru/rules-glossary-1/#p349-34"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "В день"
+              "text": "В день 349"
             }
           ],
           "targetPage": 349,
           "style": "reference",
           "id": "p348-29",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-1/#page-349"
+          "link": "/books/phb-2024-ru/rules-glossary-1/#p349-37"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Владение"
+              "text": "Владение 349"
             }
           ],
           "targetPage": 349,
           "style": "reference",
           "id": "p348-30",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-1/#page-349"
+          "link": "/books/phb-2024-ru/rules-glossary-1/#p349-40"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Владение доспехами"
+              "text": "Владение доспехами 349"
             }
           ],
           "targetPage": 349,
           "style": "reference",
           "id": "p348-31",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-1/#page-349"
+          "link": "/books/phb-2024-ru/rules-glossary-1/#p349-43"
         },
         {
           "kind": "paragraph",
@@ -483,98 +430,98 @@
           "style": "reference",
           "id": "p348-32",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-1/#page-350"
+          "link": "/books/phb-2024-ru/rules-glossary-1/#p350-1"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Враг"
+              "text": "Враг 350"
             }
           ],
           "targetPage": 350,
           "style": "reference",
           "id": "p348-33",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-1/#page-350"
+          "link": "/books/phb-2024-ru/rules-glossary-1/#p350-9"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Враждебное"
+              "text": "Враждебное 350"
             }
           ],
           "targetPage": 350,
           "style": "reference",
           "id": "p348-34",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-1/#page-350"
+          "link": "/books/phb-2024-ru/rules-glossary-1/#p350-12"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Временные хиты"
+              "text": "Временные хиты 350"
             }
           ],
           "targetPage": 350,
           "style": "reference",
           "id": "p348-35",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-1/#page-350"
+          "link": "/books/phb-2024-ru/rules-glossary-1/#p350-15"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Героическое вдохновение"
+              "text": "Героическое вдохновение 350"
             }
           ],
           "targetPage": 350,
           "style": "reference",
           "id": "p348-36",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-1/#page-350"
+          "link": "/books/phb-2024-ru/rules-glossary-1/#p350-18"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Горение"
+              "text": "Горение 350"
             }
           ],
           "targetPage": 350,
           "style": "reference",
           "id": "p348-37",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-1/#page-350"
+          "link": "/books/phb-2024-ru/rules-glossary-1/#p350-22"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Грузоподъёмность"
+              "text": "Грузоподъёмность 350"
             }
           ],
           "targetPage": 350,
           "style": "reference",
           "id": "p348-38",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-1/#page-350"
+          "link": "/books/phb-2024-ru/rules-glossary-1/#p350-29"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Действие"
+              "text": "Действие 350"
             }
           ],
           "targetPage": 350,
           "style": "reference",
           "id": "p348-39",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-1/#page-350"
+          "link": "/books/phb-2024-ru/rules-glossary-1/#p350-31"
         },
         {
           "kind": "paragraph",
@@ -587,111 +534,111 @@
           "style": "reference",
           "id": "p348-40",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-2/#page-351"
+          "link": "/books/phb-2024-ru/rules-glossary-2/#p351-4"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Заговор"
+              "text": "Заговор 351"
             }
           ],
           "targetPage": 351,
           "style": "reference",
           "id": "p348-41",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-2/#page-351"
+          "link": "/books/phb-2024-ru/rules-glossary-2/#p351-1"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Заклинание"
+              "text": "Заклинание 351"
             }
           ],
           "targetPage": 351,
           "style": "reference",
           "id": "p348-42",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-2/#page-351"
+          "link": "/books/phb-2024-ru/rules-glossary-2/#p351-7"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Заклинательная фокусировка"
+              "text": "Заклинательная фокусировка 351"
             }
           ],
           "targetPage": 351,
           "style": "reference",
           "id": "p348-43",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-2/#page-351"
+          "link": "/books/phb-2024-ru/rules-glossary-2/#p351-10"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Занятое пространство"
+              "text": "Занятое пространство 351"
             }
           ],
           "targetPage": 351,
           "style": "reference",
           "id": "p348-44",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-2/#page-351"
+          "link": "/books/phb-2024-ru/rules-glossary-2/#p351-13"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Засада"
+              "text": "Засада 351"
             }
           ],
           "targetPage": 351,
           "style": "reference",
           "id": "p348-45",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-2/#page-351"
+          "link": "/books/phb-2024-ru/rules-glossary-2/#p351-16"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Захвачен врасплох"
+              "text": "Захвачен врасплох 351"
             }
           ],
           "targetPage": 351,
           "style": "reference",
           "id": "p348-46",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-2/#page-351"
+          "link": "/books/phb-2024-ru/rules-glossary-2/#p351-21"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Захват"
+              "text": "Захват 351"
             }
           ],
           "targetPage": 351,
           "style": "reference",
           "id": "p348-47",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-2/#page-351"
+          "link": "/books/phb-2024-ru/rules-glossary-2/#p351-24"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Изучение"
+              "text": "Изучение 351"
             }
           ],
           "targetPage": 351,
           "style": "reference",
           "id": "p348-48",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-2/#page-351"
+          "link": "/books/phb-2024-ru/rules-glossary-2/#p351-30"
         },
         {
           "kind": "paragraph",
@@ -704,124 +651,124 @@
           "style": "reference",
           "id": "p348-49",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-2/#page-352"
+          "link": "/books/phb-2024-ru/rules-glossary-2/#p352-1"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Иммунитет"
+              "text": "Иммунитет 352"
             }
           ],
           "targetPage": 352,
           "style": "reference",
           "id": "p348-50",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-2/#page-352"
+          "link": "/books/phb-2024-ru/rules-glossary-2/#p352-4"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Импровизированное оружие"
+              "text": "Импровизированное оружие 352"
             }
           ],
           "targetPage": 352,
           "style": "reference",
           "id": "p348-51",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-2/#page-352"
+          "link": "/books/phb-2024-ru/rules-glossary-2/#p352-7"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Инициатива"
+              "text": "Инициатива 352"
             }
           ],
           "targetPage": 352,
           "style": "reference",
           "id": "p348-52",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-2/#page-352"
+          "link": "/books/phb-2024-ru/rules-glossary-2/#p352-14"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Использование"
+              "text": "Использование 352"
             }
           ],
           "targetPage": 352,
           "style": "reference",
           "id": "p348-53",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-2/#page-352"
+          "link": "/books/phb-2024-ru/rules-glossary-2/#p352-20"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Испуганный"
+              "text": "Испуганный 352"
             }
           ],
           "targetPage": 352,
           "style": "reference",
           "id": "p348-54",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-2/#page-352"
+          "link": "/books/phb-2024-ru/rules-glossary-2/#p352-23"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Истинное зрение"
+              "text": "Истинное зрение 352"
             }
           ],
           "targetPage": 352,
           "style": "reference",
           "id": "p348-55",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-2/#page-352"
+          "link": "/books/phb-2024-ru/rules-glossary-2/#p352-28"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Истощённый"
+              "text": "Истощённый 352"
             }
           ],
           "targetPage": 352,
           "style": "reference",
           "id": "p348-56",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-2/#page-352"
+          "link": "/books/phb-2024-ru/rules-glossary-2/#p352-36"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Кампания"
+              "text": "Кампания 352"
             }
           ],
           "targetPage": 352,
           "style": "reference",
           "id": "p348-57",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-2/#page-352"
+          "link": "/books/phb-2024-ru/rules-glossary-2/#p352-43"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Класс доспеха"
+              "text": "Класс доспеха 352"
             }
           ],
           "targetPage": 352,
           "style": "reference",
           "id": "p348-58",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-2/#page-352"
+          "link": "/books/phb-2024-ru/rules-glossary-2/#p352-46"
         },
         {
           "kind": "paragraph",
@@ -834,98 +781,98 @@
           "style": "reference",
           "id": "p348-59",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-2/#page-353"
+          "link": "/books/phb-2024-ru/rules-glossary-2/#p353-1"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Конус"
+              "text": "Конус 353"
             }
           ],
           "targetPage": 353,
           "style": "reference",
           "id": "p348-60",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-2/#page-353"
+          "link": "/books/phb-2024-ru/rules-glossary-2/#p353-4"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Концентрация"
+              "text": "Концентрация 353"
             }
           ],
           "targetPage": 353,
           "style": "reference",
           "id": "p348-61",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-2/#page-353"
+          "link": "/books/phb-2024-ru/rules-glossary-2/#p353-8"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Короткий отдых"
+              "text": "Короткий отдых 353"
             }
           ],
           "targetPage": 353,
           "style": "reference",
           "id": "p348-62",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-2/#page-353"
+          "link": "/books/phb-2024-ru/rules-glossary-2/#p353-14"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Кость хитов"
+              "text": "Кость хитов 353"
             }
           ],
           "targetPage": 353,
           "style": "reference",
           "id": "p348-63",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-2/#page-353"
+          "link": "/books/phb-2024-ru/rules-glossary-2/#p353-21"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Критическое попадание"
+              "text": "Критическое попадание 353"
             }
           ],
           "targetPage": 353,
           "style": "reference",
           "id": "p348-64",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-2/#page-353"
+          "link": "/books/phb-2024-ru/rules-glossary-2/#p353-24"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Куб"
+              "text": "Куб 353"
             }
           ],
           "targetPage": 353,
           "style": "reference",
           "id": "p348-65",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-2/#page-353"
+          "link": "/books/phb-2024-ru/rules-glossary-2/#p353-27"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Лазание"
+              "text": "Лазание 353"
             }
           ],
           "targetPage": 353,
           "style": "reference",
           "id": "p348-66",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-2/#page-353"
+          "link": "/books/phb-2024-ru/rules-glossary-2/#p353-30"
         },
         {
           "kind": "paragraph",
@@ -938,137 +885,137 @@
           "style": "reference",
           "id": "p348-67",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-3/#page-354"
+          "link": "/books/phb-2024-ru/rules-glossary-3/#p354-1"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Лечение"
+              "text": "Лечение 354"
             }
           ],
           "targetPage": 354,
           "style": "reference",
           "id": "p348-68",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-3/#page-354"
+          "link": "/books/phb-2024-ru/rules-glossary-3/#p354-6"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Линия"
+              "text": "Линия 354"
             }
           ],
           "targetPage": 354,
           "style": "reference",
           "id": "p348-69",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-3/#page-354"
+          "link": "/books/phb-2024-ru/rules-glossary-3/#p354-9"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Лист персонажа"
+              "text": "Лист персонажа 354"
             }
           ],
           "targetPage": 354,
           "style": "reference",
           "id": "p348-70",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-3/#page-354"
+          "link": "/books/phb-2024-ru/rules-glossary-3/#p354-13"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Магический эффект"
+              "text": "Магический эффект 354"
             }
           ],
           "targetPage": 354,
           "style": "reference",
           "id": "p348-71",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-3/#page-354"
+          "link": "/books/phb-2024-ru/rules-glossary-3/#p354-16"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Магия"
+              "text": "Магия 354"
             }
           ],
           "targetPage": 354,
           "style": "reference",
           "id": "p348-72",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-3/#page-354"
+          "link": "/books/phb-2024-ru/rules-glossary-3/#p354-19"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Мировоззрение"
+              "text": "Мировоззрение 354"
             }
           ],
           "targetPage": 354,
           "style": "reference",
           "id": "p348-73",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-3/#page-354"
+          "link": "/books/phb-2024-ru/rules-glossary-3/#p354-23"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Монстр"
+              "text": "Монстр 354"
             }
           ],
           "targetPage": 354,
           "style": "reference",
           "id": "p348-74",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-3/#page-354"
+          "link": "/books/phb-2024-ru/rules-glossary-3/#p354-26"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Навык"
+              "text": "Навык 354"
             }
           ],
           "targetPage": 354,
           "style": "reference",
           "id": "p348-75",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-3/#page-354"
+          "link": "/books/phb-2024-ru/rules-glossary-3/#p354-29"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Настройка"
+              "text": "Настройка 354"
             }
           ],
           "targetPage": 354,
           "style": "reference",
           "id": "p348-76",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-3/#page-354"
+          "link": "/books/phb-2024-ru/rules-glossary-3/#p354-32"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Невидимый"
+              "text": "Невидимый 354"
             }
           ],
           "targetPage": 354,
           "style": "reference",
           "id": "p348-77",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-3/#page-354"
+          "link": "/books/phb-2024-ru/rules-glossary-3/#p354-35"
         },
         {
           "kind": "paragraph",
@@ -1081,85 +1028,85 @@
           "style": "reference",
           "id": "p348-78",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-3/#page-355"
+          "link": "/books/phb-2024-ru/rules-glossary-3/#p355-1"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Недоедание"
+              "text": "Недоедание 355"
             }
           ],
           "targetPage": 355,
           "style": "reference",
           "id": "p348-79",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-3/#page-355"
+          "link": "/books/phb-2024-ru/rules-glossary-3/#p355-8"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Нокаутирование существа"
+              "text": "Нокаутирование существа 355"
             }
           ],
           "targetPage": 355,
           "style": "reference",
           "id": "p348-80",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-3/#page-355"
+          "link": "/books/phb-2024-ru/rules-glossary-3/#p355-13"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Обезвоживание"
+              "text": "Обезвоживание 355"
             }
           ],
           "targetPage": 355,
           "style": "reference",
           "id": "p348-81",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-3/#page-355"
+          "link": "/books/phb-2024-ru/rules-glossary-3/#p355-16"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Область действия"
+              "text": "Область действия 355"
             }
           ],
           "targetPage": 355,
           "style": "reference",
           "id": "p348-82",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-3/#page-355"
+          "link": "/books/phb-2024-ru/rules-glossary-3/#p355-21"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Объект"
+              "text": "Объект 355"
             }
           ],
           "targetPage": 355,
           "style": "reference",
           "id": "p348-83",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-3/#page-355"
+          "link": "/books/phb-2024-ru/rules-glossary-3/#p355-30"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Оглохший"
+              "text": "Оглохший 355"
             }
           ],
           "targetPage": 355,
           "style": "reference",
           "id": "p348-84",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-3/#page-355"
+          "link": "/books/phb-2024-ru/rules-glossary-3/#p355-33"
         },
         {
           "kind": "paragraph",
@@ -1172,186 +1119,189 @@
           "style": "reference",
           "id": "p348-85",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-3/#page-356"
+          "link": "/books/phb-2024-ru/rules-glossary-3/#p356-1"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Одновременные эффекты"
+              "text": "Одновременные эффекты 356"
             }
           ],
           "targetPage": 356,
           "style": "reference",
           "id": "p348-86",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-3/#page-356"
+          "link": "/books/phb-2024-ru/rules-glossary-3/#p356-4"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Окаменевший"
+              "text": "Окаменевший 356"
             }
           ],
           "targetPage": 356,
           "style": "reference",
           "id": "p348-87",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-3/#page-356"
+          "link": "/books/phb-2024-ru/rules-glossary-3/#p356-7"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Окровавленный"
+              "text": "Окровавленный 356"
             }
           ],
           "targetPage": 356,
           "style": "reference",
           "id": "p348-88",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-3/#page-356"
+          "link": "/books/phb-2024-ru/rules-glossary-3/#p356-17"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Округление вниз"
+              "text": "Округление вниз 356"
             }
           ],
           "targetPage": 356,
           "style": "reference",
           "id": "p348-89",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-3/#page-356"
+          "link": "/books/phb-2024-ru/rules-glossary-3/#p356-20"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Опасность"
+              "text": "Опасность 356"
             }
           ],
           "targetPage": 356,
           "style": "reference",
           "id": "p348-90",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-3/#page-356"
+          "link": "/books/phb-2024-ru/rules-glossary-3/#p356-23"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Опутанный"
+              "text": "Опутанный 356"
             }
           ],
           "targetPage": 356,
           "style": "reference",
           "id": "p348-91",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-3/#page-356"
+          "link": "/books/phb-2024-ru/rules-glossary-3/#p356-26"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Опыт"
+              "text": "Опыт 356"
             }
           ],
           "targetPage": 356,
           "style": "reference",
           "id": "p348-92",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-3/#page-356"
+          "link": "/books/phb-2024-ru/rules-glossary-3/#p356-32"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Оружие"
+              "text": "Оружие 356"
             }
           ],
           "targetPage": 356,
           "style": "reference",
           "id": "p348-93",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-3/#page-356"
+          "link": "/books/phb-2024-ru/rules-glossary-3/#p356-35"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Ослеплённый"
+              "text": "Ослеплённый 356"
             }
           ],
           "targetPage": 356,
           "style": "reference",
           "id": "p348-94",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-3/#page-356"
+          "link": "/books/phb-2024-ru/rules-glossary-3/#p356-38"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Отношение"
+              "text": "Отношение 356"
             }
           ],
           "targetPage": 356,
           "style": "reference",
           "id": "p348-95",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-3/#page-356"
+          "link": "/books/phb-2024-ru/rules-glossary-3/#p356-43"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Отравленный"
+              "text": "Отравленный 356"
             }
           ],
           "targetPage": 356,
           "style": "reference",
           "id": "p348-96",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-3/#page-356"
+          "link": "/books/phb-2024-ru/rules-glossary-3/#p356-46"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Отход"
+              "text": "Отход 356"
             }
           ],
           "targetPage": 356,
           "style": "reference",
           "id": "p348-97",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-3/#page-356"
+          "link": "/books/phb-2024-ru/rules-glossary-3/#p356-50"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Очарованный"
+              "text": "Очарованный 356"
             }
           ],
           "targetPage": 356,
           "style": "reference",
           "id": "p348-98",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-3/#page-356"
+          "link": "/books/phb-2024-ru/rules-glossary-3/#p356-53"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Следующие термины описаны далее в этом приложе-"
+              "text": "Ошеломлённый 356"
             }
           ],
-          "id": "p348-99",
-          "sourcePage": 348
+          "id": "p348-175",
+          "sourcePage": 348,
+          "targetPage": 356,
+          "link": "/books/phb-2024-ru/rules-glossary-3/#p356-58",
+          "style": "reference"
         },
         {
           "kind": "paragraph",
@@ -1364,111 +1314,111 @@
           "style": "reference",
           "id": "p348-100",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-4/#page-357"
+          "link": "/books/phb-2024-ru/rules-glossary-4/#p357-1"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Парализованный"
+              "text": "Парализованный 357"
             }
           ],
           "targetPage": 357,
           "style": "reference",
           "id": "p348-101",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-4/#page-357"
+          "link": "/books/phb-2024-ru/rules-glossary-4/#p357-5"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Парение"
+              "text": "Парение 357"
             }
           ],
           "targetPage": 357,
           "style": "reference",
           "id": "p348-102",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-4/#page-357"
+          "link": "/books/phb-2024-ru/rules-glossary-4/#p357-13"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Пассивная внимательность"
+              "text": "Пассивная внимательность 357"
             }
           ],
           "targetPage": 357,
           "style": "reference",
           "id": "p348-103",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-4/#page-357"
+          "link": "/books/phb-2024-ru/rules-glossary-4/#p357-16"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Персонаж игрока"
+              "text": "Персонаж игрока 357"
             }
           ],
           "targetPage": 357,
           "style": "reference",
           "id": "p348-104",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-4/#page-357"
+          "link": "/books/phb-2024-ru/rules-glossary-4/#p357-20"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Персонаж Мастера"
+              "text": "Персонаж Мастера 357"
             }
           ],
           "targetPage": 357,
           "style": "reference",
           "id": "p348-105",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-4/#page-357"
+          "link": "/books/phb-2024-ru/rules-glossary-4/#p357-23"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Плавание"
+              "text": "Плавание 357"
             }
           ],
           "targetPage": 357,
           "style": "reference",
           "id": "p348-106",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-4/#page-357"
+          "link": "/books/phb-2024-ru/rules-glossary-4/#p357-26"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Подготовка"
+              "text": "Подготовка 357"
             }
           ],
           "targetPage": 357,
           "style": "reference",
           "id": "p348-107",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-4/#page-357"
+          "link": "/books/phb-2024-ru/rules-glossary-4/#p357-29"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Поиск"
+              "text": "Поиск 357"
             }
           ],
           "targetPage": 357,
           "style": "reference",
           "id": "p348-108",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-4/#page-357"
+          "link": "/books/phb-2024-ru/rules-glossary-4/#p357-38"
         },
         {
           "kind": "paragraph",
@@ -1481,241 +1431,228 @@
           "style": "reference",
           "id": "p348-109",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-4/#page-358"
+          "link": "/books/phb-2024-ru/rules-glossary-4/#p358-1"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Ползание"
+              "text": "Ползание 358"
             }
           ],
           "targetPage": 358,
           "style": "reference",
           "id": "p348-110",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-4/#page-358"
+          "link": "/books/phb-2024-ru/rules-glossary-4/#p358-4"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Полёт"
+              "text": "Полёт 358"
             }
           ],
           "targetPage": 358,
           "style": "reference",
           "id": "p348-111",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-4/#page-358"
+          "link": "/books/phb-2024-ru/rules-glossary-4/#p358-7"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Помеха"
+              "text": "Помеха 358"
             }
           ],
           "targetPage": 358,
           "style": "reference",
           "id": "p348-112",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-4/#page-358"
+          "link": "/books/phb-2024-ru/rules-glossary-4/#p358-10"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Помощь"
+              "text": "Помощь 358"
             }
           ],
           "targetPage": 358,
           "style": "reference",
           "id": "p348-113",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-4/#page-358"
+          "link": "/books/phb-2024-ru/rules-glossary-4/#p358-13"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Порог урона"
+              "text": "Порог урона 358"
             }
           ],
           "targetPage": 358,
           "style": "reference",
           "id": "p348-114",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-4/#page-358"
+          "link": "/books/phb-2024-ru/rules-glossary-4/#p358-18"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Превращение"
+              "text": "Превращение 358"
             }
           ],
           "targetPage": 358,
           "style": "reference",
           "id": "p348-115",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-4/#page-358"
+          "link": "/books/phb-2024-ru/rules-glossary-4/#p358-21"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Преимущество"
+              "text": "Преимущество 358"
             }
           ],
           "targetPage": 358,
           "style": "reference",
           "id": "p348-116",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-4/#page-358"
+          "link": "/books/phb-2024-ru/rules-glossary-4/#p358-24"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Приключение"
+              "text": "Приключение 358"
             }
           ],
           "targetPage": 358,
           "style": "reference",
           "id": "p348-117",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-4/#page-358"
+          "link": "/books/phb-2024-ru/rules-glossary-4/#p358-27"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Проверка характеристики"
+              "text": "Проверка характеристики 358"
             }
           ],
           "targetPage": 358,
           "style": "reference",
           "id": "p348-118",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-4/#page-358"
+          "link": "/books/phb-2024-ru/rules-glossary-4/#p358-30"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Провоцированная атака"
+              "text": "Провоцированная атака 358"
             }
           ],
           "targetPage": 358,
           "style": "reference",
           "id": "p348-119",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-4/#page-358"
+          "link": "/books/phb-2024-ru/rules-glossary-4/#p358-33"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "333 страница"
-            }
-          ],
-          "targetPage": 358,
-          "style": "reference",
-          "id": "p348-120",
-          "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-4/#page-358"
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Продолжительный отдых  359"
+              "text": "Продолжительный отдых 359"
             }
           ],
           "targetPage": 359,
           "style": "reference",
           "id": "p348-121",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-4/#page-359"
+          "link": "/books/phb-2024-ru/rules-glossary-4/#p359-1"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Проклятье"
+              "text": "Проклятье 359"
             }
           ],
           "targetPage": 359,
           "style": "reference",
           "id": "p348-122",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-4/#page-359"
+          "link": "/books/phb-2024-ru/rules-glossary-4/#p359-10"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Прыжки"
+              "text": "Прыжки 359"
             }
           ],
           "targetPage": 359,
           "style": "reference",
           "id": "p348-123",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-4/#page-359"
+          "link": "/books/phb-2024-ru/rules-glossary-4/#p359-13"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Прыжок в высоту"
+              "text": "Прыжок в высоту 359"
             }
           ],
           "targetPage": 359,
           "style": "reference",
           "id": "p348-124",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-4/#page-359"
+          "link": "/books/phb-2024-ru/rules-glossary-4/#p359-16"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Прыжок в длину"
+              "text": "Прыжок в длину 359"
             }
           ],
           "targetPage": 359,
           "style": "reference",
           "id": "p348-125",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-4/#page-359"
+          "link": "/books/phb-2024-ru/rules-glossary-4/#p359-20"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Равнодушный"
+              "text": "Равнодушный 359"
             }
           ],
           "targetPage": 359,
           "style": "reference",
           "id": "p348-126",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-4/#page-359"
+          "link": "/books/phb-2024-ru/rules-glossary-4/#p359-25"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Размер"
+              "text": "Размер 359"
             }
           ],
           "targetPage": 359,
           "style": "reference",
           "id": "p348-127",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-4/#page-359"
+          "link": "/books/phb-2024-ru/rules-glossary-4/#p359-28"
         },
         {
           "kind": "paragraph",
@@ -1728,85 +1665,85 @@
           "style": "reference",
           "id": "p348-128",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-5/#page-360"
+          "link": "/books/phb-2024-ru/rules-glossary-5/#p360-1"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Реакция"
+              "text": "Реакция 360"
             }
           ],
           "targetPage": 360,
           "style": "reference",
           "id": "p348-129",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-5/#page-360"
+          "link": "/books/phb-2024-ru/rules-glossary-5/#p360-13"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Ритуал"
+              "text": "Ритуал 360"
             }
           ],
           "targetPage": 360,
           "style": "reference",
           "id": "p348-130",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-5/#page-360"
+          "link": "/books/phb-2024-ru/rules-glossary-5/#p360-16"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Рывок"
+              "text": "Рывок 360"
             }
           ],
           "targetPage": 360,
           "style": "reference",
           "id": "p348-131",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-5/#page-360"
+          "link": "/books/phb-2024-ru/rules-glossary-5/#p360-19"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Свободное пространство"
+              "text": "Свободное пространство 360"
             }
           ],
           "targetPage": 360,
           "style": "reference",
           "id": "p348-132",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-5/#page-360"
+          "link": "/books/phb-2024-ru/rules-glossary-5/#p360-23"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Сильно заслонённое"
+              "text": "Сильно заслонённое 360"
             }
           ],
           "targetPage": 360,
           "style": "reference",
           "id": "p348-133",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-5/#page-360"
+          "link": "/books/phb-2024-ru/rules-glossary-5/#p360-26"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Скорость"
+              "text": "Скорость 360"
             }
           ],
           "targetPage": 360,
           "style": "reference",
           "id": "p348-134",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-5/#page-360"
+          "link": "/books/phb-2024-ru/rules-glossary-5/#p360-29"
         },
         {
           "kind": "paragraph",
@@ -1819,176 +1756,176 @@
           "style": "reference",
           "id": "p348-135",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-5/#page-361"
+          "link": "/books/phb-2024-ru/rules-glossary-5/#p361-1"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Скорость лазания"
+              "text": "Скорость лазания 361"
             }
           ],
           "targetPage": 361,
           "style": "reference",
           "id": "p348-136",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-5/#page-361"
+          "link": "/books/phb-2024-ru/rules-glossary-5/#p361-4"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Скорость плавания"
+              "text": "Скорость плавания 361"
             }
           ],
           "targetPage": 361,
           "style": "reference",
           "id": "p348-137",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-5/#page-361"
+          "link": "/books/phb-2024-ru/rules-glossary-5/#p361-7"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Скорость полёта"
+              "text": "Скорость полёта 361"
             }
           ],
           "targetPage": 361,
           "style": "reference",
           "id": "p348-138",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-5/#page-361"
+          "link": "/books/phb-2024-ru/rules-glossary-5/#p361-10"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Слабо заслонённое"
+              "text": "Слабо заслонённое 361"
             }
           ],
           "targetPage": 361,
           "style": "reference",
           "id": "p348-139",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-5/#page-361"
+          "link": "/books/phb-2024-ru/rules-glossary-5/#p361-13"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Слепое зрение"
+              "text": "Слепое зрение 361"
             }
           ],
           "targetPage": 361,
           "style": "reference",
           "id": "p348-140",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-5/#page-361"
+          "link": "/books/phb-2024-ru/rules-glossary-5/#p361-16"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Сложность"
+              "text": "Сложность 361"
             }
           ],
           "targetPage": 361,
           "style": "reference",
           "id": "p348-141",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-5/#page-361"
+          "link": "/books/phb-2024-ru/rules-glossary-5/#p361-19"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Смерть"
+              "text": "Смерть 361"
             }
           ],
           "targetPage": 361,
           "style": "reference",
           "id": "p348-142",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-5/#page-361"
+          "link": "/books/phb-2024-ru/rules-glossary-5/#p361-22"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Сопротивление"
+              "text": "Сопротивление 361"
             }
           ],
           "targetPage": 361,
           "style": "reference",
           "id": "p348-143",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-5/#page-361"
+          "link": "/books/phb-2024-ru/rules-glossary-5/#p361-26"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Состояние"
+              "text": "Состояние 361"
             }
           ],
           "targetPage": 361,
           "style": "reference",
           "id": "p348-144",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-5/#page-361"
+          "link": "/books/phb-2024-ru/rules-glossary-5/#p361-29"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Союзник"
+              "text": "Союзник 361"
             }
           ],
           "targetPage": 361,
           "style": "reference",
           "id": "p348-145",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-5/#page-361"
+          "link": "/books/phb-2024-ru/rules-glossary-5/#p361-44"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Спасбросок"
+              "text": "Спасбросок 361"
             }
           ],
           "targetPage": 361,
           "style": "reference",
           "id": "p348-146",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-5/#page-361"
+          "link": "/books/phb-2024-ru/rules-glossary-5/#p361-47"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Спасбросок от смерти"
+              "text": "Спасбросок от смерти 361"
             }
           ],
           "targetPage": 361,
           "style": "reference",
           "id": "p348-147",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-5/#page-361"
+          "link": "/books/phb-2024-ru/rules-glossary-5/#p361-50"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Стабилизированный"
+              "text": "Стабилизированный 361"
             }
           ],
           "targetPage": 361,
           "style": "reference",
           "id": "p348-148",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-5/#page-361"
+          "link": "/books/phb-2024-ru/rules-glossary-5/#p361-53"
         },
         {
           "kind": "paragraph",
@@ -2001,7 +1938,7 @@
           "style": "reference",
           "id": "p348-149",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-5/#page-362"
+          "link": "/books/phb-2024-ru/rules-glossary-5/#p362-1"
         },
         {
           "kind": "paragraph",
@@ -2014,98 +1951,98 @@
           "style": "reference",
           "id": "p348-150",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-6/#page-363"
+          "link": "/books/phb-2024-ru/rules-glossary-6/#p363-1"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Сфера"
+              "text": "Сфера 363"
             }
           ],
           "targetPage": 363,
           "style": "reference",
           "id": "p348-151",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-6/#page-363"
+          "link": "/books/phb-2024-ru/rules-glossary-6/#p363-4"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Схваченный"
+              "text": "Схваченный 363"
             }
           ],
           "targetPage": 363,
           "style": "reference",
           "id": "p348-152",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-6/#page-363"
+          "link": "/books/phb-2024-ru/rules-glossary-6/#p363-7"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Сцена"
+              "text": "Сцена 363"
             }
           ],
           "targetPage": 363,
           "style": "reference",
           "id": "p348-153",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-6/#page-363"
+          "link": "/books/phb-2024-ru/rules-glossary-6/#p363-13"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Телепатия"
+              "text": "Телепатия 363"
             }
           ],
           "targetPage": 363,
           "style": "reference",
           "id": "p348-154",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-6/#page-363"
+          "link": "/books/phb-2024-ru/rules-glossary-6/#p363-16"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Телепортация"
+              "text": "Телепортация 363"
             }
           ],
           "targetPage": 363,
           "style": "reference",
           "id": "p348-155",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-6/#page-363"
+          "link": "/books/phb-2024-ru/rules-glossary-6/#p363-21"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Тест к20"
+              "text": "Тест к20 363"
             }
           ],
           "targetPage": 363,
           "style": "reference",
           "id": "p348-156",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-6/#page-363"
+          "link": "/books/phb-2024-ru/rules-glossary-6/#p363-27"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Тип существа"
+              "text": "Тип существа 363"
             }
           ],
           "targetPage": 363,
           "style": "reference",
           "id": "p348-157",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-6/#page-363"
+          "link": "/books/phb-2024-ru/rules-glossary-6/#p363-30"
         },
         {
           "kind": "paragraph",
@@ -2118,98 +2055,98 @@
           "style": "reference",
           "id": "p348-158",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-6/#page-364"
+          "link": "/books/phb-2024-ru/rules-glossary-6/#p364-1"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Труднопроходимая местность"
+              "text": "Труднопроходимая местность 364"
             }
           ],
           "targetPage": 364,
           "style": "reference",
           "id": "p348-159",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-6/#page-364"
+          "link": "/books/phb-2024-ru/rules-glossary-6/#p364-5"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Тусклый свет"
+              "text": "Тусклый свет 364"
             }
           ],
           "targetPage": 364,
           "style": "reference",
           "id": "p348-160",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-6/#page-364"
+          "link": "/books/phb-2024-ru/rules-glossary-6/#p364-10"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Тьма"
+              "text": "Тьма 364"
             }
           ],
           "targetPage": 364,
           "style": "reference",
           "id": "p348-161",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-6/#page-364"
+          "link": "/books/phb-2024-ru/rules-glossary-6/#p364-13"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Тёмное зрение"
+              "text": "Тёмное зрение 364"
             }
           ],
           "targetPage": 364,
           "style": "reference",
           "id": "p348-162",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-6/#page-364"
+          "link": "/books/phb-2024-ru/rules-glossary-6/#p364-16"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Удушье"
+              "text": "Удушье 364"
             }
           ],
           "targetPage": 364,
           "style": "reference",
           "id": "p348-163",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-6/#page-364"
+          "link": "/books/phb-2024-ru/rules-glossary-6/#p364-19"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Уклонение"
+              "text": "Уклонение 364"
             }
           ],
           "targetPage": 364,
           "style": "reference",
           "id": "p348-164",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-6/#page-364"
+          "link": "/books/phb-2024-ru/rules-glossary-6/#p364-22"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Укрытие"
+              "text": "Укрытие 364"
             }
           ],
           "targetPage": 364,
           "style": "reference",
           "id": "p348-165",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-6/#page-364"
+          "link": "/books/phb-2024-ru/rules-glossary-6/#p364-26"
         },
         {
           "kind": "paragraph",
@@ -2222,121 +2159,111 @@
           "style": "reference",
           "id": "p348-166",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-6/#page-365"
+          "link": "/books/phb-2024-ru/rules-glossary-6/#p365-1"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Уязвимость"
+              "text": "Уязвимость 365"
             }
           ],
           "targetPage": 365,
           "style": "reference",
           "id": "p348-167",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-6/#page-365"
+          "link": "/books/phb-2024-ru/rules-glossary-6/#p365-4"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Характеристика и модификатор"
+              "text": "Характеристика и модификатор 365"
             }
           ],
           "targetPage": 365,
           "style": "reference",
           "id": "p348-168",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-6/#page-365"
+          "link": "/books/phb-2024-ru/rules-glossary-6/#p365-7"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Хиты"
+              "text": "Хиты 365"
             }
           ],
           "targetPage": 365,
           "style": "reference",
           "id": "p348-169",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-6/#page-365"
+          "link": "/books/phb-2024-ru/rules-glossary-6/#p365-10"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Цель"
+              "text": "Цель 365"
             }
           ],
           "targetPage": 365,
           "style": "reference",
           "id": "p348-170",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-6/#page-365"
+          "link": "/books/phb-2024-ru/rules-glossary-6/#p365-13"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Цилиндр"
+              "text": "Цилиндр 365"
             }
           ],
           "targetPage": 365,
           "style": "reference",
           "id": "p348-171",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-6/#page-365"
+          "link": "/books/phb-2024-ru/rules-glossary-6/#p365-16"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Чувство вибрации"
+              "text": "Чувство вибрации 365"
             }
           ],
           "targetPage": 365,
           "style": "reference",
           "id": "p348-172",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-6/#page-365"
+          "link": "/books/phb-2024-ru/rules-glossary-6/#p365-19"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Эманация"
+              "text": "Эманация 365"
             }
           ],
           "targetPage": 365,
           "style": "reference",
           "id": "p348-173",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-6/#page-365"
+          "link": "/books/phb-2024-ru/rules-glossary-6/#p365-23"
         },
         {
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Яркий свет"
+              "text": "Яркий свет 365"
             }
           ],
           "targetPage": 365,
           "style": "reference",
           "id": "p348-174",
           "sourcePage": 348,
-          "link": "/books/phb-2024-ru/rules-glossary-6/#page-365"
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Ошеломлённый"
-            }
-          ],
-          "id": "p348-175",
-          "sourcePage": 348
+          "link": "/books/phb-2024-ru/rules-glossary-6/#p365-28"
         }
       ]
     },
@@ -3570,8 +3497,6 @@
           "alt": "Иллюстрация к разделу «Глоссарий правил · Часть 1».",
           "width": 852,
           "height": 175,
-          "smallSrc": "/images/books/phb-2024-ru/page-350-74e9717af3-640.webp",
-          "smallWidth": 640,
           "id": "p350-44",
           "sourcePage": 350
         }

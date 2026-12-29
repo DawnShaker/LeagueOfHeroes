@@ -819,11 +819,22 @@
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Языки — Опасность"
+              "text": "Языки —"
             }
           ],
           "style": "attribute",
           "id": "p312-36",
+          "sourcePage": 312
+        },
+        {
+          "kind": "paragraph",
+          "style": "attribute",
+          "spans": [
+            {
+              "text": "Опасность 1/4 (50 опыта)"
+            }
+          ],
+          "id": "p312-51",
           "sourcePage": 312
         },
         {
@@ -1124,6 +1135,25 @@
             }
           ],
           "id": "p312-18",
+          "sourcePage": 312
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Эррата издания 2014 года. ",
+                  "bold": true
+                },
+                {
+                  "text": "Для укуса и когтей чёрного медведя используйте бонус +4 к попаданию вместо +3."
+                }
+              ]
+            }
+          ],
+          "id": "p312-52",
           "sourcePage": 312
         },
         {

@@ -1,0 +1,2491 @@
+{
+  "id": "pages-76-81",
+  "title": "Colossus — Copper Dragon",
+  "description": "Колосс, Обыватель, Детёныш медного дракона, Молодой медный дракон, Взрослый медный дракон, Древний медный дракон",
+  "sourcePages": [
+    79,
+    80,
+    81,
+    82,
+    83,
+    84
+  ],
+  "group": "Существа от A до Z",
+  "bookId": "mm-2025-en",
+  "pages": [
+    {
+      "number": 79,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Colossus"
+            }
+          ],
+          "id": "p79-1",
+          "sourcePage": 79
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Titanic Vessel of Divine Might",
+              "italic": true
+            }
+          ],
+          "id": "p79-2",
+          "sourcePage": 79
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Habitat: ",
+              "bold": true
+            },
+            {
+              "text": "Any"
+            }
+          ],
+          "id": "p79-3",
+          "sourcePage": 79
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Treasure: ",
+              "bold": true
+            },
+            {
+              "text": "Relics"
+            }
+          ],
+          "id": "p79-4",
+          "sourcePage": 79
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Colossi are massive Constructs created by the devout to reflect the nature of a deity, which could be benevolent or wicked. Colossi thrum with incredible magic and work divine will on the land."
+            }
+          ],
+          "id": "p79-5",
+          "sourcePage": 79
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Droves of faithful artisans craft a colossus in a shape to honor their deity, then call on that god to infuse the statue with life. This arduous process might take decades and involve hundreds of workers. If the god favors the creation, the mighty crystal at the construct's heart pulses with divine power, and the colossus rises to protect the faithful or enact the god's will."
+            }
+          ],
+          "id": "p79-6",
+          "sourcePage": 79
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Most colossi were created in ages past and now lie dormant in secluded wilderness, awakening only when disturbed or called on to serve once more."
+            }
+          ],
+          "id": "p79-7",
+          "sourcePage": 79
+        },
+        {
+          "kind": "image",
+          "alt": "Colossus",
+          "src": "/images/books/mm-2025-en/art/079-1.webp",
+          "width": 796,
+          "height": 1360,
+          "zoom": true,
+          "caption": "Colossus — Maxime Minard",
+          "id": "p79-8",
+          "sourcePage": 79
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Colossus"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Gargantuan Construct (Titan), Unaligned",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "23   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+16 (26)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "553 (27d20 + 270)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "60 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "30",
+                  "+10",
+                  "+10"
+                ],
+                [
+                  "DEX",
+                  "11",
+                  "+0",
+                  "+8"
+                ],
+                [
+                  "CON",
+                  "30",
+                  "+10",
+                  "+10"
+                ],
+                [
+                  "INT",
+                  "3",
+                  "-4",
+                  "-4"
+                ],
+                [
+                  "WIS",
+                  "11",
+                  "+0",
+                  "+8"
+                ],
+                [
+                  "CHA",
+                  "8",
+                  "-1",
+                  "-1"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Resistances ",
+                  "bold": true
+                },
+                {
+                  "text": "Necrotic, Radiant"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Immunities ",
+                  "bold": true
+                },
+                {
+                  "text": "Poison, Psychic; Charmed, Exhaustion, Frightened, Paralyzed, Petrified, Poisoned, Stunned, Unconscious"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Truesight 300 ft., Passive Perception 10"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "understands Celestial and Common but can't speak"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "25 (XP 75000 · PB +8)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Immutable Form. ",
+                  "bold": true
+                },
+                {
+                  "text": "The colossus can't shape-shift."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Legendary Resistance (4/Day). ",
+                  "bold": true
+                },
+                {
+                  "text": "If the colossus fails a saving throw, it can choose to succeed instead."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Magic Resistance. ",
+                  "bold": true
+                },
+                {
+                  "text": "The colossus has Advantage on saving throws against spells and other magical effects."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Siege Monster. ",
+                  "bold": true
+                },
+                {
+                  "text": "The colossus deals double damage to objects and structures."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The colossus makes three attacks, using Slam or Radiant Ray in any combination."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Slam. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +18, reach 20 ft. Hit: 32 (4d10 + 10) Bludgeoning damage, and the colossus pushes the target up to 20 feet straight away from itself."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Radiant Ray. ",
+                  "bold": true
+                },
+                {
+                  "text": "Ranged Attack Roll: +18, range 300 ft. Hit: 22 (4d10) Radiant damage. If the target is a Large or smaller creature, it has the Prone condition."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Divine Beam (Recharge 5–6). ",
+                  "bold": true
+                },
+                {
+                  "text": "Dexterity Saving Throw: DC 26, each creature in a 300-foot-long, 10-foot-wide Line. Failure: 65 (10d12) Radiant damage. Success: Half damage. Success or Failure: A creature reduced to 0 Hit Points by this beam disintegrates into dust, leaving behind any magic items it was wearing or carrying."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Legendary Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Legendary Action Uses: ",
+                  "bold": true
+                },
+                {
+                  "text": "3. Immediately after another creature’s turn, the monster can expend a use to take one of the following actions. The monster regains all expended uses at the start of each of its turns."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Smite. ",
+                  "bold": true
+                },
+                {
+                  "text": "The colossus makes one Radiant Ray attack."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Stomp. ",
+                  "bold": true
+                },
+                {
+                  "text": "The colossus moves up to half its Speed without provoking Opportunity Attacks, and it can make one Slam attack at any point during that move."
+                }
+              ]
+            }
+          ],
+          "id": "p79-9",
+          "sourcePage": 79
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Колосс",
+              "link": "/bestiary/?q=Colossus%20XMM#bestiary-colossus-xmm"
+            }
+          ],
+          "id": "p79-10",
+          "sourcePage": 79
+        }
+      ]
+    },
+    {
+      "number": 80,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Commoner"
+            }
+          ],
+          "id": "p80-1",
+          "sourcePage": 80
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Everyday Folk",
+              "italic": true
+            }
+          ],
+          "id": "p80-2",
+          "sourcePage": 80
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Habitat: ",
+              "bold": true
+            },
+            {
+              "text": "Any"
+            }
+          ],
+          "id": "p80-3",
+          "sourcePage": 80
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Treasure: ",
+              "bold": true
+            },
+            {
+              "text": "Individual"
+            }
+          ],
+          "id": "p80-4",
+          "sourcePage": 80
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Commoners constitute the majority of people who don't pursue magical talents, extraordinary training, or a life of adventure. Some are generous, helpful sorts, while others are more cautious in sharing what they have. Use the following list of jobs and roles to introduce commoners in your adventures:"
+            }
+          ],
+          "id": "p80-5",
+          "sourcePage": 80
+        },
+        {
+          "kind": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Artist"
+              }
+            ],
+            [
+              {
+                "text": "Baker"
+              }
+            ],
+            [
+              {
+                "text": "Bartender"
+              }
+            ],
+            [
+              {
+                "text": "Blacksmith"
+              }
+            ],
+            [
+              {
+                "text": "Butcher"
+              }
+            ],
+            [
+              {
+                "text": "Captive"
+              }
+            ],
+            [
+              {
+                "text": "Carpenter"
+              }
+            ],
+            [
+              {
+                "text": "Castaway"
+              }
+            ],
+            [
+              {
+                "text": "Cobbler"
+              }
+            ],
+            [
+              {
+                "text": "Cook"
+              }
+            ],
+            [
+              {
+                "text": "Dyer"
+              }
+            ],
+            [
+              {
+                "text": "Farmer"
+              }
+            ],
+            [
+              {
+                "text": "Fisher"
+              }
+            ],
+            [
+              {
+                "text": "Fletcher"
+              }
+            ],
+            [
+              {
+                "text": "Flimflam artist"
+              }
+            ],
+            [
+              {
+                "text": "Gossip"
+              }
+            ],
+            [
+              {
+                "text": "Hermit"
+              }
+            ],
+            [
+              {
+                "text": "Hooligan"
+              }
+            ],
+            [
+              {
+                "text": "Hunter"
+              }
+            ],
+            [
+              {
+                "text": "Innkeeper"
+              }
+            ],
+            [
+              {
+                "text": "Laborer"
+              }
+            ],
+            [
+              {
+                "text": "Lamplighter"
+              }
+            ],
+            [
+              {
+                "text": "Mason"
+              }
+            ],
+            [
+              {
+                "text": "Merchant"
+              }
+            ],
+            [
+              {
+                "text": "Miner"
+              }
+            ],
+            [
+              {
+                "text": "Mud lark"
+              }
+            ],
+            [
+              {
+                "text": "Patient"
+              }
+            ],
+            [
+              {
+                "text": "Pilgrim"
+              }
+            ],
+            [
+              {
+                "text": "Resurrectionist"
+              }
+            ],
+            [
+              {
+                "text": "Rioter"
+              }
+            ],
+            [
+              {
+                "text": "Scribe"
+              }
+            ],
+            [
+              {
+                "text": "Servant"
+              }
+            ],
+            [
+              {
+                "text": "Shepherd"
+              }
+            ],
+            [
+              {
+                "text": "Student"
+              }
+            ],
+            [
+              {
+                "text": "Tailor"
+              }
+            ],
+            [
+              {
+                "text": "Tanner"
+              }
+            ],
+            [
+              {
+                "text": "Town crier"
+              }
+            ],
+            [
+              {
+                "text": "Weaver"
+              }
+            ],
+            [
+              {
+                "text": "Youngster"
+              }
+            ]
+          ],
+          "id": "p80-6",
+          "sourcePage": 80
+        },
+        {
+          "kind": "image",
+          "alt": "Commoner",
+          "src": "/images/books/mm-2025-en/art/080-1.webp",
+          "width": 1360,
+          "height": 885,
+          "zoom": true,
+          "caption": "Commoners of varied species and professions go about their day — Zuzanna Wužyk",
+          "id": "p80-7",
+          "sourcePage": 80
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Commoner"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Small or Medium Humanoid, Neutral",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "10   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+0 (10)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "4 (1d8)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "30 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "DEX",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "CON",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "INT",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "WIS",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "CHA",
+                  "10",
+                  "+0",
+                  "+0"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Gear ",
+                  "bold": true
+                },
+                {
+                  "text": "club"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Passive Perception 10"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Common"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "0 (XP 10 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Training. ",
+                  "bold": true
+                },
+                {
+                  "text": "The commoner has proficiency in one skill of the DM's choice and has Advantage whenever it makes an ability check using that skill."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Club. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +2, reach 5 ft. Hit: 2 (1d4) Bludgeoning damage."
+                }
+              ]
+            }
+          ],
+          "id": "p80-8",
+          "sourcePage": 80
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Обыватель",
+              "link": "/bestiary/?q=Commoner%20XMM#bestiary-commoner-xmm"
+            }
+          ],
+          "id": "p80-9",
+          "sourcePage": 80
+        }
+      ]
+    },
+    {
+      "number": 81,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Copper Dragons"
+            }
+          ],
+          "id": "p81-1",
+          "sourcePage": 81
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Dragons of Curiosity and Community",
+              "italic": true
+            }
+          ],
+          "id": "p81-2",
+          "sourcePage": 81
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Habitat: ",
+              "bold": true
+            },
+            {
+              "text": "Hill"
+            }
+          ],
+          "id": "p81-3",
+          "sourcePage": 81
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Treasure: ",
+              "bold": true
+            },
+            {
+              "text": "Arcana"
+            }
+          ],
+          "id": "p81-4",
+          "sourcePage": 81
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Relentlessly friendly and curious, most copper dragons view the world as a place of endless wonder and possibility. These gregarious dragons are fonts of patience, hospitality, and humor, and they seek to improve the lives—or, at least, the mood—of those they interact with. If forced to fight to defend themselves or their friends, these dragons favor using their slowing breath and physical attacks to subdue antagonists. Only in cases of extreme peril or emotion do they use their deadly acid breath."
+            }
+          ],
+          "id": "p81-5",
+          "sourcePage": 81
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Copper dragons typically live in caverns amid picturesque hills and rock formations—particularly those that are prominent landmarks. These dragons collect gifts, though they have little interest in treasure without meaning, no matter how valuable it is. To them, thoughtfully given presents and the feelings or memories they symbolize are more important than masterpieces or magical relics."
+            }
+          ],
+          "id": "p81-6",
+          "sourcePage": 81
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Copper Dragon Wyrmling"
+            }
+          ],
+          "id": "p81-7",
+          "sourcePage": 81
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Copper dragon wyrmlings venture into the world seeking to make friends and discover wonders. They sometimes get into trouble, but those who help them can become their friends for life."
+            }
+          ],
+          "id": "p81-8",
+          "sourcePage": 81
+        },
+        {
+          "kind": "image",
+          "alt": "Copper Dragons",
+          "src": "/images/books/mm-2025-en/art/081-1.webp",
+          "width": 896,
+          "height": 695,
+          "zoom": true,
+          "caption": "Copper Dragon Wyrmling — Svetlin Velinov",
+          "id": "p81-9",
+          "sourcePage": 81
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Copper Dragon Wyrmling"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Medium Dragon (Metallic), Chaotic Good",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "16   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+3 (13)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "22 (4d8 + 4)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "30 ft., Climb 30 ft., Fly 60 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "15",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "DEX",
+                  "12",
+                  "+1",
+                  "+3"
+                ],
+                [
+                  "CON",
+                  "13",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "INT",
+                  "14",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "WIS",
+                  "11",
+                  "+0",
+                  "+2"
+                ],
+                [
+                  "CHA",
+                  "13",
+                  "+1",
+                  "+1"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Perception +4, Stealth +3"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Immunities ",
+                  "bold": true
+                },
+                {
+                  "text": "Acid"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Blindsight 10 ft., Darkvision 60 ft., Passive Perception 14"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Draconic"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "1 (XP 200 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Rend. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 7 (1d10 + 2) Slashing damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Acid Breath (Recharge 5–6). ",
+                  "bold": true
+                },
+                {
+                  "text": "Dexterity Saving Throw: DC 11, each creature in a 20-foot-long, 5-foot-wide Line. Failure: 18 (4d8) Acid damage. Success: Half damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Slowing Breath. ",
+                  "bold": true
+                },
+                {
+                  "text": "Constitution Saving Throw: DC 11, each creature in a 15-foot Cone. Failure: The target can't take Reactions; its Speed is halved; and it can take either an action or a Bonus Action on its turn, not both. This effect lasts until the end of its next turn."
+                }
+              ]
+            }
+          ],
+          "id": "p81-10",
+          "sourcePage": 81
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Детёныш медного дракона",
+              "link": "/bestiary/?q=Copper%20Dragon%20Wyrmling%20XMM#bestiary-copper-dragon-wyrmling-xmm"
+            }
+          ],
+          "id": "p81-11",
+          "sourcePage": 81
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Young Copper Dragon"
+            }
+          ],
+          "id": "p81-12",
+          "sourcePage": 81
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Young copper dragons forge strong connections with a community or group of friends while flitting from one artistic fixation to the next."
+            }
+          ],
+          "id": "p81-13",
+          "sourcePage": 81
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Young Copper Dragon"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Large Dragon (Metallic), Chaotic Good",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "17   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+4 (14)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "119 (14d10 + 42)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "40 ft., Climb 40 ft., Fly 80 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "19",
+                  "+4",
+                  "+4"
+                ],
+                [
+                  "DEX",
+                  "12",
+                  "+1",
+                  "+4"
+                ],
+                [
+                  "CON",
+                  "17",
+                  "+3",
+                  "+3"
+                ],
+                [
+                  "INT",
+                  "16",
+                  "+3",
+                  "+3"
+                ],
+                [
+                  "WIS",
+                  "13",
+                  "+1",
+                  "+4"
+                ],
+                [
+                  "CHA",
+                  "15",
+                  "+2",
+                  "+2"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Deception +5, Perception +7, Stealth +4"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Immunities ",
+                  "bold": true
+                },
+                {
+                  "text": "Acid"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Blindsight 30 ft., Darkvision 120 ft., Passive Perception 17"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Common, Draconic"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "7 (XP 2900 · PB +3)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The dragon makes three Rend attacks. It can replace one attack with a use of Slowing Breath."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Rend. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +7, reach 10 ft. Hit: 15 (2d10 + 4) Slashing damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Acid Breath (Recharge 5–6). ",
+                  "bold": true
+                },
+                {
+                  "text": "Dexterity Saving Throw: DC 14, each creature in a 40-foot-long, 5-foot-wide Line. Failure: 40 (9d8) Acid damage. Success: Half damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Slowing Breath. ",
+                  "bold": true
+                },
+                {
+                  "text": "Constitution Saving Throw: DC 14, each creature in a 30-foot Cone. Failure: The target can't take Reactions; its Speed is halved; and it can take either an action or a Bonus Action on its turn, not both. This effect lasts until the end of its next turn."
+                }
+              ]
+            }
+          ],
+          "id": "p81-14",
+          "sourcePage": 81
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Молодой медный дракон",
+              "link": "/bestiary/?q=Young%20Copper%20Dragon%20XMM#bestiary-young-copper-dragon-xmm"
+            }
+          ],
+          "id": "p81-15",
+          "sourcePage": 81
+        }
+      ]
+    },
+    {
+      "number": 82,
+      "blocks": [
+        {
+          "kind": "image",
+          "alt": "Copper Dragons",
+          "src": "/images/books/mm-2025-en/art/082-1.webp",
+          "width": 1360,
+          "height": 705,
+          "zoom": true,
+          "caption": "Surrounded by guardians of the forest, an adult copper dragon bequeaths a magic sword to a worthy hero — Svetlin Velinov",
+          "id": "p82-1",
+          "sourcePage": 82
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Adult Copper Dragon"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Huge Dragon (Metallic), Chaotic Good",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "18   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+11 (21)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "184 (16d12 + 80)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "40 ft., Climb 40 ft., Fly 80 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "23",
+                  "+6",
+                  "+6"
+                ],
+                [
+                  "DEX",
+                  "12",
+                  "+1",
+                  "+6"
+                ],
+                [
+                  "CON",
+                  "21",
+                  "+5",
+                  "+5"
+                ],
+                [
+                  "INT",
+                  "18",
+                  "+4",
+                  "+4"
+                ],
+                [
+                  "WIS",
+                  "15",
+                  "+2",
+                  "+7"
+                ],
+                [
+                  "CHA",
+                  "18",
+                  "+4",
+                  "+4"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Deception +9, Perception +12, Stealth +6"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Immunities ",
+                  "bold": true
+                },
+                {
+                  "text": "Acid"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Blindsight 60 ft., Darkvision 120 ft., Passive Perception 22"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Common, Draconic"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "14 (XP 11500, or 13000 in Lair · PB +5)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Legendary Resistance (3/Day, or 4/Day in Lair). ",
+                  "bold": true
+                },
+                {
+                  "text": "If the dragon fails a saving throw, it can choose to succeed instead."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The dragon makes three Rend attacks. It can replace one attack with a use of (A) Slowing Breath or (B) Spellcasting to cast Mind Spike (level 4 version)."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Rend. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +11, reach 10 ft. Hit: 17 (2d10 + 6) Slashing damage plus 4 (1d8) Acid damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Acid Breath (Recharge 5–6). ",
+                  "bold": true
+                },
+                {
+                  "text": "Dexterity Saving Throw: DC 18, each creature in an 60-foot-long, 5-foot-wide Line. Failure: 54 (12d8) Acid damage. Success: Half damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Slowing Breath. ",
+                  "bold": true
+                },
+                {
+                  "text": "Constitution Saving Throw: DC 18, each creature in a 60-foot Cone. Failure: The target can't take Reactions; its Speed is halved; and it can take either an action or a Bonus Action on its turn, not both. This effect lasts until the end of its next turn."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Spellcasting. ",
+                  "bold": true
+                },
+                {
+                  "text": "The dragon casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 17):"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "At Will: ",
+                  "bold": true
+                },
+                {
+                  "text": "Detect Magic, Mind Spike (level 4 version), Minor Illusion, Shapechange (Beast or Humanoid form only, no Temporary Hit Points gained from the spell, and no Concentration or Temporary Hit Points required to maintain the spell)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "1/Day Each: ",
+                  "bold": true
+                },
+                {
+                  "text": "Greater Restoration, Major Image"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Legendary Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Legendary Action Uses: ",
+                  "bold": true
+                },
+                {
+                  "text": "3 (4 in Lair). Immediately after another creature’s turn, the monster can expend a use to take one of the following actions. The monster regains all expended uses at the start of each of its turns."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Giggling Magic. ",
+                  "bold": true
+                },
+                {
+                  "text": "Charisma Saving Throw: DC 17, one creature the dragon can see within 90 feet. Failure: 24 (7d6) Psychic damage. Until the end of its next turn, the target rolls 1d6 whenever it makes an ability check or attack roll and subtracts the number rolled from the D20 Test. Success or Failure: The dragon can't take this action again until the start of its next turn."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Mind Jolt. ",
+                  "bold": true
+                },
+                {
+                  "text": "The dragon uses Spellcasting to cast Mind Spike (level 4 version). The dragon can't take this action again until the start of its next turn."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Pounce. ",
+                  "bold": true
+                },
+                {
+                  "text": "The dragon moves up to half its Speed, and it makes one Rend attack."
+                }
+              ]
+            }
+          ],
+          "id": "p82-2",
+          "sourcePage": 82
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Взрослый медный дракон",
+              "link": "/bestiary/?q=Adult%20Copper%20Dragon%20XMM#bestiary-adult-copper-dragon-xmm"
+            }
+          ],
+          "id": "p82-3",
+          "sourcePage": 82
+        }
+      ]
+    },
+    {
+      "number": 83,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Adult Copper Dragon"
+            }
+          ],
+          "id": "p83-1",
+          "sourcePage": 83
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Adult copper dragons use their influence to better the world. With broad circles of friends, adult copper dragons delight in introducing people to one another and helping people find places where they can flourish. When disaster strikes, these dragons draw on their family of contacts to offer support, right wrongs, and rebuild stronger than before."
+            }
+          ],
+          "id": "p83-2",
+          "sourcePage": 83
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Ancient Copper Dragon"
+            }
+          ],
+          "id": "p83-3",
+          "sourcePage": 83
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Ancient copper dragons use warmth and reliability to effect change over time. They open their cozy lairs to their friends as havens of learning and laughter for the young and those in need. These dragons watch for and oppose future threats while fostering sanctuaries of simple goodness."
+            }
+          ],
+          "id": "p83-4",
+          "sourcePage": 83
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Copper Dragon Lairs"
+            }
+          ],
+          "id": "p83-5",
+          "sourcePage": 83
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Copper dragons typically inhabit multi-chamber caves and renovated ruins."
+            }
+          ],
+          "id": "p83-6",
+          "sourcePage": 83
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "The region containing an adult or ancient copper dragon's lair is changed by its presence, creating the following effects:"
+            }
+          ],
+          "id": "p83-7",
+          "sourcePage": 83
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Chatty Critters. ",
+              "bold": true
+            },
+            {
+              "text": "Tiny Beasts magically gain the ability to speak and understand Draconic while within 6 miles of the lair."
+            }
+          ],
+          "id": "p83-8",
+          "sourcePage": 83
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Giggle Fits. ",
+              "bold": true
+            },
+            {
+              "text": "Whenever a creature other than the dragon and its allies is within 1 mile of the lair and rolls a 1 on a D20 Test, it must succeed on a DC 15 Wisdom saving throw or have the Incapacitated condition until the end of its next turn, as it is wracked with laughter."
+            }
+          ],
+          "id": "p83-9",
+          "sourcePage": 83
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "If the dragon dies or moves its lair elsewhere, these effects end immediately."
+            }
+          ],
+          "id": "p83-10",
+          "sourcePage": 83
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Ancient Copper Dragon"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Gargantuan Dragon (Metallic), Chaotic Good",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "21   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+15 (25)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "367 (21d20 + 147)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "40 ft., Climb 40 ft., Fly 80 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "27",
+                  "+8",
+                  "+8"
+                ],
+                [
+                  "DEX",
+                  "12",
+                  "+1",
+                  "+8"
+                ],
+                [
+                  "CON",
+                  "25",
+                  "+7",
+                  "+7"
+                ],
+                [
+                  "INT",
+                  "20",
+                  "+5",
+                  "+5"
+                ],
+                [
+                  "WIS",
+                  "17",
+                  "+3",
+                  "+10"
+                ],
+                [
+                  "CHA",
+                  "22",
+                  "+6",
+                  "+6"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Deception +13, Perception +17, Stealth +8"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Immunities ",
+                  "bold": true
+                },
+                {
+                  "text": "Acid"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Blindsight 60 ft., Darkvision 120 ft., Passive Perception 27"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Common, Draconic"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "21 (XP 33000, or 41000 in Lair · PB +7)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Legendary Resistance (4/Day, or 5/Day in Lair). ",
+                  "bold": true
+                },
+                {
+                  "text": "If the dragon fails a saving throw, it can choose to succeed instead."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The dragon makes three Rend attacks. It can replace one attack with a use of (A) Slowing Breath or (B) Spellcasting to cast Mind Spike (level 5 version)."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Rend. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +15, reach 15 ft. Hit: 19 (2d10 + 8) Slashing damage plus 9 (2d8) Acid damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Acid Breath (Recharge 5–6). ",
+                  "bold": true
+                },
+                {
+                  "text": "Dexterity Saving Throw: DC 22, each creature in an 90-foot-long, 10-foot-wide Line. Failure: 63 (14d8) Acid damage. Success: Half damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Slowing Breath. ",
+                  "bold": true
+                },
+                {
+                  "text": "Constitution Saving Throw: DC 22, each creature in a 90-foot Cone. Failure: The target can't take Reactions; its Speed is halved; and it can take either an action or a Bonus Action on its turn, not both. This effect lasts until the end of its next turn."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Spellcasting. ",
+                  "bold": true
+                },
+                {
+                  "text": "The dragon casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 21):"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "At Will: ",
+                  "bold": true
+                },
+                {
+                  "text": "Detect Magic, Mind Spike (level 5 version), Minor Illusion, Shapechange (Beast or Humanoid form only, no Temporary Hit Points gained from the spell, and no Concentration or Temporary Hit Points required to maintain the spell)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "1/Day Each: ",
+                  "bold": true
+                },
+                {
+                  "text": "Greater Restoration, Major Image, Project Image"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Legendary Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Legendary Action Uses: ",
+                  "bold": true
+                },
+                {
+                  "text": "3 (4 in Lair). Immediately after another creature’s turn, the monster can expend a use to take one of the following actions. The monster regains all expended uses at the start of each of its turns."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Giggling Magic. ",
+                  "bold": true
+                },
+                {
+                  "text": "Charisma Saving Throw: DC 21, one creature the dragon can see within 120 feet. Failure: 31 (9d6) Psychic damage. Until the end of its next turn, the target rolls 1d8 whenever it makes an ability check or attack roll and subtracts the number rolled from the D20 Test. Success or Failure: The dragon can't take this action again until the start of its next turn."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Mind Jolt. ",
+                  "bold": true
+                },
+                {
+                  "text": "The dragon uses Spellcasting to cast Mind Spike (level 5 version). The dragon can't take this action again until the start of its next turn."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Pounce. ",
+                  "bold": true
+                },
+                {
+                  "text": "The dragon moves up to half its Speed, and it makes one Rend attack."
+                }
+              ]
+            }
+          ],
+          "id": "p83-11",
+          "sourcePage": 83
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Древний медный дракон",
+              "link": "/bestiary/?q=Ancient%20Copper%20Dragon%20XMM#bestiary-ancient-copper-dragon-xmm"
+            }
+          ],
+          "id": "p83-12",
+          "sourcePage": 83
+        }
+      ]
+    },
+    {
+      "number": 84,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Copper Dragon"
+            }
+          ],
+          "id": "p84-1",
+          "sourcePage": 84
+        },
+        {
+          "kind": "image",
+          "alt": "Copper Dragon",
+          "src": "/images/books/mm-2025-en/art/084-1.webp",
+          "width": 1019,
+          "height": 1360,
+          "zoom": true,
+          "caption": "An ancient copper dragon watches over its allies' boisterous young — Svetlin Velinov",
+          "id": "p84-2",
+          "sourcePage": 84
+        }
+      ]
+    }
+  ]
+}

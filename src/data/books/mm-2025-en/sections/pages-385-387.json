@@ -1,0 +1,110 @@
+{
+  "id": "pages-385-387",
+  "title": "Форзац и задняя обложка",
+  "description": "",
+  "sourcePages": [
+    388,
+    389,
+    390
+  ],
+  "group": "Конец книги",
+  "bookId": "mm-2025-en",
+  "pages": [
+    {
+      "number": 388,
+      "blocks": [
+        {
+          "kind": "image",
+          "alt": "Задний форзац I · Monster Manual",
+          "src": "/images/books/mm-2025-en/art/388-1.webp",
+          "width": 1014,
+          "height": 1360,
+          "zoom": true,
+          "id": "p388-1",
+          "sourcePage": 388
+        }
+      ]
+    },
+    {
+      "number": 389,
+      "blocks": [
+        {
+          "kind": "image",
+          "alt": "Задний форзац II · Monster Manual",
+          "src": "/images/books/mm-2025-en/art/389-1.webp",
+          "width": 1004,
+          "height": 1360,
+          "zoom": true,
+          "id": "p389-1",
+          "sourcePage": 389
+        }
+      ]
+    },
+    {
+      "number": 390,
+      "blocks": [
+        {
+          "kind": "image",
+          "alt": "Monster Manual · back cover",
+          "src": "/images/books/mm-2025-en/art/390-1.webp",
+          "width": 1360,
+          "height": 1083,
+          "zoom": true,
+          "id": "p390-1",
+          "sourcePage": 390
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "The Ultimate Fantasy Bestiary"
+            }
+          ],
+          "id": "p390-2",
+          "sourcePage": 390
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "This revised and expanded Monster Manual contains a horde of creatures for fifth edition Dungeons & Dragons—a monstrous menagerie of fan favorites like red dragons, beholders, and mind flayers, plus new monsters like the arch-hag and the blob of annihilation."
+            }
+          ],
+          "id": "p390-3",
+          "sourcePage": 390
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Populate your worlds and adventures with the hundreds of monsters provided, and let their stories, illustrations, and easy-to-use stat blocks fuel your D&D adventures for years to come."
+            }
+          ],
+          "id": "p390-4",
+          "sourcePage": 390
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "A companion to the fifth edition Player’s Handbook (2024) and Dungeon Master’s Guide (2024)."
+            }
+          ],
+          "id": "p390-5",
+          "sourcePage": 390
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "DungeonsAndDragons.com · ISBN 978-0-7869-6954-8"
+            }
+          ],
+          "id": "p390-6",
+          "sourcePage": 390
+        }
+      ]
+    }
+  ]
+}

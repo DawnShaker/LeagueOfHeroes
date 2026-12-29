@@ -27,8 +27,6 @@
           "alt": "Иллюстрация к разделу «Колдун».",
           "width": 993,
           "height": 1400,
-          "smallSrc": "/images/books/phb-2024-ru/page-109-97cf588163-640.webp",
-          "smallWidth": 640,
           "id": "p109-1",
           "sourcePage": 109
         },
@@ -58,20 +56,10 @@
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Художник: Художник: Nezt Oss"
+              "text": "Художник: Nezt Oss"
             }
           ],
           "id": "p109-4",
-          "sourcePage": 109
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Nezt Oss Оригинал"
-            }
-          ],
-          "id": "p109-5",
           "sourcePage": 109
         }
       ]
@@ -94,10 +82,14 @@
         {
           "kind": "table",
           "headers": [
-            "Основная характеристика",
-            "Харизма"
+            "Параметр",
+            "Значение"
           ],
           "rows": [
+            [
+              "Основная характеристика",
+              "Харизма"
+            ],
             [
               "Кость хитов",
               "к8 за каждый уровень колдуна"
@@ -2938,37 +2930,8 @@
           "width": 518,
           "height": 1400,
           "id": "p115-19",
-          "sourcePage": 115
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Подкласс Покровитель Архифея"
-            }
-          ],
-          "id": "p115-20",
-          "sourcePage": 115
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Художник: Художник: Erion Makuo"
-            }
-          ],
-          "id": "p115-21",
-          "sourcePage": 115
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Erion Makuo Оригинал"
-            }
-          ],
-          "id": "p115-22",
-          "sourcePage": 115
+          "sourcePage": 115,
+          "caption": "Подкласс Покровитель Архифея Художник: Erion Makuo"
         }
       ]
     },
@@ -2982,37 +2945,8 @@
           "width": 482,
           "height": 1400,
           "id": "p116-1",
-          "sourcePage": 116
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Подкласс Покровитель Небожитель"
-            }
-          ],
-          "id": "p116-2",
-          "sourcePage": 116
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Художник: Художник: Ekaterina Burmak"
-            }
-          ],
-          "id": "p116-3",
-          "sourcePage": 116
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Ekaterina Burmak Оригинал"
-            }
-          ],
-          "id": "p116-4",
-          "sourcePage": 116
+          "sourcePage": 116,
+          "caption": "Подкласс Покровитель Небожитель Художник: Ekaterina Burmak"
         },
         {
           "kind": "heading",
@@ -3263,6 +3197,12 @@
           "spans": [
             {
               "text": "Использовав это умение, вы не можете использовать"
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "его повторно до завершения продолжительного отдыха."
             }
           ],
           "id": "p117-7",
@@ -3391,40 +3331,9 @@
           "alt": "Иллюстрация к разделу «Колдун».",
           "width": 850,
           "height": 665,
-          "smallSrc": "/images/books/phb-2024-ru/page-117-c31d37f543-640.webp",
-          "smallWidth": 640,
           "id": "p117-16",
-          "sourcePage": 117
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "его повторно до завершения продолжительного отдыха."
-            }
-          ],
-          "id": "p117-17",
-          "sourcePage": 117
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Художник: Художник: Wayne England"
-            }
-          ],
-          "id": "p117-18",
-          "sourcePage": 117
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Wayne England Оригинал"
-            }
-          ],
-          "id": "p117-19",
-          "sourcePage": 117
+          "sourcePage": 117,
+          "caption": "Художник: Wayne England"
         }
       ]
     },
@@ -3438,37 +3347,8 @@
           "width": 479,
           "height": 1400,
           "id": "p118-1",
-          "sourcePage": 118
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Подкласс Покровитель Исчадие"
-            }
-          ],
-          "id": "p118-2",
-          "sourcePage": 118
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Художник: Художник: Jodie Muir"
-            }
-          ],
-          "id": "p118-3",
-          "sourcePage": 118
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Jodie Muir Оригинал"
-            }
-          ],
-          "id": "p118-4",
-          "sourcePage": 118
+          "sourcePage": 118,
+          "caption": "Подкласс Покровитель Исчадие Художник: Jodie Muir"
         },
         {
           "kind": "heading",
@@ -3817,37 +3697,8 @@
           "width": 553,
           "height": 1327,
           "id": "p119-17",
-          "sourcePage": 119
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Подкласс Покровитель Великий древний"
-            }
-          ],
-          "id": "p119-18",
-          "sourcePage": 119
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Художник: Художник: Magali Villeneuve"
-            }
-          ],
-          "id": "p119-19",
-          "sourcePage": 119
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Magali Villeneuve Оригинал"
-            }
-          ],
-          "id": "p119-20",
-          "sourcePage": 119
+          "sourcePage": 119,
+          "caption": "Подкласс Покровитель Великий древний Художник: Magali Villeneuve"
         }
       ]
     }

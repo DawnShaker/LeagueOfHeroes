@@ -22,6 +22,8 @@ export interface Creature {
   type: string;
   alignment?: string;
   armorClass: string;
+  initiative?: string;
+  gear?: string;
   hitPoints: string;
   hitDice?: string;
   speed?: string;

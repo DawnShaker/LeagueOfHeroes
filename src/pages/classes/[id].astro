@@ -114,9 +114,17 @@ const attachedCreatures = resolveFeatureCreatures([...new Set([
           <h2>Мультикласс</h2>
           <div class="multiclass-description">
             <ul>
-              {classData.multiclass.bullets.map(b => (
+              <li><strong>Требования.</strong> {classData.multiclass.bullets[0]} Вы также должны выполнять требования всех уже имеющихся классов.</li>
+              {classData.multiclass.bullets.slice(1).map(b => (
                 <li>{b}</li>
               ))}
+              {classData.multiclass.skill === 'any' && <li>Вы получаете владение одним любым навыком на выбор.</li>}
+              {classData.multiclass.skill === 'class' && (
+                <li>Выберите один навык для владения из списка класса — {classData.proficiencies.skills.list.join(', ')}.</li>
+              )}
+              <li>Вы получаете кость хитов к{classData.hitDice}. Для расчёта хитов используйте строку «Хиты на следующих уровнях».</li>
+              <li><strong>Умения 1-го уровня.</strong> {classData.levels[0].features.join(', ')}.</li>
+              <li>Начальное снаряжение и владение спасбросками нового класса вы не получаете.</li>
             </ul>
           </div>
         </div>

@@ -135,30 +135,9 @@
           "alt": "Иллюстрация к разделу «Эльф».",
           "width": 1191,
           "height": 777,
-          "smallSrc": "/images/books/phb-2024-ru/page-190-c469608fd5-640.webp",
-          "smallWidth": 640,
           "id": "p190-11",
-          "sourcePage": 190
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Художник: Художник: Mike Pape"
-            }
-          ],
-          "id": "p190-12",
-          "sourcePage": 190
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Mike Pape Оригинал"
-            }
-          ],
-          "id": "p190-13",
-          "sourcePage": 190
+          "sourcePage": 190,
+          "caption": "Художник: Mike Pape"
         }
       ]
     },
@@ -171,10 +150,9 @@
           "alt": "Иллюстрация к разделу «Эльф».",
           "width": 1191,
           "height": 783,
-          "smallSrc": "/images/books/phb-2024-ru/page-191-584bb610f1-640.webp",
-          "smallWidth": 640,
           "id": "p191-1",
-          "sourcePage": 191
+          "sourcePage": 191,
+          "caption": "Корабль отплывает из города, построенного высшимы эльфами. Художник: Jedd Chevrier"
         },
         {
           "kind": "heading",
@@ -266,36 +244,6 @@
             }
           ],
           "id": "p191-8",
-          "sourcePage": 191
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Корабль отплывает из города, построенного высшимы эльфами."
-            }
-          ],
-          "id": "p191-9",
-          "sourcePage": 191
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Художник: Художник: Jedd Chevrier"
-            }
-          ],
-          "id": "p191-10",
-          "sourcePage": 191
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Jedd Chevrier Оригинал"
-            }
-          ],
-          "id": "p191-11",
           "sourcePage": 191
         },
         {
@@ -414,50 +362,9 @@
           "alt": "Иллюстрация к разделу «Эльф».",
           "width": 994,
           "height": 1400,
-          "smallSrc": "/images/books/phb-2024-ru/page-192-8687e7ec76-640.webp",
-          "smallWidth": 640,
           "id": "p192-1",
-          "sourcePage": 192
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Близнецы Уэзермэй-Фоксгроув, Дженнифер и Лори, вместе с детективами Алаником Рэем и Артуром Седжвиком сражаются, чтобы спастись от ужасов замка Равенлофт."
-            }
-          ],
-          "id": "p192-2",
-          "sourcePage": 192
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Художник: Zoltán Boros"
-            }
-          ],
-          "id": "p192-3",
-          "sourcePage": 192
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Художник:"
-            }
-          ],
-          "id": "p192-4",
-          "sourcePage": 192
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Zoltán Boros Оригинал"
-            }
-          ],
-          "id": "p192-5",
-          "sourcePage": 192
+          "sourcePage": 192,
+          "caption": "Близнецы Уэзермэй-Фоксгроув, Дженнифер и Лори, вместе с детективами Алаником Рэем и Артуром Седжвиком сражаются, чтобы спастись от ужасов замка Равенлофт. Художник: Zoltán Boros"
         }
       ]
     }

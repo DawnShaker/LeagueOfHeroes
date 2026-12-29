@@ -26,8 +26,6 @@
           "alt": "Иллюстрация к разделу «Воин».",
           "width": 994,
           "height": 1400,
-          "smallSrc": "/images/books/phb-2024-ru/page-66-10d68e4178-640.webp",
-          "smallWidth": 640,
           "id": "p66-1",
           "sourcePage": 66
         },
@@ -57,20 +55,10 @@
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Художник: Художник: Nezt Oss"
+              "text": "Художник: Nezt Oss"
             }
           ],
           "id": "p66-4",
-          "sourcePage": 66
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Nezt Oss Оригинал"
-            }
-          ],
-          "id": "p66-5",
           "sourcePage": 66
         }
       ]
@@ -93,10 +81,14 @@
         {
           "kind": "table",
           "headers": [
-            "Основная характеристика",
-            "Сила или Ловкость"
+            "Параметр",
+            "Значение"
           ],
           "rows": [
+            [
+              "Основная характеристика",
+              "Сила или Ловкость"
+            ],
             [
               "Кость хитов",
               "к10 за каждый уровень воина"
@@ -1026,37 +1018,8 @@
           "width": 524,
           "height": 1400,
           "id": "p69-21",
-          "sourcePage": 69
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Подкласс Мастер боевых искусств"
-            }
-          ],
-          "id": "p69-22",
-          "sourcePage": 69
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Художник: Художник: Iqnatius Budi"
-            }
-          ],
-          "id": "p69-23",
-          "sourcePage": 69
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Iqnatius Budi Оригинал"
-            }
-          ],
-          "id": "p69-24",
-          "sourcePage": 69
+          "sourcePage": 69,
+          "caption": "Подкласс Мастер боевых искусств Художник: Iqnatius Budi"
         }
       ]
     },
@@ -1602,27 +1565,8 @@
           "width": 553,
           "height": 1400,
           "id": "p71-18",
-          "sourcePage": 71
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Подкласс Чемпион Художник: Художник: Katerina Ladon"
-            }
-          ],
-          "id": "p71-19",
-          "sourcePage": 71
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Katerina Ladon Оригинал"
-            }
-          ],
-          "id": "p71-20",
-          "sourcePage": 71
+          "sourcePage": 71,
+          "caption": "Подкласс Чемпион Художник: Katerina Ladon"
         }
       ]
     },
@@ -1635,40 +1579,9 @@
           "alt": "Иллюстрация к разделу «Воин».",
           "width": 776,
           "height": 999,
-          "smallSrc": "/images/books/phb-2024-ru/page-72-776c08c701-640.webp",
-          "smallWidth": 640,
           "id": "p72-1",
-          "sourcePage": 72
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Подкласс Мистический рыцарь Художник: Hocheol Ryu"
-            }
-          ],
-          "id": "p72-2",
-          "sourcePage": 72
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Художник:"
-            }
-          ],
-          "id": "p72-3",
-          "sourcePage": 72
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Hocheol Ryu Оригинал"
-            }
-          ],
-          "id": "p72-4",
-          "sourcePage": 72
+          "sourcePage": 72,
+          "caption": "Подкласс Мистический рыцарь Художник: Hocheol Ryu"
         }
       ]
     },
@@ -1788,20 +1701,12 @@
           "headers": [
             "Уровень воина",
             "Подг. закл.",
-            "Ячейки заклинаний на уровень заклинаний",
-            "",
-            "",
-            ""
+            "1 ур.",
+            "2 ур.",
+            "3 ур.",
+            "4 ур."
           ],
           "rows": [
-            [
-              "",
-              "",
-              "1",
-              "2",
-              "3",
-              "4"
-            ],
             [
               "3",
               "3",
@@ -1948,7 +1853,8 @@
             ]
           ],
           "id": "p73-10",
-          "sourcePage": 73
+          "sourcePage": 73,
+          "caption": "Ячейки заклинаний по уровням"
         },
         {
           "kind": "paragraph",
@@ -2150,27 +2056,8 @@
           "width": 523,
           "height": 1400,
           "id": "p74-1",
-          "sourcePage": 74
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Подкласс Пси-воин Художник: Художник: Javier Charro"
-            }
-          ],
-          "id": "p74-2",
-          "sourcePage": 74
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Javier Charro Оригинал"
-            }
-          ],
-          "id": "p74-3",
-          "sourcePage": 74
+          "sourcePage": 74,
+          "caption": "Подкласс Пси-воин Художник: Javier Charro"
         },
         {
           "kind": "heading",
@@ -2355,40 +2242,9 @@
           "alt": "Иллюстрация к разделу «Воин».",
           "width": 1193,
           "height": 951,
-          "smallSrc": "/images/books/phb-2024-ru/page-75-f1957f59cb-640.webp",
-          "smallWidth": 640,
           "id": "p75-1",
-          "sourcePage": 75
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Воин стоит между союзником и"
-            }
-          ],
-          "id": "p75-2",
-          "sourcePage": 75
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "атакой чёрного дракона Художник: Художник: Campbell White"
-            }
-          ],
-          "id": "p75-3",
-          "sourcePage": 75
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Оригинал"
-            }
-          ],
-          "id": "p75-4",
-          "sourcePage": 75
+          "sourcePage": 75,
+          "caption": "Воин стоит между союзником и атакой чёрного дракона Художник: Campbell White"
         },
         {
           "kind": "heading",

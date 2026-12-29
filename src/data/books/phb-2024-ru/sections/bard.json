@@ -26,8 +26,6 @@
           "alt": "Иллюстрация к разделу «Бард».",
           "width": 1006,
           "height": 1400,
-          "smallSrc": "/images/books/phb-2024-ru/page-48-ff7d3bca7d-640.webp",
-          "smallWidth": 640,
           "id": "p48-1",
           "sourcePage": 48
         },
@@ -57,20 +55,10 @@
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Художник: Художник: Andrea Piparo"
+              "text": "Художник: Andrea Piparo"
             }
           ],
           "id": "p48-4",
-          "sourcePage": 48
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Andrea Piparo Оригинал"
-            }
-          ],
-          "id": "p48-5",
           "sourcePage": 48
         }
       ]
@@ -93,10 +81,14 @@
         {
           "kind": "table",
           "headers": [
-            "Основная характеристика",
-            "Харизма"
+            "Параметр",
+            "Значение"
           ],
           "rows": [
+            [
+              "Основная характеристика",
+              "Харизма"
+            ],
             [
               "Кость хитов",
               "к8 за каждый уровень барда"
@@ -441,40 +433,23 @@
         {
           "kind": "table",
           "headers": [
-            "Ур.",
+            "Уровень",
             "БМ",
             "Умения класса",
             "КВ",
             "Заговоры",
             "Подг. закл.",
-            "Ячейки заклинаний на уровень заклинаний",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
+            "1 ур.",
+            "2 ур.",
+            "3 ур.",
+            "4 ур.",
+            "5 ур.",
+            "6 ур.",
+            "7 ур.",
+            "8 ур.",
+            "9 ур."
           ],
           "rows": [
-            [
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "1",
-              "2",
-              "3",
-              "4",
-              "5",
-              "6",
-              "7",
-              "8",
-              "9"
-            ],
             [
               "1",
               "+2",
@@ -660,7 +635,7 @@
               "1",
               "-",
               "-",
-              ""
+              "-"
             ],
             [
               "12",
@@ -677,7 +652,7 @@
               "1",
               "-",
               "-",
-              ""
+              "-"
             ],
             [
               "13",
@@ -694,7 +669,7 @@
               "1",
               "1",
               "-",
-              ""
+              "-"
             ],
             [
               "14",
@@ -711,7 +686,7 @@
               "1",
               "1",
               "-",
-              ""
+              "-"
             ],
             [
               "15",
@@ -817,7 +792,8 @@
             ]
           ],
           "id": "p50-2",
-          "sourcePage": 50
+          "sourcePage": 50,
+          "caption": "Умения и ячейки заклинаний по уровням"
         },
         {
           "kind": "heading",
@@ -1152,37 +1128,8 @@
           "width": 594,
           "height": 1400,
           "id": "p51-12",
-          "sourcePage": 51
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Бард превращает вдохновение и"
-            }
-          ],
-          "id": "p51-13",
-          "sourcePage": 51
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "воображение в магию. Художник: Художник: Yuhong Ding"
-            }
-          ],
-          "id": "p51-14",
-          "sourcePage": 51
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Yuhong Ding Оригинал"
-            }
-          ],
-          "id": "p51-15",
-          "sourcePage": 51
+          "sourcePage": 51,
+          "caption": "Бард превращает вдохновение и воображение в магию. Художник: Yuhong Ding"
         }
       ]
     },
@@ -2168,27 +2115,8 @@
           "width": 487,
           "height": 1400,
           "id": "p54-1",
-          "sourcePage": 54
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Подкласс Коллегии Танцев Художник: Художник: Katerina Ladon"
-            }
-          ],
-          "id": "p54-2",
-          "sourcePage": 54
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Katerina Ladon Оригинал"
-            }
-          ],
-          "id": "p54-3",
-          "sourcePage": 54
+          "sourcePage": 54,
+          "caption": "Подкласс Коллегии Танцев Художник: Katerina Ladon"
         },
         {
           "kind": "heading",
@@ -2586,37 +2514,8 @@
           "width": 498,
           "height": 1400,
           "id": "p55-16",
-          "sourcePage": 55
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Подкласс Коллегии Очарования"
-            }
-          ],
-          "id": "p55-17",
-          "sourcePage": 55
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Художник: Художник: Hocheol Ryu"
-            }
-          ],
-          "id": "p55-18",
-          "sourcePage": 55
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Hocheol Ryu Оригинал"
-            }
-          ],
-          "id": "p55-19",
-          "sourcePage": 55
+          "sourcePage": 55,
+          "caption": "Подкласс Коллегии Очарования Художник: Hocheol Ryu"
         }
       ]
     },
@@ -2630,37 +2529,8 @@
           "width": 485,
           "height": 1400,
           "id": "p56-1",
-          "sourcePage": 56
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Подкласс Коллегии Знаний"
-            }
-          ],
-          "id": "p56-2",
-          "sourcePage": 56
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Художник: Художник: Mike Pape"
-            }
-          ],
-          "id": "p56-3",
-          "sourcePage": 56
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Mike Pape Оригинал"
-            }
-          ],
-          "id": "p56-4",
-          "sourcePage": 56
+          "sourcePage": 56,
+          "caption": "Подкласс Коллегии Знаний Художник: Mike Pape"
         },
         {
           "kind": "heading",
@@ -2968,37 +2838,8 @@
           "width": 488,
           "height": 1400,
           "id": "p57-15",
-          "sourcePage": 57
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Подкласс Коллегии Доблести"
-            }
-          ],
-          "id": "p57-16",
-          "sourcePage": 57
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Художник: Художник: Ignatius Budi"
-            }
-          ],
-          "id": "p57-17",
-          "sourcePage": 57
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Ignatius Budi Оригинал"
-            }
-          ],
-          "id": "p57-18",
-          "sourcePage": 57
+          "sourcePage": 57,
+          "caption": "Подкласс Коллегии Доблести Художник: Ignatius Budi"
         }
       ]
     }

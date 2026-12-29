@@ -24,8 +24,6 @@
           "alt": "Иллюстрация к разделу «Паладин».",
           "width": 1014,
           "height": 1400,
-          "smallSrc": "/images/books/phb-2024-ru/page-128-9bc6ab5fc2-640.webp",
-          "smallWidth": 640,
           "id": "p128-1",
           "sourcePage": 128
         },
@@ -55,20 +53,10 @@
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Художник: Художник: Michael Broussard"
+              "text": "Художник: Michael Broussard"
             }
           ],
           "id": "p128-4",
-          "sourcePage": 128
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Michael Broussard Оригинал"
-            }
-          ],
-          "id": "p128-5",
           "sourcePage": 128
         }
       ]
@@ -91,10 +79,14 @@
         {
           "kind": "table",
           "headers": [
-            "Основная характеристика",
-            "Сила и Харизма"
+            "Параметр",
+            "Значение"
           ],
           "rows": [
+            [
+              "Основная характеристика",
+              "Сила и Харизма"
+            ],
             [
               "Кость хитов",
               "к10 за каждый уровень паладина"
@@ -480,25 +472,13 @@
             "Умения класса",
             "Бож. канал",
             "Подг. закл.",
-            "Ячейки заклинаний на уровень заклинаний",
-            "",
-            "",
-            "",
-            ""
+            "1 ур.",
+            "2 ур.",
+            "3 ур.",
+            "4 ур.",
+            "5 ур."
           ],
           "rows": [
-            [
-              "",
-              "",
-              "",
-              "",
-              "",
-              "1",
-              "2",
-              "3",
-              "4",
-              "5"
-            ],
             [
               "1",
               "+2",
@@ -741,7 +721,8 @@
             ]
           ],
           "id": "p130-2",
-          "sourcePage": 130
+          "sourcePage": 130,
+          "caption": "Умения и ячейки заклинаний по уровням"
         },
         {
           "kind": "heading",
@@ -1610,37 +1591,8 @@
           "width": 604,
           "height": 1201,
           "id": "p132-4",
-          "sourcePage": 132
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Подкласс Клятва Преданности"
-            }
-          ],
-          "id": "p132-5",
-          "sourcePage": 132
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Художник: Художник: Katerina Ladon"
-            }
-          ],
-          "id": "p132-6",
-          "sourcePage": 132
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Katerina Ladon Оригинал"
-            }
-          ],
-          "id": "p132-7",
-          "sourcePage": 132
+          "sourcePage": 132,
+          "caption": "Подкласс Клятва Преданности Художник: Katerina Ladon"
         },
         {
           "kind": "heading",
@@ -2227,7 +2179,10 @@
               "bold": true
             },
             {
-              "text": " Один раз в каждый ваш ход, когда вы совершаете бросок атаки оружием и прома-"
+              "text": " Один раз в каждый ваш ход, когда вы совершаете бросок атаки оружием и прома"
+            },
+            {
+              "text": "хиваетесь, вы можете сделать так, чтобы эта атака попала вместо промаха."
             }
           ],
           "id": "p133-22",
@@ -2240,37 +2195,8 @@
           "width": 588,
           "height": 1272,
           "id": "p133-23",
-          "sourcePage": 133
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "хиваетесь, вы можете сделать так, чтобы эта атака попала вместо промаха."
-            }
-          ],
-          "id": "p133-24",
-          "sourcePage": 133
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Подкласс Клятва Славы Художник: Художник: Polar Engine"
-            }
-          ],
-          "id": "p133-25",
-          "sourcePage": 133
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Polar Engine Оригинал"
-            }
-          ],
-          "id": "p133-26",
-          "sourcePage": 133
+          "sourcePage": 133,
+          "caption": "Подкласс Клятва Славы Художник: Polar Engine"
         }
       ]
     },
@@ -2284,27 +2210,8 @@
           "width": 502,
           "height": 1400,
           "id": "p134-1",
-          "sourcePage": 134
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Подкласс Клятва Древних Художник: Художник: Polar Engine"
-            }
-          ],
-          "id": "p134-2",
-          "sourcePage": 134
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Polar Engine Оригинал"
-            }
-          ],
-          "id": "p134-3",
-          "sourcePage": 134
+          "sourcePage": 134,
+          "caption": "Подкласс Клятва Древних Художник: Polar Engine"
         },
         {
           "kind": "heading",
@@ -2848,27 +2755,8 @@
           "width": 502,
           "height": 1400,
           "id": "p135-20",
-          "sourcePage": 135
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Подкласс Клятва Мести Художник: Художник: Iqnatius Budi"
-            }
-          ],
-          "id": "p135-21",
-          "sourcePage": 135
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Iqnatius Budi Оригинал"
-            }
-          ],
-          "id": "p135-22",
-          "sourcePage": 135
+          "sourcePage": 135,
+          "caption": "Подкласс Клятва Мести Художник: Iqnatius Budi"
         }
       ]
     }

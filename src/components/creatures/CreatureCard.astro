@@ -31,7 +31,7 @@ const tabs = [{ id: 'stats', name: 'Блок статистики' }, { id: 'inf
     <div class="creature-stat-overview">
       <div>
         <p class="creature-type">{creature.size} {creature.type.toLocaleLowerCase('ru')}{creature.alignment && `, ${creature.alignment.toLocaleLowerCase('ru')}`}</p>
-        <dl class="creature-vitals"><div><dt>Класс Защиты</dt><dd>{creature.armorClass}</dd></div><div><dt>Хиты</dt><dd>{creature.hitPoints}{creature.hitDice && <small>{creature.hitDice}</small>}</dd></div>{creature.speed && <div><dt>Скорость</dt><dd>{creature.speed}</dd></div>}</dl>
+        <dl class="creature-vitals"><div><dt>Класс Защиты</dt><dd>{creature.armorClass}</dd></div>{creature.initiative && <div><dt>Инициатива</dt><dd>{creature.initiative}</dd></div>}<div><dt>Хиты</dt><dd>{creature.hitPoints}{creature.hitDice && <small>{creature.hitDice}</small>}</dd></div>{creature.speed && <div><dt>Скорость</dt><dd>{creature.speed}</dd></div>}</dl>
       </div>
       {creature.token && <figure class="creature-token" data-creature-image-wrapper><a href={creature.token.url} target="_blank" rel="noopener noreferrer" title="Открыть токен в исходном размере"><img src={creature.token.url} alt={creature.token.alt} width="128" height="128" loading="lazy" decoding="async" referrerpolicy="no-referrer" data-creature-image /></a><figcaption>Токен ↗</figcaption><p class="creature-image-error" data-creature-image-error hidden>Токен недоступен на внешнем сайте.</p></figure>}
     </div>
@@ -40,6 +40,7 @@ const tabs = [{ id: 'stats', name: 'Блок статистики' }, { id: 'inf
       {creatureAbilityLabels.map(ability => <div class="creature-ability"><strong title={ability.full}>{ability.label}</strong><span>{creature.abilities[ability.key]} <span class="creature-modifier">({signedModifier(abilityModifier(creature.abilities[ability.key]))})</span></span>{creature.savingThrows?.[ability.key] ? <small>Спас: {creature.savingThrows[ability.key]}</small> : creature.savingThrowBonus && <small title={creature.savingThrowBonus}>Спас: {signedModifier(abilityModifier(creature.abilities[ability.key]))} + {creature.savingThrowBonus === 'Ваш БМ' ? 'БМ' : 'ур. ячейки'}</small>}</div>)}
     </div>}
     <dl class="creature-properties">
+      {creature.gear && <div><dt>Снаряжение</dt><dd lang="en">{creature.gear}</dd></div>}
       {creature.skills && <div><dt>Навыки</dt><dd>{creature.skills}</dd></div>}
       {creature.damageVulnerabilities?.length > 0 && <div><dt>Уязвимости к урону</dt><dd>{creature.damageVulnerabilities.join(', ')}</dd></div>}
       {creature.damageResistances?.length > 0 && <div><dt>Сопротивления урону</dt><dd>{creature.damageResistances.join(', ')}</dd></div>}

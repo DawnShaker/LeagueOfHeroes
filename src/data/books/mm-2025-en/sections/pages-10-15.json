@@ -1,0 +1,2431 @@
+{
+  "id": "pages-10-15",
+  "title": "Aarakocra — Animal Lord",
+  "description": "Ааракокра-аэромант, Ааракокра-застрельщик, Аболет, Элементаль воздуха, Владыка зверей",
+  "sourcePages": [
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "group": "Существа от A до Z",
+  "bookId": "mm-2025-en",
+  "pages": [
+    {
+      "number": 13,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Aarakocra"
+            }
+          ],
+          "id": "p13-1",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Winged Guardians of the Sky",
+              "italic": true
+            }
+          ],
+          "id": "p13-2",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Habitat: ",
+              "bold": true
+            },
+            {
+              "text": "Mountain, Planar (Elemental Plane of Air)"
+            }
+          ],
+          "id": "p13-3",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Treasure: ",
+              "bold": true
+            },
+            {
+              "text": "Implements, Individual"
+            }
+          ],
+          "id": "p13-4",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Aarakocra are birdlike folk who soar the skies of countless worlds and the endless expanses of the Elemental Plane of Air. They often resemble avians common to the lands where they dwell; some resemble hawks or condors, while others appear similar to hummingbirds or archaeopteryxes. In many lands, aarakocra tell of their ancient heroics resisting the wicked Queen of Chaos alongside the mysterious Wind Dukes of Aaqa."
+            }
+          ],
+          "id": "p13-5",
+          "sourcePage": 13
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Aarakocra Aeromancer"
+            }
+          ],
+          "id": "p13-6",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Aarakocra aeromancers control magical winds from the endless storms of the Elemental Plane of Air."
+            }
+          ],
+          "id": "p13-7",
+          "sourcePage": 13
+        },
+        {
+          "kind": "image",
+          "alt": "Aarakocra",
+          "src": "/images/books/mm-2025-en/art/013-1.webp",
+          "width": 691,
+          "height": 1291,
+          "zoom": true,
+          "caption": "Aarakocra — Aaron Miller",
+          "id": "p13-8",
+          "sourcePage": 13
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Aarakocra Aeromancer"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Medium Elemental, Neutral",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "16   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+3 (13)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "66 (12d8 + 12)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "20 ft., Fly 50 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "DEX",
+                  "16",
+                  "+3",
+                  "+5"
+                ],
+                [
+                  "CON",
+                  "12",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "INT",
+                  "13",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "WIS",
+                  "17",
+                  "+3",
+                  "+5"
+                ],
+                [
+                  "CHA",
+                  "12",
+                  "+1",
+                  "+1"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Arcana +3, Nature +5, Perception +7"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Passive Perception 17"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Aarakocra, Primordial (Auran)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "4 (XP 1100 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The aarakocra makes two Wind Staff attacks, and it can use Spellcasting to cast Gust of Wind."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Wind Staff. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee or Ranged Attack Roll: +5, reach 5 ft. or range 120 ft. Hit: 7 (1d8 + 3) Bludgeoning damage plus 11 (2d10) Lightning damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Spellcasting. ",
+                  "bold": true
+                },
+                {
+                  "text": "The aarakocra casts one of the following spells, requiring no Material components and using Wisdom as the spellcasting ability (spell save DC 13):"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "At Will: ",
+                  "bold": true
+                },
+                {
+                  "text": "Elementalism, Gust of Wind, Mage Hand, Message"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "1/Day: ",
+                  "bold": true
+                },
+                {
+                  "text": "Lightning Bolt"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Reactions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Feather Fall (1/Day). ",
+                  "bold": true
+                },
+                {
+                  "text": "The aarakocra casts Feather Fall in response to that spell's trigger, using the same spellcasting ability as Spellcasting."
+                }
+              ]
+            }
+          ],
+          "id": "p13-9",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Ааракокра-аэромант",
+              "link": "/bestiary/?q=Aarakocra%20Aeromancer%20XMM#bestiary-aarakocra-aeromancer-xmm"
+            }
+          ],
+          "id": "p13-10",
+          "sourcePage": 13
+        },
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Aarakocra Skirmisher"
+            }
+          ],
+          "id": "p13-11",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Aarakocra skirmishers are adept at fighting aerial foes amid the clouds. They often attack land-bound threats with diving strikes from above."
+            }
+          ],
+          "id": "p13-12",
+          "sourcePage": 13
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Aarakocra Skirmisher"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Medium Elemental, Neutral",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "12   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+2 (12)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "11 (2d8 + 2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "20 ft., Fly 50 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "DEX",
+                  "14",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "CON",
+                  "12",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "INT",
+                  "11",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "WIS",
+                  "12",
+                  "+1",
+                  "+1"
+                ],
+                [
+                  "CHA",
+                  "11",
+                  "+0",
+                  "+0"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Perception +5"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Passive Perception 15"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Aarakocra, Primordial (Auran)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "1/4 (XP 50 · PB +2)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Talons. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +4, reach 5 ft. Hit: 4 (1d4 + 2) Slashing damage, or 9 (3d4 + 2) Slashing damage if the aarakocra moved 30+ feet straight toward the target immediately before the hit."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Wind Javelin. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee or Ranged Attack Roll: +4, reach 5 ft. or range 30/120 ft. Hit: 5 (1d6 + 2) Piercing damage plus 2 (1d4) Thunder damage. Hit or Miss: The javelin magically returns to the aarakocra's hand immediately after a ranged attack."
+                }
+              ]
+            }
+          ],
+          "id": "p13-13",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Ааракокра-застрельщик",
+              "link": "/bestiary/?q=Aarakocra%20Skirmisher%20XMM#bestiary-aarakocra-skirmisher-xmm"
+            }
+          ],
+          "id": "p13-14",
+          "sourcePage": 13
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Aboleth"
+            }
+          ],
+          "id": "p14-1",
+          "sourcePage": 14
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Ageless Alien Mastermind",
+              "italic": true
+            }
+          ],
+          "id": "p14-2",
+          "sourcePage": 14
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Habitat: ",
+              "bold": true
+            },
+            {
+              "text": "Underdark, Underwater"
+            }
+          ],
+          "id": "p14-3",
+          "sourcePage": 14
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Treasure: ",
+              "bold": true
+            },
+            {
+              "text": "Relics"
+            }
+          ],
+          "id": "p14-4",
+          "sourcePage": 14
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "In aquatic abysses, aboleths dream of dead empires and orchestrate plots that unfold across ages. These elusive, amphibious immortals physically and mentally overwhelm their victims and transform creatures with a slimy, aberrant infection, reshaping other beings to serve them beneath the waves."
+            }
+          ],
+          "id": "p14-5",
+          "sourcePage": 14
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Aboleths possess terrifying intellects and have alien mindsets. These creatures possess perfect memories of proto-worlds and incomprehensible dominions from the multiverse's earliest eons. Their secrets are innumerable and unfathomable. Aboleths lurk in places awash in primordial mysteries: the ruins of aquatic empires, hidden magical nexuses, or weak places between planes of existence. In these lairs, aboleths dream of epochs past, collect throngs of psychically dominated servants, consume the minds of unwitting victims, and prepare for their return to power."
+            }
+          ],
+          "id": "p14-6",
+          "sourcePage": 14
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Aboleths' alien goals and methods are often mysterious to other creatures. Roll on or choose a result from the Aboleth Schemes table to inspire an aboleth's schemes."
+            }
+          ],
+          "id": "p14-7",
+          "sourcePage": 14
+        },
+        {
+          "kind": "table",
+          "caption": "Aboleth Schemes",
+          "headers": [
+            "1d6",
+            "The Aboleth Seeks To..."
+          ],
+          "rows": [
+            [
+              "1",
+              "Accomplish incomprehensible plans that lead it to act in seemingly random ways."
+            ],
+            [
+              "2",
+              "Learn more of the world by kidnapping people and consuming their minds."
+            ],
+            [
+              "3",
+              "Manipulate innocents into worshiping it as a god by using its telepathy from hiding."
+            ],
+            [
+              "4",
+              "Open a gate to the distant past or future, releasing an invasion from another time."
+            ],
+            [
+              "5",
+              "Rouse a dragon turtle, a kraken, or another sea monster to flood a coastal city."
+            ],
+            [
+              "6",
+              "Trick treasure hunters into recovering relics from its long-fallen empire."
+            ]
+          ],
+          "id": "p14-8",
+          "sourcePage": 14
+        },
+        {
+          "kind": "image",
+          "alt": "Aboleth",
+          "src": "/images/books/mm-2025-en/art/014-1.webp",
+          "width": 1360,
+          "height": 866,
+          "zoom": true,
+          "caption": "A gnome cultist consults an all-knowing aboleth — Kev Walker",
+          "id": "p14-9",
+          "sourcePage": 14
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "The lies we call reason are fragile things, vulnerable and raw on the shores of eons. But in the dream-vaults of dread ancients roil seas of terrifying truth. Our age is an island, and the ebb of primordial tides avows the Stygian wave.",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "— Evard · Sighs of the All-Seeing Worm"
+                }
+              ],
+              "style": "reference"
+            }
+          ],
+          "id": "p14-10",
+          "sourcePage": 14
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 3,
+          "spans": [
+            {
+              "text": "Aboleth Lairs"
+            }
+          ],
+          "id": "p15-1",
+          "sourcePage": 15
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Aboleths usually dwell in submerged ruins and caverns. They keep air-filled spaces for their terrestrial servants and to hold treasures that would be damaged by water."
+            }
+          ],
+          "id": "p15-2",
+          "sourcePage": 15
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "The region containing an aboleth's lair is warped by it, creating the following effects:"
+            }
+          ],
+          "id": "p15-3",
+          "sourcePage": 15
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Foul Water. ",
+              "bold": true
+            },
+            {
+              "text": "Water sources within 1 mile of the lair are supernaturally fouled. Creatures other than the aboleth and its allies that drink such water must succeed on a DC 15 Constitution saving throw or have the Poisoned condition for 1 hour."
+            }
+          ],
+          "id": "p15-4",
+          "sourcePage": 15
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Psionic Projection. ",
+              "bold": true
+            },
+            {
+              "text": "While in its lair, the aboleth can cast Project Image, requiring no spell components and using Intelligence as the spellcasting ability (spell save DC 16). When casting the spell this way, the spell's range is 1 mile, and the aboleth can use its telepathy as if it were in the illusion's space."
+            }
+          ],
+          "id": "p15-5",
+          "sourcePage": 15
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "If the aboleth dies or moves its lair elsewhere, these effects end immediately."
+            }
+          ],
+          "id": "p15-6",
+          "sourcePage": 15
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Aboleth"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Large Aberration, Lawful Evil",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "17   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+7 (17)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "150 (20d10 + 40)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "10 ft., Swim 40 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "21",
+                  "+5",
+                  "+5"
+                ],
+                [
+                  "DEX",
+                  "9",
+                  "-1",
+                  "+3"
+                ],
+                [
+                  "CON",
+                  "15",
+                  "+2",
+                  "+6"
+                ],
+                [
+                  "INT",
+                  "18",
+                  "+4",
+                  "+8"
+                ],
+                [
+                  "WIS",
+                  "15",
+                  "+2",
+                  "+6"
+                ],
+                [
+                  "CHA",
+                  "18",
+                  "+4",
+                  "+4"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "History +12, Perception +10"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Darkvision 120 ft., Passive Perception 20"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Deep Speech; telepathy 120 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "10 (XP 5900, or 7200 in Lair · PB +4)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Amphibious. ",
+                  "bold": true
+                },
+                {
+                  "text": "The aboleth can breathe air and water."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Eldritch Restoration. ",
+                  "bold": true
+                },
+                {
+                  "text": "If destroyed, the aboleth gains a new body in 5d10 days, reviving with all its Hit Points in the Far Realm or another location chosen by the DM."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Legendary Resistance (3/Day, or 4/Day in Lair). ",
+                  "bold": true
+                },
+                {
+                  "text": "If the aboleth fails a saving throw, it can choose to succeed instead."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Mucus Cloud. ",
+                  "bold": true
+                },
+                {
+                  "text": "While underwater, the aboleth is surrounded by mucus. Constitution Saving Throw: DC 14, each creature in a 5-foot Emanation originating from the aboleth at the end of the aboleth's turn. Failure: The target is cursed. Until the curse ends, the target's skin becomes slimy, the target can breathe air and water, and it can't regain Hit Points unless it is underwater."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "While the cursed creature is outside a body of water, the creature takes 6 (1d12) Acid damage at the end of every 10 minutes unless moisture is applied to its skin before those minutes have passed."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Probing Telepathy. ",
+                  "bold": true
+                },
+                {
+                  "text": "If a creature the aboleth can see communicates telepathically with the aboleth, the aboleth learns the creature's greatest desires."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The aboleth makes two Tentacle attacks and uses either Consume Memories or Dominate Mind if available."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Tentacle. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +9, reach 15 ft. Hit: 12 (2d6 + 5) Bludgeoning damage. If the target is a Large or smaller creature, it has the Grappled condition (escape DC 14) from one of four tentacles."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Consume Memories. ",
+                  "bold": true
+                },
+                {
+                  "text": "Intelligence Saving Throw: DC 16, one creature within 30 feet that is Charmed or Grappled by the aboleth. Failure: 10 (3d6) Psychic damage. Success: Half damage. Success or Failure: The aboleth gains the target's memories if the target is a Humanoid and is reduced to 0 Hit Points by this action."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Dominate Mind (2/Day). ",
+                  "bold": true
+                },
+                {
+                  "text": "Wisdom Saving Throw: DC 16, one creature the aboleth can see within 30 feet. Failure: The target has the Charmed condition until the aboleth dies or is on a different plane of existence from the target. While Charmed, the target acts as an ally to the aboleth and is under its control while within 60 feet of it. In addition, the aboleth and the target can communicate telepathically with each other over any distance."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "The target repeats the save whenever it takes damage as well as after every 24 hours it spends at least 1 mile away from the aboleth, ending the effect on itself on a success."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Legendary Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Legendary Action Uses: ",
+                  "bold": true
+                },
+                {
+                  "text": "3 (4 in Lair). Immediately after another creature’s turn, the monster can expend a use to take one of the following actions. The monster regains all expended uses at the start of each of its turns."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Lash. ",
+                  "bold": true
+                },
+                {
+                  "text": "The aboleth makes one Tentacle attack."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Psychic Drain. ",
+                  "bold": true
+                },
+                {
+                  "text": "If the aboleth has at least one creature Charmed or Grappled, it uses Consume Memories and regains 5 (1d10) Hit Points."
+                }
+              ]
+            }
+          ],
+          "id": "p15-7",
+          "sourcePage": 15
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Аболет",
+              "link": "/bestiary/?q=Aboleth%20XMM#bestiary-aboleth-xmm"
+            }
+          ],
+          "id": "p15-8",
+          "sourcePage": 15
+        }
+      ]
+    },
+    {
+      "number": 16,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Air Elemental"
+            }
+          ],
+          "id": "p16-1",
+          "sourcePage": 16
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Primal Spirit of Wind and Storm",
+              "italic": true
+            }
+          ],
+          "id": "p16-2",
+          "sourcePage": 16
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Habitat: ",
+              "bold": true
+            },
+            {
+              "text": "Desert, Mountain, Planar (Elemental Plane of Air)"
+            }
+          ],
+          "id": "p16-3",
+          "sourcePage": 16
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Treasure: ",
+              "bold": true
+            },
+            {
+              "text": "None"
+            }
+          ],
+          "id": "p16-4",
+          "sourcePage": 16
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Energetic spirits from the Elemental Plane of Air, air elementals gather clouds and winds into ever-changing bodies with indistinct limbs and vague features. Beyond their home plane, these elementals might serve magic-users who conjure them, or they might congregate around nexuses of unbridled planar energy, such as wind-scoured mountain peaks or endless storms. In battle, air elementals batter enemies with powerful gusts or transform into whirlwinds to fling away foes."
+            }
+          ],
+          "id": "p16-5",
+          "sourcePage": 16
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Air elementals often have distinctive compositions. Roll on or choose a result from the Air Elemental Compositions table to inspire the elemental's appearance."
+            }
+          ],
+          "id": "p16-6",
+          "sourcePage": 16
+        },
+        {
+          "kind": "table",
+          "caption": "Air Elemental Compositions",
+          "headers": [
+            "1d6",
+            "The Air Elemental's Body Features..."
+          ],
+          "rows": [
+            [
+              "1",
+              "Cumulus or cirrus clouds."
+            ],
+            [
+              "2",
+              "A mixture of vibrantly colored gases."
+            ],
+            [
+              "3",
+              "A pungent, sour-looking miasma"
+            ],
+            [
+              "4",
+              "Shifting cloud clusters that resemble animals and simple shapes."
+            ],
+            [
+              "5",
+              "Sinister features obscured in a misty mass."
+            ],
+            [
+              "6",
+              "Swirling storm clouds."
+            ]
+          ],
+          "id": "p16-7",
+          "sourcePage": 16
+        },
+        {
+          "kind": "image",
+          "alt": "Air Elemental",
+          "src": "/images/books/mm-2025-en/art/016-1.webp",
+          "width": 900,
+          "height": 1018,
+          "zoom": true,
+          "caption": "Air Elemental — Chris Cold",
+          "id": "p16-8",
+          "sourcePage": 16
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Air Elemental"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Large Elemental, Neutral",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "15   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+5 (15)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "90 (12d10 + 24)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "10 ft., Fly 90 ft. (hover)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "14",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "DEX",
+                  "20",
+                  "+5",
+                  "+5"
+                ],
+                [
+                  "CON",
+                  "14",
+                  "+2",
+                  "+2"
+                ],
+                [
+                  "INT",
+                  "6",
+                  "-2",
+                  "-2"
+                ],
+                [
+                  "WIS",
+                  "10",
+                  "+0",
+                  "+0"
+                ],
+                [
+                  "CHA",
+                  "6",
+                  "-2",
+                  "-2"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Resistances ",
+                  "bold": true
+                },
+                {
+                  "text": "Bludgeoning, Lightning, Piercing, Slashing"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Immunities ",
+                  "bold": true
+                },
+                {
+                  "text": "Poison, Thunder; Exhaustion, Grappled, Paralyzed, Petrified, Poisoned, Prone, Restrained, Unconscious"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Darkvision 60 ft., Passive Perception 10"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "Primordial (Auran)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "5 (XP 1800 · PB +3)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Air Form. ",
+                  "bold": true
+                },
+                {
+                  "text": "The elemental can enter a creature's space and stop there. It can move through a space as narrow as 1 inch without expending extra movement to do so."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The elemental makes two Thunderous Slam attacks."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Thunderous Slam. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +8, reach 10 ft. Hit: 14 (2d8 + 5) Thunder damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Whirlwind (Recharge 4–6). ",
+                  "bold": true
+                },
+                {
+                  "text": "Strength Saving Throw: DC 13, one Medium or smaller creature in the elemental's space. Failure: 24 (4d10 + 2) Thunder damage, and the target is pushed up to 20 feet straight away from the elemental and has the Prone condition. Success: Half damage only."
+                }
+              ]
+            }
+          ],
+          "id": "p16-9",
+          "sourcePage": 16
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Элементаль воздуха",
+              "link": "/bestiary/?q=Air%20Elemental%20XMM#bestiary-air-elemental-xmm"
+            }
+          ],
+          "id": "p16-10",
+          "sourcePage": 16
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "What can withstand the storm's scream? The lightning's spear? The want of sweet breath? Air is the mightiest of elements—respect its power.",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "— Husam, Son of the Breezes, Ruler of Djinn"
+                }
+              ],
+              "style": "reference"
+            }
+          ],
+          "id": "p16-11",
+          "sourcePage": 16
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Animal Lord"
+            }
+          ],
+          "id": "p17-1",
+          "sourcePage": 17
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Immortal Regent of the Wild",
+              "italic": true
+            }
+          ],
+          "id": "p17-2",
+          "sourcePage": 17
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Habitat: ",
+              "bold": true
+            },
+            {
+              "text": "Planar (Beastlands)"
+            }
+          ],
+          "id": "p17-3",
+          "sourcePage": 17
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Treasure: ",
+              "bold": true
+            },
+            {
+              "text": "Relics"
+            }
+          ],
+          "id": "p17-4",
+          "sourcePage": 17
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Animal lords are the immortal spirits of legendary animals. They serve as the divine protectors of animals of their kind, and they appear as hybrids of humanoids and the animals they defend. They frequently change into giant, idealized versions of the animals they're associated with—albeit with glowing eyes. When contending with people, they sometimes appear as humanlike beings with subtle, animal-like features. No matter their appearance, animal lords exhibit the instincts and predilections of the animals they represent, tempered by their intellect and experience."
+            }
+          ],
+          "id": "p17-5",
+          "sourcePage": 17
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Most animal lords make their homes in the Beastlands, but they occasionally journey to the Feywild or other idyllic realms. They rarely travel to the Material Plane, making exceptions only when a world faces environmental disaster or droves of animals are otherwise in jeopardy."
+            }
+          ],
+          "id": "p17-6",
+          "sourcePage": 17
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Among the best-known animal lords are those that represent cats, hawks, lizards, and wolves, but animal lords exist for beasts of all types. Some animal lords even embody creatures that are rare or extinct on Material Plane worlds, like megafauna or dinosaurs. Using their divine might, animal lords can summon spectral animals, channel spiritual energy, and exhibit powers associated with one of three broad groups: foragers, hunters, or sages. These powers are tied to an animal lord's personality and traits associated with the creature it resembles. Roll on or choose results from the relevant Animal Lord Appearances table to inspire what creature an animal lord resembles."
+            }
+          ],
+          "id": "p17-7",
+          "sourcePage": 17
+        },
+        {
+          "kind": "table",
+          "caption": "Forager Animal Lord Appearances",
+          "headers": [
+            "1d10",
+            "Bestial Shape"
+          ],
+          "rows": [
+            [
+              "1",
+              "Bear"
+            ],
+            [
+              "2",
+              "Bee"
+            ],
+            [
+              "3",
+              "Bison"
+            ],
+            [
+              "4",
+              "Capybara"
+            ],
+            [
+              "5",
+              "Carp"
+            ],
+            [
+              "6",
+              "Rabbit"
+            ],
+            [
+              "7",
+              "Rooster"
+            ],
+            [
+              "8",
+              "Sloth"
+            ],
+            [
+              "9",
+              "Stag"
+            ],
+            [
+              "10",
+              "Vulture"
+            ]
+          ],
+          "id": "p17-8",
+          "sourcePage": 17
+        },
+        {
+          "kind": "table",
+          "caption": "Hunter Animal Lord Appearances",
+          "headers": [
+            "1d10",
+            "Bestial Shape"
+          ],
+          "rows": [
+            [
+              "1",
+              "Alligator"
+            ],
+            [
+              "2",
+              "Badger"
+            ],
+            [
+              "3",
+              "Bat"
+            ],
+            [
+              "4",
+              "Cat"
+            ],
+            [
+              "5",
+              "Hawk"
+            ],
+            [
+              "6",
+              "Mongoose"
+            ],
+            [
+              "7",
+              "Praying mantis"
+            ],
+            [
+              "8",
+              "Shark"
+            ],
+            [
+              "9",
+              "Snake"
+            ],
+            [
+              "10",
+              "Wolf"
+            ]
+          ],
+          "id": "p17-9",
+          "sourcePage": 17
+        },
+        {
+          "kind": "image",
+          "alt": "Animal Lord",
+          "src": "/images/books/mm-2025-en/art/017-1.webp",
+          "width": 654,
+          "height": 1360,
+          "zoom": true,
+          "caption": "Animal Lord — Valera Lutfullina",
+          "id": "p17-10",
+          "sourcePage": 17
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "While I don't deny the compliment, I assure you, I'm more akin to a god than a \"pretty kitty.\"",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "— Brother of Shadows, Cat Lord"
+                }
+              ],
+              "style": "reference"
+            }
+          ],
+          "id": "p17-11",
+          "sourcePage": 17
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "blocks": [
+        {
+          "kind": "table",
+          "caption": "Sage Animal Lord Appearances",
+          "headers": [
+            "1d10",
+            "Bestial Shape"
+          ],
+          "rows": [
+            [
+              "1",
+              "Coyote"
+            ],
+            [
+              "2",
+              "Crow"
+            ],
+            [
+              "3",
+              "Elephant"
+            ],
+            [
+              "4",
+              "Lizard"
+            ],
+            [
+              "5",
+              "Mouse"
+            ],
+            [
+              "6",
+              "Owl"
+            ],
+            [
+              "7",
+              "Salmon"
+            ],
+            [
+              "8",
+              "Spider"
+            ],
+            [
+              "9",
+              "Turtle"
+            ],
+            [
+              "10",
+              "Whale"
+            ]
+          ],
+          "id": "p18-1",
+          "sourcePage": 18
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "heading",
+              "level": 3,
+              "spans": [
+                {
+                  "text": "Animal Lord"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Medium Celestial, Neutral",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "style": "attribute",
+              "spans": [
+                {
+                  "text": "AC ",
+                  "bold": true
+                },
+                {
+                  "text": "19   ·   "
+                },
+                {
+                  "text": "Initiative ",
+                  "bold": true
+                },
+                {
+                  "text": "+19 (29)"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "HP ",
+                  "bold": true
+                },
+                {
+                  "text": "323 (34d8 + 170)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Speed ",
+                  "bold": true
+                },
+                {
+                  "text": "60 ft., Fly 60 ft. (hover), Swim 60 ft."
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "table",
+              "caption": "Ability Scores",
+              "headers": [
+                "Ability",
+                "Score",
+                "Mod",
+                "Save"
+              ],
+              "rows": [
+                [
+                  "STR",
+                  "24",
+                  "+7",
+                  "+7"
+                ],
+                [
+                  "DEX",
+                  "25",
+                  "+7",
+                  "+7"
+                ],
+                [
+                  "CON",
+                  "20",
+                  "+5",
+                  "+11"
+                ],
+                [
+                  "INT",
+                  "19",
+                  "+4",
+                  "+4"
+                ],
+                [
+                  "WIS",
+                  "23",
+                  "+6",
+                  "+12"
+                ],
+                [
+                  "CHA",
+                  "22",
+                  "+6",
+                  "+6"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Skills ",
+                  "bold": true
+                },
+                {
+                  "text": "Acrobatics +13, Athletics +13, Perception +18, Stealth +13"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Resistances ",
+                  "bold": true
+                },
+                {
+                  "text": "Cold, Fire, Necrotic, Psychic, Radiant"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Immunities ",
+                  "bold": true
+                },
+                {
+                  "text": "Charmed, Frightened, Stunned"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Senses ",
+                  "bold": true
+                },
+                {
+                  "text": "Truesight 120 ft., Passive Perception 28"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Languages ",
+                  "bold": true
+                },
+                {
+                  "text": "all"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "CR ",
+                  "bold": true
+                },
+                {
+                  "text": "20 (XP 25000 · PB +6)"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Traits"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Animal Lordship. ",
+                  "bold": true
+                },
+                {
+                  "text": "An animal lord represents a Forager, Hunter, or Sage (DM's choice), which determines certain traits in this stat block."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Legendary Resistance (4/Day). ",
+                  "bold": true
+                },
+                {
+                  "text": "If the animal lord fails a saving throw, it can choose to succeed instead."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Lordly Presence. ",
+                  "bold": true
+                },
+                {
+                  "text": "Wisdom Saving Throw: DC 20, any enemy that starts its turn in a 30-foot Emanation originating from the animal lord. Failure: The target suffers one of the following effects:"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Captivated (Forager Only) The target has the Charmed condition until the end of its next turn. While Charmed, the target has the Incapacitated condition."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Fearful (Hunter Only) The target has the Frightened condition until the end of its next turn."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Mired (Sage Only) The target takes 10 (3d6) Psychic damage, and the target is magically bewildered until the end of its next turn. While bewildered, the target subtracts 1d4 from its saving throws."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Magic Resistance. ",
+                  "bold": true
+                },
+                {
+                  "text": "The animal lord has Advantage on saving throws against spells and other magical effects."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Multiattack. ",
+                  "bold": true
+                },
+                {
+                  "text": "The animal lord makes two attacks, using Rend or Radiant Ray in any combination, and uses Animal Spirit."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Rend. ",
+                  "bold": true
+                },
+                {
+                  "text": "Melee Attack Roll: +13, reach 5 ft. Hit: 14 (2d6 + 7) Slashing damage plus 7 (2d6) Force damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Radiant Ray. ",
+                  "bold": true
+                },
+                {
+                  "text": "Ranged Attack Roll: +12, range 120 ft. Hit: 20 (4d6 + 6) Radiant damage."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Animal Spirit. ",
+                  "bold": true
+                },
+                {
+                  "text": "The animal lord conjures an animal spirit that strikes at a creature and then disappears. Dexterity Saving Throw: DC 20, one creature the animal lord can see within 120 feet. Failure: 28 (4d10 + 6) Radiant damage. Success: Half damage. Success or Failure: One of the following effects occurs:"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Fortify (Forager Only) The animal lord gains 20 Temporary Hit Points."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Marked as Prey (Hunter Only) The animal lord has Advantage on attack rolls against the target until the start of the animal lord's next turn."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Pesky Swarm (Sage Only) The target has Disadvantage on attack rolls and ability checks until the end of its next turn."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Spellcasting. ",
+                  "bold": true
+                },
+                {
+                  "text": "The animal lord casts one of the following spells, requiring no Material components and using Wisdom as the spellcasting ability (spell save DC 20):"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "At Will: ",
+                  "bold": true
+                },
+                {
+                  "text": "Animal Friendship, Animal Messenger, Speak with Animals"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "2/Day Each: ",
+                  "bold": true
+                },
+                {
+                  "text": "Awaken, Greater Restoration"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "1/Day Each: ",
+                  "bold": true
+                },
+                {
+                  "text": "Animal Shapes, Sunburst"
+                }
+              ],
+              "style": "attribute"
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Bonus Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Shape-Shift. ",
+                  "bold": true
+                },
+                {
+                  "text": "The animal lord shape-shifts into a Huge or smaller version of the animal it represents or a Medium or Small Humanoid, or it returns to its true form. Its game statistics, other than its size, are the same in each form. Any equipment it is wearing or carrying isn't transformed."
+                }
+              ]
+            },
+            {
+              "kind": "heading",
+              "level": 4,
+              "spans": [
+                {
+                  "text": "Legendary Actions"
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Legendary Action Uses: ",
+                  "bold": true
+                },
+                {
+                  "text": "3. Immediately after another creature’s turn, the monster can expend a use to take one of the following actions. The monster regains all expended uses at the start of each of its turns."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Feral Strike. ",
+                  "bold": true
+                },
+                {
+                  "text": "The animal lord moves up to its Speed without provoking Opportunity Attacks, and it makes one Rend attack."
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "Radiant Strike. ",
+                  "bold": true
+                },
+                {
+                  "text": "The animal lord makes one Radiant Ray attack."
+                }
+              ]
+            }
+          ],
+          "id": "p18-2",
+          "sourcePage": 18
+        },
+        {
+          "kind": "paragraph",
+          "style": "reference",
+          "spans": [
+            {
+              "text": "Открыть в бестиарии · Владыка зверей",
+              "link": "/bestiary/?q=Animal%20Lord%20XMM#bestiary-animal-lord-xmm"
+            }
+          ],
+          "id": "p18-3",
+          "sourcePage": 18
+        },
+        {
+          "kind": "callout",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "You call yourself hunter, but your fear makes you smell like prey.",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "spans": [
+                {
+                  "text": "— Wind and Moon, Wolf Lord"
+                }
+              ],
+              "style": "reference"
+            }
+          ],
+          "id": "p18-4",
+          "sourcePage": 18
+        }
+      ]
+    }
+  ]
+}

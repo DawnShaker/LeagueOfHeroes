@@ -1,0 +1,395 @@
+---
+import TestAccountLayout from '../../../../../layouts/TestAccountLayout.astro';
+import { families, profiles, commonDependencies, doseGuide } from '../../../../../data/substances/dose';
+import { editionKeys, editionLabels, systemOf } from '../../../../../data/substances/history';
+import { addiction } from '../../../../../data/substances/rules2024';
+
+const groups = [...new Set(profiles.map(item => item.group))].sort((a,b) => a.localeCompare(b,'ru'));
+const systems = [
+  { key: 'dnd', label: 'Настольная D&D' },
+  { key: 'other', label: 'Другие источники' },
+];
+const lists = [
+  {id:'rated',title:'Вещества, вызывающие зависимость', addictive:true},
+  {id:'none',title:'Другие вещества', addictive:false},
+];
+const count = (key: string) => families.filter(item =>
+  item.versions.some(v => key === v.edition || key === systemOf(v.edition))
+).length;
+---
+
+<TestAccountLayout title="Вещества и наркотики — мастерская панель League of Heroes">
+  <p id="access" role="status">Проверяем доступ к мастерской…</p>
+  <section id="substances" aria-labelledby="substances-title" hidden>
+    <a href="/test/cabinet/master/">← Мастерская панель</a>
+    <header>
+      <h1 id="substances-title">Вещества и наркотики</h1>
+      <p>Сначала показаны вещества с зависимостью, затем прочие игровые эффекты. Если у вещества несколько изданий, выберите нужное в карточке. От выбора зависит раздел.</p>
+    </header>
+
+    <details id="common" class="guide">
+      <summary>Распространённые зависимости · быстрая памятка</summary>
+      <p><strong>Игровые правила Лиги по шкале №154.</strong> Используйте один профиль, когда у вещества нет собственного правила зависимости. Не добавляйте его к броску из карточки.</p>
+      <p>Пока зависимости нет, при указанном условии совершите спасбросок Телосложения. Успех предотвращает зависимость, провал запускает насыщение. Каждая новая доза при зависимости возобновляет насыщение и сбрасывает серию успехов без повторного броска на возникновение.</p>
+      <ul class="quick">
+        {commonDependencies.map(({name,trigger,rank})=>{
+          const a=addiction[rank];
+          return <li>
+            <h3>{name} · {a.name}</h3>
+            <p>{trigger} — Сл {a.dc}.</p>
+            <p>Насыщение — {a.days} сут.</p>
+            <p>Ломка — Сл {a.dc+2}. При провале {a.loss}.</p>
+          </li>;
+        })}
+      </ul>
+      <p>{doseGuide.withdrawal}</p>
+      <p>{doseGuide.escalation}</p>
+      <p>{doseGuide.treatment}</p>
+    </details>
+    <details id="scale" class="guide">
+      <summary>Как разыграть дозу и вести зависимость №154</summary>
+      <p>Правила Лиги для 5.5. Используйте одну версию целиком. Если старая книга не указывает действие, применяйте вещество действием «Использование». Сцена из 4e длится 5 минут или до начала отдыха, если он начнётся раньше. Цены взяты из книг.</p>
+      <ol>
+        <li>{doseGuide.start}</li>
+        <li>{doseGuide.timing}</li>
+        <li>{doseGuide.separate}</li>
+        <li>{doseGuide.course}</li>
+      </ol>
+      <h3>Шкала зависимости №154</h3>
+      <p>{doseGuide.escalation} После повышения сразу используйте новую Сл и потери. Новый срок насыщения берите со следующей дозы.</p>
+      <ul class="scale">
+        {addiction.map(a=><li><strong>{a.name}</strong> · приём Сл {a.dc} · насыщение {a.days} сут. · ломка Сл {a.dc+2} · {a.loss}</li>)}
+      </ul>
+      <p>{doseGuide.withdrawal}</p>
+      <p>{doseGuide.losses}</p>
+      <p>{doseGuide.treatment}</p>
+      <p><a href="/test/cabinet/master/diseases/?disease=disease-154">Зависимость в справочнике болезней</a></p>
+      <p>В основе подборки — <a href="https://dnd.su/articles/inventory/149-drugs-and-substances/">статья dnd.su</a> и <a href="https://www.realmshelps.net/stores/drugs.shtml">указатель Realms Helps</a>. В конце каждой версии приведена сводка по источнику для сравнения.</p>
+    </details>
+    <search>
+    <form id="filters" aria-label="Поиск по веществам">
+      <div>
+        <label for="query">Поиск</label>
+        <input type="search" id="query" name="query" placeholder="Название, эффект или книга" />
+      </div>
+      <div>
+        <label for="edition">Редакция источника</label>
+        <select id="edition" name="edition">
+          <option value="">Все редакции</option>
+          {systems.filter(system=>count(system.key)>0).map(system => (
+            <optgroup label={system.label}>
+              <option value={system.key}>{system.label} · {count(system.key)}</option>
+              {editionKeys.filter(key => systemOf(key) === system.key && count(key)>0).map(key =>
+                <option value={key}>{editionLabels[key]} · {count(key)}</option>
+              )}
+            </optgroup>
+          ))}
+        </select>
+      </div>
+      <div>
+        <label for="group">Действие</label>
+        <select id="group" name="group">
+          <option value="">Все эффекты</option>
+          {groups.map(group => <option>{group}</option>)}
+        </select>
+      </div>
+      <div>
+        <label for="dependence">Зависимость</label>
+        <select id="dependence" name="dependence">
+          <option value="">Любая</option>
+          <option value="rated">С зависимостью</option>
+          <option value="none">Без механики зависимости</option>
+        </select>
+      </div>
+      <button type="button">Сбросить</button>
+    </form>
+    </search>
+    <p id="matches" role="status"></p>
+    {lists.map(list=><section class="entries" id={'list-'+list.id} aria-labelledby={'title-'+list.id}>
+      <h2 id={'title-'+list.id}>{list.title} <span></span></h2>
+      {families.filter(item=>item.versions[0].addictive===list.addictive).map(item => (
+        <details id={item.id}>
+          <summary>
+            <span class="name"><strong>{item.name}</strong><small lang="en">{item.english}</small></span>
+            <span class="summary">{item.versions[0].summary}</span>
+            <span class="edition"></span>
+            <span class="price"></span>
+          </summary>
+          {item.versions.length>1 && <div class="edition-choice">
+            <label for={'edition-'+item.id}>Издание и вариант</label>
+            <select id={'edition-'+item.id} data-choice>
+              {item.versions.map((v,i)=><option value={i}>{editionLabels[v.edition]} · {v.variant ? v.variant+' · ' : ''}{v.title}</option>)}
+            </select>
+          </div>}
+          <div class="body">
+            {item.versions.map((v,i) => (
+              <section hidden={i!==0} data-edition={v.edition} data-system={systemOf(v.edition)} data-label={editionLabels[v.edition]}
+                data-group={v.group} data-dependence={v.addictive?'rated':'none'} data-number={v.number}>
+                <h3>{editionLabels[v.edition]}{v.variant && ' · ' + v.variant} · Правила Лиги 5.5</h3>
+                <p class="meta">{v.group} · {v.badge} · <span>{v.price ?? 'Цена не указана'}</span></p>
+                <strong data-blurb hidden>{v.summary}</strong>
+                <dl class="rules">
+                  {v.rows.map(row=><div><dt>{row.label}</dt><dd>{row.text}</dd></div>)}
+                </dl>
+                {v.courses.length>0 && <a data-scale href="#scale">Шкала №154 и восстановление характеристик</a>}
+                <details class="original">
+                  <summary>По источнику · {editionLabels[v.edition]}</summary>
+                  <p>{v.effect}</p><p>{v.risk}</p>
+                  {v.save && <p>Проверка · {v.save}</p>}
+                  <p>Зависимость · {v.dependence ?? 'не указана'}</p>
+                  {v.rule.checks.length>0 && <div class="calibration">
+                    {v.rule.checks.map(check=><p>{check.purpose} · Сл {check.source} → {check.dc} при переходе от бонуса +{check.bonus} к +5</p>)}
+                  </div>}
+                </details>
+                <footer>{v.url ? <a href={v.url}>{v.title}</a> : v.title}</footer>
+              </section>
+            ))}
+
+          </div>
+          <a class="permalink" href={'#' + item.id}>Ссылка на карточку</a>
+        </details>
+      ))}
+    </section>)}
+  </section>
+</TestAccountLayout>
+
+<script>
+  import { masterCatalogUser } from '../../../../../components/testAccount/masterCatalogAccess';
+  import { testAccountSupabase } from '../../../../../utils/testAccount';
+
+  const root = document.querySelector<HTMLElement>('#substances')!;
+  const status = document.querySelector<HTMLElement>('#access')!;
+  const deny = (message: string) => {
+    root.hidden = true;
+    status.textContent = message;
+    status.hidden = false;
+  };
+
+  async function initialize() {
+    const userId = await masterCatalogUser(deny);
+    if (!userId) return;
+    testAccountSupabase?.auth.onAuthStateChange((event, session) => {
+      if (event === 'SIGNED_OUT' || (session && session.user.id !== userId)) {
+        deny('Сессия завершена. Войдите снова.');
+      }
+    });
+    const form = root.querySelector<HTMLFormElement>('#filters')!;
+    const query = form.querySelector<HTMLInputElement>('#query')!;
+    const edition = form.querySelector<HTMLSelectElement>('#edition')!;
+    const group = form.querySelector<HTMLSelectElement>('#group')!;
+    const dependence = form.querySelector<HTMLSelectElement>('#dependence')!;
+    const matches = root.querySelector<HTMLElement>('#matches')!;
+    const normalize = (value: string) => value.toLowerCase().replaceAll('ё','е').replace(/[’']/g,'').replace(/\s+/g,' ').trim();
+    const rated=root.querySelector<HTMLElement>('#list-rated')!;
+    const other=root.querySelector<HTMLElement>('#list-none')!;
+    const scale=root.querySelector<HTMLDetailsElement>('#scale')!;
+    root.querySelectorAll('[data-scale]').forEach(link=>link.addEventListener('click',()=>{scale.open=true;}));
+    const entries = Array.from(root.querySelectorAll<HTMLDetailsElement>('.entries > details'), card => {
+      const name = Array.from(card.querySelectorAll('.name > *'), el => el.textContent).join(' ');
+      const choice = card.querySelector<HTMLSelectElement>('[data-choice]');
+      const options = Array.from(choice?.options ?? []);
+      const versions = Array.from(card.querySelectorAll<HTMLElement>('[data-edition]'), (element, index) => ({
+        element, index,
+        words: normalize([name, element.textContent].join(' '))
+          .split(/[^\p{L}\p{N}.]+/u),
+        summary: element.querySelector('[data-blurb]')!.textContent!,
+        price: element.querySelector('.meta span')!.textContent!,
+      }));
+      return {
+        card, versions, choice, options, name,
+        summary: card.querySelector('.summary')!,
+        editionLabel: card.querySelector('.edition')!,
+        price: card.querySelector('.price')!,
+      };
+    });
+    entries.sort((a,b)=>a.name.localeCompare(b.name,'ru'));
+    function filter(changed?: HTMLSelectElement) {
+      // Поиск по началу слова отличает «сок» от окончания слова «спасбросок».
+      const terms = normalize(query.value).split(/[^\p{L}\p{N}.]+/u).filter(Boolean);
+      let cards = 0;
+      let found = 0;
+      let affected = 0;
+      for (const [position,entry] of entries.entries()) {
+        const visible = entry.versions.filter(({ element, words }) => {
+          const data = element.dataset;
+          const match = (!edition.value || edition.value === data.edition || edition.value === data.system)
+            && (!group.value || group.value === data.group)
+            && (!dependence.value || dependence.value === data.dependence)
+
+            && terms.every(term => words.some(word => word.startsWith(term)));
+          element.hidden = true;
+          return match;
+        });
+        entry.card.hidden = !visible.length;
+        if (!visible.length) continue;
+        cards++;
+        found += visible.length;
+        const select = entry.choice;
+        const active = select && changed ? visible.find(v=>v.index===Number(select.value)) ?? visible[0] : visible[0];
+        if (select) {
+          if(!changed) select.replaceChildren(...visible.map(v=>entry.options[v.index]));
+          select.value = String(active.index);
+        }
+        active.element.hidden = false;
+        const target=active.element.dataset.dependence==='rated'?rated:other;
+        if(target===rated) affected++;
+        if(entry.card.parentElement!==target){
+          const next=entries.slice(position+1).find(it=>it.card.parentElement===target);
+          target.insertBefore(entry.card,next?.card??null);
+          if(select && select===changed){
+            target.hidden=false;
+            select.focus({preventScroll:true});
+            entry.card.scrollIntoView({block:'start'});
+          }
+        }
+        const link=entry.card.querySelector<HTMLAnchorElement>('.permalink')!;
+        link.href = '#' + entry.card.id + (entry.versions.length>1 ? '~' + active.element.dataset.number : '');
+        entry.summary.textContent = active.summary;
+        entry.price.textContent = active.price;
+        entry.editionLabel.textContent = active.element.dataset.label + (visible.length>1 ? ' · '+visible.length+' верс.' : '');
+      }
+      rated.hidden=!affected;
+      other.hidden=cards===affected;
+      rated.querySelector('h2 span')!.textContent='· '+affected;
+      other.querySelector('h2 span')!.textContent='· '+(cards-affected);
+      matches.textContent = cards ? 'Карточек ' + cards + ' из ' + entries.length + ' · версий ' + found
+        : 'Ничего не найдено. Измените запрос или сбросьте фильтры.';
+    }
+    function resetFilters() {
+      form.reset();
+      filter();
+    }
+    function openLinkedCard() {
+      const [id, value] = location.hash.slice(1).split('~');
+      if(id==='scale') { scale.open=true; scale.scrollIntoView({block:'start'}); return; }
+      const entry = entries.find(({ card }) => card.id === id);
+      if (!entry) return;
+      const choice = entry.choice;
+      const index=value===undefined?0:entry.versions.findIndex(v=>v.element.dataset.number===value);
+      if(index===-1){
+        matches.textContent='Эта версия исключена из игрового списка. Выберите другое издание.';
+        matches.scrollIntoView({block:'center'});
+        return;
+      }
+      if(entry.card.hidden || (choice && !Array.from(choice.options).some(o=>o.value===String(index)))) resetFilters();
+      if(choice){
+        choice.value=String(index);
+        filter(choice);
+      }
+      entry.card.open = true;
+      entry.card.scrollIntoView({ block: 'start' });
+    }
+    form.addEventListener('submit', event => event.preventDefault());
+    form.addEventListener('input', () => filter());
+    for(const entry of entries) entry.choice?.addEventListener('change',()=>filter(entry.choice ?? undefined));
+    form.querySelector('button')!.addEventListener('click', resetFilters);
+    window.addEventListener('hashchange', openLinkedCard);
+    status.hidden = true;
+    root.hidden = false;
+    filter();
+    openLinkedCard();
+  }
+  void initialize().catch(() => deny('Не удалось открыть справочник. Обновите страницу или войдите снова.'));
+</script>
+
+<style>
+  #substances { line-height: 1.55; overflow-wrap: anywhere; }
+  a, h2, .edition, .guide summary { color: var(--account-gold); }
+  a { font-size: .9rem; text-underline-offset: .2em; }
+  h1 { margin-block: 1rem .4rem; font: 600 clamp(2rem, 4vw, 3.4rem)/1.12 Georgia, serif; }
+  h2 { margin-block: 0 .35rem; font-size: 1rem; }
+  p { margin-block: 0 1rem; }
+  small, footer, header p, #matches, label, .summary { color: var(--account-muted); }
+  .guide { max-inline-size: none; scroll-margin-top: 6rem; }
+  .guide :is(p, ol, .scale) { max-inline-size: 80ch; }
+  .guide :is(ol, .scale) { padding-inline-start: 1.25rem; }
+  .guide li { margin-block-end: .45rem; }
+  .quick { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: .8rem; list-style: none; padding: 0; }
+  .quick li { padding: 1rem; border-radius: .7rem; border: 1px solid var(--account-border); background: var(--account-panel); }
+  .guide .quick p { margin: 0; }
+  .quick h3, dt, .original summary { color: var(--account-gold); }
+  .entries h2 { font: 600 1.5rem/1.2 Georgia, serif; margin-block: 1.5rem .9rem; }
+  .rules > div { display: grid; grid-template-columns: minmax(9rem, 1fr) 4fr; gap: 1rem; border-block-start: 1px solid var(--account-border); padding-block: .65rem; }
+  dt { font-weight: 600; }
+  dd { max-inline-size: 78ch; margin: 0; }
+  .original[open] summary { margin-block-end: .6rem; }
+  @media (max-width: 45rem) {
+    .rules > div { grid-template-columns: 1fr; gap: .3rem; }
+    .body section:not([hidden]) { border: 0; padding: 0; }
+  }
+
+  .guide summary { font-weight: 600; margin-block-end: .8rem; }
+  summary, button, select { cursor: pointer; }
+  form {
+    display: grid; gap: 1rem; align-items: end;
+    grid-template-columns: minmax(0, 1.8fr) minmax(0, 1.45fr) repeat(2, minmax(0, 1fr)) auto;
+    padding-block-start: 1.25rem; margin-block-start: 1.25rem;
+    border-block-start: 1px solid var(--account-border);
+  }
+  label { display: block; font-size: .85rem; margin-block-end: .4rem; }
+  input, select, button {
+    inline-size: 100%; min-inline-size: 0; min-block-size: 2.8rem;
+    padding-inline: .7rem; border: 1px solid var(--account-border); border-radius: .5rem;
+    background: var(--account-panel); color: var(--account-text); font: inherit;
+  }
+  button { color: var(--account-gold); }
+  :is(a, button, summary, input, select):focus-visible { outline: 2px solid var(--account-gold); outline-offset: 3px; }
+  #matches { margin-block: 1.4rem .7rem; font-size: .9rem; }
+  .entries > details {
+    scroll-margin-block-start: 6rem; background: var(--account-panel);
+    border: 1px solid var(--account-border); border-radius: .7rem; margin-block-end: .55rem;
+  }
+  .entries > details[open], button:hover { border-color: var(--account-gold); }
+  .entries > details > summary {
+    display: grid; align-items: center; gap: 1rem; padding: 1rem 1.25rem;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr) 10rem 8rem 1rem;
+    list-style: none; border-radius: inherit;
+  }
+  .entries > details > summary::-webkit-details-marker { display: none; }
+  .entries > details > summary::after {
+    content: ''; inline-size: .5rem; block-size: .5rem; justify-self: center;
+    border: solid var(--account-gold); border-width: 0 2px 2px 0; transform: rotate(45deg);
+  }
+  .entries > details[open] > summary::after { transform: rotate(225deg); }
+  .entries > details > summary:hover { background: var(--account-field); }
+  .name strong, small { display: block; }
+  .name strong { font: 600 1.17rem/1.3 Georgia, serif; }
+  small, footer { font-size: .83rem; margin-block-start: .2rem; }
+  .edition, .price, .summary { font-size: .93rem; }
+  .price { text-align: end; }
+  .body {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr));
+    gap: 1.2rem; margin-inline: 1.25rem; padding-block-start: 1rem;
+    border-block-start: 1px solid var(--account-border);
+  }
+  .body p { max-inline-size: 76ch; margin-block-end: .6rem; }
+  .meta { color: var(--account-muted); font-size: .87rem; }
+  .body section { min-inline-size: 0; }
+  @media (min-width: 45.01rem) { .body section:not([hidden]) { border-inline-start: 2px solid var(--account-border); padding-inline-start: 1rem; } }
+  .edition-choice { margin: .25rem 1.25rem 1rem; max-inline-size: 70ch; }
+  .edition-choice select { display: block; width: 100%; max-width: 100%; min-width: 0; text-overflow: ellipsis; }
+  #substances select { max-width: 100%; }
+  #substances form > div { min-width: 0; }
+  .original { padding: 1rem; margin-block: 1rem; border-radius: .5rem; background: var(--account-field); }
+  h3 { font-size: 1rem; margin: 0 0 .6rem; }
+  .calibration { color: var(--account-muted); font-size: .88rem; }
+  .entries > details[hidden], .body section[hidden] { display:none; }
+  .permalink { display: inline-block; margin: 1rem 1.25rem; }
+  @media (max-width: 76rem) {
+    form { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    form div:first-child { grid-column: 1 / -1; }
+    .entries > details > summary { grid-template-columns: 1fr auto 1rem; gap: .5rem; }
+    .summary { grid-row: 2; grid-column: 1 / -1; }
+    .price { grid-row: 3; text-align: start; }
+    .edition { grid-column: 2; }
+    .entries > details > summary::after { grid-row: 1; grid-column: 3; }
+  }
+  @media (max-width: 36rem) {
+    form { grid-template-columns: minmax(0, 1fr); gap: .65rem; }
+    .entries > details > summary { padding: .9rem; }
+    .body { margin-inline: .9rem; }
+    .name { grid-column: 1 / 3; }
+    .edition { grid-row: 4; grid-column: 1 / -1; }
+    .price { grid-column: 1 / -1; }
+  }
+</style>

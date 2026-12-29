@@ -23,7 +23,7 @@ import '../../styles/books.css';
             <span>D&D {book.edition}</span>
           </a>
           <div class="books-card-body">
-            <p class="books-eyebrow">Русский язык · {book.coverageLabel || (book.status === 'partial' ? 'Первые разделы' : 'Полная книга')}</p>
+            <p class="books-eyebrow">{book.language === 'en' ? 'Английский язык' : 'Русский язык'} · {book.coverageLabel || (book.status === 'partial' ? 'Первые разделы' : 'Полная книга')}</p>
             <h2><a href={`/books/${book.id}/`}>{book.title}</a></h2>
             <p>{book.description}</p>
             <a class="book-primary-link" href={`/books/${book.id}/`}>Открыть книгу →</a>

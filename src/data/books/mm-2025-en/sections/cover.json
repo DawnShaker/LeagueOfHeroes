@@ -1,0 +1,59 @@
+{
+  "id": "cover",
+  "title": "Обложка и форзац",
+  "description": "",
+  "sourcePages": [
+    1,
+    2,
+    3
+  ],
+  "group": "Обложка и содержание",
+  "bookId": "mm-2025-en",
+  "pages": [
+    {
+      "number": 1,
+      "blocks": [
+        {
+          "kind": "image",
+          "alt": "Обложка · Monster Manual",
+          "src": "/images/books/mm-2025-en/art/001-1.webp",
+          "width": 990,
+          "height": 1360,
+          "zoom": true,
+          "id": "p1-1",
+          "sourcePage": 1
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "blocks": [
+        {
+          "kind": "image",
+          "alt": "Передний форзац I · Monster Manual",
+          "src": "/images/books/mm-2025-en/art/002-1.webp",
+          "width": 1020,
+          "height": 1360,
+          "zoom": true,
+          "id": "p2-1",
+          "sourcePage": 2
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "blocks": [
+        {
+          "kind": "image",
+          "alt": "Передний форзац II · Monster Manual",
+          "src": "/images/books/mm-2025-en/art/003-1.webp",
+          "width": 1000,
+          "height": 1360,
+          "zoom": true,
+          "id": "p3-1",
+          "sourcePage": 3
+        }
+      ]
+    }
+  ]
+}

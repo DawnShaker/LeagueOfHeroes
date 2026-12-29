@@ -13,15 +13,6 @@
       "number": 180,
       "blocks": [
         {
-          "kind": "image",
-          "src": "/images/books/phb-2014-ru/page-180-8d584896ee.webp",
-          "alt": "Иллюстрация к разделу «Глава 7. Использование характеристик · часть 2».",
-          "width": 566,
-          "height": 1400,
-          "id": "p180-1",
-          "sourcePage": 180
-        },
-        {
           "kind": "paragraph",
           "spans": [
             {
@@ -29,6 +20,15 @@
             }
           ],
           "id": "p180-2",
+          "sourcePage": 180
+        },
+        {
+          "kind": "image",
+          "src": "/images/books/phb-2014-ru/page-180-8d584896ee.webp",
+          "alt": "Иллюстрация к разделу «Глава 7. Использование характеристик · часть 2».",
+          "width": 566,
+          "height": 1400,
+          "id": "p180-1",
           "sourcePage": 180
         },
         {

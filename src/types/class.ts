@@ -82,7 +82,8 @@ export interface Class {
   levels: ClassLevel[];
   features: ClassFeature[];
   multiclass?: {
-    /** Список пунктов (bullets) описывающих особенности при мультиклассе в этот класс */
+    /** Первый пункт задаёт требования, следующие — начальные владения. */
     bullets: string[];
+    skill?: 'any' | 'class';
   };
 }

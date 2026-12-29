@@ -895,15 +895,6 @@
       "number": 50,
       "blocks": [
         {
-          "kind": "image",
-          "src": "/images/books/phb-2014-ru/page-50-0ec8a210ee.webp",
-          "alt": "Иллюстрация к разделу «Варвар».",
-          "width": 1024,
-          "height": 1334,
-          "id": "p50-1",
-          "sourcePage": 50
-        },
-        {
           "kind": "paragraph",
           "spans": [
             {
@@ -911,6 +902,15 @@
             }
           ],
           "id": "p50-2",
+          "sourcePage": 50
+        },
+        {
+          "kind": "image",
+          "src": "/images/books/phb-2014-ru/page-50-0ec8a210ee.webp",
+          "alt": "Иллюстрация к разделу «Варвар».",
+          "width": 1024,
+          "height": 1334,
+          "id": "p50-1",
           "sourcePage": 50
         },
         {

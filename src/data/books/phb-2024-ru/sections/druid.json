@@ -28,8 +28,6 @@
           "alt": "Иллюстрация к разделу «Друид».",
           "width": 1014,
           "height": 1400,
-          "smallSrc": "/images/books/phb-2024-ru/page-88-67cce02969-640.webp",
-          "smallWidth": 640,
           "id": "p88-1",
           "sourcePage": 88
         },
@@ -59,20 +57,10 @@
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Художник: Художник: Alexander Mokhov"
+              "text": "Художник: Alexander Mokhov"
             }
           ],
           "id": "p88-4",
-          "sourcePage": 88
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Alexander Mokhov Оригинал"
-            }
-          ],
-          "id": "p88-5",
           "sourcePage": 88
         }
       ]
@@ -95,10 +83,14 @@
         {
           "kind": "table",
           "headers": [
-            "Основная характеристика",
-            "Мудрость"
+            "Параметр",
+            "Значение"
           ],
           "rows": [
+            [
+              "Основная характеристика",
+              "Мудрость"
+            ],
             [
               "Кость хитов",
               "к8 за каждый уровень друида"
@@ -443,40 +435,23 @@
         {
           "kind": "table",
           "headers": [
-            "Ур.",
+            "Уровень",
             "БМ",
             "Умения класса",
             "ДФ",
             "Заговоры",
             "Подг. Закл.",
-            "Ячейки заклинаний на уровень заклинаний",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
+            "1 ур.",
+            "2 ур.",
+            "3 ур.",
+            "4 ур.",
+            "5 ур.",
+            "6 ур.",
+            "7 ур.",
+            "8 ур.",
+            "9 ур."
           ],
           "rows": [
-            [
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "1",
-              "2",
-              "3",
-              "4",
-              "5",
-              "6",
-              "7",
-              "8",
-              "9"
-            ],
             [
               "1",
               "+2",
@@ -819,7 +794,8 @@
             ]
           ],
           "id": "p90-2",
-          "sourcePage": 90
+          "sourcePage": 90,
+          "caption": "Умения и ячейки заклинаний по уровням"
         },
         {
           "kind": "heading",
@@ -1408,30 +1384,9 @@
           "alt": "Иллюстрация к разделу «Друид».",
           "width": 1191,
           "height": 770,
-          "smallSrc": "/images/books/phb-2024-ru/page-92-f202213135-640.webp",
-          "smallWidth": 640,
           "id": "p92-1",
-          "sourcePage": 92
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Друид направляет силу природы своей магией Художник: Художник: Jessica Fong"
-            }
-          ],
-          "id": "p92-2",
-          "sourcePage": 92
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Jessica Fong Оригинал"
-            }
-          ],
-          "id": "p92-3",
-          "sourcePage": 92
+          "sourcePage": 92,
+          "caption": "Друид направляет силу природы своей магией Художник: Jessica Fong"
         },
         {
           "kind": "heading",
@@ -2711,20 +2666,22 @@
           "kind": "table",
           "headers": [
             "Тип земель",
-            "Сопр.",
-            "Тип земель",
             "Сопр."
           ],
           "rows": [
             [
               "Засушливая",
-              "Огненный",
+              "Огненный"
+            ],
+            [
+              "Арктическая",
+              "Холодный"
+            ],
+            [
               "Умеренная",
               "Электрический"
             ],
             [
-              "Арктическая",
-              "Холодный",
               "Тропическая",
               "Ядовитый"
             ]
@@ -2771,27 +2728,8 @@
           "width": 474,
           "height": 1400,
           "id": "p95-13",
-          "sourcePage": 95
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Подкласс Круг Земли Художник: Художник: Polar Engine"
-            }
-          ],
-          "id": "p95-14",
-          "sourcePage": 95
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Polar Engine Оригинал"
-            }
-          ],
-          "id": "p95-15",
-          "sourcePage": 95
+          "sourcePage": 95,
+          "caption": "Подкласс Круг Земли Художник: Polar Engine"
         }
       ]
     },
@@ -2805,27 +2743,8 @@
           "width": 505,
           "height": 1400,
           "id": "p96-1",
-          "sourcePage": 96
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Подкласс Круг Луны Художник: Художник: John Grello"
-            }
-          ],
-          "id": "p96-2",
-          "sourcePage": 96
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "John Grello Оригинал"
-            }
-          ],
-          "id": "p96-3",
-          "sourcePage": 96
+          "sourcePage": 96,
+          "caption": "Подкласс Круг Луны Художник: John Grello"
         },
         {
           "kind": "heading",
@@ -3371,27 +3290,8 @@
           "width": 520,
           "height": 1400,
           "id": "p97-19",
-          "sourcePage": 97
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Подкласс Круг Моря Художник: Художник: Riccardo Moscatello"
-            }
-          ],
-          "id": "p97-20",
-          "sourcePage": 97
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Riccardo Moscatello Оригинал"
-            }
-          ],
-          "id": "p97-21",
-          "sourcePage": 97
+          "sourcePage": 97,
+          "caption": "Подкласс Круг Моря Художник: Riccardo Moscatello"
         }
       ]
     },
@@ -3405,27 +3305,8 @@
           "width": 541,
           "height": 1400,
           "id": "p98-1",
-          "sourcePage": 98
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Подкласс Круг Звёзд Художник: Художник: Marcela Medeiros"
-            }
-          ],
-          "id": "p98-2",
-          "sourcePage": 98
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Marcela Medeiros Оригинал"
-            }
-          ],
-          "id": "p98-3",
-          "sourcePage": 98
+          "sourcePage": 98,
+          "caption": "Подкласс Круг Звёзд Художник: Marcela Medeiros"
         },
         {
           "kind": "heading",
@@ -3645,10 +3526,9 @@
           "alt": "Иллюстрация к разделу «Друид».",
           "width": 850,
           "height": 901,
-          "smallSrc": "/images/books/phb-2024-ru/page-99-cc610edf1d-640.webp",
-          "smallWidth": 640,
           "id": "p99-1",
-          "sourcePage": 99
+          "sourcePage": 99,
+          "caption": "Друид в форме волка воет на луну Художник: John Grello"
         },
         {
           "kind": "heading",
@@ -3708,36 +3588,6 @@
             }
           ],
           "id": "p99-6",
-          "sourcePage": 99
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Друид в форме волка воет на луну"
-            }
-          ],
-          "id": "p99-7",
-          "sourcePage": 99
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Художник: Художник: John Grello"
-            }
-          ],
-          "id": "p99-8",
-          "sourcePage": 99
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "John Grello Оригинал"
-            }
-          ],
-          "id": "p99-9",
           "sourcePage": 99
         },
         {

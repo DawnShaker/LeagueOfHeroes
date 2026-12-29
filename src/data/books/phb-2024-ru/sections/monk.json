@@ -24,8 +24,6 @@
           "alt": "Иллюстрация к разделу «Монах».",
           "width": 1004,
           "height": 1400,
-          "smallSrc": "/images/books/phb-2024-ru/page-120-32c8ae8a31-640.webp",
-          "smallWidth": 640,
           "id": "p120-1",
           "sourcePage": 120
         },
@@ -55,20 +53,10 @@
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Художник: Художник: Joshua Raphael"
+              "text": "Художник: Joshua Raphael"
             }
           ],
           "id": "p120-4",
-          "sourcePage": 120
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Joshua Raphael Оригинал"
-            }
-          ],
-          "id": "p120-5",
           "sourcePage": 120
         }
       ]
@@ -91,10 +79,14 @@
         {
           "kind": "table",
           "headers": [
-            "Основная характеристика",
-            "Ловкость и Мудрость"
+            "Параметр",
+            "Значение"
           ],
           "rows": [
+            [
+              "Основная характеристика",
+              "Ловкость и Мудрость"
+            ],
             [
               "Кость хитов",
               "к8 за каждый уровень монаха"
@@ -1186,37 +1178,8 @@
           "width": 474,
           "height": 1400,
           "id": "p124-1",
-          "sourcePage": 124
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Подкласс Мастер Милосердия"
-            }
-          ],
-          "id": "p124-2",
-          "sourcePage": 124
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Художник: Художник: Olivier Bernard"
-            }
-          ],
-          "id": "p124-3",
-          "sourcePage": 124
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Olivier Bernard Оригинал"
-            }
-          ],
-          "id": "p124-4",
-          "sourcePage": 124
+          "sourcePage": 124,
+          "caption": "Подкласс Мастер Милосердия Художник: Olivier Bernard"
         },
         {
           "kind": "heading",
@@ -1684,27 +1647,8 @@
           "width": 599,
           "height": 1331,
           "id": "p125-17",
-          "sourcePage": 125
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Подкласс Мастер Тени Художник: Художник: Nathaniel Himawan"
-            }
-          ],
-          "id": "p125-18",
-          "sourcePage": 125
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Nathaniel Himawan Оригинал"
-            }
-          ],
-          "id": "p125-19",
-          "sourcePage": 125
+          "sourcePage": 125,
+          "caption": "Подкласс Мастер Тени Художник: Nathaniel Himawan"
         }
       ]
     },
@@ -1718,27 +1662,8 @@
           "width": 518,
           "height": 1400,
           "id": "p126-1",
-          "sourcePage": 126
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Подкласс Мастер Стихий Художник: Художник: Katerina Ladon"
-            }
-          ],
-          "id": "p126-2",
-          "sourcePage": 126
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Katerina Ladon Оригинал"
-            }
-          ],
-          "id": "p126-3",
-          "sourcePage": 126
+          "sourcePage": 126,
+          "caption": "Подкласс Мастер Стихий Художник: Katerina Ladon"
         },
         {
           "kind": "heading",
@@ -2144,37 +2069,8 @@
           "width": 556,
           "height": 1400,
           "id": "p127-17",
-          "sourcePage": 127
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Подкласс Мастер Открытой ладони"
-            }
-          ],
-          "id": "p127-18",
-          "sourcePage": 127
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Художник: Художник: Katerina Ladon"
-            }
-          ],
-          "id": "p127-19",
-          "sourcePage": 127
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Katerina Ladon Оригинал"
-            }
-          ],
-          "id": "p127-20",
-          "sourcePage": 127
+          "sourcePage": 127,
+          "caption": "Подкласс Мастер Открытой ладони Художник: Katerina Ladon"
         }
       ]
     }

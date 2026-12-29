@@ -245,27 +245,8 @@
           "width": 556,
           "height": 1362,
           "id": "p18-21",
-          "sourcePage": 18
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Художник: Художник: David Astruga"
-            }
-          ],
-          "id": "p18-22",
-          "sourcePage": 18
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "David Astruga Оригинал"
-            }
-          ],
-          "id": "p18-23",
-          "sourcePage": 18
+          "sourcePage": 18,
+          "caption": "Художник: David Astruga"
         },
         {
           "kind": "heading",
@@ -558,17 +539,11 @@
           "kind": "table",
           "headers": [
             "Скорость",
-            "Пройденное расстояние за...",
-            "",
-            ""
+            "За минуту",
+            "За час",
+            "За день"
           ],
           "rows": [
-            [
-              "",
-              "Минуту",
-              "Час",
-              "День"
-            ],
             [
               "Быстрая",
               "400 футов",
@@ -700,10 +675,9 @@
           "alt": "Иллюстрация к разделу «Исследование».",
           "width": 1191,
           "height": 715,
-          "smallSrc": "/images/books/phb-2024-ru/page-20-148ddd4ded-640.webp",
-          "smallWidth": 640,
           "id": "p20-1",
-          "sourcePage": 20
+          "sourcePage": 20,
+          "caption": "Художник: John Grello"
         },
         {
           "kind": "heading",
@@ -949,26 +923,6 @@
             }
           ],
           "id": "p20-5",
-          "sourcePage": 20
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Художник: Художник: John Grello"
-            }
-          ],
-          "id": "p20-6",
-          "sourcePage": 20
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "John Grello Оригинал"
-            }
-          ],
-          "id": "p20-7",
           "sourcePage": 20
         },
         {

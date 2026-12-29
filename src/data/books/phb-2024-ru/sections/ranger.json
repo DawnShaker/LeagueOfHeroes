@@ -26,8 +26,6 @@
           "alt": "Иллюстрация к разделу «Следопыт».",
           "width": 998,
           "height": 1400,
-          "smallSrc": "/images/books/phb-2024-ru/page-146-0cd03ba714-640.webp",
-          "smallWidth": 640,
           "id": "p146-1",
           "sourcePage": 146
         },
@@ -57,20 +55,10 @@
           "kind": "paragraph",
           "spans": [
             {
-              "text": "Художник: Художник: Chris Rallis"
+              "text": "Художник: Chris Rallis"
             }
           ],
           "id": "p146-4",
-          "sourcePage": 146
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Chris Rallis Оригинал"
-            }
-          ],
-          "id": "p146-5",
           "sourcePage": 146
         }
       ]
@@ -93,10 +81,14 @@
         {
           "kind": "table",
           "headers": [
-            "Основная характеристика",
-            "Ловкость и Мудрость"
+            "Параметр",
+            "Значение"
           ],
           "rows": [
+            [
+              "Основная характеристика",
+              "Ловкость и Мудрость"
+            ],
             [
               "Кость хитов",
               "к10 за каждый уровень cледопыта"
@@ -502,25 +494,13 @@
             "Умения класса",
             "Избранный враг",
             "Подг. закл.",
-            "Ячейки заклинаний на уровень заклинаний",
-            "",
-            "",
-            "",
-            ""
+            "1 ур.",
+            "2 ур.",
+            "3 ур.",
+            "4 ур.",
+            "5 ур."
           ],
           "rows": [
-            [
-              "",
-              "",
-              "",
-              "",
-              "",
-              "1",
-              "2",
-              "3",
-              "4",
-              "5"
-            ],
             [
               "1",
               "+2",
@@ -763,7 +743,8 @@
             ]
           ],
           "id": "p148-2",
-          "sourcePage": 148
+          "sourcePage": 148,
+          "caption": "Умения и ячейки заклинаний по уровням"
         },
         {
           "kind": "heading",
@@ -1567,27 +1548,8 @@
           "width": 524,
           "height": 1400,
           "id": "p150-1",
-          "sourcePage": 150
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Подкласс Повелитель зверей Художник: Художник: Alditha Siregar"
-            }
-          ],
-          "id": "p150-2",
-          "sourcePage": 150
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Alditha Siregar Оригинал"
-            }
-          ],
-          "id": "p150-3",
-          "sourcePage": 150
+          "sourcePage": 150,
+          "caption": "Подкласс Повелитель зверей Художник: Alditha Siregar"
         },
         {
           "kind": "heading",
@@ -2392,37 +2354,8 @@
           "width": 542,
           "height": 1400,
           "id": "p152-1",
-          "sourcePage": 152
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Подкласс Фейский странник"
-            }
-          ],
-          "id": "p152-2",
-          "sourcePage": 152
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Художник: Художник: John Grello"
-            }
-          ],
-          "id": "p152-3",
-          "sourcePage": 152
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "John Grello Оригинал"
-            }
-          ],
-          "id": "p152-4",
-          "sourcePage": 152
+          "sourcePage": 152,
+          "caption": "Подкласс Фейский странник Художник: John Grello"
         },
         {
           "kind": "heading",
@@ -2742,27 +2675,8 @@
           "width": 595,
           "height": 1028,
           "id": "p153-13",
-          "sourcePage": 153
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Художник: Художник: Mike Pape"
-            }
-          ],
-          "id": "p153-14",
-          "sourcePage": 153
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Mike Pape Оригинал"
-            }
-          ],
-          "id": "p153-15",
-          "sourcePage": 153
+          "sourcePage": 153,
+          "caption": "Художник: Mike Pape"
         }
       ]
     },
@@ -2776,37 +2690,8 @@
           "width": 555,
           "height": 1400,
           "id": "p154-1",
-          "sourcePage": 154
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Подкласс Сумрачный охотник"
-            }
-          ],
-          "id": "p154-2",
-          "sourcePage": 154
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Художник: Художник: Polar Engine"
-            }
-          ],
-          "id": "p154-3",
-          "sourcePage": 154
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Polar Engine Оригинал"
-            }
-          ],
-          "id": "p154-4",
-          "sourcePage": 154
+          "sourcePage": 154,
+          "caption": "Подкласс Сумрачный охотник Художник: Polar Engine"
         },
         {
           "kind": "heading",
@@ -3129,7 +3014,8 @@
           "width": 630,
           "height": 1400,
           "id": "p155-2",
-          "sourcePage": 155
+          "sourcePage": 155,
+          "caption": "Подкласс Охотник Художник: Katerina Ladon"
         },
         {
           "kind": "paragraph",
@@ -3309,26 +3195,6 @@
             }
           ],
           "id": "p155-17",
-          "sourcePage": 155
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Подкласс Охотник Художник: Художник: Katerina Ladon"
-            }
-          ],
-          "id": "p155-18",
-          "sourcePage": 155
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Katerina Ladon Оригинал"
-            }
-          ],
-          "id": "p155-19",
           "sourcePage": 155
         }
       ]

@@ -48,34 +48,16 @@
           "sourcePage": 44
         },
         {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "1к100",
-              "bold": true
-            }
-          ],
-          "id": "p44-4",
-          "sourcePage": 44
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Безделушка",
-              "bold": true
-            }
-          ],
-          "id": "p44-5",
-          "sourcePage": 44
-        },
-        {
           "kind": "table",
           "headers": [
-            "1",
-            "Мумифицированная рука гоблина"
+            "1к100",
+            "Безделушка"
           ],
           "rows": [
+            [
+              "1",
+              "Мумифицированная рука гоблина"
+            ],
             [
               "2",
               "Кристалл, который слабо светится в лунном свете"
@@ -163,40 +145,11 @@
             [
               "23",
               "Латунная сфера, покрытая странными рунами"
-            ]
-          ],
-          "id": "p44-6",
-          "sourcePage": 44
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "1к100",
-              "bold": true
-            }
-          ],
-          "id": "p44-7",
-          "sourcePage": 44
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Безделушка",
-              "bold": true
-            }
-          ],
-          "id": "p44-8",
-          "sourcePage": 44
-        },
-        {
-          "kind": "table",
-          "headers": [
-            "24",
-            "Разноцветный каменный диск"
-          ],
-          "rows": [
+            ],
+            [
+              "24",
+              "Разноцветный каменный диск"
+            ],
             [
               "25",
               "Серебряное изображение ворона"
@@ -302,7 +255,7 @@
               "Свисток из дерева золотого цвета"
             ]
           ],
-          "id": "p44-9",
+          "id": "p44-6",
           "sourcePage": 44
         },
         {
@@ -311,40 +264,9 @@
           "alt": "Иллюстрация к разделу «Безделушки».",
           "width": 791,
           "height": 335,
-          "smallSrc": "/images/books/phb-2024-ru/page-44-30e2d2df6e-640.webp",
-          "smallWidth": 640,
           "id": "p44-10",
-          "sourcePage": 44
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Художник:"
-            }
-          ],
-          "id": "p44-11",
-          "sourcePage": 44
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Художник: Couple of Kooks"
-            }
-          ],
-          "id": "p44-12",
-          "sourcePage": 44
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Couple of Kooks Оригинал"
-            }
-          ],
-          "id": "p44-13",
-          "sourcePage": 44
+          "sourcePage": 44,
+          "caption": "Художник: Couple of Kooks"
         }
       ]
     },
@@ -352,34 +274,16 @@
       "number": 45,
       "blocks": [
         {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "1к100",
-              "bold": true
-            }
-          ],
-          "id": "p45-1",
-          "sourcePage": 45
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Безделушка",
-              "bold": true
-            }
-          ],
-          "id": "p45-2",
-          "sourcePage": 45
-        },
-        {
           "kind": "table",
           "headers": [
-            "51",
-            "Мёртвый скарабей размером с ладонь"
+            "1к100",
+            "Безделушка"
           ],
           "rows": [
+            [
+              "51",
+              "Мёртвый скарабей размером с ладонь"
+            ],
             [
               "52",
               "Два игрушечных солдатика, один без головы"
@@ -511,40 +415,11 @@
             [
               "84",
               "Квитанция о депозите в банке далёкого города"
-            ]
-          ],
-          "id": "p45-3",
-          "sourcePage": 45
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "1к100",
-              "bold": true
-            }
-          ],
-          "id": "p45-4",
-          "sourcePage": 45
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Безделушка",
-              "bold": true
-            }
-          ],
-          "id": "p45-5",
-          "sourcePage": 45
-        },
-        {
-          "kind": "table",
-          "headers": [
-            "85",
-            "Дневник, в котором не хватает семь страниц"
-          ],
-          "rows": [
+            ],
+            [
+              "85",
+              "Дневник, в котором не хватает семь страниц"
+            ],
             [
               "86",
               "Пустая серебряная табакерка с надписью на крышке «Грёзы»"
@@ -606,7 +481,7 @@
               "Металлическая урна с прахом героя"
             ]
           ],
-          "id": "p45-6",
+          "id": "p45-3",
           "sourcePage": 45
         },
         {
@@ -616,27 +491,8 @@
           "width": 524,
           "height": 544,
           "id": "p45-7",
-          "sourcePage": 45
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Художник: Художник: Couple of Kooks"
-            }
-          ],
-          "id": "p45-8",
-          "sourcePage": 45
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Couple of Kooks Оригинал"
-            }
-          ],
-          "id": "p45-9",
-          "sourcePage": 45
+          "sourcePage": 45,
+          "caption": "Художник: Couple of Kooks"
         }
       ]
     },
@@ -649,50 +505,9 @@
           "alt": "Иллюстрация к разделу «Безделушки».",
           "width": 1040,
           "height": 1400,
-          "smallSrc": "/images/books/phb-2024-ru/page-46-3d49752fea-640.webp",
-          "smallWidth": 640,
           "id": "p46-1",
-          "sourcePage": 46
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Мерсион, Молливер, Храброе сердце и Ринглран защищают портал от исчадий захватчиков."
-            }
-          ],
-          "id": "p46-2",
-          "sourcePage": 46
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Художник: Andrea Piparo"
-            }
-          ],
-          "id": "p46-3",
-          "sourcePage": 46
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Художник:"
-            }
-          ],
-          "id": "p46-4",
-          "sourcePage": 46
-        },
-        {
-          "kind": "paragraph",
-          "spans": [
-            {
-              "text": "Andrea Piparo Оригинал"
-            }
-          ],
-          "id": "p46-5",
-          "sourcePage": 46
+          "sourcePage": 46,
+          "caption": "Мерсион, Молливер, Храброе сердце и Ринглран защищают портал от исчадий захватчиков. Художник: Andrea Piparo"
         }
       ]
     }

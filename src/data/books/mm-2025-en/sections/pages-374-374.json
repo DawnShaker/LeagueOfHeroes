@@ -1,0 +1,382 @@
+{
+  "id": "pages-374-374",
+  "title": "Stat Block Conversions",
+  "description": "",
+  "sourcePages": [
+    377
+  ],
+  "group": "Приложение B · Указатели",
+  "bookId": "mm-2025-en",
+  "pages": [
+    {
+      "number": 377,
+      "blocks": [
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Appendix B. Monster Lists"
+            }
+          ],
+          "id": "p377-1",
+          "sourcePage": 377
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "This appendix provides conversions for stat blocks that have changed between the 2014 "
+            },
+            {
+              "text": "Monster Manual",
+              "italic": true
+            },
+            {
+              "text": " and this book, as well as lists of monsters organized by habitat, creature type, group, and Challenge Rating."
+            }
+          ],
+          "id": "p377-2",
+          "sourcePage": 377
+        },
+        {
+          "kind": "heading",
+          "level": 2,
+          "spans": [
+            {
+              "text": "Monster Conversions"
+            }
+          ],
+          "id": "p377-3",
+          "sourcePage": 377
+        },
+        {
+          "kind": "paragraph",
+          "spans": [
+            {
+              "text": "Every monster in 2014 "
+            },
+            {
+              "text": "Monster Manual",
+              "italic": true
+            },
+            {
+              "text": " either appears in this book or has a CR-appropriate replacement. If you're using material published prior to this book and are unable to locate a stat block herein, consult the Stat Block Conversions table to find the equivalent stat block you should use."
+            }
+          ],
+          "id": "p377-4",
+          "sourcePage": 377
+        },
+        {
+          "kind": "table",
+          "caption": "Stat Block Conversions",
+          "headers": [
+            "2014 Stat Block",
+            "2025 Equivalent"
+          ],
+          "rows": [
+            [
+              "Aarakocra",
+              "Aarakocra Skirmisher"
+            ],
+            [
+              "Acolyte",
+              "Priest Acolyte"
+            ],
+            [
+              "Adult Blue Dracolich",
+              "Dracolich"
+            ],
+            [
+              "Androsphinx",
+              "Sphinx of Valor"
+            ],
+            [
+              "Azer",
+              "Azer Sentinel"
+            ],
+            [
+              "Bugbear",
+              "Bugbear Warrior"
+            ],
+            [
+              "Bullywug",
+              "Bullywug Warrior"
+            ],
+            [
+              "Centaur",
+              "Centaur Trooper"
+            ],
+            [
+              "Cult Fanatic",
+              "Cultist Fanatic"
+            ],
+            [
+              "Cyclops",
+              "Cyclops Sentry"
+            ],
+            [
+              "Deep Gnome",
+              "Scout"
+            ],
+            [
+              "Drow",
+              "Priest Acolyte"
+            ],
+            [
+              "Drow Elite Warrior",
+              "Gladiator"
+            ],
+            [
+              "Drow Mage",
+              "Bandit Deceiver"
+            ],
+            [
+              "Drow Priestess of Lolth",
+              "Fiend Cultist"
+            ],
+            [
+              "Duergar",
+              "Spy"
+            ],
+            [
+              "Duodrone",
+              "Modron Duodrone"
+            ],
+            [
+              "Faerie Dragon (if green, blue, indigo, or violet)",
+              "Faerie Dragon Adult"
+            ],
+            [
+              "Faerie Dragon (if red, orange, or yellow)",
+              "Faerie Dragon Youth"
+            ],
+            [
+              "Fire Snake",
+              "Salamander Fire Snake"
+            ],
+            [
+              "Flying Sword",
+              "Animated Flying Sword"
+            ],
+            [
+              "Gas Spore",
+              "Gas Spore Fungus"
+            ],
+            [
+              "Giant Poisonous Snake",
+              "Giant Venomous Snake"
+            ],
+            [
+              "Gnoll",
+              "Gnoll Warrior"
+            ],
+            [
+              "Goblin",
+              "Goblin Warrior"
+            ],
+            [
+              "Grick Alpha",
+              "Grick Ancient"
+            ],
+            [
+              "Gynosphinx",
+              "Sphinx of Lore"
+            ],
+            [
+              "Half-Ogre (Ogrillon)",
+              "Ogrillon Ogre"
+            ],
+            [
+              "Half-Red Dragon Veteran",
+              "Half-Dragon"
+            ],
+            [
+              "Hobgoblin",
+              "Hobgoblin Warrior"
+            ],
+            [
+              "Kobold",
+              "Kobold Warrior"
+            ],
+            [
+              "Lizardfolk",
+              "Scout"
+            ],
+            [
+              "Lizardfolk Shaman",
+              "Lizardfolk Geomancer"
+            ],
+            [
+              "Lizard King/Queen",
+              "Lizardfolk Sovereign"
+            ],
+            [
+              "Merfolk",
+              "Merfolk Skirmisher"
+            ],
+            [
+              "Minotaur",
+              "Minotaur of Baphomet"
+            ],
+            [
+              "Monodrone",
+              "Modron Monodrone"
+            ],
+            [
+              "Orc",
+              "Tough"
+            ],
+            [
+              "Orc Eye of Gruumsh",
+              "Cultist Fanatic"
+            ],
+            [
+              "Orc War Chief",
+              "Tough Boss"
+            ],
+            [
+              "Orog",
+              "Berserker"
+            ],
+            [
+              "Pentadrone",
+              "Modron Pentadrone"
+            ],
+            [
+              "Poisonous Snake",
+              "Venomous Snake"
+            ],
+            [
+              "Quadrone",
+              "Modron Quadrone"
+            ],
+            [
+              "Quaggoth Spore Servant",
+              "Myconid Spore Servant"
+            ],
+            [
+              "Quipper",
+              "Piranha"
+            ],
+            [
+              "Rug of Smothering",
+              "Animated Rug of Smothering"
+            ],
+            [
+              "Sahuagin",
+              "Sahuagin Warrior"
+            ],
+            [
+              "Sahuagin Priestess",
+              "Sahuagin Priest"
+            ],
+            [
+              "Shrieker",
+              "Shrieker Fungus"
+            ],
+            [
+              "Swarm of Poisonous Snakes",
+              "Swarm of Venomous Snakes"
+            ],
+            [
+              "Swarm of Quippers",
+              "Swarm of Piranhas"
+            ],
+            [
+              "Thri-kreen",
+              "Thri-kreen Marauder"
+            ],
+            [
+              "Thug",
+              "Tough"
+            ],
+            [
+              "Tribal Warrior",
+              "Warrior Infantry"
+            ],
+            [
+              "Tridrone",
+              "Modron Tridrone"
+            ],
+            [
+              "Veteran",
+              "Warrior Veteran"
+            ],
+            [
+              "Young Red Shadow Dragon",
+              "Shadow Dragon"
+            ],
+            [
+              "Yuan-ti Pureblood",
+              "Yuan-ti Infiltrator"
+            ]
+          ],
+          "rowLinks": [
+            "/books/mm-2025-en/pages-10-15/#p13-13",
+            "/books/mm-2025-en/pages-244-249/#p250-9",
+            "/books/mm-2025-en/pages-100-105/#p105-7",
+            "/books/mm-2025-en/pages-292-297/#p297-8",
+            "/books/mm-2025-en/pages-22-27/#p28-13",
+            "/books/mm-2025-en/pages-58-63/#p65-13",
+            "/books/mm-2025-en/pages-64-69/#p67-13",
+            "/books/mm-2025-en/pages-64-69/#p70-13",
+            "/books/mm-2025-en/pages-82-87/#p88-2",
+            "/books/mm-2025-en/pages-88-93/#p91-13",
+            "/books/mm-2025-en/pages-268-273/#p273-9",
+            "/books/mm-2025-en/pages-244-249/#p250-9",
+            "/books/mm-2025-en/pages-136-141/#p142-8",
+            "/books/mm-2025-en/pages-28-33/#p31-9",
+            "/books/mm-2025-en/pages-82-87/#p90-4",
+            "/books/mm-2025-en/pages-292-297/#p298-10",
+            "/books/mm-2025-en/pages-214-219/#p220-4",
+            "/books/mm-2025-en/pages-112-117/#p120-9",
+            "/books/mm-2025-en/pages-112-117/#p120-13",
+            "/books/mm-2025-en/pages-262-267/#p269-10",
+            "/books/mm-2025-en/pages-16-21/#p20-2",
+            "/books/mm-2025-en/pages-124-129/#p128-9",
+            "/books/mm-2025-en/pages-358-362/#p364-2",
+            "/books/mm-2025-en/pages-136-141/#p143-8",
+            "/books/mm-2025-en/pages-142-147/#p145-14",
+            "/books/mm-2025-en/pages-154-159/#p161-14",
+            "/books/mm-2025-en/pages-292-297/#p296-6",
+            "/books/mm-2025-en/pages-226-231/#p234-14",
+            "/books/mm-2025-en/pages-160-165/#p166-8",
+            "/books/mm-2025-en/pages-166-171/#p173-9",
+            "/books/mm-2025-en/pages-184-189/#p188-10",
+            "/books/mm-2025-en/pages-268-273/#p273-9",
+            "/books/mm-2025-en/pages-196-201/#p200-9",
+            "/books/mm-2025-en/pages-196-201/#p200-13",
+            "/books/mm-2025-en/pages-208-213/#p212-9",
+            "/books/mm-2025-en/pages-214-219/#p218-9",
+            "/books/mm-2025-en/pages-214-219/#p219-15",
+            "/books/mm-2025-en/pages-304-309/#p310-9",
+            "/books/mm-2025-en/pages-82-87/#p88-2",
+            "/books/mm-2025-en/pages-304-309/#p310-13",
+            "/books/mm-2025-en/pages-34-39/#p40-13",
+            "/books/mm-2025-en/pages-214-219/#p221-8",
+            "/books/mm-2025-en/pages-368-373/#p375-6",
+            "/books/mm-2025-en/pages-214-219/#p221-4",
+            "/books/mm-2025-en/pages-220-225/#p226-5",
+            "/books/mm-2025-en/pages-363-367/#p369-6",
+            "/books/mm-2025-en/pages-16-21/#p20-4",
+            "/books/mm-2025-en/pages-262-267/#p267-10",
+            "/books/mm-2025-en/pages-262-267/#p268-3",
+            "/books/mm-2025-en/pages-124-129/#p128-13",
+            "/books/mm-2025-en/pages-368-373/#p374-4",
+            "/books/mm-2025-en/pages-368-373/#p373-5",
+            "/books/mm-2025-en/pages-304-309/#p309-9",
+            "/books/mm-2025-en/pages-304-309/#p310-9",
+            "/books/mm-2025-en/pages-316-321/#p323-10",
+            "/books/mm-2025-en/pages-214-219/#p220-8",
+            "/books/mm-2025-en/pages-316-321/#p323-14",
+            "/books/mm-2025-en/pages-274-279/#p278-3",
+            "/books/mm-2025-en/pages-340-345/#p345-12"
+          ],
+          "id": "p377-5",
+          "sourcePage": 377
+        }
+      ]
+    }
+  ]
+}
