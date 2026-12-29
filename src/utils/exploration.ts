@@ -36,13 +36,20 @@ function blockText(block: BookBlock): string {
   }
 }
 
-// Present the imported two-line header as one accessible header; all distances remain source data.
+// Older PHB imports put the time units in the first row. Newer ones already have a single header.
 export function compactTravelTable(block: BookBlock): BookBlock {
   if (block.kind !== 'table') return block;
-  if (block.headers.length !== 4 || block.rows[0]?.length !== 4 || block.rows[0][0] !== '') {
+  let { headers, rows } = block;
+  if (headers.length === 4 && headers[2] === '' && headers[3] === '' && rows[0]?.[0] === '') {
+    const units = rows[0].slice(1).map(value => `За ${value.toLocaleLowerCase('ru')}`);
+    headers = [headers[0], ...units];
+    rows = rows.slice(1);
+  }
+  if (headers.length !== 4 || !headers.every(Boolean) || !rows.length ||
+      rows.some(row => row.length !== headers.length || !row[0])) {
     throw new Error('Travel table source structure changed');
   }
-  return { ...block, caption: 'Темп путешествия', headers: [block.headers[0], ...block.rows[0].slice(1).map(value => `За ${value.toLocaleLowerCase('ru')}`)], rows: block.rows.slice(1) };
+  return { ...block, caption: 'Темп путешествия', headers, rows };
 }
 
 // Book anchors are local to a section. Prefix every rendered ID, including children of callouts.
